@@ -445,6 +445,25 @@
   .fact b i.r-blanca { background: #FBFAF5; }
   .fact b i.r-roja { background: #B3261E; }
   .fact b i.r-dorada { background: var(--rn-gold); }
+  .value h3 a.hdg-btn { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.3rem 1rem 0.35rem; border: 1px solid var(--gold-line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 1.05rem; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+  .value h3 a.hdg-btn::after { content: "→"; color: var(--gold-text); }
+  .value h3 a.hdg-btn:hover { background: color-mix(in srgb, var(--gold-line) 14%, transparent); border-color: var(--gold-text); color: var(--blue); }
+  .values--horas .value h3 + p { margin-top: 0.55rem; }
+  .hdg-oracion { scroll-margin-top: 9.5rem; }
+  .hdg-oracion__txt { margin-top: 1.4rem; max-width: var(--measure); padding-left: 1.3rem; border-left: 2px solid var(--gold-line); display: flex; flex-direction: column; gap: 0.85rem; }
+  .hdg-oracion__txt p { color: var(--ink); }
+  .hdg-oracion__txt b { font-family: "Archivo", sans-serif; font-weight: 700; color: var(--gold-text); }
+  .hdg-oracion h3 { margin-top: 2.2rem; font-size: var(--step-1); }
+  .hdg-oracion h3 + .hdg-oracion__txt { margin-top: 0.9rem; }
+  .hdg-volver { margin-top: 1.6rem; }
+  .hdg-pasos { margin: 1.2rem 0 0; padding-left: 1.3rem; max-width: var(--measure); display: flex; flex-direction: column; gap: 0.6rem; color: var(--ink); }
+  .hdg-pasos li::marker { color: var(--gold-text); font-family: "Archivo", sans-serif; font-weight: 700; }
+  .hdg-mist { margin-top: 1.4rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  @media (max-width: 640px) { .hdg-mist { grid-template-columns: 1fr; } }
+  .hdg-mist > div { border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem 1.1rem; }
+  .hdg-mist h4 { margin: 0; font-family: "Fraunces", serif; font-weight: 500; font-size: 1.15rem; color: var(--ink); }
+  .hdg-mist small { display: block; margin-top: 0.15rem; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-text); }
+  .hdg-mist ol { margin: 0.7rem 0 0; padding-left: 1.2rem; color: var(--ink); font-size: 0.97rem; line-height: 1.5; display: flex; flex-direction: column; gap: 0.2rem; }
   .hdg-det { margin-top: 1.8rem; max-width: var(--measure); border: 1px solid var(--line); border-radius: 10px; }
   .hdg-det summary { cursor: pointer; padding: 0.9rem 1.2rem; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
   .hdg-det[open] summary { border-bottom: 1px solid var(--line); }
@@ -671,42 +690,98 @@
       </div>
       <div class="values values--horas">
         <div class="value"><span class="value__n">12:00</span><div><h3>Ponerse en presencia de Dios</h3><p>Santiguarse y ofrecer la hora por la conversión de los pecadores, empezando por uno mismo y por la propia casa.</p></div></div>
-        <div class="value"><span class="value__n">12:05</span><div><h3>El Ángelus</h3><p>La oración propia del mediodía. El texto está más abajo.</p></div></div>
-        <div class="value"><span class="value__n">12:10</span><div><h3>El Santo Rosario</h3><p>Completo, o los misterios que alcance el tiempo, con la intención del mensaje.</p></div></div>
-        <div class="value"><span class="value__n">12:45</span><div><h3>Salmo 51 (50), el «Miserere»</h3><p>Pedir misericordia para uno mismo y para el mundo.</p></div></div>
-        <div class="value"><span class="value__n">12:55</span><div><h3>Intenciones y consagración</h3><p>Presentar a la Virgen las intenciones de la familia, de la Iglesia, del Papa y de la Patria. Se puede rezar la <a href="catolicismo-en-uruguay.html#oraciones">consagración del Uruguay al Sagrado Corazón</a>.</p></div></div>
+        <div class="value"><span class="value__n">12:05</span><div><h3><a class="hdg-btn" href="#angelus">El Ángelus</a></h3><p>La oración propia del mediodía.</p></div></div>
+        <div class="value"><span class="value__n">12:10</span><div><h3><a class="hdg-btn" href="#rosario">El Santo Rosario</a></h3><p>Completo, o los misterios que alcance el tiempo, con la intención del mensaje.</p></div></div>
+        <div class="value"><span class="value__n">12:45</span><div><h3><a class="hdg-btn" href="#miserere">Salmo 51 (50), el «Miserere»</a></h3><p>Pedir misericordia para uno mismo y para el mundo.</p></div></div>
+        <div class="value"><span class="value__n">12:55</span><div><h3>Intenciones</h3><p>Presentar a la Virgen las intenciones propias y las de la familia, de la Iglesia y del Santo Padre.</p></div></div>
       </div>
       <p class="hdg-nota">Si es posible, conviene participar ese día de la Santa Misa de la Inmaculada.</p>
+    </section>
 
-      <details class="hdg-det">
-        <summary>Texto del Ángelus</summary>
-        <div class="hdg-det__txt">
+    <section id="oraciones" aria-labelledby="oraciones-t">
+      <span class="label">Las oraciones de la hora</span>
+      <h2 id="oraciones-t">Para rezar</h2>
+      <p class="doc-lead">Textos tradicionales, en el castellano que se reza en el Río de la Plata.</p>
+
+      <div class="hdg-oracion" id="angelus">
+        <h3>El Ángelus</h3>
+        <div class="hdg-oracion__txt">
           <p><b>V.</b> El Ángel del Señor anunció a María.<br /><b>R.</b> Y concibió por obra del Espíritu Santo.</p>
-          <p>Dios te salve, María, llena eres de gracia, el Señor es contigo; bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p>
+          <p>Dios te salve, María, llena eres de gracia, el Señor es contigo, bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p>
           <p><b>V.</b> He aquí la esclava del Señor.<br /><b>R.</b> Hágase en mí según tu palabra.</p>
           <p>Dios te salve, María… Santa María…</p>
           <p><b>V.</b> Y el Verbo se hizo carne.<br /><b>R.</b> Y habitó entre nosotros.</p>
           <p>Dios te salve, María… Santa María…</p>
-          <p><b>V.</b> Ruega por nosotros, santa Madre de Dios.<br /><b>R.</b> Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo.</p>
-          <p><b>Oremos.</b> Derrama, Señor, tu gracia en nuestros corazones, para que quienes hemos conocido, por el anuncio del Ángel, la encarnación de Cristo, tu Hijo, lleguemos, por su pasión y su cruz, a la gloria de la resurrección. Por Jesucristo nuestro Señor. Amén.</p>
+          <p><b>V.</b> Ruega por nosotros, Santa Madre de Dios.<br /><b>R.</b> Para que seamos dignos de alcanzar las promesas de Nuestro Señor Jesucristo.</p>
+          <p><b>Oremos.</b> Derrama, Señor, tu gracia en nuestras almas, para que los que, por el anuncio del Ángel, hemos conocido la Encarnación de Cristo, tu Hijo, por su Pasión y su Cruz seamos llevados a la gloria de la Resurrección. Por el mismo Cristo, Nuestro Señor. Amén.</p>
         </div>
-      </details>
-    </section>
-
-    <section id="uruguay" aria-labelledby="uruguay-t">
-      <span class="label">Para la Patria</span>
-      <h2 id="uruguay-t">Una hora por Uruguay</h2>
-      <div class="prose">
-        <p>El Uruguay fue consagrado al Sagrado Corazón de Jesús en 1875 por el Beato Jacinto Vera, y tiene por patrona a la Virgen de los Treinta y Tres. La Hora de Gracia es una ocasión para renovar esa consagración. Algunas intenciones para llevar a la oración:</p>
+        <p class="hdg-volver"><a class="hdg-link" href="#como">↑ Volver al guion</a></p>
       </div>
-      <ul class="hdg-lista">
-        <li>La conversión de los pecadores, empezando por uno mismo.</li>
-        <li>Las familias uruguayas, para que vuelvan a rezar juntas.</li>
-        <li>Los sacerdotes y obispos del Uruguay, y nuevas vocaciones.</li>
-        <li>Los gobernantes, la paz social y el bien común de la Patria.</li>
-        <li>Los enfermos, los que sufren y los difuntos.</li>
-      </ul>
-      <p style="margin-top:1.6rem"><a class="hdg-link" href="catolicismo-en-uruguay.html#oraciones">Oraciones por Uruguay →</a></p>
+
+      <div class="hdg-oracion" id="rosario">
+        <h3>El Santo Rosario</h3>
+        <ol class="hdg-pasos">
+          <li>En el crucifijo: la señal de la cruz y el Credo.</li>
+          <li>En la primera cuenta grande, un Padrenuestro; en las tres siguientes, tres Avemarías; después, el Gloria.</li>
+          <li>Cada misterio: anunciarlo y meditarlo, un Padrenuestro, diez Avemarías, el Gloria y la oración de Fátima.</li>
+          <li>Al terminar los cinco misterios: la Salve y la oración final.</li>
+        </ol>
+
+        <h3>Los misterios</h3>
+        <p class="hdg-nota" style="margin-top:0.6rem">Se rezan los de cada día: lunes y sábado, gozosos; martes y viernes, dolorosos; miércoles y domingo, gloriosos; jueves, luminosos.</p>
+        <div class="hdg-mist">
+          <div><h4>Gozosos</h4><small>Lunes y sábado</small><ol>
+            <li>La Anunciación del Ángel a María</li><li>La Visitación de María a Isabel</li><li>El Nacimiento de Jesús en Belén</li><li>La Presentación del Niño Jesús en el Templo</li><li>El Niño Jesús perdido y hallado en el Templo</li></ol></div>
+          <div><h4>Dolorosos</h4><small>Martes y viernes</small><ol>
+            <li>La oración de Jesús en el Huerto</li><li>La flagelación del Señor</li><li>La coronación de espinas</li><li>Jesús con la Cruz a cuestas</li><li>La crucifixión y muerte de Jesús</li></ol></div>
+          <div><h4>Gloriosos</h4><small>Miércoles y domingo</small><ol>
+            <li>La Resurrección del Señor</li><li>La Ascensión del Señor</li><li>La venida del Espíritu Santo</li><li>La Asunción de María</li><li>La coronación de María como Reina</li></ol></div>
+          <div><h4>Luminosos</h4><small>Jueves</small><ol>
+            <li>El Bautismo de Jesús en el Jordán</li><li>Las bodas de Caná</li><li>El anuncio del Reino y la llamada a la conversión</li><li>La Transfiguración</li><li>La institución de la Eucaristía</li></ol></div>
+        </div>
+
+        <h3>Las oraciones del Rosario</h3>
+        <div class="hdg-oracion__txt">
+          <p><b>Señal de la cruz.</b> Por la señal de la santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+          <p><b>Credo.</b> Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, Nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén.</p>
+          <p><b>Padrenuestro.</b> Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.</p>
+          <p><b>Avemaría.</b> Dios te salve, María, llena eres de gracia, el Señor es contigo, bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.</p>
+          <p><b>Gloria.</b> Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
+          <p><b>Oración de Fátima.</b> Oh Jesús mío, perdónanos, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia.</p>
+          <p><b>Salve.</b> Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra, Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos, y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!</p>
+          <p><b>V.</b> Ruega por nosotros, Santa Madre de Dios.<br /><b>R.</b> Para que seamos dignos de alcanzar las promesas de Nuestro Señor Jesucristo.</p>
+          <p><b>Oremos.</b> Oh Dios, cuyo Unigénito, con su vida, muerte y resurrección, nos alcanzó los premios de la salvación eterna; concédenos, te rogamos, que meditando estos misterios del santísimo Rosario de la Bienaventurada Virgen María, imitemos lo que contienen y alcancemos lo que prometen. Por el mismo Cristo, Nuestro Señor. Amén.</p>
+        </div>
+        <p class="hdg-volver"><a class="hdg-link" href="#como">↑ Volver al guion</a></p>
+      </div>
+
+      <div class="hdg-oracion" id="miserere">
+        <h3>Salmo 51 (50), el «Miserere»</h3>
+        <p class="hdg-nota" style="margin-top:0.6rem">Salmo de penitencia. Texto tradicional, según la numeración de la Vulgata (Salmo 50).</p>
+        <div class="hdg-oracion__txt">
+          <p>Ten piedad de mí, oh Dios, según tu gran misericordia; y según la multitud de tus misericordias, borra mi iniquidad.</p>
+          <p>Lávame más y más de mi iniquidad, y límpiame de mi pecado.</p>
+          <p>Porque yo conozco mi iniquidad, y mi pecado está siempre delante de mí.</p>
+          <p>Contra ti, contra ti solo he pecado, y he hecho el mal delante de tus ojos; para que seas reconocido justo en tus palabras, y venzas cuando eres juzgado.</p>
+          <p>Porque he aquí que yo fui concebido en iniquidades, y mi madre me concibió en pecados.</p>
+          <p>Porque he aquí que tú amaste la verdad; me manifestaste las cosas inciertas y ocultas de tu sabiduría.</p>
+          <p>Me rociarás con hisopo, y seré limpio; me lavarás, y quedaré más blanco que la nieve.</p>
+          <p>Harás que oiga alegría y gozo; y se alegrarán los huesos humillados.</p>
+          <p>Aparta tu rostro de mis pecados, y borra todas mis iniquidades.</p>
+          <p>Crea en mí, oh Dios, un corazón puro, y renueva en mis entrañas un espíritu recto.</p>
+          <p>No me arrojes de tu presencia, y no quites de mí tu santo espíritu.</p>
+          <p>Devuélveme la alegría de tu salvación, y confírmame con un espíritu generoso.</p>
+          <p>Enseñaré a los malos tus caminos, y los impíos se convertirán a ti.</p>
+          <p>Líbrame de la sangre, oh Dios, Dios de mi salvación, y mi lengua alabará tu justicia con alborozo.</p>
+          <p>Señor, abrirás mis labios, y mi boca anunciará tu alabanza.</p>
+          <p>Porque si hubieras querido sacrificio, ciertamente te lo habría dado; pero no te complacen los holocaustos.</p>
+          <p>El sacrificio para Dios es un espíritu atribulado; no despreciarás, oh Dios, un corazón contrito y humillado.</p>
+          <p>Haz bien, Señor, en tu benevolencia, a Sión, para que se edifiquen los muros de Jerusalén.</p>
+          <p>Entonces aceptarás el sacrificio de justicia, las ofrendas y los holocaustos; entonces pondrán becerros sobre tu altar.</p>
+          <p>Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
+        </div>
+        <p class="hdg-volver"><a class="hdg-link" href="#como">↑ Volver al guion</a></p>
+      </div>
     </section>
 
     <section id="iglesia" aria-labelledby="iglesia-t">
