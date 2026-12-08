@@ -1,0 +1,71 @@
+name: Biblioteca · ficha automática desde un PDF
+
+# Al subir un PDF nuevo a media/biblioteca/ que todavía no tiene ficha (p. ej.
+# arrastrándolo en GitHub), scripts/libro_desde_pdf.py crea la ficha del libro como
+# BORRADOR: páginas, título y autor (metadatos del PDF o nombre del archivo) y un
+# resumen provisional marcado [REVISAR]. Después se abre en el editor, se completa
+# (tema, año, resumen) y se desmarca «Borrador». No publica nada por sí solo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "media/biblioteca/*.pdf"
+      - "media/biblioteca/**/*.pdf"
+  workflow_dispatch:
+    inputs:
+      pdf:
+        description: "Ruta del PDF (p. ej. media/biblioteca/mi-libro.pdf)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: libro-desde-pdf
+  cancel-in-progress: false
+
+jobs:
+  ficha:
+    runs-on: ubuntu-latest
+    environment: publicar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.PUSH_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet pyyaml pypdf
+
+      - name: Crear fichas
+        env:
+          ANTES: ${{ github.event.before }}
+          DESPUES: ${{ github.sha }}
+          PDF: ${{ github.event.inputs.pdf }}
+        run: |
+          if [ -n "$PDF" ]; then
+            python -I scripts/libro_desde_pdf.py "$PDF"
+          else
+            python -I scripts/libro_desde_pdf.py --nuevos "$ANTES" "$DESPUES"
+          fi
+
+      - name: Guardar las fichas
+        run: |
+          git config user.name "resurgir-bot"
+          git config user.email "avvedit@gmail.com"
+          git add content/biblioteca
+          if git diff --cached --quiet; then
+            echo "Sin fichas nuevas."
+          else
+            git commit -m "Biblioteca: fichas provisionales (borrador) desde PDF nuevos [skip ci]"
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              git fetch origin main
+              git rebase origin/main
+              sleep $((RANDOM % 5 + 1))
+            done
+            git push
+          fi
