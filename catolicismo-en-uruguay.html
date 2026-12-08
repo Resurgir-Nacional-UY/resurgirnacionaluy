@@ -426,6 +426,12 @@
   .site-footer__video { filter: brightness(0.92) saturate(1.05); }
   .site-footer__scrim { background: linear-gradient(180deg, rgba(17,35,66,0.66) 0%, rgba(10,22,46,0.9) 100%); }
   .nav-cross { display: inline-block; width: auto; height: 0.95em; margin-left: 0.42em; vertical-align: -0.06em; }
+  /* Aviso de la Hora de Gracia */
+  .hdg-aviso { display: block; margin: 0 0 2rem; max-width: var(--measure); padding: 1rem 1.3rem; border: 1px solid var(--gold-line); border-radius: 10px; text-decoration: none; color: var(--ink); transition: background .2s ease; }
+  .hdg-aviso:hover { background: color-mix(in srgb, var(--gold-line) 8%, transparent); }
+  .hdg-aviso b { display: block; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); }
+  .hdg-aviso span { display: block; margin-top: 0.25rem; font-family: "Fraunces", serif; font-size: var(--step-1); line-height: 1.3; }
+  .hdg-aviso em { display: block; margin-top: 0.3rem; font-style: normal; font-size: 0.92rem; color: var(--ink-soft); }
 </style>
 </head>
 <body style="margin:0">
@@ -575,6 +581,11 @@
   </section>
 
   <div class="doc">
+    <a class="hdg-aviso" href="hora-de-gracia.html">
+      <b>8 de diciembre · Inmaculada Concepción</b>
+      <span>La Hora de Gracia, de 12 a 13 h</span>
+      <em>Qué pidió la Virgen en Montichiari, cómo rezarla y cuenta atrás →</em>
+    </a>
     <section id="fe-tabs" class="fe-tabs" aria-label="Lecturas del día, oraciones por Uruguay y calendario litúrgico">
       <div class="fe-tabs__lista" id="fe-tabs-lista" role="tablist" aria-label="Elegí qué ver" hidden>
         <button type="button" class="fe-tab fe-tab--on" role="tab" id="tab-lecturas" aria-controls="panel-lecturas" aria-selected="true" data-panel="lecturas">Lecturas del día</button>
@@ -848,8 +859,8 @@
 
 <footer class="site-footer">
   <video class="site-footer__video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"
-         poster="cielo_poster.jpg">
-    <source src="cielo.mp4" type="video/mp4" />
+         poster="footer-rn_poster.jpg">
+    <source src="footer-rn.mp4" type="video/mp4" />
   </video>
   <div class="site-footer__scrim"></div>
   <div class="wrap">
