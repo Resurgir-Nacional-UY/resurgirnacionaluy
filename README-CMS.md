@@ -63,20 +63,23 @@ Puestos en **Read and write** a nivel organización
 Para despublicar: borrar el `.md` en `content/formacion/` (desde el editor o
 GitHub). El workflow elimina la página y lo quita del listado.
 
-### Publicación programada (por día)
+### Publicación programada (día y hora)
 
 Artículos de Formación y libros de Biblioteca tienen el campo opcional
-**«Publicar el día»** (`publish_on: AAAA-MM-DD`).
+**«Publicar el día y la hora»** (`publish_on: AAAA-MM-DD HH:mm`, hora de Montevideo).
 
 - Vacío: se publica apenas se aprueba el PR, como siempre.
-- Con una fecha futura: el contenido se aprueba y queda **fuera del sitio**, como un
-  borrador (sin página, ni listados, ni feed, ni sitemap), hasta ese día.
-- El workflow `.github/workflows/programadas.yml` corre todos los días a las 03:10 UTC
-  (00:10 de Montevideo), regenera Formación y Biblioteca y publica lo que ya toca.
-  GitHub puede retrasarlo unos minutos. También se puede lanzar a mano desde
-  Actions → *Publicaciones programadas* → *Run workflow*.
-- Para cancelar o cambiar el día: editar el contenido y cambiar o vaciar el campo.
-- La lógica está en `scripts/programar.py` (fecha de hoy en hora de Uruguay, UTC-3).
+- Con un momento futuro: el contenido se aprueba y queda **fuera del sitio**, como un
+  borrador (sin página, ni listados, ni feed, ni sitemap), hasta ese momento.
+- El workflow `.github/workflows/programadas.yml` corre **cada hora** (minuto 07),
+  regenera Formación y Biblioteca y publica lo que ya toca. Sale en la primera
+  revisión posterior a la hora elegida: conviene elegir horas en punto, y suele
+  salir entre 5 y 30 minutos después (GitHub puede retrasar los workflows
+  programados). También se puede lanzar a mano desde Actions →
+  *Publicaciones programadas* → *Run workflow*.
+- Si el valor solo trae el día (`AAAA-MM-DD`), cuenta desde las 00:00.
+- Para cancelar o cambiar el momento: editar el contenido y cambiar o vaciar el campo.
+- La lógica está en `scripts/programar.py` (hora de Uruguay, UTC-3 fijo).
 - GitHub desactiva los workflows programados de un repo sin actividad durante 60 días;
   con commits regulares no pasa. Si algún día dejan de correr, reactivarlo en Actions.
 

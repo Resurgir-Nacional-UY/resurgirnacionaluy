@@ -92,13 +92,14 @@ collections:
         default: false
 
       - name: publish_on
-        label: "Publicar el día (opcional)"
+        label: "Publicar el día y la hora (opcional)"
         widget: datetime
-        format: "YYYY-MM-DD"
+        format: "YYYY-MM-DD HH:mm"
         date_format: "YYYY-MM-DD"
-        time_format: false
+        time_format: "HH:mm"
+        picker_utc: false
         required: false
-        hint: "Déjalo vacío para publicar apenas se apruebe. Con una fecha futura queda programado y se publica solo ese día (hora de Montevideo, poco después de la medianoche)."
+        hint: "Hora de Montevideo. Déjalo vacío para publicar apenas se apruebe. Con un día y una hora futuros queda programado: el sitio lo revisa cada hora y lo publica en la primera revisión posterior (elige una hora en punto; suele salir entre 5 y 30 minutos después)."
 
       - name: body
         label: "Cuerpo del artículo"
@@ -176,10 +177,11 @@ collections:
         default: false
 
       - name: publish_on
-        label: "Publicar el día (opcional)"
+        label: "Publicar el día y la hora (opcional)"
         widget: datetime
-        format: "YYYY-MM-DD"
+        format: "YYYY-MM-DD HH:mm"
         date_format: "YYYY-MM-DD"
-        time_format: false
+        time_format: "HH:mm"
+        picker_utc: false
         required: false
-        hint: "Déjalo vacío para publicar apenas se apruebe. Con una fecha futura queda programado y se publica solo ese día (hora de Montevideo, poco después de la medianoche)."
+        hint: "Hora de Montevideo. Déjalo vacío para publicar apenas se apruebe. Con un día y una hora futuros queda programado: el sitio lo revisa cada hora y lo publica en la primera revisión posterior (elige una hora en punto; suele salir entre 5 y 30 minutos después)."

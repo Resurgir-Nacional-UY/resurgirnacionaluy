@@ -1,16 +1,15 @@
-name: Publicaciones programadas · render diario
+name: Publicaciones programadas · render por hora
 
-# Artículos y libros con "Publicar el día" (campo publish_on) quedan fuera del
-# sitio hasta que llega su fecha. Este workflow corre todos los días poco después
-# de la medianoche de Montevideo, regenera Formación y Biblioteca y publica lo que
-# ya toca. Si no hay nada nuevo, no commitea nada.
+# Artículos y libros con "Publicar el día y la hora" (campo publish_on, hora de
+# Montevideo) quedan fuera del sitio hasta ese momento. Este workflow corre cada
+# hora (minuto 07), regenera Formación y Biblioteca y publica lo que ya toca. Si
+# no hay nada nuevo, no commitea nada.
 #
-# 03:10 UTC = 00:10 en Montevideo (Uruguay usa UTC-3 fijo). GitHub puede retrasar
-# unos minutos los workflows programados; también se puede lanzar a mano desde
-# la pestaña Actions (Run workflow).
+# GitHub puede retrasar unos minutos los workflows programados; también se puede
+# lanzar a mano desde la pestaña Actions (Run workflow).
 on:
   schedule:
-    - cron: "10 3 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -58,7 +57,7 @@ jobs:
           git config user.email "avvedit@gmail.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "Nada programado para hoy."
+            echo "Nada programado para esta hora."
           else
             git commit -m "Publicaciones programadas: regenerar Formación y Biblioteca [skip ci]"
             for i in 1 2 3 4 5; do
