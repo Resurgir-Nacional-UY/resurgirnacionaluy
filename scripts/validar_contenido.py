@@ -286,6 +286,9 @@ def validar_libro(inf, raiz, path, temas, ocupados):
     resumen = " ".join(str(b.get("summary") or "").split())
     if not resumen:
         inf.error(rel, "Falta el resumen.")
+    elif "[REVISAR]" in resumen:
+        inf.error(rel, "El resumen sigue siendo el borrador automático (empieza con [REVISAR]): léelo, corrígelo "
+                       "y quita esa marca.")
 
     anio = str(b.get("year") or "").strip()
     if not anio:
