@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Avisa en Telegram de lo que se acaba de publicar en la web (artículos y libros).
+
+Detecta las publicaciones por las PÁGINAS NUEVAS que el render genera en la raíz del
+repositorio (<slug>.html con la marca de artículo o de libro). Así funciona igual si
+algo se publica a mano, aprobando un Pull Request o por programación (día y hora).
+
+    python scripts/avisar_telegram.py --desde COMMIT_ANTERIOR --hasta COMMIT_ACTUAL
+    python scripts/avisar_telegram.py --dry-run --desde HEAD~50 --hasta HEAD   # solo muestra
+
+Variables de entorno (secretos de GitHub):
+    TELEGRAM_BOT_TOKEN       token del bot (@BotFather)
+    TELEGRAM_CHAT_ID         canal o grupo público: @micanal o -100123…
+    TELEGRAM_ADMIN_CHAT_ID   (opcional) chat privado del administrador: recibe los fallos
+Sin TELEGRAM_BOT_TOKEN o sin TELEGRAM_CHAT_ID no envía nada ni falla.
+
+Antes de avisar espera a que la página ya esté online (GitHub Pages tarda 1-2 minutos).
+"""
+import argparse
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+SITE = "https://resurgirnacionaluy.org/"
+MARCAS = {
+    "<!-- generated:formacion-article -->": ("📰", "Nuevo artículo en Formación"),
+    "<!-- generated:biblioteca-book -->": ("📖", "Nuevo libro en la Biblioteca"),
+}
+ESPERA_MAX = 8 * 60   # segundos esperando a que la página esté online
+ESPERA_PASO = 15
+
+
+def git(*args):
+    r = subprocess.run(["git"] + list(args), capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return r.returncode, r.stdout
+
+
+def paginas_nuevas(desde, hasta):
+    """[(archivo, emoji, rotulo, titulo, descripcion)] de las páginas de contenido añadidas."""
+    code, out = git("diff", "--name-only", "--diff-filter=A", desde, hasta)
+    if code != 0:
+        print("AVISO: no se pudo comparar %s..%s; no se avisa de nada." % (desde, hasta))
+        return []
+    res = []
+    for f in out.splitlines():
+        f = f.strip()
+        if not f.endswith(".html") or "/" in f:
+            continue
+        code, txt = git("show", "%s:%s" % (hasta, f))
+        if code != 0:
+            continue
+        marca = next((m for m in MARCAS if m in txt), None)
+        if not marca:
+            continue
+        t = re.search(r"<title>(.*?)</title>", txt, re.S)
+        d = re.search(r'<meta name="description" content="([^"]*)"', txt)
+        titulo = html.unescape(t.group(1)).strip() if t else f
+        titulo = re.sub(r"\s*[·|–-]\s*Resurgir Nacional\s*$", "", titulo)
+        res.append((f, MARCAS[marca][0], MARCAS[marca][1], titulo, html.unescape(d.group(1)).strip() if d else ""))
+    return res
+
+
+def esta_online(url):
+    try:
+        req = urllib.request.Request(url, method="GET", headers={"User-Agent": "Mozilla/5.0 (avisos-rn)"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return 200 <= r.status < 300
+    except (urllib.error.URLError, TimeoutError, OSError):
+        return False
+
+
+def esperar_online(url):
+    fin = time.time() + ESPERA_MAX
+    while time.time() < fin:
+        if esta_online(url):
+            return True
+        time.sleep(ESPERA_PASO)
+    return False
+
+
+def enviar(token, chat, texto):
+    datos = urllib.parse.urlencode({
+        "chat_id": chat, "text": texto, "parse_mode": "HTML", "disable_web_page_preview": "false",
+    }).encode()
+    try:
+        with urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % token, datos, timeout=30) as r:
+            return json.loads(r.read().decode()).get("ok", False), ""
+    except urllib.error.HTTPError as e:
+        try:
+            detalle = json.loads(e.read().decode()).get("description", "")
+        except Exception:
+            detalle = ""
+        return False, "HTTP %s %s" % (e.code, detalle)
+    except Exception as e:  # red caída, etc.
+        return False, e.__class__.__name__
+
+
+def mensaje(emoji, rotulo, titulo, desc, url):
+    if len(desc) > 280:
+        desc = desc[:279].rsplit(" ", 1)[0].rstrip(",;:.-—") + "…"
+    partes = ["%s <b>%s</b>" % (emoji, html.escape(rotulo)), "", "<b>%s</b>" % html.escape(titulo)]
+    if desc:
+        partes += ["", html.escape(desc)]
+    partes += ["", html.escape(url)]
+    return "\n".join(partes)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--desde", required=True)
+    ap.add_argument("--hasta", default="HEAD")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--fallo", metavar="TEXTO", help="en vez de avisar de publicaciones, avisa al administrador de un fallo")
+    a = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):  # consolas de Windows (cp1252)
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    canal = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    admin = os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "").strip()
+
+    if a.fallo:
+        if not token or not admin:
+            print("Sin bot o chat de administrador configurado: no se avisa del fallo.")
+            return 0
+        ok, err = enviar(token, admin, "⚠️ <b>Fallo en la web</b>\n\n%s" % html.escape(a.fallo))
+        print("Aviso de fallo enviado." if ok else "No se pudo avisar del fallo: %s" % err)
+        return 0
+
+    nuevas = paginas_nuevas(a.desde, a.hasta)
+    if not nuevas:
+        print("Nada nuevo que avisar.")
+        return 0
+    print("Publicaciones nuevas: %d" % len(nuevas))
+    for f, emoji, rotulo, titulo, desc in nuevas:
+        url = SITE + f
+        print("  %s %s -> %s" % (emoji, titulo, url))
+        if a.dry_run:
+            print(mensaje(emoji, rotulo, titulo, desc, url))
+            continue
+        if not token or not canal:
+            print("    (Telegram no está configurado: no se envía)")
+            continue
+        if not esperar_online(url):
+            print("    ERROR: la página no estuvo online a tiempo; no se avisa: %s" % url)
+            return 1
+        ok, err = enviar(token, canal, mensaje(emoji, rotulo, titulo, desc, url))
+        print("    enviado" if ok else "    ERROR al enviar: %s" % err)
+        if not ok:
+            return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

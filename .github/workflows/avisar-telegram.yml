@@ -1,0 +1,67 @@
+name: Avisar en Telegram de lo publicado
+
+# Cuando termina cualquiera de los render (por un Pull Request aprobado, por la
+# revisión programada de cada hora o a mano), este workflow mira qué páginas nuevas
+# de artículos o libros hay desde el último aviso y las anuncia en Telegram
+# (scripts/avisar_telegram.py). Si un render falla, avisa al administrador.
+#
+# Necesita, en Settings → Environments → publicar → Environment secrets (o como
+# secretos del repositorio):
+#   TELEGRAM_BOT_TOKEN       token que da @BotFather al crear el bot
+#   TELEGRAM_CHAT_ID         el canal (@micanal o -100…) donde el bot es administrador
+#   TELEGRAM_ADMIN_CHAT_ID   (opcional) chat privado con el bot, para recibir los fallos
+# Sin ellos no envía nada. El «último aviso» es la etiqueta `avisado`; la primera vez
+# solo se crea (no se anuncia lo ya publicado).
+on:
+  workflow_run:
+    workflows:
+      - "Formación · render artículos"
+      - "Biblioteca · render libros"
+      - "Publicaciones programadas · render por hora"
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avisos-telegram
+  cancel-in-progress: false
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    environment: publicar
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.PUSH_TOKEN }}
+
+      # El render horario de las programadas no avisa de fallos (se repetiría cada hora);
+      # los de Formación y Biblioteca, que salen al publicar algo, sí.
+      - name: Avisar de un fallo del render
+        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.name != 'Publicaciones programadas · render por hora'
+        env:
+          PROCESO: ${{ github.event.workflow_run.name }}
+          ENLACE: ${{ github.event.workflow_run.html_url }}
+        run: |
+          python3 scripts/avisar_telegram.py --desde HEAD --fallo "El proceso «$PROCESO» terminó con errores. Revísalo: $ENLACE"
+
+      - name: Avisar de lo nuevo
+        run: |
+          if git rev-parse -q --verify refs/tags/avisado >/dev/null; then
+            python3 scripts/avisar_telegram.py --desde avisado --hasta HEAD
+          else
+            echo "Primera vez: se marca el punto de partida sin anunciar lo ya publicado."
+          fi
+
+      - name: Recordar hasta dónde se avisó
+        run: |
+          git tag -f avisado HEAD
+          git push -f origin refs/tags/avisado
