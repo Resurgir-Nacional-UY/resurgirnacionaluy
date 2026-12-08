@@ -85,6 +85,65 @@ Artículos de Formación y libros de Biblioteca tienen el campo opcional
 
 ---
 
+### Revisión automática y publicación del administrador
+
+Cada Pull Request que toca artículos, libros o sus archivos pasa por una revisión
+(`scripts/validar_contenido.py`, workflow *Validar contenido*) que deja el resultado
+como comentario en el propio Pull Request:
+
+- título, fecha real (AAAA-MM-DD), autor, tema y resumen;
+- **slug** válido (minúsculas sin tildes, números y guiones), igual al nombre del
+  archivo, que no esté reservado, no choque con otra página y **no esté repetido**;
+- en los libros: que el **PDF exista de verdad en el repositorio** (la subida del editor
+  a veces se corta), que sea un PDF, año de 4 cifras y páginas numéricas;
+- imágenes y archivos de `/media/` que usa el texto: que existan;
+- «Publicar el día y la hora» bien escrito.
+
+Los **errores** bloquean la publicación automática; los **avisos** (resumen corto,
+imagen externa…) no. Para repasar todo el contenido a mano:
+`python scripts/validar_contenido.py` (o `--changed origin/main`).
+
+**Quién se publica solo.** Si el Pull Request lo abrió un **administrador** del
+repositorio, está en estado **«Listo»** en el editor y la revisión sale bien, el workflow
+*Fusionar publicaciones del administrador* lo publica solo (en menos de un minuto).
+Los Pull Requests de los **articulistas** nunca se publican solos: los aprueba una
+persona. Si la revisión falla, el administrador lo ve en el comentario del Pull Request.
+Ojo: el botón «Publicar» del editor publica al instante y se salta esta revisión; para que
+revise antes, pasa la entrada a «Listo» y espera ese minuto.
+
+### Ficha de libro automática desde un PDF
+
+Al subir un PDF nuevo a `media/biblioteca/` que todavía no tiene ficha (por ejemplo
+arrastrándolo en GitHub), el workflow *Biblioteca · ficha automática* crea la ficha como
+**borrador**: páginas, título/autor (metadatos del PDF o nombre del archivo) y un resumen
+provisional que empieza con `[REVISAR]`. El tema y el año quedan vacíos. Se abre la
+ficha en el editor, se completan y se desmarca «Borrador». La revisión automática no deja
+publicar mientras siga el `[REVISAR]`. A mano: `python scripts/libro_desde_pdf.py media/biblioteca/x.pdf`.
+
+### Vista previa y programadas
+
+- Al editar un artículo o un libro, el panel «Vista previa» se ve como saldrá en la web
+  (`admin/preview.js` y `admin/preview.css`), con avisos de borrador o de publicación programada.
+- En la lista de artículos y de libros hay dos filtros: **«Con día y hora programados»** y
+  **«Borradores»** (menú de filtros de la lista).
+- La fecha de un artículo nuevo sale con la de hoy.
+
+### Aviso automático en Telegram
+
+`scripts/avisar_telegram.py` + workflow *Avisar en Telegram*: al publicarse una página nueva
+de artículo o libro (a mano, aprobando un PR o por programación), el bot la anuncia en el
+canal. Está **dormido** hasta que existan estos secretos en *Settings → Environments →
+publicar* (o como secretos del repositorio):
+
+| Secreto | Qué es |
+|---|---|
+| `TELEGRAM_BOT_TOKEN` | Token que entrega @BotFather al crear el bot |
+| `TELEGRAM_CHAT_ID` | El canal (`@nombre` o `-100…`) donde el bot es administrador |
+| `TELEGRAM_ADMIN_CHAT_ID` | (opcional) chat privado con el bot, para recibir los fallos |
+
+La etiqueta `avisado` marca hasta dónde se avisó; la primera vez solo se crea, sin anunciar
+lo ya publicado. WhatsApp no permite publicar automáticamente en canales: ese aviso sigue a mano.
+
 ## Sin el editor (a mano)
 
 Crear `content/formacion/mi-slug.md`:
