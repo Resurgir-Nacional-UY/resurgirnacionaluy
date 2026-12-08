@@ -1,0 +1,61 @@
+name: Fusionar publicaciones del administrador
+
+# Cuando "Validar contenido (Pull Requests)" termina bien, este workflow publica
+# el Pull Request (lo fusiona con main) SOLO si se cumplen TODAS estas condiciones:
+#   1. el autor tiene rol de administrador del repositorio;
+#   2. el Pull Request está en estado "Listo" en el editor (etiqueta
+#      sveltia-cms/pending_publish): mientras esté en Borrador o En revisión no se toca;
+#   3. solo cambia archivos de contenido (artículos, libros y sus imágenes/PDF);
+#   4. la revisión corresponde a la última versión del Pull Request.
+# Los Pull Requests de los articulistas nunca se fusionan solos: los aprueba una persona.
+#
+# Corre sobre main (evento workflow_run) para poder usar el environment `publicar`
+# y su token de administrador; no ejecuta nunca código del Pull Request.
+on:
+  workflow_run:
+    workflows: ["Validar contenido (Pull Requests)"]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  fusionar:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    environment: publicar
+    steps:
+      - name: Fusionar si corresponde
+        env:
+          GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          prs=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq '.[] | select(.state=="open") | .number')
+          if [ -z "$prs" ]; then echo "Sin Pull Request abierto para $SHA."; exit 0; fi
+
+          for pr in $prs; do
+            echo "== Pull Request #$pr =="
+            info=$(gh api "repos/$REPO/pulls/$pr")
+            autor=$(jq -r '.user.login' <<<"$info")
+            actual=$(jq -r '.head.sha' <<<"$info")
+            etiquetas=$(jq -r '[.labels[].name] | join(",")' <<<"$info")
+
+            if [ "$actual" != "$SHA" ]; then echo "  Hay cambios más nuevos; espero su revisión."; continue; fi
+            if ! grep -q "sveltia-cms/pending_publish" <<<"$etiquetas"; then
+              echo "  No está en estado «Listo» (etiquetas: ${etiquetas:-ninguna}); no se publica."; continue
+            fi
+            permiso=$(gh api "repos/$REPO/collaborators/$autor/permission" --jq '.permission' 2>/dev/null || echo "none")
+            if [ "$permiso" != "admin" ]; then
+              echo "  El autor $autor no es administrador ($permiso): queda para revisión."; continue
+            fi
+            ajenos=$(gh api --paginate "repos/$REPO/pulls/$pr/files" --jq '.[] | .filename, (.previous_filename // empty)' \
+              | grep -Ev '^(content/(formacion|biblioteca)|media/(formacion|biblioteca))/' || true)
+            if [ -n "$ajenos" ]; then
+              echo "  Toca archivos que no son de contenido; queda para revisión:"; echo "$ajenos" | sed 's/^/    /'; continue
+            fi
+
+            echo "  Contenido válido, autor administrador, estado «Listo»: se publica."
+            gh pr merge "$pr" --repo "$REPO" --squash --delete-branch
+          done

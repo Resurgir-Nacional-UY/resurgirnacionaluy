@@ -1,0 +1,66 @@
+name: Validar contenido (Pull Requests)
+
+# Cada vez que el editor abre o actualiza un Pull Request con artículos, libros o
+# sus archivos (imágenes, PDF), se revisa que el contenido sea válido: título,
+# fecha, slug (válido y sin repetir), PDF e imágenes que existan de verdad en el
+# repositorio, etc. (scripts/validar_contenido.py). El resultado se deja como
+# comentario en el Pull Request.
+#
+# Si la revisión sale bien y el Pull Request es del administrador, el workflow
+# "Fusionar publicaciones del administrador" lo publica solo. Los Pull Requests
+# de los articulistas se revisan igual pero siempre los aprueba una persona.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+    paths:
+      - "content/formacion/**"
+      - "content/biblioteca/**"
+      - "media/formacion/**"
+      - "media/biblioteca/**"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: validar-contenido-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      # El contenido a revisar: el Pull Request unido con main.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # El validador se ejecuta SIEMPRE desde main, no desde el Pull Request:
+      # así un Pull Request no puede cambiar las reglas con las que lo revisan.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: base
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet pyyaml
+
+      - name: Revisar el contenido
+        id: validar
+        run: python -I base/scripts/validar_contenido.py --root . --changed origin/main --markdown "$RUNNER_TEMP/resumen.md"
+        continue-on-error: true
+
+      - name: Dejar el resultado en el Pull Request
+        # Un comentario por Pull Request, que se va actualizando.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh pr comment "$PR" --body-file "$RUNNER_TEMP/resumen.md" --edit-last --create-if-none
+
+      - name: Marcar rojo si hay errores
+        if: steps.validar.outcome == 'failure'
+        run: exit 1
