@@ -81,7 +81,9 @@ chrome = {tag: span(idx, tag, end)[0]
 
 
 def for_subpage(block, current):
-    b = block.replace('<a class="brand" href="#top">', '<a class="brand" href="index.html">')
+    # la cuenta atras de la Hora de Gracia es solo de la portada
+    b = re.sub(r'[ \t]*<!--HDG-BANNER-->.*?<!--/HDG-BANNER-->\n?', '', block, flags=re.S)
+    b = b.replace('<a class="brand" href="#top">', '<a class="brand" href="index.html">')
     b = re.sub(r'(<a\b[^>]*\bhref=")#', r'\1index.html#', b)          # anchor links only
     b = b.replace(VISION_ABS, VISION_PAGE)
     b = re.sub(r'(<a\b(?![^>]*aria-current)[^>]*\bhref="' + re.escape(current) + r'")',
