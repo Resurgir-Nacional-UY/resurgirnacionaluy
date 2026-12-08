@@ -351,6 +351,8 @@ def main(argv=None):
     ap.add_argument("--changed", metavar="BASE", help="validar solo lo que cambió respecto de BASE (p. ej. origin/main)")
     ap.add_argument("--markdown", metavar="RUTA", help="escribir además el resumen en Markdown")
     args = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):  # consolas de Windows (cp1252)
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     raiz = os.path.abspath(args.root)
     carp_f = os.path.join(raiz, "content", "formacion")

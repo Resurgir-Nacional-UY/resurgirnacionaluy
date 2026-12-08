@@ -39,8 +39,7 @@ jobs:
       - run: pip install --quiet markdown pyyaml Pillow
 
       # continue-on-error: si falla uno de los dos render, el otro igual se
-      # publica (paso siguiente) y el job termina en rojo al final para que
-      # GitHub avise por correo.
+      # publica (paso siguiente).
       - name: Render Formación
         id: formacion
         run: python scripts/render_articles.py
@@ -69,6 +68,9 @@ jobs:
             git push
           fi
 
-      - name: Marcar el run como fallido si algún render tuvo errores
+      # Si un render falla (p. ej. un libro con el PDF sin subir), el aviso ya lo dan los
+      # workflows de Formación y Biblioteca al publicar; aquí solo se deja constancia para
+      # no llenar el correo con un fallo repetido cada hora.
+      - name: Avisar en el resumen si algún render tuvo errores
         if: steps.formacion.outcome == 'failure' || steps.biblioteca.outcome == 'failure'
-        run: exit 1
+        run: echo "::warning::Un render terminó con errores (mira los pasos de arriba). Lo demás sí se publicó."
