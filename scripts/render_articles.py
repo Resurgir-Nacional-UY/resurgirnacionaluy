@@ -19,6 +19,7 @@ import yaml
 import markdown
 
 import og_image
+from programar import programado, fecha_programada
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content", "formacion")
@@ -223,6 +224,9 @@ def load_articles():
         meta, body = parse_md(rd(path))
         if meta.get("draft") in (True, "true", "True"):
             print("  skip (borrador): %s" % slug)
+            continue
+        if programado(meta):
+            print("  skip (programado para %s): %s" % (fecha_programada(meta), slug))
             continue
         if not meta.get("title"):
             print("  skip (sin titulo): %s" % slug)
@@ -693,7 +697,7 @@ def write_sitemap(arts):
                 continue
             if not isinstance(b, dict) or not b.get("title") or not b.get("pdf"):
                 continue
-            if b.get("draft") in (True, "true", "True"):
+            if b.get("draft") in (True, "true", "True") or programado(b):
                 continue
             bslug = re.sub(r"[^a-z0-9-]+", "-", os.path.splitext(os.path.basename(bp))[0].lower()).strip("-")
             rows.append("  <url><loc>%s%s.html</loc></url>" % (SITE, bslug))

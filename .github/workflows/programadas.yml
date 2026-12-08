@@ -1,0 +1,75 @@
+name: Publicaciones programadas · render diario
+
+# Artículos y libros con "Publicar el día" (campo publish_on) quedan fuera del
+# sitio hasta que llega su fecha. Este workflow corre todos los días poco después
+# de la medianoche de Montevideo, regenera Formación y Biblioteca y publica lo que
+# ya toca. Si no hay nada nuevo, no commitea nada.
+#
+# 03:10 UTC = 00:10 en Montevideo (Uruguay usa UTC-3 fijo). GitHub puede retrasar
+# unos minutos los workflows programados; también se puede lanzar a mano desde
+# la pestaña Actions (Run workflow).
+on:
+  schedule:
+    - cron: "10 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: programadas-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    # El token solo existe en este environment, que GitHub limita a la rama main:
+    # una rama de un colaborador no puede leerlo.
+    environment: publicar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Token de un admin: puede publicar en main aunque la regla exija PR.
+          token: ${{ secrets.PUSH_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet markdown pyyaml Pillow
+
+      # continue-on-error: si falla uno de los dos render, el otro igual se
+      # publica (paso siguiente) y el job termina en rojo al final para que
+      # GitHub avise por correo.
+      - name: Render Formación
+        id: formacion
+        run: python scripts/render_articles.py
+        continue-on-error: true
+
+      - name: Render Biblioteca
+        id: biblioteca
+        run: python scripts/render_biblioteca.py
+        continue-on-error: true
+
+      - name: Publicar cambios
+        run: |
+          git config user.name "resurgir-bot"
+          git config user.email "avvedit@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nada programado para hoy."
+          else
+            git commit -m "Publicaciones programadas: regenerar Formación y Biblioteca [skip ci]"
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              git fetch origin main
+              git rebase origin/main
+              sleep $((RANDOM % 5 + 1))
+            done
+            git push
+          fi
+
+      - name: Marcar el run como fallido si algún render tuvo errores
+        if: steps.formacion.outcome == 'failure' || steps.biblioteca.outcome == 'failure'
+        run: exit 1

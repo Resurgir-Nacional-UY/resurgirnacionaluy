@@ -63,6 +63,23 @@ Puestos en **Read and write** a nivel organización
 Para despublicar: borrar el `.md` en `content/formacion/` (desde el editor o
 GitHub). El workflow elimina la página y lo quita del listado.
 
+### Publicación programada (por día)
+
+Artículos de Formación y libros de Biblioteca tienen el campo opcional
+**«Publicar el día»** (`publish_on: AAAA-MM-DD`).
+
+- Vacío: se publica apenas se aprueba el PR, como siempre.
+- Con una fecha futura: el contenido se aprueba y queda **fuera del sitio**, como un
+  borrador (sin página, ni listados, ni feed, ni sitemap), hasta ese día.
+- El workflow `.github/workflows/programadas.yml` corre todos los días a las 03:10 UTC
+  (00:10 de Montevideo), regenera Formación y Biblioteca y publica lo que ya toca.
+  GitHub puede retrasarlo unos minutos. También se puede lanzar a mano desde
+  Actions → *Publicaciones programadas* → *Run workflow*.
+- Para cancelar o cambiar el día: editar el contenido y cambiar o vaciar el campo.
+- La lógica está en `scripts/programar.py` (fecha de hoy en hora de Uruguay, UTC-3).
+- GitHub desactiva los workflows programados de un repo sin actividad durante 60 días;
+  con commits regulares no pasa. Si algún día dejan de correr, reactivarlo en Actions.
+
 ---
 
 ## Sin el editor (a mano)

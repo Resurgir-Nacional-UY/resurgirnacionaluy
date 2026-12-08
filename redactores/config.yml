@@ -91,6 +91,15 @@ collections:
         widget: boolean
         default: false
 
+      - name: publish_on
+        label: "Publicar el día (opcional)"
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        required: false
+        hint: "Déjalo vacío para publicar apenas se apruebe. Con una fecha futura queda programado y se publica solo ese día (hora de Montevideo, poco después de la medianoche)."
+
       - name: body
         label: "Cuerpo del artículo"
         widget: markdown
@@ -165,3 +174,12 @@ collections:
         label: "Borrador (no se publica mientras esté marcado)"
         widget: boolean
         default: false
+
+      - name: publish_on
+        label: "Publicar el día (opcional)"
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        required: false
+        hint: "Déjalo vacío para publicar apenas se apruebe. Con una fecha futura queda programado y se publica solo ese día (hora de Montevideo, poco después de la medianoche)."

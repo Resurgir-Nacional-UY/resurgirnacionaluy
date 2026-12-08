@@ -15,6 +15,7 @@ import io, os, re, sys, glob, json
 import yaml
 
 import og_image
+from programar import programado, fecha_programada
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content", "biblioteca")
@@ -86,6 +87,9 @@ def load_books():
             continue
         if b.get("draft") in (True, "true", "True"):
             print("  skip (borrador): %s" % slug)
+            continue
+        if programado(b):
+            print("  skip (programado para %s): %s" % (fecha_programada(b), slug))
             continue
         if not b.get("title") or not b.get("pdf"):
             print("  skip (falta titulo o pdf): %s" % slug)
