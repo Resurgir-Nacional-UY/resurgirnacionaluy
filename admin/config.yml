@@ -547,6 +547,14 @@ collections:
     sortable_fields:
       - date
       - title
+      - publish_on
+    view_filters:
+      - label: "Con día y hora programados"
+        field: publish_on
+        pattern: '^\d{4}-'
+      - label: "Borradores"
+        field: draft
+        pattern: true
     fields:
       - name: title
         label: Título
@@ -628,6 +636,14 @@ collections:
     sortable_fields:
       - year
       - title
+      - publish_on
+    view_filters:
+      - label: "Con día y hora programados"
+        field: publish_on
+        pattern: '^\d{4}-'
+      - label: "Borradores"
+        field: draft
+        pattern: true
     media_folder: /media/biblioteca
     public_folder: /media/biblioteca
     fields:
