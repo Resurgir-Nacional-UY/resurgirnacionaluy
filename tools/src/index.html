@@ -478,6 +478,9 @@
   .newpost__item-title { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 0.98rem; line-height: 1.3; color: var(--ink); transition: color .15s ease; }
   .newpost__item:hover .newpost__item-title { color: var(--blue); }
   .newpost__item-date { display: block; margin-top: 0.12rem; font-family: "Archivo", system-ui, sans-serif; font-size: 0.7rem; letter-spacing: 0.03em; color: var(--ink-soft); }
+  .newpost__item--hdg { padding-bottom: 0.65rem; }
+  .newpost__item--hdg .newpost__item-title { color: var(--gold-text); }
+  .newpost__item--hdg .newpost__item-date { color: var(--ink); font-variant-numeric: tabular-nums; }
   .newpost__all { display: inline-block; margin-top: 0.7rem; font-family: "Archivo", system-ui, sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.03em; color: var(--blue); text-decoration: none; }
   .newpost__all:hover { text-decoration: underline; }
   @media (prefers-reduced-motion: reduce) { .newpost { transition: opacity .25s ease; transform: none; } }
@@ -500,6 +503,59 @@
 </svg>
 
 <header class="site-header">
+  <!--HDG-BANNER-->
+  <style>
+    .hdg-banner { display: none; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.15rem 0.7rem; padding: 0.55rem var(--gutter); background: #14315C; color: #fff; text-decoration: none; font-family: "Archivo", sans-serif; font-size: 0.85rem; text-align: center; }
+    .hdg-banner.is-on { display: flex; }
+    .hdg-banner.is-now { background: #8C6D1F; }
+    .hdg-banner:hover { opacity: 0.9; }
+    .hdg-banner__label { font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #E7C978; }
+    .hdg-banner.is-now .hdg-banner__label { color: #fff; }
+    .hdg-banner__texto { font-variant-numeric: tabular-nums; }
+    .hdg-banner__cta { font-weight: 600; text-decoration: underline; white-space: nowrap; }
+    @media (max-width: 560px) { .hdg-banner__cta { display: none; } .hdg-banner { font-size: 0.8rem; } }
+  </style>
+  <a class="hdg-banner" id="hdg-banner" href="hora-de-gracia.html">
+    <span class="hdg-banner__label">Hora de Gracia</span>
+    <span class="hdg-banner__texto" id="hdg-banner-texto"></span>
+    <span class="hdg-banner__cta">Ver →</span>
+  </a>
+  <script>
+    /* Cuenta atrás a la Hora de Gracia (8 de diciembre, 12:00-13:00, hora de Uruguay = UTC-3).
+       Se ve desde DIAS días antes hasta que termina la hora; el resto del año queda oculta. */
+    (function () {
+      var b = document.getElementById('hdg-banner'), t = document.getElementById('hdg-banner-texto');
+      if (!b || !t) return;
+      var DIAS = 30, H = 3600000, D = 24 * H;
+      function pad(n) { return n < 10 ? '0' + n : '' + n; }
+      function tick() {
+        var now = Date.now();
+        var y = new Date(now - 3 * H).getUTCFullYear();
+        var ini = Date.UTC(y, 11, 8, 15), fin = ini + H;
+        if (now >= fin || ini - now > DIAS * D) { b.classList.remove('is-on'); return; }
+        var txt;
+        if (now >= ini) {
+          var q = fin - now, m = Math.floor(q / 60000);
+          b.classList.add('is-now');
+          txt = 'Es ahora · quedan ' + (m >= 1 ? m + ' min' : Math.floor(q / 1000) + ' s') + ' (termina a las 13:00, hora de Uruguay)';
+        } else {
+          b.classList.remove('is-now');
+          var d = ini - now, dias = Math.floor(d / D), hs = Math.floor(d / H) % 24, mn = Math.floor(d / 60000) % 60, sg = Math.floor(d / 1000) % 60;
+          var c = dias >= 1 ? dias + (dias === 1 ? ' día ' : ' días ') + hs + ' h'
+                : hs >= 1 ? hs + ' h ' + pad(mn) + ' min'
+                : mn + ' min ' + pad(sg) + ' s';
+          var hoy = new Date(now - 3 * H).toISOString().slice(0, 10) === y + '-12-08';
+          var man = new Date(now - 3 * H + D).toISOString().slice(0, 10) === y + '-12-08';
+          txt = 'Faltan ' + c + ' · ' + (hoy ? 'hoy' : man ? 'mañana' : 'el 8 de diciembre') + ' a las 12:00, hora de Uruguay';
+        }
+        if (t.textContent !== txt) t.textContent = txt;
+        b.classList.add('is-on');
+      }
+      tick();
+      setInterval(function () { if (!document.hidden) tick(); }, 1000);
+    })();
+  </script>
+  <!--/HDG-BANNER-->
   <style>
     .live-banner { overflow: hidden; display: none; background: #1B3F73; }
     .live-banner.is-on { display: block; }
@@ -943,18 +999,34 @@
     }
     function seen(link) { try { localStorage.setItem(KEY, link); } catch (e) {} }
 
+    // Hora de Gracia (8 dic, 12:00 hora de Uruguay = 15:00 UTC): va primera en la lista desde
+    // DIAS dias antes hasta que empieza la hora.
+    var H = 3600000, D = 24 * H, DIAS = 30;
+    function hdgInicio() {
+      var now = Date.now(), y = new Date(now - 3 * H).getUTCFullYear();
+      var ini = Date.UTC(y, 11, 8, 15);
+      return (now < ini && ini - now <= DIAS * D) ? ini : 0;
+    }
+    function hdgFecha(ini) {
+      var d = ini - Date.now();
+      if (d <= 0) return 'empieza ahora';
+      var dias = Math.floor(d / D), hs = Math.floor(d / H) % 24, mn = Math.floor(d / 60000) % 60, sg = Math.floor(d / 1000) % 60;
+      var c = dias >= 1 ? dias + (dias === 1 ? ' día ' : ' días ') + hs + ' h' : hs >= 1 ? hs + ' h ' + mn + ' min' : mn + ' min ' + sg + ' s';
+      return 'faltan ' + c + ' · 8 dic, 12:00 (Uruguay)';
+    }
+
     function show(items) {
-      var top = items[0].link;
+      var top = (items.filter(function (it) { return !it.hdg; })[0] || items[0]).link;
       var card = document.createElement('aside');
       card.className = 'newpost';
       card.setAttribute('role', 'complementary');
       card.setAttribute('aria-label', 'Últimos artículos de Formación');
       var html =
         '<button type="button" class="newpost__x" aria-label="Cerrar aviso">×</button>' +
-        '<span class="newpost__kicker">Últimos artículos</span>' +
+        '<span class="newpost__kicker">' + (items[0].hdg ? 'Novedades' : 'Últimos artículos') + '</span>' +
         '<div class="newpost__list">';
       for (var i = 0; i < items.length; i++) {
-        html += '<a class="newpost__item"><span class="newpost__item-title"></span>' +
+        html += '<a class="newpost__item' + (items[i].hdg ? ' newpost__item--hdg' : '') + '"><span class="newpost__item-title"></span>' +
           (items[i].date ? '<span class="newpost__item-date"></span>' : '') + '</a>';
       }
       html += '</div><a class="newpost__all" href="cultura-nacional-uruguaya.html">Ver Formación →</a>';
@@ -974,6 +1046,16 @@
         try { sessionStorage.setItem('rn.newpost.closed', '1'); } catch (e) {}
         setTimeout(function () { card.remove(); }, 500);
       });
+      if (items[0].hdg) {
+        // cuenta atrás en vivo; al empezar la hora, la entrada se retira
+        var dEl0 = anchors[0].querySelector('.newpost__item-date');
+        var iv = setInterval(function () {
+          if (!card.isConnected) { clearInterval(iv); return; }
+          var ini = hdgInicio();
+          if (!ini) { clearInterval(iv); anchors[0].remove(); return; }
+          if (dEl0) dEl0.textContent = hdgFecha(ini);
+        }, 1000);
+      }
       document.body.appendChild(card);
       requestAnimationFrame(function () {
         requestAnimationFrame(function () { card.classList.add('is-on'); });
@@ -981,22 +1063,28 @@
     }
 
     function load() {
+      var ini = hdgInicio();
+      var hdg = ini ? { hdg: true, title: 'La Hora de Gracia: hoy, de 12 a 13 h', link: 'hora-de-gracia.html', date: hdgFecha(ini) } : null;
+      function fin(items) {
+        if (hdg) { show([hdg].concat(items)); return; }   // con la Hora de Gracia vigente, aparece siempre
+        if (!items.length) return;
+        var last;
+        try { last = localStorage.getItem(KEY); } catch (e) {}
+        if (last === items[0].link) return;
+        show(items);
+      }
       fetch('feed.xml', { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.text() : null; })
         .then(function (xml) {
-          if (!xml) return;
+          if (!xml) { fin([]); return; }
           var doc = new DOMParser().parseFromString(xml, 'application/xml');
           var items = [].slice.call(doc.querySelectorAll('item')).slice(0, 3).map(function (it) {
             var g = function (tag) { var el = it.querySelector(tag); return el ? el.textContent.trim() : ''; };
             return { title: g('title'), link: g('link'), date: fecha(g('pubDate')) };
           }).filter(function (it) { return it.title && it.link; });
-          if (!items.length) return;
-          var last;
-          try { last = localStorage.getItem(KEY); } catch (e) {}
-          if (last === items[0].link) return;
-          show(items);
+          fin(items);
         })
-        .catch(function () {});
+        .catch(function () { fin([]); });
     }
 
     var fired = false;
