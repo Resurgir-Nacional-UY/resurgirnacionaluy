@@ -566,6 +566,8 @@ collections:
         format: "YYYY-MM-DD"
         date_format: "YYYY-MM-DD"
         time_format: false
+        default: "{{now}}"
+        hint: "Sale con la fecha de hoy; cámbiala solo si el artículo es de otro día."
 
       - name: author
         label: Autor

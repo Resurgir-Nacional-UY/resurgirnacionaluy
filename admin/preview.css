@@ -1,0 +1,38 @@
+/* Aspecto de la web dentro de la vista previa del editor (ver preview.js). */
+:root {
+  --bg: #F4F2EA; --surface: #FBFAF5; --ink: #12151C; --ink-soft: #45505F; --line: #DAD5C5;
+  --blue: #1E4E8F; --gold-text: #9A7A2E; --gold-line: #C6A24C;
+}
+body { margin: 0; background: var(--bg); color: var(--ink); }
+.pv { font-family: "Newsreader", Georgia, "Times New Roman", serif; font-size: 1.12rem; line-height: 1.75;
+  padding: 1.4rem 1.6rem 3rem; background: var(--bg); color: var(--ink); min-height: 100vh; box-sizing: border-box; }
+.pv * { box-sizing: border-box; }
+.pv h1, .pv h2, .pv h3 { font-family: "Fraunces", Georgia, serif; font-weight: 500; line-height: 1.12; margin: 0; text-wrap: balance; }
+.pv p { margin: 0; }
+.pv-doc { max-width: 66ch; margin: 0 auto; }
+.pv-label { display: block; font: 600 .78rem/1.2 "Archivo", system-ui, sans-serif; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--gold-text); margin-bottom: .8rem; }
+.pv-doc h1 { font-size: clamp(1.8rem, 1.5rem + 1.4vw, 2.6rem); font-weight: 600; letter-spacing: -.015em; margin-bottom: .4rem; }
+.pv-lead { color: var(--ink-soft); font-size: 1.15rem; margin-bottom: .6rem; }
+.pv-tema { display: inline-block; font: 600 .74rem/1 "Archivo", system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--gold-text); border: 1px solid var(--gold-line); border-radius: 999px; padding: .35rem .7rem; }
+.pv-prose { margin-top: 1.6rem; display: flex; flex-direction: column; gap: 1.15rem; }
+.pv-prose h2 { font-size: 1.4rem; margin-top: 1.2rem; }
+.pv-prose h3 { font-size: 1.15rem; margin-top: .6rem; }
+.pv-prose ul, .pv-prose ol { margin: 0; padding-left: 1.4rem; display: flex; flex-direction: column; gap: .4rem; }
+.pv-prose blockquote { margin: .4rem 0; padding-left: 1.2rem; border-left: 3px solid var(--gold-line); color: var(--ink-soft); font-style: italic; }
+.pv-prose a { color: var(--blue); }
+.pv-prose img { max-width: 100%; height: auto; border-radius: 3px; margin: .6rem 0; }
+.pv-prose hr { border: 0; border-top: 1px solid var(--line); margin: 1.4rem 0; }
+.pv-fuente { margin-top: 1.6rem; font-size: .9rem; color: var(--ink-soft); overflow-wrap: anywhere; }
+.pv-boton { display: inline-block; margin-top: 1.4rem; padding: .7rem 1.2rem; background: var(--ink); color: var(--bg);
+  font: 600 .85rem/1 "Archivo", system-ui, sans-serif; letter-spacing: .06em; border-radius: 3px; }
+.pv-aviso { max-width: 66ch; margin: 0 auto 1.2rem; padding: .7rem 1rem; border: 1px solid var(--gold-line);
+  background: var(--surface); font: .95rem/1.4 "Archivo", system-ui, sans-serif; border-radius: 4px; }
+.pv-aviso--borrador { border-color: #b3261e; color: #8c1d18; }
+.pv-listado { max-width: 66ch; margin: 3rem auto 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.pv-card { display: flex; flex-direction: column; gap: .4rem; max-width: 620px; padding: 1.2rem 1.4rem;
+  border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.pv-card strong { font: 600 1.25rem/1.2 "Fraunces", Georgia, serif; }
+.pv-meta { color: var(--ink-soft); font-size: .92rem; }
+.pv-excerpt { color: var(--ink-soft); font-size: 1rem; line-height: 1.55; }
