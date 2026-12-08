@@ -36,6 +36,13 @@ def main():
     )
     print("escrito: og-image-fe.jpg")
 
+    og_image.make_og_image(
+        "Devoción mariana · 8 de diciembre", "La Hora de Gracia",
+        "Cada 8 de diciembre, de 12 a 13 h",
+        os.path.join(ROOT, "og-image-hora-de-gracia.jpg"), background=os.path.join(os.path.dirname(BACKGROUND), "fondo-fe.jpg"), fmt="JPEG",
+    )
+    print("escrito: og-image-hora-de-gracia.jpg")
+
 
 if __name__ == "__main__":
     main()

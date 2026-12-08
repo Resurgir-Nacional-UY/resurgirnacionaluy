@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Resurgir Nacional//Hora de Gracia//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hora de Gracia
+BEGIN:VTIMEZONE
+TZID:America/Montevideo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hora-de-gracia@resurgirnacionaluy.org
+DTSTAMP:20261208T070000Z
+DTSTART;TZID=America/Montevideo:20261208T120000
+DTEND;TZID=America/Montevideo:20261208T130000
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=8
+SUMMARY:Hora de Gracia (Inmaculada Concepción)
+DESCRIPTION:Una hora de oración al mediodía del 8 de diciembre por la conversión de los pecadores. Guion y texto del Ángelus: https://resurgirnacionaluy.org/hora-de-gracia.html
+URL:https://resurgirnacionaluy.org/hora-de-gracia.html
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Hora de Gracia a las 12:00
+END:VALARM
+END:VEVENT
+END:VCALENDAR

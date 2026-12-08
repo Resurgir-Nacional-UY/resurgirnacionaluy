@@ -34,9 +34,12 @@ VISION_PAGE = "ideario-y-valores-rn.html"
 VISION_ABS = HOME + VISION_PAGE
 SUBPAGES = ["ideario-y-valores-rn.html", "catolicismo-en-uruguay.html",
             "cultura-nacional-uruguaya.html", "lecturas-para-el-uruguay.html",
-            "tienda-resurgir-nacional.html"]
+            "tienda-resurgir-nacional.html", "hora-de-gracia.html"]
 # per-page footer background video override (data-file, data-poster)
-FOOTER_VIDEO = {"catolicismo-en-uruguay.html": ("cielo.mp4", "cielo_poster.jpg")}
+FOOTER_VIDEO = {"catolicismo-en-uruguay.html": ("cielo.mp4", "cielo_poster.jpg"),
+                "hora-de-gracia.html": ("cielo.mp4", "cielo_poster.jpg")}
+# subpagina -> pagina del menu que queda marcada como actual (aria-current)
+NAV_PARENT = {"hora-de-gracia.html": "catolicismo-en-uruguay.html"}
 
 
 def rd(p):
@@ -100,7 +103,7 @@ for name in SUBPAGES:
             page = page[:i] + defs + page[j:]
     for tag, block in chrome.items():
         end = '</header>' if 'header' in tag else '</footer>'
-        want = for_subpage(block, name)
+        want = for_subpage(block, NAV_PARENT.get(name, name))
         if tag in page:
             old, i, j = span(page, tag, end)
             if old != want:
