@@ -537,17 +537,18 @@
   </a>
   <script>
     /* Cuenta atrás a la Hora de Gracia (8 de diciembre, 12:00-13:00, hora de Uruguay = UTC-3).
-       Se ve desde DIAS días antes hasta que termina la hora; el resto del año queda oculta. */
+       Se repite cada año hasta ULTIMO: aparece 24 h antes (DIAS = 1) y se oculta al terminar la hora.
+       Todo se calcula con el reloj del navegador: no depende de ningún servidor ni tarea programada. */
     (function () {
       var b = document.getElementById('hdg-banner'), t = document.getElementById('hdg-banner-texto');
       if (!b || !t) return;
-      var DIAS = 30, H = 3600000, D = 24 * H;
+      var DIAS = 1, ULTIMO = 2030, H = 3600000, D = 24 * H;
       function pad(n) { return n < 10 ? '0' + n : '' + n; }
       function tick() {
         var now = Date.now();
         var y = new Date(now - 3 * H).getUTCFullYear();
         var ini = Date.UTC(y, 11, 8, 15), fin = ini + H;
-        if (now >= fin || ini - now > DIAS * D) { b.classList.remove('is-on'); return; }
+        if (y > ULTIMO || now >= fin || ini - now > DIAS * D) { b.classList.remove('is-on'); return; }
         var txt;
         if (now >= ini) {
           var q = fin - now, m = Math.floor(q / 60000);
@@ -1015,12 +1016,12 @@
     function seen(link) { try { localStorage.setItem(KEY, link); } catch (e) {} }
 
     // Hora de Gracia (8 dic, 12:00 hora de Uruguay = 15:00 UTC): va primera en la lista desde
-    // DIAS dias antes hasta que empieza la hora.
-    var H = 3600000, D = 24 * H, DIAS = 30;
+    // 24 h antes (DIAS = 1) hasta que empieza la hora, cada año hasta ULTIMO.
+    var H = 3600000, D = 24 * H, DIAS = 1, ULTIMO = 2030;
     function hdgInicio() {
       var now = Date.now(), y = new Date(now - 3 * H).getUTCFullYear();
       var ini = Date.UTC(y, 11, 8, 15);
-      return (now < ini && ini - now <= DIAS * D) ? ini : 0;
+      return (y <= ULTIMO && now < ini && ini - now <= DIAS * D) ? ini : 0;
     }
     function hdgFecha(ini) {
       var d = ini - Date.now();
@@ -1079,7 +1080,8 @@
 
     function load() {
       var ini = hdgInicio();
-      var hdg = ini ? { hdg: true, title: 'La Hora de Gracia: hoy, de 12 a 13 h', link: 'hora-de-gracia.html', date: hdgFecha(ini) } : null;
+      var esHoy = ini && new Date(Date.now() - 3 * H).toISOString().slice(0, 10) === new Date(ini - 3 * H).toISOString().slice(0, 10);
+      var hdg = ini ? { hdg: true, title: 'La Hora de Gracia: ' + (esHoy ? 'hoy' : 'mañana') + ', de 12 a 13 h', link: 'hora-de-gracia.html', date: hdgFecha(ini) } : null;
       function fin(items) {
         if (hdg) { show([hdg].concat(items)); return; }   // con la Hora de Gracia vigente, aparece siempre
         if (!items.length) return;
