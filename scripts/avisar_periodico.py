@@ -6,9 +6,9 @@ después de cada comprobación de YouTube (el workflow «YouTube · chequear si 
 cada ~20 minutos) y decide qué hay que anunciar:
 
   1. LECTURAS DE LA MISA  «🙏 Lecturas de la Santa Misa de hoy»: SOLO los domingos y los días de
-     precepto en Uruguay (6 ene, 8 dic, 25 dic), desde las HORA_LECTURA (hora de Uruguay), con las
-     citas y la celebración, si existe content/lecturas/AAAA-MM-DD.yml (sin draft) y su página
-     ya está online.
+     precepto en Uruguay (6 ene, 8 dic, 25 dic), desde las HORA_LECTURA (hora de Uruguay), con el
+     formato «Lectura del Santo Evangelio para hoy <día> … +<celebración>+ <enlace>», si existe
+     content/lecturas/AAAA-MM-DD.yml (sin draft) y su página ya está online.
   2. VIDEO NUEVO     «🎬 Nuevo video en YouTube»: videos horizontales del canal. Se
      descartan los Shorts, los directos (y sus repeticiones) y lo publicado hace más de
      VENTANA_VIDEO_H horas. La primera vez solo se anota lo que ya hay, sin anunciarlo.
@@ -127,18 +127,19 @@ def lectura_del_dia(estado, ahora, token, canal, dry):
     if not dry and not tg.esta_online(url):
         print("Lectura del día: %s todavía no está online; se reintenta en la próxima corrida." % pagina)
         return
-    with io.open(ruta_html, encoding="utf-8") as f:
-        txt = f.read()
-    m = re.search(r'<meta name="description" content="([^"]*)"', txt)
-    meta = html.unescape(m.group(1)).strip() if m else ""
-    citas = re.match(r"^[^:]+:\s*(.+?)\.\s", meta)
-    desc = citas.group(1) if citas else meta
-    santo = str(datos.get("santo") or "").strip()
-    if santo:
-        desc = (desc + "\n" + santo) if desc else santo
-    titulo = str(datos.get("celebracion") or "").strip() or "%d de %s de %d" % (d.day, MESES[d.month - 1], d.year)
-    print("Lectura del día: %s -> %s" % (titulo, url))
-    if enviar(token, canal, tg.mensaje("🙏", "Lecturas de la Santa Misa de hoy", titulo, desc, url), dry):
+    celebracion = str(datos.get("celebracion") or "").strip()
+    # Formato fijado por el administrador (en negrita y entre cruces la celebración):
+    #   Lectura del Santo Evangelio para hoy martes 8 de diciembre del año 2026 después de la venida de Nuestro Señor Jesucristo
+    #   +Solemnidad de la Inmaculada Concepción de la Virgen María+
+    #   https://resurgirnacionaluy.org/lecturas-de-la-misa-8-de-diciembre-de-2026.html
+    lineas = ["Lectura del Santo Evangelio para hoy %s %d de %s del año %d después de la venida de Nuestro Señor Jesucristo"
+              % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.year)]
+    if celebracion:
+        lineas.append("+%s+" % celebracion)
+    lineas.append(url)
+    texto = "\n".join(html.escape(l, quote=False) for l in lineas)
+    print("Lectura del día: %s -> %s" % (celebracion or hoy, url))
+    if enviar(token, canal, texto, dry):
         estado["lectura"] = hoy
         guardar_estado(estado, dry)
 
