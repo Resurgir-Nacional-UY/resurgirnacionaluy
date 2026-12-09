@@ -110,22 +110,44 @@ def horas_desde(ts):
     return (datetime.datetime.now(datetime.timezone.utc) - parse_iso(ts)).total_seconds() / 3600.0
 
 
+BUSQUEDA_RED_DE_SEGURIDAD_MIN = 5   # la búsqueda cara solo corre en los primeros N minutos de cada hora
+
+
+def buscar_en_vivo(api_key):
+    """(videoId, título) del directo en curso, o ("", "") si no hay. Lanza excepción si la API falla.
+
+    La comprobación se puede lanzar cada pocos minutos (cron-job.org → workflow_dispatch), así que
+    tiene que ser barata: un directo en curso aparece entre las últimas subidas del canal, y
+    playlistItems + videos.list cuestan 2 unidades de cuota. La búsqueda `eventType=live` cuesta
+    100: se deja solo como red de seguridad, una vez por hora (cuota diaria gratuita: 10.000)."""
+    pl = api_get("playlistItems", {"part": "contentDetails", "playlistId": "UU" + CHANNEL_ID[2:],
+                                   "maxResults": "10", "key": api_key})
+    ids = [i["contentDetails"]["videoId"] for i in pl.get("items") or [] if i.get("contentDetails")]
+    if ids:
+        vd = api_get("videos", {"part": "snippet,liveStreamingDetails", "id": ",".join(ids), "key": api_key})
+        for v in vd.get("items") or []:
+            if (v.get("snippet", {}).get("liveBroadcastContent") == "live"
+                    and not (v.get("liveStreamingDetails") or {}).get("actualEndTime")):
+                return v["id"], v["snippet"].get("title", "")
+    if datetime.datetime.now(datetime.timezone.utc).minute < BUSQUEDA_RED_DE_SEGURIDAD_MIN:
+        data = api_get("search", {"part": "snippet", "channelId": CHANNEL_ID, "eventType": "live",
+                                  "type": "video", "maxResults": "1", "key": api_key})
+        items = data.get("items") or []
+        if items:
+            return items[0].get("id", {}).get("videoId", ""), items[0].get("snippet", {}).get("title", "")
+    return "", ""
+
+
 def api_state(api_key, prev):
     """Estado real segun la API: ("keep", None, None) si la API fallo, o
     ("state", dict, ended_iso) con live / directo finalizado / sin aviso."""
     try:
-        data = api_get("search", {"part": "snippet", "channelId": CHANNEL_ID, "eventType": "live",
-                                  "type": "video", "maxResults": "1", "key": api_key})
+        video_id, title = buscar_en_vivo(api_key)
     except Exception as e:
         print("WARNING: no se pudo consultar la YouTube Data API:", e)
         return "keep", None, None
 
-    items = data.get("items") or []
-    video_id, title = "", ""
-    if items:
-        video_id = items[0].get("id", {}).get("videoId", "")
-        title = items[0].get("snippet", {}).get("title", "")
-    elif prev.get("videoId"):
+    if not video_id and prev.get("videoId"):
         # La busqueda ya no lo devuelve: se sigue el ultimo video conocido para
         # saber cuando termino y mantener el aviso de "directo finalizado".
         video_id, title = prev["videoId"], prev.get("title", "")
