@@ -695,7 +695,7 @@ def write_sitemap(arts):
                 b = yaml.safe_load(rd(bp)) or {}
             except Exception:
                 continue
-            if not isinstance(b, dict) or not b.get("title") or not b.get("pdf"):
+            if not isinstance(b, dict) or not b.get("title") or not (b.get("pdf") or b.get("pdf_url")):
                 continue
             if b.get("draft") in (True, "true", "True") or programado(b):
                 continue

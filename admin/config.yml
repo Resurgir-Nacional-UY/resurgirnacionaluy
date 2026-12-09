@@ -682,11 +682,22 @@ collections:
         widget: text
 
       - name: pdf
-        label: "Archivo PDF"
+        label: "Archivo PDF (arrastra el archivo o elígelo)"
         widget: file
+        required: false
+        hint: "Sube el PDF aquí, o deja esto vacío y pega el enlace en el campo de abajo."
         media_library:
           config:
             max_file_size: 60000000
+
+      - name: pdf_url
+        label: "…o pega aquí el enlace al PDF"
+        widget: string
+        required: false
+        hint: "Si el libro está en otra web (archive.org, etc.), pega aquí su enlace https:// en vez de subir el archivo. No hace falta usar los dos."
+        pattern:
+          - '^https?://'
+          - "Tiene que empezar por https:// (copia el enlace completo)."
 
       - name: pages
         label: "Cantidad de páginas (opcional)"
