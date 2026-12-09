@@ -11,7 +11,8 @@ algo se publica a mano, aprobando un Pull Request o por programación (día y ho
 Variables de entorno (secretos de GitHub):
     TELEGRAM_BOT_TOKEN       token del bot (@BotFather)
     TELEGRAM_CHAT_ID         canal o grupo público: @micanal o -100123…
-    TELEGRAM_ADMIN_CHAT_ID   (opcional) chat privado del administrador: recibe los fallos
+    TELEGRAM_ADMIN_CHAT_ID   (opcional) chat(s) privado(s) del administrador: reciben los fallos.
+                             Puede haber varios, separados por coma, espacio o salto de línea.
 Sin TELEGRAM_BOT_TOKEN o sin TELEGRAM_CHAT_ID no envía nada ni falla.
 
 Antes de avisar espera a que la página ya esté online (GitHub Pages tarda 1-2 minutos).
@@ -124,14 +125,15 @@ def main(argv=None):
 
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     canal = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    admin = os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "").strip()
+    admins = [x for x in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")) if x]
 
     if a.fallo:
-        if not token or not admin:
+        if not token or not admins:
             print("Sin bot o chat de administrador configurado: no se avisa del fallo.")
             return 0
-        ok, err = enviar(token, admin, "⚠️ <b>Fallo en la web</b>\n\n%s" % html.escape(a.fallo))
-        print("Aviso de fallo enviado." if ok else "No se pudo avisar del fallo: %s" % err)
+        for admin in admins:
+            ok, err = enviar(token, admin, "⚠️ <b>Fallo en la web</b>\n\n%s" % html.escape(a.fallo))
+            print("Aviso de fallo enviado a %s." % admin if ok else "No se pudo avisar a %s del fallo: %s" % (admin, err))
         return 0
 
     nuevas = paginas_nuevas(a.desde, a.hasta)
