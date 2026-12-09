@@ -306,8 +306,13 @@ def validar_libro(inf, raiz, path, temas, ocupados):
             inf.aviso(rel, "%d páginas parece demasiado: revisa el número." % paginas)
 
     pdf = str(b.get("pdf") or "").strip()
+    enlace = str(b.get("pdf_url") or "").strip()
+    if pdf and enlace:
+        inf.aviso(rel, "Hay archivo PDF subido y también enlace: se usa el archivo; el enlace sobra.")
+    if not pdf and enlace:
+        pdf = enlace
     if not pdf:
-        inf.error(rel, "Falta el PDF.")
+        inf.error(rel, "Falta el PDF: sube el archivo o pega el enlace al PDF.")
     elif re.match(r"^https?://", pdf, re.I):
         if pdf.lower().startswith("http://"):
             inf.aviso(rel, "El PDF enlaza por http (sin candado); mejor https.")

@@ -71,7 +71,7 @@
     var titulo = dato(e, "title") || "(sin título)";
     var partes = [dato(e, "author"), dato(e, "year"), dato(e, "pages") ? dato(e, "pages") + " páginas" : ""]
       .filter(Boolean).join(" · ");
-    var pdf = String(dato(e, "pdf") || "");
+    var pdf = String(dato(e, "pdf") || dato(e, "pdf_url") || "");
     return h("div", { className: "pv" },
       aviso(e),
       h("article", { className: "pv-doc" },

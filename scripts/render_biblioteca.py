@@ -85,6 +85,10 @@ def load_books():
         b = yaml.safe_load(rd(path)) or {}
         if not isinstance(b, dict):
             continue
+        # El editor tiene dos campos: "pdf" (archivo subido) y "pdf_url" (enlace pegado).
+        # Si hay archivo subido manda ese; si no, el enlace.
+        if not str(b.get("pdf") or "").strip() and str(b.get("pdf_url") or "").strip():
+            b["pdf"] = str(b["pdf_url"]).strip()
         if b.get("draft") in (True, "true", "True"):
             print("  skip (borrador): %s" % slug)
             continue

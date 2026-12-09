@@ -128,6 +128,17 @@ publicar mientras siga el `[REVISAR]`. A mano: `python scripts/libro_desde_pdf.p
   **«Borradores»** (menú de filtros de la lista).
 - La fecha de un artículo nuevo sale con la de hoy.
 
+### Espacio disponible y PDF por enlace
+
+- Abajo a la izquierda del editor hay un indicador **«Espacio: quedan X MB»** (verde, ámbar
+  desde el 80 % y rojo desde el 92 %). Al pulsarlo muestra el sitio publicado, lo que ocupan los PDF
+  y las imágenes, y el repositorio con su historial. El límite de referencia es 1 GB (GitHub
+  Pages); cada PDF o imagen subida cuenta y un archivo no puede pasar de 60 MB. Los datos salen
+  de la API pública de GitHub y se guardan 15 minutos (botón «Actualizar»). Código: `admin/espacio.js`.
+- En un libro, debajo de «Archivo PDF» hay un campo **«…o pega aquí el enlace al PDF»**: se
+  pega el enlace `https://…` directamente, sin pasar por «Explorar» ni por la nube. Si hay archivo
+  subido y enlace, manda el archivo. Para libros grandes conviene el enlace: no gasta espacio.
+
 ### Aviso automático en Telegram
 
 `scripts/avisar_telegram.py` + workflow *Avisar en Telegram*: al publicarse una página nueva
