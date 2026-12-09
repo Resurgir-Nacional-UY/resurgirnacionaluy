@@ -467,7 +467,7 @@
     <section>
       <span class="label">Formación</span>
       <h1>Formación</h1>
-      <p class="doc-lead" data-cms="doc-lead">Material para conocer y difundir las ideas del movimiento.</p>
+      <p class="doc-lead" data-cms="doc-lead">Material para conocer y difundir ideas, enriqueciendo la Tercera Posición</p>
     </section>
 
     <section>
@@ -969,7 +969,7 @@ Homenaje al Dr. Enrique Viana, en el Ateneo, por parte del Sr. Facundo Cuadro.</
     <section class="write-cta">
       <span class="label">Colaborar</span>
       <h2 data-cms="write-cta-heading">¿Querés escribir para el movimiento?</h2>
-      <p data-cms="write-cta-body">Buscamos redactores y articulistas. Si te interesa aportar textos para Formación, escribinos y contanos qué temas te gustaría tratar.</p>
+      <p data-cms="write-cta-body">Buscamos redactores y articulistas. Si te interesa aportar textos, ensayos, artículos, y demás, escribinos y contanos qué temas te gustaría tratar.</p>
       <a class="mail-copy write-cta__mail btn btn--rounded" data-cms="contact-email-writecta" href="mailto:resurgirnacionaluruguay@gmail.com?subject=Colaborar%20como%20redactor">resurgirnacionaluruguay@gmail.com →</a>
     </section>
 
@@ -996,6 +996,83 @@ Homenaje al Dr. Enrique Viana, en el Ateneo, por parte del Sr. Facundo Cuadro.</
       <p class="boletin__note">Recibirás un correo para confirmar la suscripción. Podés darte de baja cuando quieras.</p>
     </section>
   </div>
+<style>
+  /* ---------- Novedades (artículos y libros), esquina inferior derecha ---------- */
+  .newpost { position: fixed; right: 1rem; bottom: 1rem; z-index: 9998; width: min(22rem, calc(100vw - 2rem)); padding: 1rem 1.1rem 1.05rem; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold-line); border-radius: 6px; box-shadow: 0 14px 36px rgba(0,0,0,0.28); transform: translateY(130%); opacity: 0; transition: transform .45s cubic-bezier(0.16,1,0.3,1), opacity .3s ease; }
+  .newpost.is-on { transform: none; opacity: 1; }
+  .newpost__x { position: absolute; top: 0.3rem; right: 0.4rem; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; background: none; border: 0; color: var(--ink-soft); font-size: 1.15rem; line-height: 1; cursor: pointer; border-radius: 4px; }
+  .newpost__x:hover { color: var(--ink); }
+  .newpost__x:focus-visible { outline: 2px solid var(--gold-line); outline-offset: 1px; }
+  .newpost__kicker { display: block; padding-right: 1.4rem; margin-bottom: 0.5rem; font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); }
+  .newpost__list { display: flex; flex-direction: column; }
+  .newpost__item { display: block; padding: 0.55rem 0; border-top: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .newpost__item:first-child { border-top: 0; padding-top: 0; }
+  .newpost__item-title { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 0.98rem; line-height: 1.3; color: var(--ink); transition: color .15s ease; }
+  .newpost__item:hover .newpost__item-title { color: var(--blue); }
+  .newpost__item-date { display: block; margin-top: 0.12rem; font-family: "Archivo", system-ui, sans-serif; font-size: 0.7rem; letter-spacing: 0.03em; color: var(--ink-soft); }
+  .newpost__all { display: inline-block; margin-top: 0.7rem; font-family: "Archivo", system-ui, sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.03em; color: var(--blue); text-decoration: none; }
+  .newpost__all:hover { text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) { .newpost { transition: opacity .25s ease; transform: none; } }
+  @media (max-width: 480px) { .newpost { right: 0.5rem; left: 0.5rem; bottom: 0.5rem; width: auto; } }
+  .newpost__all + .newpost__all { margin-left: 1rem; }
+</style>
+<script>
+  (function () {
+    // Novedades de la web: cada vez que se abre esta página aparece, abajo a la derecha, una tarjeta con
+    // los 3 más recientes entre artículos (feed.xml) y libros de la Biblioteca (libros.json).
+    var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    function fechaISO(pub) {
+      var d = new Date(pub);
+      return isNaN(d.getTime()) ? '' : d.getUTCDate() + ' ' + MESES[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+    }
+    function show(items) {
+      var card = document.createElement('aside');
+      card.className = 'newpost';
+      card.setAttribute('role', 'complementary');
+      card.setAttribute('aria-label', 'Novedades: artículos y libros');
+      card.innerHTML =
+        '<button type="button" class="newpost__x" aria-label="Cerrar aviso">×</button>' +
+        '<span class="newpost__kicker">Novedades</span>' +
+        '<div class="newpost__list"></div>' +
+        '<a class="newpost__all" href="lecturas-para-el-uruguay.html">Ver la Biblioteca →</a>';
+      var list = card.querySelector('.newpost__list');
+      items.forEach(function (it) {
+        var a = document.createElement('a');
+        a.className = 'newpost__item';
+        a.href = it.link;
+        var t = document.createElement('span'); t.className = 'newpost__item-title'; t.textContent = it.title;
+        var d = document.createElement('span'); d.className = 'newpost__item-date'; d.textContent = it.date;
+        a.appendChild(t); a.appendChild(d); list.appendChild(a);
+      });
+      card.querySelector('.newpost__x').addEventListener('click', function () {
+        card.classList.remove('is-on');
+        setTimeout(function () { card.remove(); }, 500);
+      });
+      document.body.appendChild(card);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { card.classList.add('is-on'); }); });
+    }
+    Promise.all([
+      fetch('feed.xml', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }),
+      fetch('libros.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+    ]).then(function (res) {
+      var items = [];
+      if (res[0]) {
+        var doc = new DOMParser().parseFromString(res[0], 'application/xml');
+        [].slice.call(doc.querySelectorAll('item')).forEach(function (it) {
+          var g = function (tag) { var el = it.querySelector(tag); return el ? el.textContent.trim() : ''; };
+          if (g('title') && g('link')) items.push({ title: g('title'), link: g('link'), t: Date.parse(g('pubDate')) || 0, date: 'Artículo · ' + fechaISO(g('pubDate')) });
+        });
+      }
+      (res[1] || []).forEach(function (b) {
+        var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(b.added || '');
+        if (!m || !b.title || !b.slug) return;
+        items.push({ title: b.title, link: b.slug + '.html', t: Date.parse(b.added + 'T12:00:00-03:00') || 0, date: 'Libro · ' + parseInt(m[3], 10) + ' ' + MESES[parseInt(m[2], 10) - 1] + ' ' + m[1] });
+      });
+      items.sort(function (a, b) { return b.t - a.t; });
+      if (items.length) setTimeout(function () { show(items.slice(0, 3)); }, 1200);
+    });
+  })();
+</script>
 </main>
 
 <footer class="site-footer">

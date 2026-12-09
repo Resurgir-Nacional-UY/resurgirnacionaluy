@@ -483,6 +483,7 @@
   .newpost__item--hdg .newpost__item-date { color: var(--ink); font-variant-numeric: tabular-nums; }
   .newpost__all { display: inline-block; margin-top: 0.7rem; font-family: "Archivo", system-ui, sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.03em; color: var(--blue); text-decoration: none; }
   .newpost__all:hover { text-decoration: underline; }
+  .newpost__all + .newpost__all { margin-left: 1rem; }
   @media (prefers-reduced-motion: reduce) { .newpost { transition: opacity .25s ease; transform: none; } }
   @media (max-width: 480px) { .newpost { right: 0.5rem; left: 0.5rem; bottom: 0.5rem; width: auto; } }
 </style>
@@ -1021,16 +1022,16 @@
       var card = document.createElement('aside');
       card.className = 'newpost';
       card.setAttribute('role', 'complementary');
-      card.setAttribute('aria-label', 'Últimos artículos de Formación');
+      card.setAttribute('aria-label', 'Novedades: artículos y libros');
       var html =
         '<button type="button" class="newpost__x" aria-label="Cerrar aviso">×</button>' +
-        '<span class="newpost__kicker">' + (items[0].hdg ? 'Novedades' : 'Últimos artículos') + '</span>' +
+        '<span class="newpost__kicker">' + 'Novedades' + '</span>' +
         '<div class="newpost__list">';
       for (var i = 0; i < items.length; i++) {
         html += '<a class="newpost__item' + (items[i].hdg ? ' newpost__item--hdg' : '') + '"><span class="newpost__item-title"></span>' +
           (items[i].date ? '<span class="newpost__item-date"></span>' : '') + '</a>';
       }
-      html += '</div><a class="newpost__all" href="cultura-nacional-uruguaya.html">Ver Formación →</a>';
+      html += '</div><a class="newpost__all" href="cultura-nacional-uruguaya.html">Ver Formación →</a><a class="newpost__all" href="lecturas-para-el-uruguay.html">Ver Biblioteca →</a>';
       card.innerHTML = html;
       var anchors = card.querySelectorAll('.newpost__item');
       items.forEach(function (it, i) {
@@ -1040,7 +1041,7 @@
         if (dEl) dEl.textContent = it.date;
         anchors[i].addEventListener('click', function () { seen(top); });
       });
-      card.querySelector('.newpost__all').addEventListener('click', function () { seen(top); });
+      [].forEach.call(card.querySelectorAll('.newpost__all'), function (el) { el.addEventListener('click', function () { seen(top); }); });
       card.querySelector('.newpost__x').addEventListener('click', function () {
         card.classList.remove('is-on');
         seen(top);
@@ -1075,18 +1076,27 @@
         if (last === items[0].link) return;
         show(items);
       }
-      fetch('feed.xml', { cache: 'no-cache' })
-        .then(function (r) { return r.ok ? r.text() : null; })
-        .then(function (xml) {
-          if (!xml) { fin([]); return; }
-          var doc = new DOMParser().parseFromString(xml, 'application/xml');
-          var items = [].slice.call(doc.querySelectorAll('item')).slice(0, 3).map(function (it) {
+      // Novedades = los 3 más recientes entre artículos (feed.xml) y libros (libros.json, por fecha de alta).
+      Promise.all([
+        fetch('feed.xml', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; }),
+        fetch('libros.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+      ]).then(function (res) {
+        var items = [];
+        if (res[0]) {
+          var doc = new DOMParser().parseFromString(res[0], 'application/xml');
+          [].slice.call(doc.querySelectorAll('item')).forEach(function (it) {
             var g = function (tag) { var el = it.querySelector(tag); return el ? el.textContent.trim() : ''; };
-            return { title: g('title'), link: g('link'), date: fecha(g('pubDate')) };
-          }).filter(function (it) { return it.title && it.link; });
-          fin(items);
-        })
-        .catch(function () { fin([]); });
+            if (g('title') && g('link')) items.push({ title: g('title'), link: g('link'), t: Date.parse(g('pubDate')) || 0, date: 'Artículo · ' + fecha(g('pubDate')) });
+          });
+        }
+        (res[1] || []).forEach(function (b) {
+          var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(b.added || '');
+          if (!m || !b.title || !b.slug) return;
+          items.push({ title: b.title, link: b.slug + '.html', t: Date.parse(b.added + 'T12:00:00-03:00') || 0, date: 'Libro · ' + parseInt(m[3], 10) + ' ' + MESES[parseInt(m[2], 10) - 1] + ' ' + m[1] });
+        });
+        items.sort(function (a, b) { return b.t - a.t; });
+        fin(items.slice(0, 3));
+      }).catch(function () { fin([]); });
     }
 
     var fired = false;
