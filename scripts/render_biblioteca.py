@@ -15,7 +15,7 @@ import io, os, re, sys, glob, json
 import yaml
 
 import og_image
-from programar import programado, fecha_programada
+from programar import programado, fecha_programada, ahora_uy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content", "biblioteca")
@@ -512,6 +512,37 @@ def index_page(tpl, books):
     return pre + main_html + post
 
 
+def write_libros_json(books):
+    """libros.json: lista de libros publicados que lee el aviso de novedades de la página Fe.
+    `added` es el día (hora de Montevideo) en que el libro apareció por primera vez en la web;
+    se conserva de una corrida a otra leyendo el libros.json anterior. Los libros que ya
+    estaban cuando se creó el archivo quedan con `added: null` (más antiguos que cualquier novedad)."""
+    path = os.path.join(ROOT, "libros.json")
+    previo = {}
+    existia = os.path.exists(path)
+    if existia:
+        try:
+            for it in json.loads(rd(path)):
+                previo[it["slug"]] = it.get("added")
+        except Exception:
+            previo = {}
+    hoy = ahora_uy().strftime("%Y-%m-%d")
+    out = []
+    for b in books:
+        slug = b["slug"]
+        if slug in previo:
+            added = previo[slug]
+        else:
+            added = hoy if existia else None
+        out.append({"slug": slug, "title": str(b.get("title") or "").strip(),
+                    "author": str(b.get("author") or "").strip(), "year": str(b.get("year") or "").strip(),
+                    "tema": str(b.get("tema") or "").strip(), "added": added})
+    txt = json.dumps(out, ensure_ascii=False, indent=1) + "\n"
+    if not existia or rd(path) != txt:
+        wr(path, txt)
+        print("  libros.json actualizado (%d libros)" % len(out))
+
+
 def main():
     if not os.path.isdir(CONTENT):
         os.makedirs(CONTENT, exist_ok=True)
@@ -555,6 +586,8 @@ def main():
         if write_og_image(b):
             print("  og/%s: imagen social actualizada" % og_name(b["slug"]))
         written.add(b["slug"] + ".html")
+
+    write_libros_json(books)
 
     # índice completo libros.html — solo si hay más libros que los de la portada
     if len(books) > HUB_LIMIT:

@@ -416,10 +416,28 @@
   .nav-cross { display: inline-block; width: auto; height: 0.95em; margin-left: 0.42em; vertical-align: -0.06em; }
   /* Aviso de la Hora de Gracia */
   .hdg-aviso { display: block; margin: 0 0 2rem; max-width: var(--measure); padding: 1rem 1.3rem; border: 1px solid var(--gold-line); border-radius: 10px; text-decoration: none; color: var(--ink); transition: background .2s ease; }
+  .hdg-aviso[hidden] { display: none; }
   .hdg-aviso:hover { background: color-mix(in srgb, var(--gold-line) 8%, transparent); }
   .hdg-aviso b { display: block; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); }
   .hdg-aviso span { display: block; margin-top: 0.25rem; font-family: "Fraunces", serif; font-size: var(--step-1); line-height: 1.3; }
   .hdg-aviso em { display: block; margin-top: 0.3rem; font-style: normal; font-size: 0.92rem; color: var(--ink-soft); }
+  /* ---------- Novedades de la Biblioteca (Fe católica), esquina ---------- */
+  .newpost { position: fixed; right: 1rem; bottom: 1rem; z-index: 9998; width: min(22rem, calc(100vw - 2rem)); padding: 1rem 1.1rem 1.05rem; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--gold-line); border-radius: 6px; box-shadow: 0 14px 36px rgba(0,0,0,0.28); transform: translateY(130%); opacity: 0; transition: transform .45s cubic-bezier(0.16,1,0.3,1), opacity .3s ease; }
+  .newpost.is-on { transform: none; opacity: 1; }
+  .newpost__x { position: absolute; top: 0.3rem; right: 0.4rem; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; background: none; border: 0; color: var(--ink-soft); font-size: 1.15rem; line-height: 1; cursor: pointer; border-radius: 4px; }
+  .newpost__x:hover { color: var(--ink); }
+  .newpost__x:focus-visible { outline: 2px solid var(--gold-line); outline-offset: 1px; }
+  .newpost__kicker { display: block; padding-right: 1.4rem; margin-bottom: 0.5rem; font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); }
+  .newpost__list { display: flex; flex-direction: column; }
+  .newpost__item { display: block; padding: 0.55rem 0; border-top: 1px solid var(--line); text-decoration: none; color: inherit; }
+  .newpost__item:first-child { border-top: 0; padding-top: 0; }
+  .newpost__item-title { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 0.98rem; line-height: 1.3; color: var(--ink); transition: color .15s ease; }
+  .newpost__item:hover .newpost__item-title { color: var(--blue); }
+  .newpost__item-date { display: block; margin-top: 0.12rem; font-family: "Archivo", system-ui, sans-serif; font-size: 0.7rem; letter-spacing: 0.03em; color: var(--ink-soft); }
+  .newpost__all { display: inline-block; margin-top: 0.7rem; font-family: "Archivo", system-ui, sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.03em; color: var(--blue); text-decoration: none; }
+  .newpost__all:hover { text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) { .newpost { transition: opacity .25s ease; transform: none; } }
+  @media (max-width: 480px) { .newpost { right: 0.5rem; left: 0.5rem; bottom: 0.5rem; width: auto; } }
 </style>
 
 <!-- Marcas de marca (emblema y bandera reales) y aspa decorativa -->
@@ -566,7 +584,7 @@
   </section>
 
   <div class="doc">
-    <a class="hdg-aviso" href="hora-de-gracia.html">
+    <a class="hdg-aviso" id="hdg-aviso" href="hora-de-gracia.html" hidden>
       <b>8 de diciembre · Inmaculada Concepción</b>
       <span>La Hora de Gracia, de 12 a 13 h</span>
       <em>Qué pidió la Virgen en Montichiari, cómo rezarla y cuenta atrás →</em>
@@ -955,5 +973,69 @@
     [].forEach.call(links, function (a) {
       a.addEventListener('click', function (e) { e.preventDefault(); copy(); });
     });
+  })();
+</script>
+<script>
+  (function () {
+    // Aviso de la Hora de Gracia (8 dic, 12:00-13:00 hora de Uruguay = 15:00-16:00 UTC): solo se ve
+    // desde 24 h antes hasta que termina la hora, cada año hasta 2030. Usa el reloj del navegador.
+    var a = document.getElementById('hdg-aviso');
+    if (a) {
+      var H = 3600000, now = Date.now(), y = new Date(now - 3 * H).getUTCFullYear();
+      var ini = Date.UTC(y, 11, 8, 15);
+      if (y <= 2030 && now < ini + H && ini - now <= 24 * H) a.hidden = false;
+    }
+  })();
+  (function () {
+    // Novedades de la Biblioteca con temática «Fe católica»: cada vez que se abre esta página aparece
+    // una tarjeta en la esquina inferior derecha con los 3 libros más nuevos. Lee /libros.json
+    // (lo genera scripts/render_biblioteca.py). Se cierra con la × y no vuelve hasta la próxima visita.
+    var TEMA = 'Fe católica';
+    var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    function fechaAlta(s) {
+      var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+      return m ? 'Nuevo · ' + parseInt(m[3], 10) + ' ' + MESES[parseInt(m[2], 10) - 1] + ' ' + m[1] : '';
+    }
+    function show(libros) {
+      var card = document.createElement('aside');
+      card.className = 'newpost';
+      card.setAttribute('role', 'complementary');
+      card.setAttribute('aria-label', 'Novedades de la Biblioteca: Fe católica');
+      card.innerHTML =
+        '<button type="button" class="newpost__x" aria-label="Cerrar aviso">×</button>' +
+        '<span class="newpost__kicker">Novedades · Biblioteca · Fe católica</span>' +
+        '<div class="newpost__list"></div>' +
+        '<a class="newpost__all" href="lecturas-para-el-uruguay.html">Ver la Biblioteca →</a>';
+      var list = card.querySelector('.newpost__list');
+      libros.forEach(function (b) {
+        var a = document.createElement('a');
+        a.className = 'newpost__item';
+        a.href = b.slug + '.html';
+        var t = document.createElement('span'); t.className = 'newpost__item-title'; t.textContent = b.title;
+        var d = document.createElement('span'); d.className = 'newpost__item-date';
+        d.textContent = fechaAlta(b.added) || [b.author, b.year].filter(Boolean).join(' · ');
+        a.appendChild(t); a.appendChild(d); list.appendChild(a);
+      });
+      card.querySelector('.newpost__x').addEventListener('click', function () {
+        card.classList.remove('is-on');
+        setTimeout(function () { card.remove(); }, 500);
+      });
+      document.body.appendChild(card);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { card.classList.add('is-on'); }); });
+    }
+    fetch('libros.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (todos) {
+        var fe = todos.filter(function (b) { return b.tema === TEMA && b.title && b.slug; });
+        // primero los añadidos más recientemente (los que no tienen fecha, por año de edición, de más nuevo a más viejo)
+        fe.sort(function (a, b) {
+          if (a.added && b.added) return a.added < b.added ? 1 : a.added > b.added ? -1 : 0;
+          if (a.added) return -1;
+          if (b.added) return 1;
+          return (parseInt(b.year, 10) || 0) - (parseInt(a.year, 10) || 0);
+        });
+        if (fe.length) setTimeout(function () { show(fe.slice(0, 3)); }, 1200);
+      })
+      .catch(function () {});
   })();
 </script>
