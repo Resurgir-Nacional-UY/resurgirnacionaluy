@@ -103,6 +103,58 @@ def enviar(token, chat, texto):
         return False, e.__class__.__name__
 
 
+def api(token, metodo, **params):
+    """Llama a un método de la API de Telegram. Devuelve (resultado | None, error)."""
+    datos = urllib.parse.urlencode(params).encode()
+    try:
+        with urllib.request.urlopen("https://api.telegram.org/bot%s/%s" % (token, metodo), datos, timeout=30) as r:
+            return json.loads(r.read().decode()).get("result"), ""
+    except urllib.error.HTTPError as e:
+        try:
+            detalle = json.loads(e.read().decode()).get("description", "")
+        except Exception:
+            detalle = ""
+        return None, "HTTP %s %s" % (e.code, detalle)
+    except Exception as e:
+        return None, e.__class__.__name__
+
+
+def probar(token, canal, admins):
+    """Comprueba el bot, el canal y los chats de administrador SIN publicar nada en el canal:
+    solo manda un mensaje de prueba a los chats privados de los administradores."""
+    bien = True
+    if not token or not canal:
+        print("Faltan TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID.")
+        return 1
+    me, err = api(token, "getMe")
+    if not me:
+        print("ERROR: el token del bot no es válido (%s)." % err)
+        return 1
+    print("Bot: @%s (id %s)" % (me.get("username"), me.get("id")))
+    chat, err = api(token, "getChat", chat_id=canal)
+    if not chat:
+        print("ERROR: no se encuentra el canal %r (%s). Revisa TELEGRAM_CHAT_ID y que el bot esté en el canal." % (canal, err))
+        bien = False
+    else:
+        print("Canal: %s (%s) %s" % (chat.get("title"), chat.get("type"), ("@" + chat["username"]) if chat.get("username") else ""))
+        m, err = api(token, "getChatMember", chat_id=canal, user_id=me["id"])
+        if not m:
+            print("ERROR: no se pudo ver el estado del bot en el canal (%s)." % err)
+            bien = False
+        elif m.get("status") == "creator" or (m.get("status") == "administrator" and m.get("can_post_messages", True)):
+            print("OK: el bot es administrador del canal y puede publicar.")
+        else:
+            print("ERROR: el bot está en el canal como %r pero NO puede publicar. Hazlo administrador con permiso para publicar mensajes." % m.get("status"))
+            bien = False
+    if not admins:
+        print("Aviso: no hay TELEGRAM_ADMIN_CHAT_ID; no se prueban los avisos privados.")
+    for adm in admins:
+        ok, err = enviar(token, adm, "✅ <b>Prueba del bot de Resurgir Nacional</b>\n\nSi lees esto, los avisos de fallos te llegarán a este chat.")
+        print("Mensaje de prueba a %s: %s" % (adm, "enviado" if ok else "ERROR " + err))
+        bien = bien and ok
+    return 0 if bien else 1
+
+
 def mensaje(emoji, rotulo, titulo, desc, url):
     if len(desc) > 280:
         desc = desc[:279].rsplit(" ", 1)[0].rstrip(",;:.-—") + "…"
@@ -115,9 +167,10 @@ def mensaje(emoji, rotulo, titulo, desc, url):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--desde", required=True)
+    ap.add_argument("--desde", help="commit desde el que se buscan páginas nuevas (obligatorio salvo con --probar)")
     ap.add_argument("--hasta", default="HEAD")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--probar", action="store_true", help="comprueba bot, canal y administradores sin publicar nada en el canal")
     ap.add_argument("--fallo", metavar="TEXTO", help="en vez de avisar de publicaciones, avisa al administrador de un fallo")
     a = ap.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):  # consolas de Windows (cp1252)
@@ -126,6 +179,11 @@ def main(argv=None):
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     canal = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     admins = [x for x in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")) if x]
+
+    if a.probar:
+        return probar(token, canal, admins)
+    if not a.desde:
+        ap.error("falta --desde")
 
     if a.fallo:
         if not token or not admins:
