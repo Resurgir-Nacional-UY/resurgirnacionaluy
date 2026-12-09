@@ -175,6 +175,18 @@ lectura del día, videos y directos*; corre tras cada comprobación de YouTube, 
 Lo ya avisado se guarda en `telegram-estado.json`. Prueba sin enviar: *Run workflow* con
 «simulacion» marcada.
 
+**Comprobación de YouTube cada 5 minutos (cron-job.org).** El cron de GitHub se retrasa horas, así
+que el ritmo lo marca un servicio gratuito que lanza el workflow *YouTube · chequear si esta en
+vivo* con `workflow_dispatch`. Cada comprobación cuesta ~4 unidades de cuota de YouTube (la
+búsqueda de 100 unidades solo corre una vez por hora). Configuración en cron-job.org:
+- URL: `https://api.github.com/repos/Resurgir-Nacional-UY/resurgirnacionaluy/actions/workflows/youtube-live.yml/dispatches`
+- Método `POST`, cuerpo `{"ref":"main"}`, cada 5 minutos; respuesta correcta: HTTP 204.
+- Cabeceras: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
+  `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`.
+- El token es un *fine-grained personal access token* de GitHub, solo para este repositorio y con
+  el único permiso *Actions: Read and write*. Caduca (máximo 1 año): hay que renovarlo y cambiarlo
+  en cron-job.org. Nunca se guarda en el repositorio.
+
 **Aviso privado de contenido pendiente de revisión** (`scripts/avisar_revision.py`, workflow
 *Avisar a los administradores…*): cuando un articulista deja un artículo o libro «En revisión»
 (o «Listo») en el editor, el bot escribe por privado a los chats de `TELEGRAM_ADMIN_CHAT_ID`,
