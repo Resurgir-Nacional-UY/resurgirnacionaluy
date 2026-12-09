@@ -7,6 +7,7 @@ name: Fusionar publicaciones del administrador
 #      sveltia-cms/pending_publish): mientras esté en Borrador o En revisión no se toca;
 #   3. solo cambia archivos de contenido (artículos, libros y sus imágenes/PDF);
 #   4. la revisión corresponde a la última versión del Pull Request.
+# (Se usa --admin: los libros tienen propietarios en CODEOWNERS y sin él la regla de main bloquea la fusión.)
 # Los Pull Requests de los articulistas nunca se fusionan solos: los aprueba una persona.
 #
 # Corre sobre main (evento workflow_run) para poder usar el environment `publicar`
@@ -57,5 +58,5 @@ jobs:
             fi
 
             echo "  Contenido válido, autor administrador, estado «Listo»: se publica."
-            gh pr merge "$pr" --repo "$REPO" --squash --delete-branch
+            gh pr merge "$pr" --repo "$REPO" --squash --delete-branch --admin
           done
