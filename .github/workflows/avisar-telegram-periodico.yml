@@ -1,0 +1,79 @@
+name: Avisar en Telegram · lectura del día, videos y directos
+
+# Corre justo después de cada comprobación de YouTube (la de «chequear si esta en vivo»,
+# cada ~20 minutos) y anuncia en el canal de Telegram, una sola vez cada cosa
+# (scripts/avisar_periodico.py):
+#   · 🔴 cuando arranca un directo (incluido el interruptor manual del CMS),
+#   · 🎬 cuando el canal sube un video horizontal (no Shorts ni grabaciones de directos),
+#   · 🙏 la lectura de la Santa Misa del día, desde las 07:00 de Uruguay.
+# Lo ya avisado queda en telegram-estado.json. Usa los mismos secretos que
+# «Avisar en Telegram de lo publicado» más YOUTUBE_API_KEY (environment «publicar»).
+on:
+  workflow_run:
+    workflows:
+      - "YouTube · chequear si esta en vivo"
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      simulacion:
+        description: "Solo mostrar qué se enviaría (no envía ni guarda nada)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avisos-telegram-periodico
+  cancel-in-progress: false
+
+jobs:
+  avisar:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment: publicar
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Token de un admin: puede guardar telegram-estado.json en main aunque la regla exija PR.
+          token: ${{ secrets.PUSH_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet pyyaml
+
+      - name: Avisar
+        env:
+          SIMULACION: ${{ github.event.inputs.simulacion }}
+        run: |
+          if [ "$SIMULACION" = "true" ]; then
+            python scripts/avisar_periodico.py --dry-run
+          else
+            python scripts/avisar_periodico.py
+          fi
+
+      - name: Guardar lo avisado
+        if: github.event.inputs.simulacion != 'true'
+        run: |
+          git config user.name "resurgir-bot"
+          git config user.email "avvedit@gmail.com"
+          git add telegram-estado.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios que guardar."
+          else
+            git commit -m "Telegram: recordar lo avisado [skip ci]"
+            for i in 1 2 3 4 5; do
+              git push && exit 0
+              git fetch origin main
+              git rebase origin/main
+              sleep $((RANDOM % 5 + 1))
+            done
+            git push
+          fi

@@ -150,10 +150,24 @@ publicar* (o como secretos del repositorio):
 |---|---|
 | `TELEGRAM_BOT_TOKEN` | Token que entrega @BotFather al crear el bot |
 | `TELEGRAM_CHAT_ID` | El canal (`@nombre` o `-100…`) donde el bot es administrador |
-| `TELEGRAM_ADMIN_CHAT_ID` | (opcional) chat privado con el bot, para recibir los fallos |
+| `TELEGRAM_ADMIN_CHAT_ID` | (opcional) chat(s) privado(s) con el bot, para recibir los fallos; varios, separados por salto de línea o coma |
 
 La etiqueta `avisado` marca hasta dónde se avisó; la primera vez solo se crea, sin anunciar
 lo ya publicado. WhatsApp no permite publicar automáticamente en canales: ese aviso sigue a mano.
+
+**Probar la conexión** (no publica nada en el canal): Actions → *Avisar en Telegram de lo
+publicado* → *Run workflow* → marcar «probar». Comprueba el bot, que sea administrador del
+canal con permiso de publicar, y manda un mensaje de prueba a los chats de administrador.
+
+**Otros avisos automáticos** (`scripts/avisar_periodico.py`, workflow *Avisar en Telegram ·
+lectura del día, videos y directos*; corre tras cada comprobación de YouTube, ~cada 20 min):
+- 🔴 **Directo**: cuando `live-status.json` pasa a «en vivo» (también con el interruptor manual
+  del CMS). Una vez por directo.
+- 🎬 **Video nuevo** del canal: solo horizontales; no Shorts ni grabaciones de directos.
+- 🙏 **Lectura de la Santa Misa del día**: desde las 07:00 de Uruguay, si existe
+  `content/lecturas/AAAA-MM-DD.yml` sin `draft`.
+Lo ya avisado se guarda en `telegram-estado.json`. Prueba sin enviar: *Run workflow* con
+«simulacion» marcada.
 
 ## Sin el editor (a mano)
 
