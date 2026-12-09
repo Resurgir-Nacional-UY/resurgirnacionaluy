@@ -5,15 +5,19 @@ Complementa a avisar_telegram.py (que anuncia artículos y libros nuevos). Corre
 después de cada comprobación de YouTube (el workflow «YouTube · chequear si esta en vivo»,
 cada ~20 minutos) y decide qué hay que anunciar:
 
-  1. LECTURA DEL DÍA  «🙏 Lecturas de la Santa Misa de hoy»: una vez al día, desde las
-     HORA_LECTURA (hora de Uruguay), con las citas y la celebración, si existe
-     content/lecturas/AAAA-MM-DD.yml (sin draft) y su página ya está online.
+  1. LECTURAS DE LA MISA  «🙏 Lecturas de la Santa Misa de hoy»: SOLO los domingos y los días de
+     precepto en Uruguay (6 ene, 8 dic, 25 dic), desde las HORA_LECTURA (hora de Uruguay), con las
+     citas y la celebración, si existe content/lecturas/AAAA-MM-DD.yml (sin draft) y su página
+     ya está online.
   2. VIDEO NUEVO     «🎬 Nuevo video en YouTube»: videos horizontales del canal. Se
      descartan los Shorts, los directos (y sus repeticiones) y lo publicado hace más de
      VENTANA_VIDEO_H horas. La primera vez solo se anota lo que ya hay, sin anunciarlo.
   3. DIRECTO         «🔴 Estamos en vivo ahora»: cuando live-status.json (lo escribe
      check_youtube_live.py, también con el interruptor manual del CMS) pasa a «en vivo».
-     Cada directo se anuncia una sola vez.
+     Cada directo se anuncia una sola vez (si primero se activa el interruptor manual y luego
+     la API ve el mismo directo, no se repite).
+  4. PROGRAMADO      «📅 Directo programado en YouTube»: una vez por cada directo que el canal
+     deja programado, con día y hora de Uruguay.
 
 Lo ya anunciado se recuerda en telegram-estado.json (lo guarda el workflow en el repo).
 
@@ -50,8 +54,19 @@ UY = datetime.timezone(datetime.timedelta(hours=-3))   # Uruguay: UTC-3 fijo, si
 HORA_LECTURA = 7          # hora de Uruguay a partir de la cual sale la lectura del día
 VENTANA_VIDEO_H = 48      # un video más viejo que esto no se anuncia (evita avalanchas)
 MAX_VIDEOS = 3            # tope de videos anunciados por corrida
+MANUAL_MAX_H = 12         # tope con el que check_youtube_live.py mantiene el aviso manual
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+# Días de precepto en Uruguay además de TODOS los domingos (Conferencia Episcopal Uruguaya,
+# «Recomendaciones al finalizar la emergencia sanitaria», 29/04/2022): el 6 de enero (Epifanía del
+# Señor), el 8 de diciembre (Inmaculada Concepción) y el 25 de diciembre (Navidad). Son fechas fijas.
+DIAS_DE_PRECEPTO = {(1, 6), (12, 8), (12, 25)}
+
+
+def es_dia_de_precepto(d):
+    """Domingo o fiesta de guardar en Uruguay."""
+    return d.weekday() == 6 or (d.month, d.day) in DIAS_DE_PRECEPTO
 
 
 # ---------------------------------------------------------------- estado
@@ -85,6 +100,8 @@ def enviar(token, canal, texto, dry):
 # ---------------------------------------------------------------- 1. lectura del día
 def lectura_del_dia(estado, ahora, token, canal, dry):
     hoy = ahora.date().isoformat()
+    if not es_dia_de_precepto(ahora.date()):
+        return   # entre semana no se anuncia la lectura
     if ahora.hour < HORA_LECTURA or estado.get("lectura") == hoy:
         return
     ruta = os.path.join(LECTURAS, hoy + ".yml")
@@ -222,22 +239,71 @@ def videos_nuevos(estado, api_key, token, canal, dry):
 
 
 # ---------------------------------------------------------------- 3. directo
-def directo(estado, token, canal, dry):
+def leer_live():
     try:
         with io.open(LIVE, encoding="utf-8") as f:
-            st = json.load(f)
+            return json.load(f)
     except Exception:
-        return
+        return {}
+
+
+def ahora_utc():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+def directo(estado, token, canal, dry):
+    """Anuncia un directo cuando live-status.json pasa a «en vivo». Sirve tanto para el que detecta
+    la API de YouTube como para el interruptor manual del panel (que publica el estado al
+    instante). Cada directo se anuncia una sola vez."""
+    st = leer_live()
     if not st.get("live"):
         return
+    manual = not st.get("videoId")
     clave = st.get("videoId") or ("manual:" + str(st.get("since") or st.get("url") or ""))
     if clave == estado.get("directo"):
         return
+    # Se activó el interruptor manual (aviso genérico) y después la API encontró ese mismo
+    # directo con su videoId: es el mismo directo, no se repite el anuncio.
+    previo = str(estado.get("directo") or "")
+    if not manual and previo.startswith("manual:") and estado.get("directo_en"):
+        try:
+            hace_h = (ahora_utc() - datetime.datetime.fromisoformat(estado["directo_en"])).total_seconds() / 3600
+        except Exception:
+            hace_h = 99
+        if hace_h < MANUAL_MAX_H:
+            print("Directo: la API ya ve el directo anunciado a mano; no se repite.")
+            estado["directo"] = clave
+            guardar_estado(estado, dry)
+            return
     titulo = st.get("title") or "Transmisión en vivo"
     url = st.get("url") or "https://www.youtube.com/@ResurgirNacional/live"
     print("Directo: %s -> %s" % (titulo, url))
     if enviar(token, canal, tg.mensaje("🔴", "Estamos en vivo ahora", titulo, "", url), dry):
         estado["directo"] = clave
+        estado["directo_en"] = ahora_utc().strftime("%Y-%m-%dT%H:%M:%S+00:00")
+        guardar_estado(estado, dry)
+
+
+# ---------------------------------------------------------------- 3b. directos programados
+def programado(estado, token, canal, dry):
+    """Anuncia, una vez, el directo programado más próximo que ve check_youtube_live.py."""
+    up = leer_live().get("upcoming") or {}
+    vid, inicio = up.get("videoId"), up.get("start")
+    if not vid or not inicio or vid in estado.get("programados", []):
+        return
+    try:
+        t = datetime.datetime.fromisoformat(inicio.replace("Z", "+00:00"))
+    except Exception:
+        return
+    if t <= ahora_utc():
+        return   # ya empezó: lo cubre el aviso de directo
+    d = t.astimezone(UY)
+    cuando = "%s %d de %s, %02d:%02d (hora de Uruguay)" % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.hour, d.minute)
+    url = up.get("url") or "https://www.youtube.com/watch?v=" + vid
+    print("Programado: %s -> %s (%s)" % (up.get("title", ""), url, cuando))
+    if enviar(token, canal, tg.mensaje("📅", "Directo programado en YouTube", up.get("title", ""), cuando, url), dry):
+        estado.setdefault("programados", []).append(vid)
+        estado["programados"] = estado["programados"][-50:]
         guardar_estado(estado, dry)
 
 
@@ -261,6 +327,7 @@ def main(argv=None):
     ahora = datetime.datetime.now(UY)
     # El directo va primero: es lo más urgente.
     for paso in (lambda: directo(estado, token, canal, a.dry_run),
+                 lambda: programado(estado, token, canal, a.dry_run),
                  lambda: videos_nuevos(estado, api_key, token, canal, a.dry_run),
                  lambda: lectura_del_dia(estado, ahora, token, canal, a.dry_run)):
         try:

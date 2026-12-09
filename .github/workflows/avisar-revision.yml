@@ -1,0 +1,53 @@
+name: Avisar a los administradores de contenido pendiente de revisión
+
+# Cuando un articulista deja un artículo o libro «En revisión» (o «Listo») en el editor, este
+# workflow avisa POR PRIVADO a los administradores en Telegram (scripts/avisar_revision.py).
+# No escribe en el canal. Los Pull Requests de administradores no se avisan.
+#
+# Corre sobre main (workflow_run / programado) para poder usar el environment `publicar`
+# (secretos TELEGRAM_BOT_TOKEN, TELEGRAM_ADMIN_CHAT_ID y PUSH_TOKEN); nunca ejecuta código
+# del Pull Request. Se dispara tras cada revisión de «Validar contenido (Pull Requests)»,
+# que corre también al cambiar el estado en el editor, y además cada 30 minutos por si acaso.
+on:
+  workflow_run:
+    workflows: ["Validar contenido (Pull Requests)"]
+    types: [completed]
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      simulacion:
+        description: "Solo mostrar a quién se avisaría (no envía ni etiqueta nada)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: avisos-revision
+  cancel-in-progress: false
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    environment: publicar
+    env:
+      GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+      REPO: ${{ github.repository }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Avisar
+        env:
+          SIMULACION: ${{ github.event.inputs.simulacion }}
+        run: |
+          if [ "$SIMULACION" = "true" ]; then
+            python3 scripts/avisar_revision.py --dry-run
+          else
+            python3 scripts/avisar_revision.py
+          fi

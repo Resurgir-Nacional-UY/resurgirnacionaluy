@@ -161,13 +161,25 @@ canal con permiso de publicar, y manda un mensaje de prueba a los chats de admin
 
 **Otros avisos automáticos** (`scripts/avisar_periodico.py`, workflow *Avisar en Telegram ·
 lectura del día, videos y directos*; corre tras cada comprobación de YouTube, ~cada 20 min):
-- 🔴 **Directo**: cuando `live-status.json` pasa a «en vivo» (también con el interruptor manual
-  del CMS). Una vez por directo.
+- 🔴 **Directo**: cuando `live-status.json` pasa a «en vivo». El interruptor manual del panel
+  (Páginas → Transmisión en vivo) también avisa: al publicarse se ejecuta la comprobación de
+  YouTube y, justo después, este aviso. Una vez por directo (si luego la API ve el mismo
+  directo, no se repite).
+- 📅 **Directo programado**: una vez por cada directo que el canal deja programado, con día y
+  hora de Uruguay.
 - 🎬 **Video nuevo** del canal: solo horizontales; no Shorts ni grabaciones de directos.
-- 🙏 **Lectura de la Santa Misa del día**: desde las 07:00 de Uruguay, si existe
-  `content/lecturas/AAAA-MM-DD.yml` sin `draft`.
+- 🙏 **Lecturas de la Santa Misa**: SOLO domingos y días de precepto en Uruguay (6 de enero,
+  8 y 25 de diciembre, según la Conferencia Episcopal Uruguaya), desde las 07:00 de Uruguay, si
+  existe `content/lecturas/AAAA-MM-DD.yml` sin `draft`. Las fechas están en `DIAS_DE_PRECEPTO`
+  de `scripts/avisar_periodico.py`.
 Lo ya avisado se guarda en `telegram-estado.json`. Prueba sin enviar: *Run workflow* con
 «simulacion» marcada.
+
+**Aviso privado de contenido pendiente de revisión** (`scripts/avisar_revision.py`, workflow
+*Avisar a los administradores…*): cuando un articulista deja un artículo o libro «En revisión»
+(o «Listo») en el editor, el bot escribe por privado a los chats de `TELEGRAM_ADMIN_CHAT_ID`,
+una vez por Pull Request (etiqueta `avisado-admins`). No avisa de borradores ni de lo que
+sube un administrador, y nunca escribe en el canal.
 
 ## Sin el editor (a mano)
 
