@@ -57,15 +57,22 @@ def paginas_nuevas(desde, hasta):
         code, txt = git("show", "%s:%s" % (hasta, f))
         if code != 0:
             continue
-        marca = next((m for m in MARCAS if m in txt), None)
-        if not marca:
-            continue
-        t = re.search(r"<title>(.*?)</title>", txt, re.S)
-        d = re.search(r'<meta name="description" content="([^"]*)"', txt)
-        titulo = html.unescape(t.group(1)).strip() if t else f
-        titulo = re.sub(r"\s*[·|–-]\s*Resurgir Nacional\s*$", "", titulo)
-        res.append((f, MARCAS[marca][0], MARCAS[marca][1], titulo, html.unescape(d.group(1)).strip() if d else ""))
+        p = datos_pagina(f, txt)
+        if p:
+            res.append(p)
     return res
+
+
+def datos_pagina(f, txt):
+    """(archivo, emoji, rotulo, titulo, descripcion) de una página de artículo o libro, o None."""
+    marca = next((m for m in MARCAS if m in txt), None)
+    if not marca:
+        return None
+    t = re.search(r"<title>(.*?)</title>", txt, re.S)
+    d = re.search(r'<meta name="description" content="([^"]*)"', txt)
+    titulo = html.unescape(t.group(1)).strip() if t else f
+    titulo = re.sub(r"\s*[·|–-]\s*Resurgir Nacional\s*$", "", titulo)
+    return (f, MARCAS[marca][0], MARCAS[marca][1], titulo, html.unescape(d.group(1)).strip() if d else "")
 
 
 def esta_online(url):
@@ -171,6 +178,7 @@ def main(argv=None):
     ap.add_argument("--hasta", default="HEAD")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--probar", action="store_true", help="comprueba bot, canal y administradores sin publicar nada en el canal")
+    ap.add_argument("--pagina", metavar="ARCHIVO", help="anuncia a mano una página ya publicada (artículo o libro), p. ej. las-moradas-santa-teresa-de-jesus.html")
     ap.add_argument("--fallo", metavar="TEXTO", help="en vez de avisar de publicaciones, avisa al administrador de un fallo")
     a = ap.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):  # consolas de Windows (cp1252)
@@ -182,6 +190,35 @@ def main(argv=None):
 
     if a.probar:
         return probar(token, canal, admins)
+    if a.pagina:
+        # Anuncio manual de una página ya publicada (p. ej. algo que salió antes de activar el bot).
+        f = a.pagina.strip().lstrip("/")
+        if not f.endswith(".html"):
+            f += ".html"
+        ruta = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), os.path.basename(f))
+        if not os.path.exists(ruta):
+            print("ERROR: no existe la página %s en el repositorio." % f)
+            return 1
+        with open(ruta, encoding="utf-8") as fh:
+            p = datos_pagina(os.path.basename(f), fh.read())
+        if not p:
+            print("ERROR: %s no es un artículo ni un libro generado por la web." % f)
+            return 1
+        _, emoji, rotulo, titulo, desc = p
+        url = SITE + p[0]
+        print("  %s %s -> %s" % (emoji, titulo, url))
+        if a.dry_run:
+            print(mensaje(emoji, rotulo, titulo, desc, url))
+            return 0
+        if not token or not canal:
+            print("ERROR: Telegram no está configurado.")
+            return 1
+        if not esperar_online(url):
+            print("ERROR: la página no está online: %s" % url)
+            return 1
+        ok, err = enviar(token, canal, mensaje(emoji, rotulo, titulo, desc, url))
+        print("    enviado" if ok else "    ERROR al enviar: %s" % err)
+        return 0 if ok else 1
     if not a.desde:
         ap.error("falta --desde")
 
