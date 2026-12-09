@@ -25,6 +25,10 @@ on:
         description: "Solo probar: comprueba bot, canal y administradores (no publica nada en el canal)"
         type: boolean
         default: false
+      pagina:
+        description: "Anunciar a mano una página ya publicada (artículo o libro), p. ej. las-moradas-santa-teresa-de-jesus.html"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -50,12 +54,18 @@ jobs:
 
       # El render horario de las programadas no avisa de fallos (se repetiría cada hora);
       # los de Formación y Biblioteca, que salen al publicar algo, sí.
+      - name: Anunciar a mano una página
+        if: github.event.inputs.pagina != ''
+        env:
+          PAGINA: ${{ github.event.inputs.pagina }}
+        run: python3 scripts/avisar_telegram.py --pagina "$PAGINA"
+
       - name: Probar la conexión con Telegram
         if: github.event.inputs.probar == 'true'
         run: python3 scripts/avisar_telegram.py --probar
 
       - name: Avisar de un fallo del render
-        if: github.event.inputs.probar != 'true' && github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.name != 'Publicaciones programadas · render por hora'
+        if: github.event.inputs.probar != 'true' && github.event.inputs.pagina == '' && github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.name != 'Publicaciones programadas · render por hora'
         env:
           PROCESO: ${{ github.event.workflow_run.name }}
           ENLACE: ${{ github.event.workflow_run.html_url }}
@@ -63,7 +73,7 @@ jobs:
           python3 scripts/avisar_telegram.py --desde HEAD --fallo "El proceso «$PROCESO» terminó con errores. Revísalo: $ENLACE"
 
       - name: Avisar de lo nuevo
-        if: github.event.inputs.probar != 'true'
+        if: github.event.inputs.probar != 'true' && github.event.inputs.pagina == ''
         run: |
           if git rev-parse -q --verify refs/tags/avisado >/dev/null; then
             python3 scripts/avisar_telegram.py --desde avisado --hasta HEAD
@@ -72,7 +82,7 @@ jobs:
           fi
 
       - name: Recordar hasta dónde se avisó
-        if: github.event.inputs.probar != 'true'
+        if: github.event.inputs.probar != 'true' && github.event.inputs.pagina == ''
         run: |
           git tag -f avisado HEAD
           git push -f origin refs/tags/avisado
