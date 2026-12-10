@@ -94,6 +94,11 @@ def enviar(token, canal, texto, dry):
         return True
     ok, err = tg.enviar(token, canal, texto)
     print("    enviado" if ok else "    ERROR al enviar: %s" % err)
+    if ok:
+        try:
+            tg.compartir_whatsapp(token, texto)
+        except Exception as e:   # la copia privada nunca debe romper el aviso del canal
+            print("    (copia para WhatsApp no enviada: %s)" % e.__class__.__name__)
     return ok
 
 

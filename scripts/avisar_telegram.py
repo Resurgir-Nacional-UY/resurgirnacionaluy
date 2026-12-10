@@ -93,10 +93,14 @@ def esperar_online(url):
     return False
 
 
-def enviar(token, chat, texto):
-    datos = urllib.parse.urlencode({
+def enviar(token, chat, texto, boton=None):
+    """boton: (rótulo, url) opcional: añade un botón de enlace bajo el mensaje."""
+    campos = {
         "chat_id": chat, "text": texto, "parse_mode": "HTML", "disable_web_page_preview": "false",
-    }).encode()
+    }
+    if boton:
+        campos["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": boton[0], "url": boton[1]}]]})
+    datos = urllib.parse.urlencode(campos).encode()
     try:
         with urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % token, datos, timeout=30) as r:
             return json.loads(r.read().decode()).get("ok", False), ""
@@ -108,6 +112,27 @@ def enviar(token, chat, texto):
         return False, "HTTP %s %s" % (e.code, detalle)
     except Exception as e:  # red caída, etc.
         return False, e.__class__.__name__
+
+
+def texto_para_whatsapp(texto_html):
+    """Pasa el aviso de Telegram (HTML) a texto de WhatsApp: <b>x</b> -> *x*."""
+    t = re.sub(r"</?b>", "*", texto_html)
+    t = re.sub(r"<[^>]+>", "", t)
+    return html.unescape(t).strip()
+
+
+def compartir_whatsapp(token, texto_html, admins=None):
+    """Manda a los administradores, por privado, una copia del aviso con el botón
+    «Compartir en WhatsApp» (abre WhatsApp con el texto ya escrito). No publica nada en WhatsApp."""
+    if admins is None:
+        admins = [x for x in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")) if x]
+    if not token or not admins:
+        return
+    enlace = "https://wa.me/?text=" + urllib.parse.quote(texto_para_whatsapp(texto_html), safe="")
+    cuerpo = "📲 <b>Para compartir en WhatsApp</b>\n\n" + texto_html
+    for adm in admins:
+        ok, err = enviar(token, adm, cuerpo, ("📲 Compartir en WhatsApp", enlace))
+        print("    copia para WhatsApp a %s: %s" % (adm, "enviada" if ok else "ERROR " + err))
 
 
 def api(token, metodo, **params):
@@ -216,8 +241,11 @@ def main(argv=None):
         if not esperar_online(url):
             print("ERROR: la página no está online: %s" % url)
             return 1
-        ok, err = enviar(token, canal, mensaje(emoji, rotulo, titulo, desc, url))
+        texto = mensaje(emoji, rotulo, titulo, desc, url)
+        ok, err = enviar(token, canal, texto)
         print("    enviado" if ok else "    ERROR al enviar: %s" % err)
+        if ok:
+            compartir_whatsapp(token, texto, admins)
         return 0 if ok else 1
     if not a.desde:
         ap.error("falta --desde")
@@ -248,10 +276,12 @@ def main(argv=None):
         if not esperar_online(url):
             print("    ERROR: la página no estuvo online a tiempo; no se avisa: %s" % url)
             return 1
-        ok, err = enviar(token, canal, mensaje(emoji, rotulo, titulo, desc, url))
+        texto = mensaje(emoji, rotulo, titulo, desc, url)
+        ok, err = enviar(token, canal, texto)
         print("    enviado" if ok else "    ERROR al enviar: %s" % err)
         if not ok:
             return 1
+        compartir_whatsapp(token, texto, admins)
     return 0
 
 
