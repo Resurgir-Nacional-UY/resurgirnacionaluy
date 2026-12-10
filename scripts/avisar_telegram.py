@@ -188,11 +188,9 @@ def probar(token, canal, admins):
 
 
 def mensaje(emoji, rotulo, titulo, desc, url):
-    if len(desc) > 280:
-        desc = desc[:279].rsplit(" ", 1)[0].rstrip(",;:.-—") + "…"
+    """Rótulo, título y enlace. La descripción (desc) NO se escribe: la tarjeta de vista previa del
+    enlace (título, descripción e imagen de la página) ya la muestra y quedaría repetida."""
     partes = ["%s <b>%s</b>" % (emoji, html.escape(rotulo)), "", "<b>%s</b>" % html.escape(titulo)]
-    if desc:
-        partes += ["", html.escape(desc)]
     partes += ["", html.escape(url)]
     return "\n".join(partes)
 
