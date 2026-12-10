@@ -38,7 +38,6 @@ Por estos motivos uno de los más grandes intelectuales de la izquierda "latinoa
 
 > _"Si los mexicanos descienden de los aztecas y los peruanos descienden de los incas, los uruguayos descendemos de los barcos "._
 
-
 En la ley migratoria de 1890, se introducen las primeras leyes de juicio racial para la inmigración, los asiáticos y africanos ya no podían ingresar al país, mientras que para los de Europa Oriental, se complicó más el acceso a la legalidad y en los 30's esa ley fue reemplazada por la "Ley de indeseables" que restringió la entrada de gitanos y judíos al país, llegando en 1936 a expulsar dos buques con casi 4.000 refugiados judíos de Europa que finalmente recibieron acogida en Chile.
 
 Para 1930, solo el 60% del país había nacido en Italia, el propio presidente Gabriel Terra, tenía también ascendencia italiana, como prácticamente todo el gobierno, como presenta en su informe sobre América del Sur el presidente del Senado Italiano Luigi Federzoni, Uruguay era el único país de América sin población negra o indígena, además de comentar que no existían colosales riquezas o pobreza extrema en el país, informe que ya hemos pasado reiteradamente al canal.
