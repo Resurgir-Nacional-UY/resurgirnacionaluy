@@ -307,7 +307,18 @@ def programado(estado, token, canal, dry):
     cuando = "%s %d de %s, %02d:%02d (hora de Uruguay)" % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.hour, d.minute)
     url = up.get("url") or "https://www.youtube.com/watch?v=" + vid
     print("Programado: %s -> %s (%s)" % (up.get("title", ""), url, cuando))
-    if enviar(token, canal, tg.mensaje("📅", "Directo programado en YouTube", up.get("title", ""), cuando, url), dry):
+    # Sin el título ni la descripción: la tarjeta del enlace de YouTube ya los muestra. Solo se dice
+    # cuándo es y se invita a verlo.
+    texto = "\n".join([
+        "📅 <b>Directo programado en YouTube</b>",
+        "",
+        "🗓 <b>%s</b>" % html.escape(cuando),
+        "",
+        "¡No se lo pierdan!",
+        "",
+        html.escape(url),
+    ])
+    if enviar(token, canal, texto, dry):
         estado.setdefault("programados", []).append(vid)
         estado["programados"] = estado["programados"][-50:]
         guardar_estado(estado, dry)
