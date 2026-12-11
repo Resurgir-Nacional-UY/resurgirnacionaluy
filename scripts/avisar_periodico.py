@@ -284,7 +284,7 @@ def directo(estado, token, canal, dry):
     titulo = st.get("title") or "Transmisión en vivo"
     url = st.get("url") or "https://www.youtube.com/@ResurgirNacional/live"
     print("Directo: %s -> %s" % (titulo, url))
-    if enviar(token, canal, tg.mensaje("🔴", "Estamos en vivo ahora", titulo, "", url), dry):
+    if enviar(token, canal, tg.mensaje("🔴", "Estamos en vivo ahora", "", "", url), dry):
         estado["directo"] = clave
         estado["directo_en"] = ahora_utc().strftime("%Y-%m-%dT%H:%M:%S+00:00")
         guardar_estado(estado, dry)

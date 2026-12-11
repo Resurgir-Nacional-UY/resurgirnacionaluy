@@ -44,7 +44,7 @@ def git(*args):
 
 
 def paginas_nuevas(desde, hasta):
-    """[(archivo, emoji, rotulo, titulo, descripcion)] de las páginas de contenido añadidas."""
+    """[(archivo, emoji, rotulo, titulo, autor)] de las páginas de contenido añadidas."""
     code, out = git("diff", "--name-only", "--diff-filter=A", desde, hasta)
     if code != 0:
         print("AVISO: no se pudo comparar %s..%s; no se avisa de nada." % (desde, hasta))
@@ -64,15 +64,19 @@ def paginas_nuevas(desde, hasta):
 
 
 def datos_pagina(f, txt):
-    """(archivo, emoji, rotulo, titulo, descripcion) de una página de artículo o libro, o None."""
+    """(archivo, emoji, rotulo, titulo, autor) de una página de artículo o libro, o None."""
     marca = next((m for m in MARCAS if m in txt), None)
     if not marca:
         return None
     t = re.search(r"<title>(.*?)</title>", txt, re.S)
-    d = re.search(r'<meta name="description" content="([^"]*)"', txt)
+    a = re.search(r'"author":\s*\{[^}]*?"name":\s*("(?:[^"\\]|\\.)*")', txt)
     titulo = html.unescape(t.group(1)).strip() if t else f
     titulo = re.sub(r"\s*[·|–-]\s*Resurgir Nacional\s*$", "", titulo)
-    return (f, MARCAS[marca][0], MARCAS[marca][1], titulo, html.unescape(d.group(1)).strip() if d else "")
+    try:
+        autor = html.unescape(json.loads(a.group(1))).strip() if a else ""
+    except ValueError:
+        autor = ""
+    return (f, MARCAS[marca][0], MARCAS[marca][1], titulo, autor)
 
 
 def esta_online(url):
@@ -187,19 +191,23 @@ def probar(token, canal, admins):
     return 0 if bien else 1
 
 
-# Modelo de los avisos del canal: rótulo + invitación corta + enlace. El título, la descripción y la
-# imagen NO se escriben: la tarjeta de vista previa del enlace ya los muestra y quedarían repetidos.
+# Modelo de los avisos del canal: rótulo, título (y autor si lo hay), invitación corta y enlace. La
+# descripción y la imagen NO se escriben: la tarjeta de vista previa del enlace ya las muestra.
 INVITACION = {
     "📖": "¡Ya pueden leerlo y descargarlo!",
     "📰": "¡Ya pueden leerlo!",
     "🎬": "¡Ya pueden verlo!",
-    "🔴": "¡Entren y acompáñennos!",
 }
 
 
-def mensaje(emoji, rotulo, titulo, desc, url):
-    """titulo y desc se aceptan por compatibilidad, pero no se escriben (ver arriba)."""
+def mensaje(emoji, rotulo, titulo, autor, url):
+    """titulo y autor son opcionales (el aviso de directo en vivo no lleva ninguno)."""
     partes = ["%s <b>%s</b>" % (emoji, html.escape(rotulo)), ""]
+    if titulo:
+        partes.append("<b>%s</b>" % html.escape(titulo))
+        if autor:
+            partes.append("Autor: %s" % html.escape(autor))
+        partes.append("")
     if INVITACION.get(emoji):
         partes += [INVITACION[emoji], ""]
     partes.append(html.escape(url))
