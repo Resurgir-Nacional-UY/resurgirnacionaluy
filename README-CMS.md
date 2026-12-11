@@ -159,6 +159,16 @@ lo ya publicado. WhatsApp no permite publicar automáticamente en canales: ese a
 publicado* → *Run workflow* → marcar «probar». Comprueba el bot, que sea administrador del
 canal con permiso de publicar, y manda un mensaje de prueba a los chats de administrador.
 
+**Botón «📣 Telegram» en el editor** (`admin/telegram.js`, abajo a la derecha, solo lo ven los
+administradores con la sesión iniciada): permite **anunciar en el canal un libro o artículo ya
+publicado** (lista con los más recientes) y **probar el bot**, sin entrar a GitHub. Por debajo
+lanza ese mismo workflow con la sesión del administrador. Los secretos del bot nunca llegan al
+navegador. Si el aviso ya se había enviado, saldrá repetido (te pide confirmación).
+
+**Formato de los avisos** (modelo corto, sin repetir lo que ya muestra la tarjeta del enlace):
+libros → título y autor; artículos → título y autor; videos → título; directo en vivo → solo
+«Estamos en vivo ahora»; directo programado → día y hora de YouTube (y aviso si la cambian).
+
 **Otros avisos automáticos** (`scripts/avisar_periodico.py`, workflow *Avisar en Telegram ·
 lectura del día, videos y directos*; corre tras cada comprobación de YouTube, ~cada 20 min):
 - 🔴 **Directo**: cuando `live-status.json` pasa a «en vivo». El interruptor manual del panel
