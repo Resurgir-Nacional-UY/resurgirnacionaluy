@@ -291,36 +291,58 @@ def directo(estado, token, canal, dry):
 
 
 # ---------------------------------------------------------------- 3b. directos programados
-def programado(estado, token, canal, dry):
-    """Anuncia, una vez, el directo programado más próximo que ve check_youtube_live.py."""
-    up = leer_live().get("upcoming") or {}
-    vid, inicio = up.get("videoId"), up.get("start")
-    if not vid or not inicio or vid in estado.get("programados", []):
-        return
-    try:
-        t = datetime.datetime.fromisoformat(inicio.replace("Z", "+00:00"))
-    except Exception:
-        return
-    if t <= ahora_utc():
-        return   # ya empezó: lo cubre el aviso de directo
+def _cuando(t):
     d = t.astimezone(UY)
-    cuando = "%s %d de %s, %02d:%02d (hora de Uruguay)" % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.hour, d.minute)
-    url = up.get("url") or "https://www.youtube.com/watch?v=" + vid
-    print("Programado: %s -> %s (%s)" % (up.get("title", ""), url, cuando))
-    # Sin el título ni la descripción: la tarjeta del enlace de YouTube ya los muestra. Solo se dice
-    # cuándo es y se invita a verlo.
-    texto = "\n".join([
-        "📅 <b>Directo programado en YouTube</b>",
-        "",
-        "🗓 <b>%s</b>" % html.escape(cuando),
-        "",
-        "¡No se lo pierdan!",
-        "",
-        html.escape(url),
-    ])
-    if enviar(token, canal, texto, dry):
-        estado.setdefault("programados", []).append(vid)
-        estado["programados"] = estado["programados"][-50:]
+    return "%s %d de %s, %02d:%02d (hora de Uruguay)" % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.hour, d.minute)
+
+
+def programado(estado, token, canal, dry):
+    """Anuncia cada directo programado que ve check_youtube_live.py, con el día y la hora que el
+    canal le puso en YouTube. Si después cambian esa hora, avisa del cambio (la hora manda siempre
+    la de YouTube). Sin título ni descripción: la tarjeta del enlace ya los muestra."""
+    live = leer_live()
+    lista = live.get("upcoming_all") or ([live["upcoming"]] if live.get("upcoming") else [])
+    anunciados = estado.setdefault("programados", [])
+    inicios = estado.setdefault("programados_inicio", {})   # videoId -> hora (UTC, ISO) ya anunciada
+    cambios = False
+    for up in lista:
+        vid, inicio = up.get("videoId"), up.get("start")
+        if not vid or not inicio:
+            continue
+        try:
+            t = datetime.datetime.fromisoformat(inicio.replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if t <= ahora_utc():
+            continue   # ya empezó: lo cubre el aviso de directo
+        url = up.get("url") or "https://www.youtube.com/watch?v=" + vid
+        cuando = _cuando(t)
+        if vid in anunciados:
+            previo = inicios.get(vid)
+            if previo is None:   # anunciado antes de guardar la hora: se anota, sin avisar
+                inicios[vid] = inicio
+                cambios = True
+                continue
+            try:
+                antes = datetime.datetime.fromisoformat(previo.replace("Z", "+00:00"))
+            except Exception:
+                antes = None
+            if antes is not None and abs((t - antes).total_seconds()) < 60:
+                continue   # misma hora: nada que decir
+            rotulo = "🔄 <b>Cambio de horario del directo</b>"
+            print("Programado: CAMBIO de hora %s -> %s (%s)" % (vid, url, cuando))
+        else:
+            rotulo = "📅 <b>Directo programado en YouTube</b>"
+            print("Programado: %s -> %s (%s)" % (up.get("title", ""), url, cuando))
+        texto = "\n".join([rotulo, "", "🗓 <b>%s</b>" % html.escape(cuando), "", "¡No se lo pierdan!", "", html.escape(url)])
+        if enviar(token, canal, texto, dry):
+            if vid not in anunciados:
+                anunciados.append(vid)
+            inicios[vid] = inicio
+            cambios = True
+    if cambios:
+        estado["programados"] = anunciados[-50:]
+        estado["programados_inicio"] = {k: v for k, v in inicios.items() if k in estado["programados"]}
         guardar_estado(estado, dry)
 
 
