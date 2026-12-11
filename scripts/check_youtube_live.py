@@ -206,6 +206,7 @@ def extras(api_key):
     out = {}
     if prox:
         out["upcoming"] = min(prox, key=lambda x: x["start"])
+        out["upcoming_all"] = sorted(prox, key=lambda x: x["start"])   # todos, con su hora programada
     if ult:
         out["last"] = max(ult, key=lambda x: x["endedAt"])
     return out
@@ -215,8 +216,8 @@ def con_extras(new, api_key, prev):
     """Agrega upcoming/last al estado; si la API fallo, conserva los del estado anterior."""
     ex = extras(api_key)
     if ex is None:
-        ex = {k: prev[k] for k in ("upcoming", "last") if k in prev}
-    new = {k: v for k, v in new.items() if k not in ("upcoming", "last")}
+        ex = {k: prev[k] for k in ("upcoming", "upcoming_all", "last") if k in prev}
+    new = {k: v for k, v in new.items() if k not in ("upcoming", "upcoming_all", "last")}
     new.update(ex)
     return new
 
