@@ -187,11 +187,22 @@ def probar(token, canal, admins):
     return 0 if bien else 1
 
 
+# Modelo de los avisos del canal: rótulo + invitación corta + enlace. El título, la descripción y la
+# imagen NO se escriben: la tarjeta de vista previa del enlace ya los muestra y quedarían repetidos.
+INVITACION = {
+    "📖": "¡Ya pueden leerlo y descargarlo!",
+    "📰": "¡Ya pueden leerlo!",
+    "🎬": "¡Ya pueden verlo!",
+    "🔴": "¡Entren y acompáñennos!",
+}
+
+
 def mensaje(emoji, rotulo, titulo, desc, url):
-    """Rótulo, título y enlace. La descripción (desc) NO se escribe: la tarjeta de vista previa del
-    enlace (título, descripción e imagen de la página) ya la muestra y quedaría repetida."""
-    partes = ["%s <b>%s</b>" % (emoji, html.escape(rotulo)), "", "<b>%s</b>" % html.escape(titulo)]
-    partes += ["", html.escape(url)]
+    """titulo y desc se aceptan por compatibilidad, pero no se escriben (ver arriba)."""
+    partes = ["%s <b>%s</b>" % (emoji, html.escape(rotulo)), ""]
+    if INVITACION.get(emoji):
+        partes += [INVITACION[emoji], ""]
+    partes.append(html.escape(url))
     return "\n".join(partes)
 
 
