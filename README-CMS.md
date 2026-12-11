@@ -165,6 +165,8 @@ publicado** (lista con los más recientes) y **probar el bot**, sin entrar a Git
 lanza ese mismo workflow con la sesión del administrador. Los secretos del bot nunca llegan al
 navegador. Si el aviso ya se había enviado, saldrá repetido (te pide confirmación).
 
+**Pasar al canal lo que se publica en WhatsApp** (`scripts/reenviar_al_canal.py`): el bot no puede leer WhatsApp, pero un administrador puede copiar o compartir el texto, la imagen o el video al **chat privado del bot** y, en la siguiente pasada (cada ~5 minutos), el bot lo publica en el canal y responde «✅ Publicado en el canal». Solo hace caso a los chats de `TELEGRAM_ADMIN_CHAT_ID`. Convierte el formato de WhatsApp (*negrita*, _cursiva_, ~tachado~) al de Telegram y ordena el texto; las imágenes y videos se copian con el texto como pie (o debajo si es muy largo) y los álbumes salen juntos. Ignora lo anterior a la primera ejecución y lo que tenga más de 3 horas. Cada mensaje que le mandes al bot sale en el canal: no le escribas nada que no quieras publicar.
+
 **Formato de los avisos** (modelo corto, sin repetir lo que ya muestra la tarjeta del enlace):
 libros → título y autor; artículos → título y autor; videos → título; directo en vivo → solo
 «Estamos en vivo ahora»; directo programado → día y hora de YouTube (y aviso si la cambian).

@@ -346,6 +346,17 @@ def programado(estado, token, canal, dry):
         guardar_estado(estado, dry)
 
 
+# ---------------------------------------------------------------- 5. lo que los administradores mandan al bot
+def reenvios(estado, token, canal, dry):
+    """Publica en el canal lo que un administrador le manda al bot por privado (ver reenviar_al_canal.py)."""
+    if token == "simulacion":
+        return
+    admins = [x for x in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")) if x]
+    import reenviar_al_canal
+    reenviar_al_canal.reenviar(estado, token, canal, admins, dry)
+    guardar_estado(estado, dry)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true", help="solo muestra qué enviaría; no envía ni guarda nada")
@@ -368,7 +379,8 @@ def main(argv=None):
     for paso in (lambda: directo(estado, token, canal, a.dry_run),
                  lambda: programado(estado, token, canal, a.dry_run),
                  lambda: videos_nuevos(estado, api_key, token, canal, a.dry_run),
-                 lambda: lectura_del_dia(estado, ahora, token, canal, a.dry_run)):
+                 lambda: lectura_del_dia(estado, ahora, token, canal, a.dry_run),
+                 lambda: reenvios(estado, token, canal, a.dry_run)):
         try:
             paso()
         except Exception as e:  # un paso roto no debe impedir los demás
