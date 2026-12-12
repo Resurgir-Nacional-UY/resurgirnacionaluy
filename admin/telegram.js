@@ -6,6 +6,8 @@
        mensaje de prueba por privado y NO publica nada en el canal);
      · pausar y reactivar el bot (guarda {"pausado": true|false} en telegram-pausa.json; con el bot
        en pausa los scripts no envían nada y lo que ocurra mientras tanto no se anuncia al reactivar).
+     · mostrar qué publicaciones ya se anunciaron (telegram-anunciadas.json, que escribe el flujo):
+       marca con ✅ las de la lista, avisa antes de repetir y enseña los últimos anuncios.
    Lo hace lanzando a mano el workflow «Avisar en Telegram de lo publicado» con la sesión que el
    administrador ya tiene iniciada en el editor. Los secretos del bot nunca llegan al navegador. */
 (function () {
@@ -52,7 +54,7 @@
     panel.style.display = ver ? "block" : "none";
     abrir.setAttribute("aria-expanded", String(ver));
     if (ver && !cargado) cargarLista();
-    if (ver) leerPausa();
+    if (ver) { leerPausa(); leerRegistro(); }
   });
 
   // ---------- interruptor: pausar / reactivar el bot
@@ -67,13 +69,31 @@
   panel.appendChild(notaBot);
 
   panel.appendChild(el("p", "margin:9px 0 5px;color:#9ba4b1;border-top:1px solid #2a313c;padding-top:10px;", "Anunciar en el canal un libro o artículo ya publicado:"));
-  var lista = el("select", "width:100%;box-sizing:border-box;padding:6px;border-radius:6px;border:1px solid #3a4250;" +
-    "background:#0d1117;color:#e9e6de;font:12px system-ui,sans-serif;");
+  var CAMPO = "width:100%;box-sizing:border-box;padding:6px;border-radius:6px;border:1px solid #3a4250;" +
+    "background:#0d1117;color:#e9e6de;font:12px system-ui,sans-serif;";
+  var buscador = el("input", CAMPO + "margin-bottom:6px;");
+  buscador.type = "search";
+  buscador.placeholder = "🔍 Buscar por título o autor…";
+  buscador.setAttribute("aria-label", "Buscar una publicación por título o autor");
+  buscador.autocomplete = "off";
+  panel.appendChild(buscador);
+  var lista = el("select", CAMPO);
+  lista.setAttribute("aria-label", "Publicación para anunciar");
   lista.appendChild(new Option("Cargando…", ""));
   panel.appendChild(lista);
+  var cuenta = el("p", "margin:4px 0 0;color:#9ba4b1;font-size:11px;min-height:1.3em;");
+  cuenta.setAttribute("aria-live", "polite");
+  panel.appendChild(cuenta);
+  var aviso = el("p", "margin:6px 0 0;font-weight:600;color:#d29922;");
+  aviso.setAttribute("aria-live", "polite");
+  panel.appendChild(aviso);
   var anunciar = el("button", BTN + "margin-top:8px;display:block;width:100%;", "Anunciar en el canal");
   anunciar.type = "button";
   panel.appendChild(anunciar);
+  var regTit = el("p", "margin:12px 0 4px;color:#9ba4b1;border-top:1px solid #2a313c;padding-top:10px;", "Últimos anuncios en el canal:");
+  panel.appendChild(regTit);
+  var regLista = el("ul", "margin:0;padding:0;list-style:none;font-size:11px;color:#c9d1d9;max-height:130px;overflow:auto;");
+  panel.appendChild(regLista);
   panel.appendChild(el("p", "margin:12px 0 5px;color:#9ba4b1;border-top:1px solid #2a313c;padding-top:10px;",
     "Comprobar que el bot funciona (no publica en el canal; te escribe por privado):"));
   var probar = el("button", BTN2 + "display:block;width:100%;", "Probar el bot");
@@ -144,33 +164,127 @@
     ponerPausa(nuevo);
   });
 
-  // ---------- lista de libros y artículos
-  var cargado = false;
-  function opcion(grupo, texto, valor) { grupo.appendChild(new Option(texto, valor)); }
+  // ---------- registro de lo ya anunciado (telegram-anunciadas.json)
+  var RUTA_REG = "/contents/telegram-anunciadas.json";
+  var anunciadas = {}, regListo = false;
+  function fechaCorta(iso) {
+    try {
+      return new Date(iso).toLocaleString("es-UY", { timeZone: "America/Montevideo", day: "numeric", month: "numeric",
+        year: "numeric", hour: "2-digit", minute: "2-digit", hour12: false });
+    } catch (e) { return iso; }
+  }
+  function leerRegistro() {
+    return gh(RUTA_REG + "?ref=" + RAMA + "&t=" + Date.now()).then(function (r) {
+      if (r.status === 404) return {};
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json().then(function (d) {
+        try { return JSON.parse(decodeURIComponent(escape(atob(String(d.content || "").replace(/\s/g, ""))))) || {}; }
+        catch (e) { return {}; }
+      });
+    }).then(function (d) {
+      anunciadas = d; regListo = true; pintarRegistro(); if (cargado) pintarLista(); mostrarAviso();
+    }).catch(function () {
+      regListo = false; regLista.textContent = ""; regLista.appendChild(el("li", "color:#d29922;", "No se pudo leer el registro."));
+    });
+  }
+  function tituloDe(f) {
+    var it = libros.concat(articulos).filter(function (x) { return x.valor === f; })[0];
+    return (anunciadas[f] && anunciadas[f].titulo) || (it && it.texto) || f;
+  }
+  function pintarRegistro() {
+    regLista.textContent = "";
+    var claves = Object.keys(anunciadas).sort(function (a, b) {
+      return String(anunciadas[b].cuando).localeCompare(String(anunciadas[a].cuando));
+    });
+    if (!claves.length) {
+      regLista.appendChild(el("li", "color:#9ba4b1;", "Aún no hay anuncios registrados. (Los de antes de esta función no figuran.)"));
+      return;
+    }
+    claves.slice(0, 8).forEach(function (f) {
+      var li = el("li", "padding:3px 0;border-bottom:1px solid #21262d;");
+      li.appendChild(el("span", "color:#3fb950;", "✅ "));
+      li.appendChild(el("span", "color:#9ba4b1;", fechaCorta(anunciadas[f].cuando) + " — "));
+      li.appendChild(document.createTextNode(tituloDe(f)));
+      regLista.appendChild(li);
+    });
+  }
+  function mostrarAviso() {
+    var f = lista.value, a = f && anunciadas[f];
+    aviso.textContent = a ? "✅ Ya anunciado el " + fechaCorta(a.cuando) + ". Si lo vuelves a anunciar, saldrá repetido." : "";
+  }
+  lista.addEventListener("change", mostrarAviso);
+
+  // ---------- lista de libros y artículos, con buscador
+  // Sin búsqueda se ven los 40 más recientes de cada tipo; al escribir se busca entre todos.
+  var cargado = false, libros = [], articulos = [];
+  var MAX = 40;
+  function normal(t) {
+    return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+  function coincide(item, palabras) {
+    return palabras.every(function (p) { return item.clave.indexOf(p) !== -1; });
+  }
+  function pintarLista() {
+    var elegido = lista.value;
+    var palabras = normal(buscador.value).split(/\s+/).filter(Boolean);
+    var buscando = palabras.length > 0;
+    function filtrar(arr) {
+      return buscando ? arr.filter(function (it) { return coincide(it, palabras); }) : arr.slice(0, MAX);
+    }
+    var ls = filtrar(libros), as = filtrar(articulos);
+    lista.textContent = "";
+    var total = ls.length + as.length;
+    lista.appendChild(new Option(buscando ? (total ? "Elige entre los resultados…" : "Nada coincide con la búsqueda") : "Elige una publicación…", ""));
+    function grupo(etiqueta, arr) {
+      if (!arr.length) return;
+      var g = document.createElement("optgroup"); g.label = etiqueta;
+      arr.forEach(function (it) { g.appendChild(new Option((anunciadas[it.valor] ? "✅ " : "") + it.texto, it.valor)); });
+      lista.appendChild(g);
+    }
+    grupo(buscando ? "📖 Libros" : "📖 Libros (los más recientes primero)", ls);
+    grupo(buscando ? "📰 Artículos" : "📰 Artículos (los más recientes primero)", as);
+    // conservar lo elegido si sigue en la lista; si la búsqueda deja un solo resultado, elegirlo
+    var sigue = ls.concat(as).some(function (it) { return it.valor === elegido; });
+    if (sigue) lista.value = elegido;
+    else if (buscando && total === 1) lista.value = (ls[0] || as[0]).valor;
+    else lista.value = "";
+    mostrarAviso();
+    if (!cargado) cuenta.textContent = "";
+    else if (buscando) cuenta.textContent = total ? total + (total === 1 ? " resultado" : " resultados") : "Sin resultados. Prueba con otra palabra.";
+    else cuenta.textContent = "Mostrando las más recientes de " + (libros.length + articulos.length) + ". Escribe arriba para buscar entre todas.";
+  }
+  buscador.addEventListener("input", pintarLista);
+  buscador.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter") return;
+    e.preventDefault();
+    if (!lista.value && lista.options.length > 1) {   // Enter: elegir el primer resultado
+      for (var k = 1; k < lista.options.length; k++) { if (lista.options[k].value) { lista.selectedIndex = k; break; } }
+    }
+    if (lista.value) anunciar.focus();
+  });
   function cargarLista() {
     cargado = true;
     Promise.all([
       fetch(SITIO + "libros.json", { cache: "no-store" }).then(function (r) { return r.json(); }).catch(function () { return []; }),
       fetch(SITIO + "feed.xml", { cache: "no-store" }).then(function (r) { return r.text(); }).catch(function () { return ""; })
     ]).then(function (r) {
-      var libros = (r[0] || []).slice().sort(function (a, b) {
+      libros = (r[0] || []).slice().sort(function (a, b) {
         return String(b.added || "").localeCompare(String(a.added || "")) || String(b.year || "").localeCompare(String(a.year || ""));
+      }).map(function (l) {
+        var texto = l.title + (l.author ? " — " + l.author : "");
+        return { texto: texto, valor: l.slug + ".html", clave: normal(texto) };
       });
-      var gl = document.createElement("optgroup"); gl.label = "📖 Libros (los más recientes primero)";
-      libros.slice(0, 40).forEach(function (l) { opcion(gl, l.title + (l.author ? " — " + l.author : ""), l.slug + ".html"); });
-      var ga = document.createElement("optgroup"); ga.label = "📰 Artículos (los más recientes primero)";
+      articulos = [];
       try {
         var xml = new DOMParser().parseFromString(r[1], "text/xml");
-        Array.prototype.slice.call(xml.getElementsByTagName("item"), 0, 40).forEach(function (it) {
+        Array.prototype.slice.call(xml.getElementsByTagName("item")).forEach(function (it) {
           var t = it.getElementsByTagName("title")[0], l = it.getElementsByTagName("link")[0];
           var m = l && /\/([a-z0-9-]+\.html)\s*$/.exec(l.textContent);
-          if (t && m) opcion(ga, t.textContent, m[1]);
+          if (!t || !m) return;
+          articulos.push({ texto: t.textContent, valor: m[1], clave: normal(t.textContent + " " + m[1].replace(/-/g, " ")) });
         });
       } catch (e) { /* sin artículos */ }
-      lista.textContent = "";
-      lista.appendChild(new Option("Elige una publicación…", ""));
-      if (gl.children.length) lista.appendChild(gl);
-      if (ga.children.length) lista.appendChild(ga);
+      pintarLista(); pintarRegistro();
     });
   }
 
@@ -203,7 +317,7 @@
           var run = d.workflow_runs && d.workflow_runs[0];
           if (!run || run.status !== "completed") return seguir(desde, n + 1);
           anunciar.disabled = probar.disabled = false;
-          if (run.conclusion === "success") decir("✅ Listo. Ya está en Telegram (revisa el canal o tu chat con el bot).", "#3fb950");
+          if (run.conclusion === "success") { decir("✅ Listo. Ya está en Telegram (revisa el canal o tu chat con el bot).", "#3fb950"); leerRegistro(); }
           else decir("❌ Falló. Detalles en GitHub → Actions (la página no estaba online, o el bot no está bien configurado).", "#f85149");
         })
         .catch(function () { seguir(desde, n + 1); });
@@ -214,9 +328,17 @@
     if (pausa.pausado) { decir("El bot está en pausa: reactívalo para anunciar algo.", "#d29922"); return; }
     var f = lista.value;
     if (!f) { decir("Elige primero una publicación de la lista.", "#d29922"); return; }
-    var nombre = lista.options[lista.selectedIndex].text;
-    if (!window.confirm("Se publicará en el canal de Telegram el aviso de:\n\n" + nombre +
-      "\n\nSi ya se había anunciado, el aviso saldrá repetido. ¿Continuar?")) return;
+    var nombre = lista.options[lista.selectedIndex].text.replace(/^✅ /, "");
+    if (!regListo) { decir("Espera un momento: estoy comprobando qué se anunció ya.", "#d29922"); leerRegistro(); return; }
+    var a = anunciadas[f], txt;
+    if (a) {
+      var hace = (Date.now() - new Date(a.cuando).getTime()) / 60000;
+      if (hace < 10) { decir("Esto se anunció hace menos de 10 minutos (" + fechaCorta(a.cuando) + "). No hace falta repetirlo.", "#d29922"); return; }
+      txt = "⚠️ YA SE ANUNCIÓ el " + fechaCorta(a.cuando) + ":\n\n" + nombre + "\n\nSi continúas, el aviso saldrá REPETIDO en el canal. ¿Anunciar otra vez?";
+    } else {
+      txt = "Se publicará en el canal de Telegram el aviso de:\n\n" + nombre + "\n\n(Antes de esta función no se guardaba qué se anunció: si ya salió antes, saldrá repetido.) ¿Continuar?";
+    }
+    if (!window.confirm(txt)) return;
     lanzar({ pagina: f }, "Orden enviada.");
   });
   probar.addEventListener("click", function () {
