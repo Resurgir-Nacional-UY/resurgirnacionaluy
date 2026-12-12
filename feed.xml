@@ -6,7 +6,14 @@
   <atom:link href="https://resurgirnacionaluy.org/feed.xml" rel="self" type="application/rss+xml" />
   <description>Artículos de formación del movimiento Resurgir Nacional.</description>
   <language>es-uy</language>
-  <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>¿Por qué el estado uruguayo ES un estado fallido?</title>
+    <link>https://resurgirnacionaluy.org/el-estado-uruguayo-fallido.html</link>
+    <guid isPermaLink="true">https://resurgirnacionaluy.org/el-estado-uruguayo-fallido.html</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Extracto de la obra "La República de las mentiras: Falsas noticias y tergiversación de la verdad" del autor uruguayo Martín Gutiérrez, donde desarrolla la idea de que el estado de la República Oriental del Uruguay es un estado fallido o falluto.</description>
+  </item>
   <item>
     <title>La cara del Uruguay</title>
     <link>https://resurgirnacionaluy.org/la-cara-del-uruguay-poblacion-etnia.html</link>
