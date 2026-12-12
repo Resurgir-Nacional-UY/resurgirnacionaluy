@@ -28,6 +28,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 
 SITE = "https://resurgirnacionaluy.org/"
 MARCAS = {
@@ -35,6 +36,8 @@ MARCAS = {
     "<!-- generated:biblioteca-book -->": ("📖", "Nuevo libro en la Biblioteca"),
 }
 PAUSA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "telegram-pausa.json")
+REGISTRO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "telegram-anunciadas.json")
+REPETIR_MIN = 10   # minutos: una misma página no se vuelve a anunciar a mano antes (evita dobles clics por impaciencia)
 ESPERA_MAX = 8 * 60   # segundos esperando a que la página esté online
 ESPERA_PASO = 15
 
@@ -46,6 +49,32 @@ def pausado():
             return bool(json.load(f).get("pausado"))
     except Exception:
         return False
+
+
+def leer_registro():
+    """{archivo.html: {"cuando": ISO UTC, "titulo": ...}}: lo ya anunciado en el canal (lo muestra el panel)."""
+    try:
+        with open(REGISTRO, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def anotar(archivo, titulo):
+    d = leer_registro()
+    d[archivo] = {"cuando": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "titulo": titulo}
+    with open(REGISTRO, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+
+
+def anunciada_hace_poco(archivo):
+    try:
+        t = datetime.strptime(leer_registro()[archivo]["cuando"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    except Exception:
+        return False
+    return (datetime.now(timezone.utc) - t).total_seconds() < REPETIR_MIN * 60
 
 
 def git(*args):
@@ -270,6 +299,9 @@ def main(argv=None):
         if not token or not canal:
             print("ERROR: Telegram no está configurado.")
             return 1
+        if anunciada_hace_poco(p[0]):
+            print("Ya se anunció hace menos de %d minutos: no se repite el aviso." % REPETIR_MIN)
+            return 0
         if not esperar_online(url):
             print("ERROR: la página no está online: %s" % url)
             return 1
@@ -277,6 +309,7 @@ def main(argv=None):
         ok, err = enviar(token, canal, texto)
         print("    enviado" if ok else "    ERROR al enviar: %s" % err)
         if ok:
+            anotar(p[0], titulo)
             compartir_whatsapp(token, texto, admins)
         return 0 if ok else 1
     if not a.desde:
@@ -313,6 +346,7 @@ def main(argv=None):
         print("    enviado" if ok else "    ERROR al enviar: %s" % err)
         if not ok:
             return 1
+        anotar(f, titulo)
         compartir_whatsapp(token, texto, admins)
     return 0
 
