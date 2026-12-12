@@ -2,7 +2,7 @@
 title: ¿Por qué el estado uruguayo ES un estado fallido?
 slug: el-estado-uruguayo-fallido
 date: 2026-12-12
-author: Resurgir Nacional
+author: Martín Gutiérrez
 tema: Teoría política
 summary: 'Extracto de la obra "La República de las mentiras: Falsas noticias y tergiversación de la verdad" del autor uruguayo Martín Gutiérrez, donde desarrolla la idea de que el estado de la República Oriental del Uruguay es un estado fallido o falluto.'
 source_url: ''
