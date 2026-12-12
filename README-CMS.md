@@ -159,6 +159,8 @@ lo ya publicado. WhatsApp no permite publicar automáticamente en canales: ese a
 publicado* → *Run workflow* → marcar «probar». Comprueba el bot, que sea administrador del
 canal con permiso de publicar, y manda un mensaje de prueba a los chats de administrador.
 
+**Pausar y reactivar el bot**: en el mismo cuadro «📣 Telegram» del editor hay un interruptor «Pausar / Reactivar». Guarda `{"pausado": true}` en `telegram-pausa.json`. Con el bot en pausa no envía nada (ni al canal, ni copias para WhatsApp, ni avisos de fallo, ni reenvíos) y lo que ocurra mientras tanto se da por visto: al reactivar solo avisa de lo que se publique desde ese momento. El cambio rige desde la próxima pasada (≤5 min). A mano: editar ese archivo en GitHub.
+
 **Botón «📣 Telegram» en el editor** (`admin/telegram.js`, abajo a la derecha, solo lo ven los
 administradores con la sesión iniciada): permite **anunciar en el canal un libro o artículo ya
 publicado** (lista con los más recientes) y **probar el bot**, sin entrar a GitHub. Por debajo

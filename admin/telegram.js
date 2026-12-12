@@ -3,7 +3,9 @@
      · anunciar en el canal de Telegram un libro o artículo ya publicado (p. ej. algo que salió
        antes de activar el bot, o para repetir el aviso);
      · probar el bot (comprueba el token, el canal y los chats de los administradores; manda un
-       mensaje de prueba por privado y NO publica nada en el canal).
+       mensaje de prueba por privado y NO publica nada en el canal);
+     · pausar y reactivar el bot (guarda {"pausado": true|false} en telegram-pausa.json; con el bot
+       en pausa los scripts no envían nada y lo que ocurra mientras tanto no se anuncia al reactivar).
    Lo hace lanzando a mano el workflow «Avisar en Telegram de lo publicado» con la sesión que el
    administrador ya tiene iniciada en el editor. Los secretos del bot nunca llegan al navegador. */
 (function () {
@@ -50,9 +52,21 @@
     panel.style.display = ver ? "block" : "none";
     abrir.setAttribute("aria-expanded", String(ver));
     if (ver && !cargado) cargarLista();
+    if (ver) leerPausa();
   });
 
-  panel.appendChild(el("p", "margin:9px 0 5px;color:#9ba4b1;", "Anunciar en el canal un libro o artículo ya publicado:"));
+  // ---------- interruptor: pausar / reactivar el bot
+  var filaBot = el("div", "display:flex;align-items:center;gap:8px;justify-content:space-between;margin:10px 0 2px;");
+  var textoBot = el("span", "font-weight:600;", "Bot: comprobando…");
+  var interruptor = el("button", BTN2, "…");
+  interruptor.type = "button";
+  interruptor.disabled = true;
+  filaBot.appendChild(textoBot); filaBot.appendChild(interruptor);
+  panel.appendChild(filaBot);
+  var notaBot = el("p", "margin:2px 0 6px;color:#9ba4b1;font-size:11px;", "");
+  panel.appendChild(notaBot);
+
+  panel.appendChild(el("p", "margin:9px 0 5px;color:#9ba4b1;border-top:1px solid #2a313c;padding-top:10px;", "Anunciar en el canal un libro o artículo ya publicado:"));
   var lista = el("select", "width:100%;box-sizing:border-box;padding:6px;border-radius:6px;border:1px solid #3a4250;" +
     "background:#0d1117;color:#e9e6de;font:12px system-ui,sans-serif;");
   lista.appendChild(new Option("Cargando…", ""));
@@ -70,6 +84,65 @@
   panel.appendChild(estado);
 
   function decir(txt, color) { estado.textContent = txt; estado.style.color = color || "#e9e6de"; }
+
+  // ---------- pausa del bot (archivo telegram-pausa.json en la rama principal)
+  var RUTA_PAUSA = "/contents/telegram-pausa.json";
+  var pausa = { pausado: false, sha: null, listo: false };
+  function pintarPausa() {
+    textoBot.textContent = pausa.pausado ? "Bot: ⏸ en pausa" : "Bot: ✅ activo";
+    textoBot.style.color = pausa.pausado ? "#d29922" : "#3fb950";
+    interruptor.textContent = pausa.pausado ? "Reactivar" : "Pausar";
+    interruptor.style.background = pausa.pausado ? "#238636" : "#9e6a03";
+    interruptor.disabled = !pausa.listo;
+    notaBot.textContent = pausa.pausado
+      ? "No envía nada (ni al canal ni por privado). Lo que pase mientras tanto no se anunciará al reactivar."
+      : "Publica avisos solo, copia para WhatsApp y reenvía lo que le mandéis.";
+    abrir.textContent = pausa.pausado ? "📣 Telegram ⏸" : "📣 Telegram";
+    anunciar.disabled = pausa.pausado;
+    if (pausa.pausado) decir("El bot está en pausa: reactívalo para anunciar algo.", "#d29922");
+  }
+  function leerPausa() {
+    return gh(RUTA_PAUSA + "?ref=" + RAMA + "&t=" + Date.now()).then(function (r) {
+      if (r.status === 404) return { pausado: false, sha: null };
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json().then(function (d) {
+        var v = {};
+        try { v = JSON.parse(decodeURIComponent(escape(atob(String(d.content || "").replace(/\s/g, ""))))); } catch (e) { /* vacío */ }
+        return { pausado: !!v.pausado, sha: d.sha };
+      });
+    }).then(function (v) {
+      pausa.pausado = v.pausado; pausa.sha = v.sha; pausa.listo = true; pintarPausa();
+    }).catch(function () {
+      textoBot.textContent = "Bot: no se pudo comprobar"; textoBot.style.color = "#d29922";
+    });
+  }
+  function ponerPausa(valor) {
+    interruptor.disabled = true;
+    decir(valor ? "Pausando el bot…" : "Reactivando el bot…");
+    var cuerpo = {
+      message: (valor ? "Telegram: pausar el bot" : "Telegram: reactivar el bot") + " desde el panel [skip ci]",
+      content: btoa(unescape(encodeURIComponent(JSON.stringify({ pausado: valor }, null, 1) + "\n"))),
+      branch: RAMA
+    };
+    if (pausa.sha) cuerpo.sha = pausa.sha;
+    gh(RUTA_PAUSA, { method: "PUT", body: JSON.stringify(cuerpo) }).then(function (r) {
+      if (!r.ok) throw new Error(r.status === 403 || r.status === 404 ? "sin permiso" : r.status === 409 || r.status === 422 ? "otro cambio a la vez; inténtalo de nuevo" : "HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      pausa.pausado = valor; pausa.sha = d.content && d.content.sha;
+      pintarPausa();
+      decir(valor ? "⏸ Bot en pausa. En la próxima comprobación (≤5 min) ya no enviará nada." : "✅ Bot reactivado. Solo avisará de lo que se publique desde ahora.", valor ? "#d29922" : "#3fb950");
+    }).catch(function (e) {
+      leerPausa();
+      decir("No se pudo cambiar: " + e.message + ". Cierra sesión y vuelve a entrar al editor, o hazlo desde GitHub.", "#f85149");
+    });
+  }
+  interruptor.addEventListener("click", function () {
+    if (!pausa.listo) return;
+    var nuevo = !pausa.pausado;
+    if (nuevo && !window.confirm("Se pausará el bot de Telegram: dejará de publicar avisos, de mandar copias para WhatsApp y de reenviar lo que le escribáis. ¿Pausar?")) return;
+    ponerPausa(nuevo);
+  });
 
   // ---------- lista de libros y artículos
   var cargado = false;
@@ -138,6 +211,7 @@
   }
 
   anunciar.addEventListener("click", function () {
+    if (pausa.pausado) { decir("El bot está en pausa: reactívalo para anunciar algo.", "#d29922"); return; }
     var f = lista.value;
     if (!f) { decir("Elige primero una publicación de la lista.", "#d29922"); return; }
     var nombre = lista.options[lista.selectedIndex].text;
@@ -155,7 +229,7 @@
     if (comprobado || !token()) return;
     comprobado = true;
     gh("").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      if (d && d.permissions && d.permissions.admin) caja.hidden = false;
+      if (d && d.permissions && d.permissions.admin) { caja.hidden = false; leerPausa(); }
       else if (!d) comprobado = false;   // la consulta falló (sesión caducada, etc.): se reintenta
       // con sesión pero sin permiso de administrador: el botón no se muestra
     }).catch(function () { comprobado = false; });

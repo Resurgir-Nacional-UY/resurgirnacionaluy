@@ -87,8 +87,15 @@ def guardar_estado(e, dry):
         f.write(json.dumps(e, ensure_ascii=False, indent=1) + "\n")
 
 
+PAUSADO = False   # se activa en main() si el administrador pausó el bot
+
+
 def enviar(token, canal, texto, dry):
-    """True si se envió (o si es una simulación)."""
+    """True si se envió (o si es una simulación). Con el bot en pausa no envía nada pero devuelve
+    True: así el aviso queda como «ya visto» y, al reactivar, no sale de golpe lo acumulado."""
+    if PAUSADO and not dry:
+        print("    (bot en pausa: no se envía; se da por visto)")
+        return True
     if dry:
         print("    [simulación] se enviaría:\n" + "\n".join("      | " + l for l in texto.splitlines()))
         return True
@@ -353,7 +360,7 @@ def reenvios(estado, token, canal, dry):
         return
     admins = [x for x in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")) if x]
     import reenviar_al_canal
-    reenviar_al_canal.reenviar(estado, token, canal, admins, dry)
+    reenviar_al_canal.reenviar(estado, token, canal, admins, dry, pausado=PAUSADO)
     guardar_estado(estado, dry)
 
 
@@ -364,6 +371,10 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
+    global PAUSADO
+    PAUSADO = tg.pausado()
+    if PAUSADO:
+        print("El bot está en pausa: se sigue la actividad pero no se envía nada.")
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     canal = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     api_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
