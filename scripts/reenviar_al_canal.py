@@ -17,6 +17,7 @@ la siguiente comprobación (cada ~5 minutos), el bot lo publica en el canal.
     lleva el enlace de un video de YouTube que el bot ya anunció, no lo vuelve a publicar y avisa
     al administrador. (El bot no puede leer el historial del canal, así que lo que se publicó a
     mano en el canal no se detecta.)
+  · Con el bot en pausa (telegram-pausa.json) no publica nada y lo recibido se descarta.
   · Al terminar, el bot responde al administrador: «✅ Publicado en el canal».
   · No se reenvía nada que sea más viejo que MAX_EDAD_S, ni lo anterior a la primera ejecución
     (para no publicar por error mensajes de prueba antiguos).
@@ -153,7 +154,7 @@ def _copiar(token, canal, chat, mensajes):
     return True, ""
 
 
-def reenviar(estado, token, canal, admins, dry=False):
+def reenviar(estado, token, canal, admins, dry=False, pausado=False):
     if not token or not canal or not admins:
         return
     primera = "updates_offset" not in estado
@@ -200,6 +201,12 @@ def reenviar(estado, token, canal, admins, dry=False):
         if "text" in m and texto.startswith("/"):
             if not dry:
                 tg.enviar(token, str(chat), html.escape(AYUDA, quote=False))
+            continue
+        if pausado:
+            print("Reenvíos: bot en pausa; no se publica el mensaje de %s." % chat)
+            if not dry:
+                tg.enviar(token, str(chat), "⏸ El bot está en pausa: no he publicado nada en el canal. "
+                          "Lo que me mandes mientras tanto no se publicará cuando se reactive.")
             continue
         huella = _huella(lote)
         motivo = _ya_publicado(estado, lote, huella)

@@ -34,8 +34,18 @@ MARCAS = {
     "<!-- generated:formacion-article -->": ("📰", "Nuevo artículo en Formación"),
     "<!-- generated:biblioteca-book -->": ("📖", "Nuevo libro en la Biblioteca"),
 }
+PAUSA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "telegram-pausa.json")
 ESPERA_MAX = 8 * 60   # segundos esperando a que la página esté online
 ESPERA_PASO = 15
+
+
+def pausado():
+    """True si un administrador pausó el bot desde el panel (telegram-pausa.json -> {"pausado": true})."""
+    try:
+        with open(PAUSA, encoding="utf-8") as f:
+            return bool(json.load(f).get("pausado"))
+    except Exception:
+        return False
 
 
 def git(*args):
@@ -232,6 +242,11 @@ def main(argv=None):
 
     if a.probar:
         return probar(token, canal, admins)
+    if pausado() and not a.dry_run:
+        # Con el bot pausado no se envía nada, ni al canal ni por privado. Lo que se publique
+        # mientras tanto no se anuncia después (el workflow igualmente mueve la etiqueta «avisado»).
+        print("El bot de Telegram está en pausa (telegram-pausa.json): no se envía nada.")
+        return 1 if a.pagina else 0
     if a.pagina:
         # Anuncio manual de una página ya publicada (p. ej. algo que salió antes de activar el bot).
         f = a.pagina.strip().lstrip("/")
