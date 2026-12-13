@@ -29,6 +29,7 @@ import sys
 
 import yaml
 
+import calendario_liturgico
 import og_image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -264,7 +265,10 @@ def day_page(tpl, fecha, dia, prev_f, next_f):
     page = page_name(fecha)
     title = "Lecturas de la Santa Misa y Evangelio del %s" % fecha_corta(fecha)
     cs = citas(dia)
-    desc = recortar("Lecturas de la Santa Misa del %s: %s. %s." % (larga, "; ".join(cs), dia["celebracion"]))
+    # La descripcion es lo que sale en la tarjeta al compartir el enlace (Telegram, WhatsApp...), junto al
+    # titulo y la miniatura, que ya dicen la fecha y la celebracion: en vez de repetirlas, dice en que
+    # tiempo liturgico estamos y que ciclo toca, y luego las citas.
+    desc = recortar("%s. %s." % (calendario_liturgico.etiqueta(_fecha_parts(fecha)[0]), "; ".join(cs)))
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": "Lecturas de la Santa Misa del %s" % larga,
          "description": desc, "url": SITE + page, "mainEntityOfPage": SITE + page,
