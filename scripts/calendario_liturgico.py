@@ -95,6 +95,18 @@ def info(d):
     return r
 
 
+def etiqueta_corta(d):
+    """Para el aviso de Telegram: «Tiempo de Adviento · Ciclo B» (sin la frase de la tarjeta)."""
+    r = info(d)
+    nombre = {"adviento": "Tiempo de Adviento", "navidad": "Tiempo de Navidad", "cuaresma": "Tiempo de Cuaresma",
+              "triduo": "Triduo Pascual", "pascua": "Tiempo de Pascua"}.get(r["tiempo"]) or r["frase"]
+    if r["ciclo"]:
+        return "%s · Ciclo %s" % (nombre, r["ciclo"])
+    if r["anio_ferial"]:
+        return "%s · Año %s" % (nombre, r["anio_ferial"])
+    return nombre
+
+
 def etiqueta(d):
     """Texto corto para la tarjeta: «Adviento, tiempo de espera y conversión · Ciclo B»."""
     r = info(d)
