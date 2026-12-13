@@ -165,6 +165,10 @@
   .lecturas__mas { margin-top: 1.2rem; max-width: var(--measure); font-size: 0.92rem; color: var(--ink-soft); }
   .lecturas__mas a { color: var(--ink); }
   .lecturas__mas[hidden], .lecturas__pasos[hidden], .lecturas__paso[hidden] { display: none; }
+  .mart-hoy { margin-top: 1.6rem; }
+  .mart-boton { display: inline-block; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.8rem 1.4rem; border-radius: 999px; background: var(--blue); border: 1px solid var(--blue); color: var(--bg); text-decoration: none; }
+  .mart-boton:hover { opacity: 0.9; }
+  .mart-boton:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
   .lecturas__fuente { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); max-width: var(--measure); font-size: 0.85rem; color: var(--ink-soft); }
 
   /* Pestañas Fe: Lecturas del día / Oraciones por Uruguay */
@@ -604,11 +608,12 @@
       <span>La Hora de Gracia, de 12 a 13 h</span>
       <em>Qué pidió la Virgen en Montichiari, cómo rezarla y cuenta atrás →</em>
     </a>
-    <section id="fe-tabs" class="fe-tabs" aria-label="Lecturas del día, oraciones por Uruguay y calendario litúrgico">
+    <section id="fe-tabs" class="fe-tabs" aria-label="Lecturas del día, oraciones por Uruguay, calendario litúrgico y Martirologio Romano">
       <div class="fe-tabs__lista" id="fe-tabs-lista" role="tablist" aria-label="Elegí qué ver" hidden>
         <button type="button" class="fe-tab fe-tab--on" role="tab" id="tab-lecturas" aria-controls="panel-lecturas" aria-selected="true" data-panel="lecturas">Lecturas del día</button>
         <button type="button" class="fe-tab" role="tab" id="tab-oraciones" aria-controls="panel-oraciones" aria-selected="false" tabindex="-1" data-panel="oraciones">Oraciones por Uruguay</button>
         <button type="button" class="fe-tab" role="tab" id="tab-calendario" aria-controls="panel-calendario" aria-selected="false" tabindex="-1" data-panel="calendario">Calendario</button>
+        <button type="button" class="fe-tab" role="tab" id="tab-martirologio" aria-controls="panel-martirologio" aria-selected="false" tabindex="-1" data-panel="martirologio">Martirologio</button>
       </div>
 
       <div class="fe-panel" role="tabpanel" id="panel-lecturas" aria-labelledby="tab-lecturas" hidden>
@@ -640,6 +645,23 @@
           </div>
         </div>
         <div data-share data-share-url="catolicismo-en-uruguay.html#calendario" data-share-title="Calendario litúrgico · Resurgir Nacional"></div>
+      </div>
+
+      <div class="fe-panel" role="tabpanel" id="panel-martirologio" aria-labelledby="tab-martirologio" hidden>
+        <span class="label" id="mart-fecha"></span>
+        <h2 id="mart-titulo">Martirologio Romano</h2>
+        <p class="doc-lead">Los santos y mártires que la Iglesia recuerda cada día.</p>
+        <div class="prose">
+          <p>El Martirologio Romano es el libro donde la Iglesia anuncia, día por día, el nacimiento para el cielo de sus santos y mártires. Se lee en latín y en español.</p>
+        </div>
+        <p class="mart-hoy"><a class="mart-boton" id="mart-hoy" href="https://traditioapp.com/es/martirologio" target="_blank" rel="noopener">Leer el Martirologio de hoy</a></p>
+        <div class="lecturas__pasos" id="mart-pasos">
+          <a class="lecturas__paso" id="mart-ant" href="https://traditioapp.com/es/martirologio" target="_blank" rel="noopener prev"><b>← Día anterior</b><span></span></a>
+          <a class="lecturas__paso lecturas__paso--sig" id="mart-sig" href="https://traditioapp.com/es/martirologio" target="_blank" rel="noopener next"><b>Día siguiente →</b><span></span></a>
+        </div>
+        <p class="lecturas__mas"><a href="https://traditioapp.com/es/martirologio" target="_blank" rel="noopener">Elegir otro día del año</a></p>
+        <p class="lecturas__fuente">Martirologio Romano publicado por Traditio (traditioapp.com). Se abre en su sitio.</p>
+        <div data-share data-share-url="catolicismo-en-uruguay.html#martirologio" data-share-title="Martirologio Romano · Resurgir Nacional"></div>
       </div>
 
       <!-- Oraciones por Uruguay: contenido de siempre de la página (se edita en el CMS, Páginas > Fe).
@@ -708,16 +730,16 @@
       </div>
 
       <script>
-      /* Tres pestañas: "Lecturas del día", "Oraciones por Uruguay" y "Calendario".
+      /* Cuatro pestañas: "Lecturas del día", "Oraciones por Uruguay", "Calendario" y "Martirologio".
          - Lectura: se busca la fecha de hoy (hora de Montevideo) en /lecturas.json.
          - Si hoy no hay lectura cargada, se abre en "Oraciones por Uruguay".
-         - #lecturas / #oraciones / #calendario en la URL abren esa pestaña. */
+         - #lecturas / #oraciones / #calendario / #martirologio en la URL abren esa pestaña. */
       (function () {
         var lista = document.getElementById('fe-tabs-lista');
         if (!lista) return;
-        var NOMBRES = ['lecturas', 'oraciones', 'calendario'];
-        var tabs = { lecturas: document.getElementById('tab-lecturas'), oraciones: document.getElementById('tab-oraciones'), calendario: document.getElementById('tab-calendario') };
-        var paneles = { lecturas: document.getElementById('panel-lecturas'), oraciones: document.getElementById('panel-oraciones'), calendario: document.getElementById('panel-calendario') };
+        var NOMBRES = ['lecturas', 'oraciones', 'calendario', 'martirologio'];
+        var tabs = { lecturas: document.getElementById('tab-lecturas'), oraciones: document.getElementById('tab-oraciones'), calendario: document.getElementById('tab-calendario'), martirologio: document.getElementById('tab-martirologio') };
+        var paneles = { lecturas: document.getElementById('panel-lecturas'), oraciones: document.getElementById('panel-oraciones'), calendario: document.getElementById('panel-calendario'), martirologio: document.getElementById('panel-martirologio') };
         var hoy = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Montevideo' }).format(new Date());
         var h = (location.hash || '').replace('#', '');
         var pedido = NOMBRES.indexOf(h) >= 0 ? h : null;
@@ -818,6 +840,23 @@
           });
         });
 
+        // Martirologio Romano: enlaces al dia de hoy (hora de Montevideo) y a los vecinos
+        (function () {
+          var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+          var p = hoy.split('-');
+          function dia(delta) {
+            var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + delta, 12));
+            var n = d.getUTCDate(), m = MESES[d.getUTCMonth()];
+            return { txt: n + ' de ' + m, url: 'https://traditioapp.com/es/martirologio/' + n + '-de-' + m };
+          }
+          var h0 = dia(0), a = dia(-1), s = dia(1);
+          document.getElementById('mart-fecha').textContent = fechaLarga(hoy);
+          document.getElementById('mart-hoy').href = h0.url;
+          document.getElementById('mart-ant').href = a.url;
+          document.getElementById('mart-ant').querySelector('span').textContent = a.txt.charAt(0).toUpperCase() + a.txt.slice(1);
+          document.getElementById('mart-sig').href = s.url;
+          document.getElementById('mart-sig').querySelector('span').textContent = s.txt.charAt(0).toUpperCase() + s.txt.slice(1);
+        })();
         // Calendario del mes de hoy (/calendario.json)
         var TIPO_TXT = { 'domingo': 'Domingo', 'fiesta': 'Fiesta', 'memoria-obligatoria': 'Memoria obligatoria',
           'memoria-libre': 'Memoria libre', 'martirologio': 'Santo del martirologio · memoria libre', 'feria': 'Feria', 'evento': 'Evento especial' };
