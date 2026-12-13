@@ -44,6 +44,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import avisar_telegram as tg  # noqa: E402  (enviar, mensaje, esta_online, SITE)
+import calendario_liturgico  # noqa: E402  (tiempo litúrgico y ciclo del día)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESTADO = os.path.join(ROOT, "telegram-estado.json")
@@ -143,11 +144,13 @@ def lectura_del_dia(estado, ahora, token, canal, dry):
     # Formato fijado por el administrador (en negrita y entre cruces la celebración):
     #   Lectura del Santo Evangelio para hoy martes 8 de diciembre del año 2026 después de la venida de Nuestro Señor Jesucristo
     #   +Solemnidad de la Inmaculada Concepción de la Virgen María+
+    #   Tiempo de Adviento · Ciclo B        (el tiempo litúrgico y el ciclo, calculados por la fecha)
     #   https://resurgirnacionaluy.org/lecturas-de-la-misa-8-de-diciembre-de-2026.html
     lineas = ["Lectura del Santo Evangelio para hoy %s %d de %s del año %d después de la venida de Nuestro Señor Jesucristo"
               % (DIAS[d.weekday()], d.day, MESES[d.month - 1], d.year)]
     if celebracion:
         lineas.append("+%s+" % celebracion)
+    lineas.append(calendario_liturgico.etiqueta_corta(d))
     lineas.append(url)
     texto = "\n".join(html.escape(l, quote=False) for l in lineas)
     print("Lectura del día: %s -> %s" % (celebracion or hoy, url))
