@@ -6,7 +6,14 @@
   <atom:link href="https://resurgirnacionaluy.org/feed.xml" rel="self" type="application/rss+xml" />
   <description>Artículos de formación del movimiento Resurgir Nacional.</description>
   <language>es-uy</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>El significado de la Navidad</title>
+    <link>https://resurgirnacionaluy.org/el-significado-de-la-navidad.html</link>
+    <guid isPermaLink="true">https://resurgirnacionaluy.org/el-significado-de-la-navidad.html</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Sobre el significado y el valor auténtico de la festividad conocida como la Navidad.</description>
+  </item>
   <item>
     <title>¿Por qué el estado uruguayo ES un estado fallido?</title>
     <link>https://resurgirnacionaluy.org/el-estado-uruguayo-fallido.html</link>
