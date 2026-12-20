@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-28'
+celebracion: Jueves de la III semana del Tiempo Ordinario
+santo: 'Memoria obligatoria: Santo Tomás de Aquino, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 10, 19-25
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Por lo tanto, hermanos, tenemos plena seguridad de que podemos entrar en el Santuario por la sangre de Jesús, siguiendo el camino nuevo y viviente que él nos abrió a través del velo del Templo, que es su carne. También tenemos un Sumo Sacerdote insigne al frente de la casa de Dios. Acerquémonos, entonces, con un corazón sincero y llenos de fe, purificados interiormente de toda mala conciencia y con el cuerpo lavado por el agua pura.
+
+    Mantengamos firmemente la confesión de nuestra esperanza, porque aquel que ha hecho la promesa es fiel. Velemos los unos por los otros, para estimularnos en el amor y en las buenas obras. No desertemos de nuestras asambleas, como suelen hacerlo algunos; al contrario, animémonos mutuamente, tanto más cuanto que vemos acercarse el día.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 24
+  estrofas: |-
+    Del Señor es la tierra y todo lo que hay en ella,
+    el mundo y todos sus habitantes,
+    porque él la fundó sobre los mares,
+    él la afirmó sobre las corrientes del océano.
+
+    ¿Quién podrá subir a la Montaña del Señor
+    y permanecer en su recinto sagrado?
+    El que tiene las manos limpias
+    y puro el corazón;
+    el que no rinde culto a los ídolos
+    ni jura falsamente:
+
+    Él recibirá la bendición del Señor,
+    la recompensa de Dios, su Salvador.
+    Así son los que buscan al Señor,
+    los que buscan tu rostro, Dios de Jacob.
+- tipo: Evangelio
+  cita: Marcos 4, 21-25
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús les decía: «¿Acaso se trae una lámpara para ponerla debajo de un cajón o debajo de la cama? ¿No es más bien para colocarla sobre el candelero? Porque no hay nada oculto que no deba ser revelado y nada secreto que no deba manifestarse. ¡Si alguien tiene oídos para oír, que oiga!». Y les decía: «¡Presten atención a lo que oyen! La medida con que midan se usará para ustedes, y les darán más todavía.
+
+    Porque al que tiene, se le dará, pero al que no tiene, se le quitará aun lo que tiene».
+  cierre: Palabra del Señor.

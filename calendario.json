@@ -501,6 +501,320 @@
    "imagen_alt": "Calendario de diciembre de 2026 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo un detalle de la Natividad mística, de Sandro Botticelli.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Diciembre 2026"
+  },
+  "2027-01": {
+   "dias": [
+    {
+     "detalle": "Solemnidad · Feriado",
+     "dia": 1,
+     "nombre": "Santa María, Madre de Dios",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 2,
+     "nombre": "San Basilio y San Gregorio Nacianceno",
+     "tipo": "memoria-obligatoria"
+    },
+    {
+     "detalle": "Solemnidad",
+     "dia": 3,
+     "nombre": "Epifanía del Señor",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 4,
+     "nombre": "Santa Ángela de Foligno",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 5,
+     "nombre": "San Juan Nepomuceno Neumann",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 6,
+     "nombre": "San Andrés Bessette",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 7,
+     "nombre": "San Raimundo de Peñafort",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 8,
+     "nombre": "San Severino de Nórico",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 9,
+     "nombre": "San Adrián de Canterbury",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 10,
+     "nombre": "Bautismo del Señor",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 11,
+     "nombre": "San Teodosio Cenobiarca",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 12,
+     "nombre": "Santa Margarita Bourgeoys",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 13,
+     "nombre": "San Hilario",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 14,
+     "nombre": "San Félix de Nola",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 15,
+     "nombre": "San Pablo de Tebas, ermitaño",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 16,
+     "nombre": "Santa María en sábado",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 17,
+     "nombre": "II Domingo del Tiempo Ordinario",
+     "tipo": "domingo"
+    },
+    {
+     "dia": 18,
+     "nombre": "Santa Margarita de Hungría",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 19,
+     "nombre": "San Mario y compañeros, mártires",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 20,
+     "nombre": "San Fabián y San Sebastián",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 21,
+     "nombre": "Santa Inés",
+     "tipo": "memoria-obligatoria"
+    },
+    {
+     "dia": 22,
+     "nombre": "San Vicente",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 23,
+     "nombre": "Santa María en sábado",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 24,
+     "nombre": "III Domingo del Tiempo Ordinario",
+     "tipo": "domingo"
+    },
+    {
+     "dia": 25,
+     "nombre": "Conversión de San Pablo",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 26,
+     "nombre": "San Timoteo y San Tito",
+     "tipo": "memoria-obligatoria"
+    },
+    {
+     "dia": 27,
+     "nombre": "Santa Ángela de Mérici",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 28,
+     "nombre": "Santo Tomás de Aquino",
+     "tipo": "memoria-obligatoria"
+    },
+    {
+     "dia": 29,
+     "nombre": "San Valero de Zaragoza",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 30,
+     "nombre": "Santa María en sábado",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 31,
+     "nombre": "IV Domingo del Tiempo Ordinario",
+     "tipo": "domingo"
+    }
+   ],
+   "imagen": "/media/calendario/2027-01.webp",
+   "imagen_alt": "Calendario de enero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo un detalle de la Adoración de los Magos, de Gentile da Fabriano.",
+   "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
+   "titulo": "Enero 2027"
+  },
+  "2027-02": {
+   "dias": [
+    {
+     "dia": 1,
+     "nombre": "Santa Brígida de Kildare",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 2,
+     "nombre": "Presentación del Señor",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 3,
+     "nombre": "San Blas y San Óscar",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 4,
+     "nombre": "San Gilberto de Sempringham",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 5,
+     "nombre": "Santa Águeda",
+     "tipo": "memoria-obligatoria"
+    },
+    {
+     "dia": 6,
+     "nombre": "San Pablo Miki y compañeros",
+     "tipo": "memoria-obligatoria"
+    },
+    {
+     "dia": 7,
+     "nombre": "V Domingo del Tiempo Ordinario",
+     "tipo": "domingo"
+    },
+    {
+     "dia": 8,
+     "nombre": "San Jerónimo Emiliano y Santa Josefina Bakhita",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 9,
+     "nombre": "Santa Apolonia",
+     "tipo": "martirologio"
+    },
+    {
+     "detalle": "Ayuno y abstinencia",
+     "dia": 10,
+     "nombre": "Miércoles de Ceniza",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 11,
+     "nombre": "Nuestra Señora de Lourdes",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 12,
+     "nombre": "San Benito de Aniane",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 13,
+     "nombre": "San Benigno de Todi",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 14,
+     "nombre": "I Domingo de Cuaresma",
+     "tipo": "domingo"
+    },
+    {
+     "dia": 15,
+     "nombre": "San Onésimo, discípulo",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 16,
+     "nombre": "Santa Juliana de Nicomedia",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 17,
+     "nombre": "Siete Santos Fundadores de los Servitas",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 18,
+     "nombre": "San Eladio de Toledo",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 19,
+     "nombre": "San Mansueto de Milán",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 20,
+     "nombre": "Santos Francisco y Jacinta Marto",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 21,
+     "nombre": "II Domingo de Cuaresma",
+     "tipo": "domingo"
+    },
+    {
+     "dia": 22,
+     "nombre": "Cátedra de San Pedro",
+     "tipo": "fiesta"
+    },
+    {
+     "dia": 23,
+     "nombre": "San Policarpo",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 24,
+     "nombre": "San Etelberto de Kent",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 25,
+     "nombre": "San Cesáreo Nacianceno",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 26,
+     "nombre": "San Alejandro de Alejandría",
+     "tipo": "martirologio"
+    },
+    {
+     "dia": 27,
+     "nombre": "San Gregorio de Narek",
+     "tipo": "memoria-libre"
+    },
+    {
+     "dia": 28,
+     "nombre": "III Domingo de Cuaresma",
+     "tipo": "domingo"
+    }
+   ],
+   "imagen": "/media/calendario/2027-02.webp",
+   "imagen_alt": "Calendario de febrero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo un detalle de La Presentación en el templo, de Andrea Mantegna.",
+   "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
+   "titulo": "Febrero 2027"
   }
  }
 }

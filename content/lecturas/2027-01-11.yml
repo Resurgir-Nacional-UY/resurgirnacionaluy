@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-11'
+celebracion: Lunes de la I semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 1, 1-6
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Después de haber hablado antiguamente a nuestros padres por medio de los Profetas, en muchas ocasiones y de diversas maneras, ahora, en este tiempo final, Dios nos habló por medio de su Hijo, a quien constituyó heredero de todas las cosas y por quien hizo el mundo. Él es el resplandor de su gloria y la impronta de su ser. Él sostiene el universo con su Palabra poderosa, y después de realizar la purificación de los pecados, se sentó a la derecha del trono de Dios en lo más alto del cielo.
+
+    Así llegó a ser tan superior a los ángeles, cuanto incomparablemente mayor que el de ellos es el Nombre que recibió en herencia. ¿Acaso dijo Dios alguna vez a un ángel: «Tú eres mi Hijo, yo te he engendrado hoy»? ¿Y de qué ángel dijo: «Yo seré un padre para él y él será para mí un hijo»? Y al introducir a su Primogénito en el mundo, Dios nos dice: «Que todos los ángeles de Dios lo adoren».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 97
+  estrofas: |-
+    ¡El Señor reina! Alégrese la tierra,
+    regocíjense las islas incontables.
+    Nubes y Tinieblas lo rodean,
+    la Justicia y el Derecho son la base de su trono.
+
+    Los cielos proclaman su justicia
+    y todos los pueblos contemplan su gloria.
+    Se avergüenzan los que sirven a los ídolos,
+    los que se glorían en dioses falsos;
+    todos los dioses se postran ante él.
+
+    Porque tú, Señor, eres el Altísimo:
+    estás por encima de toda la tierra,
+    mucho más alto que todos los dioses.
+- tipo: Evangelio
+  cita: Marcos 1, 14-20
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después que Juan fue arrestado, Jesús se dirigió a Galilea. Allí proclamaba la Buena Noticia de Dios, diciendo: «El tiempo se ha cumplido: el Reino de Dios está cerca. Conviértanse y crean en la Buena Noticia». Mientras iba por la orilla del mar de Galilea, vio a Simón y a su hermano Andrés, que echaban las redes en el agua, porque eran pescadores. Jesús les dijo: «Síganme, y yo los haré pescadores de hombres».
+
+    Inmediatamente, ellos dejaron sus redes y lo siguieron. Y avanzando un poco, vio a Santiago, hijo de Zebedeo, y a su hermano Juan, que estaban también en su barca arreglando las redes. En seguida los llamó, y con ellos, dejando en la barca a su padre Zebedeo con los jornaleros, lo siguieron.
+  cierre: Palabra del Señor.

@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-29'
+celebracion: Viernes de la III semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 10, 32-39
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Recuerden los primeros tiempos: apenas habían sido iluminados y ya tuvieron que soportar un rudo y doloroso combate, unas veces expuestos públicamente a injurias y atropellos, y otras, solidarizándose con los que eran tratados de esa manera. Ustedes compartieron entonces los sufrimientos de los que estaban en la cárcel y aceptaron con alegría que los despojaran de sus bienes, sabiendo que tenían una riqueza mejor y permanente.
+
+    No pierdan entonces la confianza, a la que está reservada una gran recompensa. Ustedes necesitan constancia para cumplir la voluntad de Dios y entrar en posesión de la promesa. Porque todavía falta un poco, muy poco tiempo, y el que debe venir vendrá sin tardar. El justo vivirá por la fe, pero si se vuelve atrás, dejaré de amarlo. Nosotros no somos de los que se vuelven atrás para su perdición, sino que vivimos en la fe para preservar nuestra alma.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 37
+  estrofas: |-
+    Confía en el Señor y practica el bien;
+    habita en la tierra y vive tranquilo:
+    que el Señor sea tu único deleite,
+    y él colmará los deseos de tu corazón.
+
+    Encomienda tu suerte al Señor,
+    confía en él, y él hará su obra;
+    hará brillar tu justicia como el sol
+    y tu derecho, como la luz del mediodía.
+
+    El Señor asegura los pasos del hombre
+    en cuyo camino se complace:
+    aunque caiga no quedará postrado,
+    porque el Señor lo lleva de la mano.
+
+    La salvación de los justos viene del Señor,
+    él es su refugio en el momento del peligro;
+    el Señor los ayuda y los libera,
+    los salva porque confiaron en él.
+- tipo: Evangelio
+  cita: Marcos 4, 26-34
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y decía: «El Reino de Dios es como un hombre que echa la semilla en la tierra: sea que duerma o se levante, de noche y de día, la semilla germina y va creciendo, sin que él sepa cómo. La tierra por sí misma produce primero un tallo, luego una espiga, y al fin grano abundante en la espiga. Cuando el fruto está a punto, él aplica en seguida la hoz, porque ha llegado el tiempo de la cosecha».
+
+    También decía: «¿Con qué podríamos comparar el Reino de Dios? ¿Qué parábola nos servirá para representarlo? Se parece a un grano de mostaza. Cuando se la siembra, es la más pequeña de todas las semillas de la tierra, pero, una vez sembrada, crece y llega a ser la más grande de todas las hortalizas, y extiende tanto sus ramas que los pájaros del cielo se cobijan a su sombra». Y con muchas parábolas como estas les anunciaba la Palabra, en la medida en que ellos podían comprender.
+
+    No les hablaba sino en parábolas, pero a sus propios discípulos, en privado, les explicaba todo.
+  cierre: Palabra del Señor.

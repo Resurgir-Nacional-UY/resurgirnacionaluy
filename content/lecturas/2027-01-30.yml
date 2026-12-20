@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-30'
+celebracion: Sábado de la III semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa María en sábado'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 11, 1-2. 8-19
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Ahora bien, la fe es la garantía de los bienes que se esperan, la plena certeza de las realidades que no se ven. Por ella nuestros antepasados fueron considerados dignos de aprobación. Por la fe, Abraham, obedeciendo al llamado de Dios, partió hacia el lugar que iba a recibir en herencia, sin saber a dónde iba. Por la fe, vivió como extranjero en la Tierra prometida, habitando en carpas, lo mismo que Isaac y Jacob, herederos con él de la misma promesa.
+
+    Porque Abraham esperaba aquella ciudad de sólidos cimientos, cuyo arquitecto y constructor es Dios. También por la fe, Sara recibió el poder de concebir, a pesar de su edad avanzada, porque juzgó digno de fe al que se lo prometía. Y por eso, de un solo hombre, y de un hombre ya cercano a la muerte, nació una descendencia numerosa como las estrellas del cielo e incontable como la arena que está a la orilla del mar.
+
+    Todos ellos murieron en la fe, sin alcanzar el cumplimiento de las promesas: las vieron y las saludaron de lejos, reconociendo que eran extranjeros y peregrinos en la tierra. Los que hablan así demuestran claramente que buscan una patria; y si hubieran pensado en aquella de la que habían salido, habrían tenido oportunidad de regresar. Pero aspiraban a una patria mejor, nada menos que la celestial. Por eso, Dios no se avergüenza de llamarse «su Dios» y, de hecho, les ha preparado una Ciudad.
+
+    Por la fe, Abraham, cuando fue puesto a prueba, presentó a Isaac como ofrenda: él ofrecía a su hijo único, al heredero de las promesas, a aquel de quien se había anunciado: De Isaac nacerá la descendencia que llevará tu nombre. Y lo ofreció, porque pensaba que Dios tenía poder, aun para resucitar a los muertos. Por eso recuperó a su hijo, y esto fue como un símbolo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Lucas 1, 69-75
+  estrofas: |-
+    Y nos ha dado un poderoso Salvador en la casa de David, su servidor,
+    como lo había anunciado mucho tiempo antes, por boca de sus santos profetas,
+
+    para salvarnos de nuestros enemigos y de las manos de todos los que nos odian.
+    Así tuvo misericordia de nuestros padres y se acordó de su santa Alianza,
+
+    del juramento que hizo a nuestro padre Abraham
+    de concedernos que, libres de temor, arrancados de las manos de nuestros enemigos,
+    lo sirvamos en santidad y justicia, bajo su mirada, durante toda nuestra vida.
+- tipo: Evangelio
+  cita: Marcos 4, 35-41
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Al atardecer de ese mismo día, les dijo: «Crucemos a la otra orilla». Ellos, dejando a la multitud, lo llevaron a la barca, así como estaba. Había otras barcas junto a la suya. Entonces se desató un fuerte vendaval, y las olas entraban en la barca, que se iba llenando de agua. Jesús estaba en la popa, durmiendo sobre el cabezal. Lo despertaron y le dijeron: «¡Maestro! ¿No te importa que nos ahoguemos?». Despertándose, él increpó al viento y dijo al mar: «¡Silencio! ¡Cállate!». El viento se aplacó y sobrevino una gran calma.
+
+    Después les dijo: «¿Por qué tienen miedo? ¿Cómo no tienen fe?». Entonces quedaron atemorizados y se decían unos a otros: «¿Quién es este, que hasta el viento y el mar le obedecen?».
+  cierre: Palabra del Señor.

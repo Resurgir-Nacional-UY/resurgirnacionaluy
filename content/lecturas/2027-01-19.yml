@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-19'
+celebracion: Martes de la II semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 6, 10-20
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Porque Dios no es injusto para olvidarse de lo que ustedes han hecho y del amor que tienen por su Nombre, ese amor demostrado en el servicio que han prestado y siguen prestando a los santos. Solamente deseamos que cada uno muestre siempre el mismo celo para asegurar el cumplimiento de su esperanza. Así, en lugar de dejarse estar perezosamente, imitarán el ejemplo de aquellos que por la fe y la paciencia heredan las promesas.
+
+    Porque cuando Dios hizo la promesa a Abraham, como no podía jurar por alguien mayor que él, juró por sí mismo, diciendo: Sí, yo te colmaré de bendiciones y te daré una descendencia numerosa. Y por su paciencia, Abraham vio la realización de esta promesa. Los hombres acostumbran a jurar por algo más grande que ellos, y lo que se confirma con un juramento queda fuera de toda discusión.
+
+    Por eso Dios, queriendo dar a los herederos de la promesa una prueba más clara de que su decisión era irrevocable, la garantizó con un juramento. De esa manera, hay dos realidades irrevocables –la promesa y el juramento– en las que Dios no puede engañarnos. Y gracias a ellas, nosotros, los que acudimos a él, nos sentimos poderosamente estimulados a aferrarnos a la esperanza que se nos ofrece.
+
+    Esta esperanza que nosotros tenemos, es como un ancla del alma, sólida y firme, que penetra más allá del velo, allí mismo donde Jesús entró por nosotros, como precursor, convertido en Sumo Sacerdote para siempre, según el orden de Melquisedec.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 111
+  estrofas: |-
+    Doy gracias al Señor de todo corazón,
+    en la reunión y en la asamblea de los justos.
+    Grandes son las obras del Señor:
+    los que las aman desean comprenderlas.
+
+    Él hizo portentos memorables,
+    el Señor es bondadoso y compasivo.
+    Proveyó de alimento a sus fieles
+    y se acuerda eternamente de su alianza.
+
+    Él envió la redención a su pueblo,
+    promulgó su alianza para siempre:
+    Su Nombre es santo y temible.
+
+    Su alabanza por siempre permanece.
+- tipo: Evangelio
+  cita: Marcos 2, 23-28
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Un sábado en que Jesús atravesaba unos sembrados, sus discípulos comenzaron a arrancar espigas al pasar. Entonces los fariseos le dijeron: «¡Mira! ¿Por qué hacen en sábado lo que no está permitido?». Él les respondió: «¿Ustedes no han leído nunca lo que hizo David, cuando él y sus compañeros se vieron obligados por el hambre, cómo entró en la Casa de Dios, en el tiempo del Sumo Sacerdote Abiatar, y comió y dio a sus compañeros los panes de la ofrenda, que sólo pueden comer los sacerdotes?».
+
+    Y agregó: «El sábado ha sido hecho para el hombre, y no el hombre para el sábado. De manera que el Hijo del hombre es dueño también del sábado».
+  cierre: Palabra del Señor.

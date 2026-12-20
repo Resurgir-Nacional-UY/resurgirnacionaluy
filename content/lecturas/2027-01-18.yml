@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-18'
+celebracion: Lunes de la II semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 5, 1-10
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Todo Sumo Sacerdote es tomado de entre los hombres y puesto para intervenir en favor de los hombres en todo aquello que se refiere al servicio de Dios, a fin de ofrecer dones y sacrificios por los pecados. Él puede mostrarse indulgente con los que pecan por ignorancia y con los descarriados, porque él mismo está sujeto a la debilidad humana. Por eso debe ofrecer sacrificios, no solamente por los pecados del pueblo, sino también por los propios pecados.
+
+    Y nadie se arroga esta dignidad, si no es llamado por Dios como lo fue Aarón. Por eso, Cristo no se atribuyó a sí mismo la gloria de ser Sumo Sacerdote, sino que la recibió de aquel que le dijo: «Tú eres mi Hijo, yo te he engendrado hoy». Como también dice en otro lugar: «Tú eres sacerdote para siempre, según el orden de Melquisedec». Él dirigió durante su vida terrena súplicas y plegarias, con fuertes gritos y lágrimas, a aquel que podía salvarlo de la muerte, y fue escuchado por su humilde sumisión.
+
+    Y, aunque era Hijo de Dios, aprendió por medio de sus propios sufrimientos qué significa obedecer. De este modo, él alcanzó la perfección y llegó a ser causa de salvación eterna para todos los que le obedecen, porque Dios lo proclamó Sumo Sacerdote según el orden de Melquisedec.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 110
+  estrofas: |-
+    Dijo el Señor a mi Señor:
+    «Siéntate a mi derecha,
+    mientras yo pongo a tus enemigos
+    como estrado de tus pies».
+
+    El Señor extenderá el poder de tu cetro:
+    «¡Domina desde Sión, en medio de tus enemigos!».
+
+    «Tú eres príncipe desde tu nacimiento,
+    con esplendor de santidad;
+    yo mismo te engendré como rocío,
+    desde el seno de la aurora».
+
+    El Señor lo ha jurado y no se retractará:
+    «Tú eres sacerdote para siempre,
+    a la manera de Melquisedec».
+- tipo: Evangelio
+  cita: Marcos 2, 18-22
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Un día en que los discípulos de Juan y los fariseos ayunaban, fueron a decirle a Jesús: «¿Por qué tus discípulos no ayunan, como lo hacen los discípulos de Juan y los discípulos de los fariseos?». Jesús les respondió: «¿Acaso los amigos del esposo pueden ayunar cuando el esposo está con ellos? Es natural que no ayunen, mientras tienen consigo al esposo. Llegará el momento en que el esposo les será quitado, y entonces ayunarán.
+
+    Nadie usa un pedazo de género nuevo para remendar un vestido viejo, porque el pedazo añadido tira del vestido viejo y la rotura se hace más grande. Tampoco se pone vino nuevo en odres viejos, porque hará reventar los odres, y ya no servirán más ni el vino ni los odres. ¡A vino nuevo, odres nuevos!».
+  cierre: Palabra del Señor.

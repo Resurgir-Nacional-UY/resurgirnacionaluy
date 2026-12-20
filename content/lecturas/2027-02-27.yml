@@ -1,0 +1,58 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-02-27'
+celebracion: Sábado de la II semana de Cuaresma
+santo: 'Memoria libre: San Gregorio de Narek, abad y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Miqueas 7, 14-15. 18-20
+  presentacion: Lectura de la profecía de Miqueas.
+  texto: |-
+    Apacienta con tu cayado a tu pueblo, al rebaño de tu herencia, al que vive solitario en un bosque, en medio de un vergel. ¡Que sean apacentados en Basán y en Galaad, como en los tiempos antiguos! Como en los días en que salías de Egipto, muéstranos tus maravillas. ¿Qué dios es como tú, que perdonas la falta y pasas por alto la rebeldía del resto de tu herencia? Él no mantiene su ira para siempre, porque ama la fidelidad.
+
+    Él volverá a compadecerse de nosotros y pisoteará nuestras faltas. Tú arrojarás en lo más profundo del mar todos nuestros pecados. Manifestarás tu lealtad a Jacob y tu fidelidad a Abraham, como juraste a nuestros padres desde los tiempos remotos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Bendice al Señor, alma mía,
+    que todo mi ser bendiga a su santo Nombre;
+    bendice al Señor, alma mía,
+    y nunca olvides sus beneficios.
+
+    Él perdona todas tus culpas
+    y cura todas tus dolencias;
+    rescata tu vida del sepulcro,
+    te corona de amor y de ternura;
+
+    No acusa de manera inapelable
+    ni guarda rencor eternamente;
+    no nos trata según nuestros pecados
+    ni nos paga conforme a nuestras culpas.
+
+    Cuanto se alza el cielo sobre la tierra,
+    así de inmenso es su amor por los que lo temen;
+    cuanto dista el oriente del occidente,
+    así aparta de nosotros nuestros pecados.
+- tipo: Evangelio
+  cita: Lucas 15, 1-3. 11-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Todos los publicanos y pecadores se acercaban a Jesús para escucharlo. Los fariseos y los escribas murmuraban, diciendo: «Este hombre recibe a los pecadores y come con ellos». Jesús les dijo entonces esta parábola: «Un hombre tenía dos hijos. El menor de ellos dijo a su padre: “Padre, dame la parte de herencia que me corresponde”. Y el padre les repartió sus bienes.
+
+    Pocos días después, el hijo menor recogió todo lo que tenía y se fue a un país lejano, donde malgastó sus bienes en una vida licenciosa. Ya había gastado todo, cuando sobrevino mucha miseria en aquel país, y comenzó a sufrir privaciones. Entonces se puso al servicio de uno de los habitantes de esa región, que lo envió a su campo para cuidar cerdos. Él hubiera deseado calmar su hambre con las bellotas que comían los cerdos, pero nadie se las daba.
+
+    Entonces recapacitó y dijo: “¡Cuántos jornaleros de mi padre tienen pan en abundancia, y yo estoy aquí muriéndome de hambre!”. Ahora mismo iré a la casa de mi padre y le diré: “Padre, pequé contra el Cielo y contra ti; ya no merezco ser llamado hijo tuyo, trátame como a uno de tus jornaleros”. Entonces partió y volvió a la casa de su padre. Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente, corrió a su encuentro, lo abrazó y lo besó.
+
+    El joven le dijo: “Padre, pequé contra el Cielo y contra ti; no merezco ser llamado hijo tuyo”. Pero el padre dijo a sus servidores: “Traigan enseguida la mejor ropa y vístanlo, pónganle un anillo en el dedo y sandalias en los pies. Traigan el ternero engordado y mátenlo. Comamos y festejemos, porque mi hijo estaba muerto y ha vuelto a la vida, estaba perdido y fue encontrado”. Y comenzó la fiesta.
+
+    El hijo mayor estaba en el campo. Al volver, ya cerca de la casa, oyó la música y los coros que acompañaban la danza. Y llamando a uno de los sirvientes, le preguntó qué significaba eso. Él le respondió: “Tu hermano ha regresado, y tu padre hizo matar el ternero engordado, porque lo ha recobrado sano y salvo”. Él se enojó y no quiso entrar. Su padre salió para rogarle que entrara, pero él le respondió: “Hace tantos años que te sirvo sin haber desobedecido jamás ni una sola de tus órdenes, y nunca me diste un cabrito para hacer una fiesta con mis amigos.
+
+    ¡Y ahora que ese hijo tuyo ha vuelto, después de haber gastado tus bienes con mujeres, haces matar para él el ternero engordado!”. Pero el padre le dijo: “Hijo mío, tú estás siempre conmigo, y todo lo mío es tuyo. Es justo que haya fiesta y alegría, porque tu hermano estaba muerto y ha vuelto a la vida, estaba perdido y ha sido encontrado”».
+  cierre: Palabra del Señor.
