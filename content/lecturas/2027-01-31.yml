@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-31'
+celebracion: IV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 18, 15-20
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    El Señor, tu Dios, te suscitará un profeta como yo; lo harás surgir de entre ustedes, de entre tus hermanos, y es a él a quien escucharán. Esto es precisamente lo que pediste al Señor, tu Dios, en el Horeb, el día de la asamblea, cuando dijiste: «No quiero seguir escuchando la voz del Señor, mi Dios, ni miraré más este gran fuego, porque de lo contrario moriré». Entonces el Señor me dijo: «Lo que acaban de decir está muy bien.
+
+    Por eso, suscitaré entre sus hermanos un profeta semejante a ti, pondré mis palabras en su boca, y él dirá todo lo que yo le ordene. Al que no escuche mis palabras, las que este profeta pronuncie en mi Nombre, yo mismo le pediré cuenta. Y si un profeta se atreve a pronunciar en mi Nombre una palabra que yo no le he ordenado decir, o si habla en nombre de otros dioses, ese profeta morirá».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 95
+  estrofas: |-
+    ¡Vengan, cantemos con júbilo al Señor,
+    aclamemos a la Roca que nos salva!
+    ¡Lleguemos hasta él dándole gracias,
+    aclamemos con música al Señor!
+
+    ¡Entren, inclinémonos para adorarlo!
+    ¡Doblemos la rodilla ante el Señor que nos creó!
+    Porque él es nuestro Dios,
+    y nosotros, el pueblo que él apacienta,
+    las ovejas conducidas por su mano.
+    Ojalá hoy escuchen la voz del Señor:
+
+    «No endurezcan su corazón como en Meribá,
+    como en el día de Masá, en el desierto,
+    cuando sus padres me tentaron y provocaron,
+    aunque habían visto mis obra».
+- tipo: Segunda lectura
+  cita: 1 Corintios 7, 32-35
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Yo quiero que ustedes vivan sin inquietudes. El que no tiene mujer se preocupa de las cosas del Señor, buscando cómo agradar al Señor. En cambio, el que tiene mujer se preocupa de las cosas de este mundo, buscando cómo agradar a su mujer, y así su corazón está dividido. También la mujer soltera, lo mismo que la virgen, se preocupa de las cosas del Señor, tratando de ser santa en el cuerpo y en el espíritu. La mujer casada, en cambio, se preocupa de las cosas de este mundo, buscando cómo agradar a su marido.
+
+    Les he dicho estas cosas para el bien de ustedes, no para ponerles un obstáculo, sino para que ustedes hagan lo que es más conveniente y se entreguen totalmente al Señor.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 1, 21-28
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entraron en Cafarnaúm, y cuando llegó el sábado, Jesús fue a la sinagoga y comenzó a enseñar. Todos estaban asombrados de su enseñanza, porque les enseñaba como quien tiene autoridad y no como los escribas. Y había en la sinagoga un hombre poseído de un espíritu impuro, que comenzó a gritar: «¿Qué quieres de nosotros, Jesús Nazareno? ¿Has venido para acabar con nosotros? Ya sé quién eres: el Santo de Dios».
+
+    Pero Jesús lo increpó, diciendo: «Cállate y sal de este hombre». El espíritu impuro lo sacudió violentamente, y dando un alarido, salió de ese hombre. Todos quedaron asombrados y se preguntaban unos a otros: «¿Qué es esto? ¡Enseña de una manera nueva, llena de autoridad; da órdenes a los espíritus impuros, y estos le obedecen!». Y su fama se extendió rápidamente por todas partes, en toda la región de Galilea.
+  cierre: Palabra del Señor.

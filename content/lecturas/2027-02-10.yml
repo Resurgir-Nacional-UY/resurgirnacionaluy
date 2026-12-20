@@ -1,0 +1,61 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-02-10'
+celebracion: Miércoles de Ceniza
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Joel 2, 12-18
+  presentacion: Lectura de la profecía de Joel.
+  texto: |-
+    Pero aún ahora –oráculo del Señor– vuelvan a mí de todo corazón, con ayuno, llantos y lamentos. Desgarren su corazón y no sus vestiduras, y vuelvan al Señor, su Dios, porque él es bondadoso y compasivo, lento para la ira y rico en fidelidad, y se arrepiente de sus amenazas. ¡Quién sabe si él no se volverá atrás y se arrepentirá, y dejará detrás de sí una bendición: la ofrenda y la libación para el Señor, su Dios!
+
+    ¡Toquen la trompeta en Sión, prescriban un ayuno, convoquen a una reunión solemne, reúnan al pueblo, convoquen a la asamblea, congreguen a los ancianos, reúnan a los pequeños y a los niños de pecho! ¡Que el recién casado salga de su alcoba y la recién casada de su lecho nupcial! Entre el vestíbulo y el altar lloren los sacerdotes, los ministros del Señor, y digan: «¡Perdona, Señor, a tu pueblo, no entregues tu herencia al oprobio, y que las naciones no se burlen de ella! ¿Por qué se ha de decir entre los pueblos: “¿Dónde está su Dios?”».
+
+    El Señor se llenó de celos por su tierra y se compadeció de su pueblo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Porque yo reconozco mis faltas
+    y mi pecado está siempre ante mí.
+    Contra ti, contra ti solo pequé.
+
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    Abre mis labios, Señor,
+    y mi boca proclamará tu alabanza.
+- tipo: Segunda lectura
+  cita: 2 Corintios 5, 20 – 6, 2
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Nosotros somos, entonces, embajadores de Cristo, y es Dios el que exhorta a los hombres por intermedio nuestro. Por eso, les suplicamos en nombre de Cristo: Déjense reconciliar con Dios. A aquel que no conoció el pecado, Dios lo identificó con el pecado en favor nuestro, a fin de que nosotros seamos justificados por él. Y porque somos sus colaboradores, los exhortamos a no recibir en vano la gracia de Dios.
+
+    Porque él nos dice en la Escritura: En el momento favorable te escuché, y en el día de la salvación te socorrí. Este es el tiempo favorable, este es el día de la salvación.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 6, 1-6. 16-18
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Tengan cuidado de no practicar su justicia delante de los hombres para ser vistos por ellos: de lo contrario, no recibirán ninguna recompensa del Padre que está en el cielo. Por lo tanto, cuando des limosna, no lo vayas pregonando delante de ti, como hacen los hipócritas en las sinagogas y en las calles, para ser honrados por los hombres. Les aseguro que ellos ya tienen su recompensa.
+
+    Cuando tú des limosna, que tu mano izquierda ignore lo que hace la derecha, para que tu limosna quede en secreto; y tu Padre, que ve en lo secreto, te recompensará. Cuando ustedes oren, no hagan como los hipócritas: a ellos les gusta orar de pie en las sinagogas y en las esquinas de las calles, para ser vistos. Les aseguro que ellos ya tienen su recompensa. Tú, en cambio, cuando ores, retírate a tu habitación, cierra la puerta y ora a tu Padre que está en lo secreto; y tu Padre, que ve en lo secreto, te recompensará.
+
+    Cuando ustedes ayunen, no pongan cara triste, como hacen los hipócritas, que desfiguran su rostro para que se note que ayunan. Les aseguro que con eso, ya han recibido su recompensa. Tú, en cambio, cuando ayunes, perfuma tu cabeza y lava tu rostro, para que tu ayuno no sea conocido por los hombres, sino por tu Padre que está en lo secreto; y tu Padre, que ve en lo secreto, te recompensará.
+  cierre: Palabra del Señor.

@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-02-24'
+celebracion: Miércoles de la II semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 18, 18-20
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Ellos dijeron: «¡Vengan, tramemos un plan contra Jeremías, porque no le faltará la instrucción al sacerdote, ni el consejo al sabio, ni la palabra al profeta! Vengan, inventemos algún cargo contra él, y no prestemos atención a sus palabras». ¡Préstame atención, Señor, y oye la voz de los que me acusan! ¿Acaso se devuelve mal por bien para que me hayan cavado una fosa? Recuerda que yo me presenté delante de ti para hablar en favor de ellos, para apartar de ellos tu furor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 31
+  estrofas: |-
+    Sácame de la red que me han tendido,
+    porque tú eres mi refugio.
+    Yo pongo mi vida en tus manos:
+    tú me rescatarás, Señor, Dios fiel.
+
+    Oigo los rumores de la gente
+    y amenazas por todas partes,
+    mientras se confabulan contra mí
+    y traman quitarme la vida.
+
+    Pero yo confío en ti, Señor,
+    y te digo: «Tú eres mi Dios,
+    mi destino está en tus manos».
+    Líbrame del poder de mis enemigos
+    y de aquellos que me persiguen.
+- tipo: Evangelio
+  cita: Mateo 20, 17-28
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando Jesús se dispuso a subir a Jerusalén, llevó consigo sólo a los Doce, y en el camino les dijo: «Ahora subimos a Jerusalén, donde el Hijo del hombre va a ser entregado a los sumos sacerdotes y a los escribas. Ellos lo condenarán a muerte y lo entregarán a los paganos para que sea maltratado, azotado y crucificado, pero al tercer día resucitará». Entonces la madre de los hijos de Zebedeo se acercó a Jesús, junto con sus hijos, y se postró ante él para pedirle algo.
+
+    «¿Qué quieres?», le preguntó Jesús. Ella le dijo: «Manda que mis dos hijos se sienten en tu Reino, uno a tu derecha y el otro a tu izquierda». «No saben lo que piden», respondió Jesús. «¿Pueden beber el cáliz que yo beberé?». «Podemos», le respondieron. «Está bien, les dijo Jesús, ustedes beberán mi cáliz. En cuanto a sentarse a mi derecha o a mi izquierda, no me toca a mí concederlo, sino que esos puestos son para quienes se los ha destinado mi Padre».
+
+    Al oír esto, los otros diez se indignaron contra los dos hermanos. Pero Jesús los llamó y les dijo: «Ustedes saben que los jefes de las naciones dominan sobre ellas y los poderosos les hacen sentir su autoridad. Entre ustedes no debe suceder así. Al contrario, el que quiera ser grande, que se haga servidor de ustedes; y el que quiera ser el primero que se haga su esclavo: como el Hijo del hombre, que no vino para ser servido, sino para servir y dar su vida en rescate por una multitud».
+  cierre: Palabra del Señor.

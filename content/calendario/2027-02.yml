@@ -1,0 +1,95 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-02
+titulo: Febrero 2027
+imagen: /media/calendario/2027-02.webp
+imagen_alt: 'Calendario de febrero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo un detalle de La Presentación en el templo, de Andrea Mantegna.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: Santa Brígida de Kildare
+  tipo: martirologio
+- dia: 2
+  nombre: Presentación del Señor
+  tipo: fiesta
+- dia: 3
+  nombre: San Blas y San Óscar
+  tipo: memoria-libre
+- dia: 4
+  nombre: San Gilberto de Sempringham
+  tipo: martirologio
+- dia: 5
+  nombre: Santa Águeda
+  tipo: memoria-obligatoria
+- dia: 6
+  nombre: San Pablo Miki y compañeros
+  tipo: memoria-obligatoria
+- dia: 7
+  nombre: V Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 8
+  nombre: San Jerónimo Emiliano y Santa Josefina Bakhita
+  tipo: memoria-libre
+- dia: 9
+  nombre: Santa Apolonia
+  tipo: martirologio
+- dia: 10
+  nombre: Miércoles de Ceniza
+  tipo: fiesta
+  detalle: Ayuno y abstinencia
+- dia: 11
+  nombre: Nuestra Señora de Lourdes
+  tipo: memoria-libre
+- dia: 12
+  nombre: San Benito de Aniane
+  tipo: martirologio
+- dia: 13
+  nombre: San Benigno de Todi
+  tipo: martirologio
+- dia: 14
+  nombre: I Domingo de Cuaresma
+  tipo: domingo
+- dia: 15
+  nombre: San Onésimo, discípulo
+  tipo: martirologio
+- dia: 16
+  nombre: Santa Juliana de Nicomedia
+  tipo: martirologio
+- dia: 17
+  nombre: Siete Santos Fundadores de los Servitas
+  tipo: memoria-libre
+- dia: 18
+  nombre: San Eladio de Toledo
+  tipo: martirologio
+- dia: 19
+  nombre: San Mansueto de Milán
+  tipo: martirologio
+- dia: 20
+  nombre: Santos Francisco y Jacinta Marto
+  tipo: martirologio
+- dia: 21
+  nombre: II Domingo de Cuaresma
+  tipo: domingo
+- dia: 22
+  nombre: Cátedra de San Pedro
+  tipo: fiesta
+- dia: 23
+  nombre: San Policarpo
+  tipo: memoria-libre
+- dia: 24
+  nombre: San Etelberto de Kent
+  tipo: martirologio
+- dia: 25
+  nombre: San Cesáreo Nacianceno
+  tipo: martirologio
+- dia: 26
+  nombre: San Alejandro de Alejandría
+  tipo: martirologio
+- dia: 27
+  nombre: San Gregorio de Narek
+  tipo: memoria-libre
+- dia: 28
+  nombre: III Domingo de Cuaresma
+  tipo: domingo
+draft: false

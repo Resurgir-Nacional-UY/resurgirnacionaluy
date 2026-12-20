@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-02-13'
+celebracion: Sábado después de Ceniza
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 58, 9b-14
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Si eliminas de ti todos los yugos, el gesto amenazador y la palabra maligna; si ofreces tu pan al hambriento y sacias al que vive en la penuria, tu luz se alzará en las tinieblas y tu oscuridad será como al mediodía. El Señor te guiará incesantemente, te saciará en los ardores del desierto y llenará tus huesos de vigor; tú serás como un jardín bien regado, como una vertiente de agua, cuyas aguas nunca se agotan.
+
+    Reconstruirás las ruinas antiguas, restaurarás los cimientos seculares, y te llamarán «Reparador de brechas», «Restaurador de moradas en ruinas». Si dejas de pisotear el sábado, de hacer tus negocios en mi día santo; si llamas al sábado «Delicioso» y al día santo del Señor «Honorable»; si lo honras absteniéndote de traficar, de entregarte a tus negocios y de hablar ociosamente, entonces te deleitarás en el Señor; yo te haré cabalgar sobre las alturas del país y te alimentaré con la herencia de tu padre Jacob, porque ha hablado la boca del Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 86
+  estrofas: |-
+    Inclina tu oído, Señor, respóndeme,
+    porque soy pobre y miserable;
+    protégeme, porque soy uno de tus fieles,
+    salva a tu servidor que en ti confía.
+
+    Tú eres mi Dios: ten piedad de mí, Señor,
+    porque te invoco todo el día;
+    reconforta el ánimo de tu servidor,
+    porque a ti, Señor, elevo mi alma.
+
+    Tú, Señor, eres bueno e indulgente,
+    rico en misericordia con aquellos que te invocan:
+    ¡atiende, Señor, a mi plegaria,
+    escucha la voz de mi súplica!
+- tipo: Evangelio
+  cita: Lucas 5, 27-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después Jesús salió y vio a un publicano llamado Leví, que estaba sentado junto a la mesa de recaudación de impuestos, y le dijo: «Sígueme». Él, dejándolo todo, se levantó y lo siguió. Leví ofreció a Jesús un gran banquete en su casa. Había numerosos publicanos y otras personas que estaban a la mesa con ellos. Los fariseos y los escribas murmuraban y decían a los discípulos de Jesús: «¿Por qué ustedes comen y beben con publicanos y pecadores?».
+
+    Pero Jesús tomó la palabra y les dijo: «No son los sanos que tienen necesidad del médico, sino los enfermos. Yo no he venido a llamar a los justos, sino a los pecadores, para que se conviertan».
+  cierre: Palabra del Señor.

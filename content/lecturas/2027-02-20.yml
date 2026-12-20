@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-02-20'
+celebracion: Sábado de la I semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 26, 16-19
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Hoy el Señor, tu Dios, te ordena practicar estos preceptos y estas leyes. Obsérvalas y practícalas con todo tu corazón y con toda tu alma. Hoy tú le has hecho declarar al Señor que él será tu Dios, y que tú, por tu parte, seguirás sus caminos, observarás sus preceptos, sus mandamientos y sus leyes, y escucharás su voz. Y el Señor hoy te ha hecho declarar que tú serás el pueblo de su propiedad exclusiva, como él te lo ha prometido, y que tú observarás todos sus mandamientos; que te hará superior –en estima, en renombre y en gloria– a todas las naciones que hizo; y que serás un pueblo consagrado al Señor, como él te lo ha prometido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Felices los que van por un camino intachable,
+    los que siguen la ley del Señor,
+    Felices los que cumplen sus prescripciones
+    y lo buscan de todo corazón.
+
+    Tú promulgaste tus mandamientos
+    para que se cumplieran íntegramente.
+    ¡Ojalá yo me mantenga firme
+    en la observancia de tus preceptos!
+
+    Te alabaré con un corazón recto,
+    cuando aprenda tus justas decisiones.
+    Quiero cumplir fielmente tus preceptos:
+    no me abandones del todo.
+- tipo: Evangelio
+  cita: Mateo 5, 43-48
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Ustedes han oído que se dijo: «Amarás a tu prójimo y odiarás a tu enemigo». Pero yo les digo: Amen a sus enemigos, rueguen por sus perseguidores; así serán hijos del Padre que está en el cielo, porque él hace salir el sol sobre malos y buenos y hace caer la lluvia sobre justos e injustos. Si ustedes aman solamente a quienes los aman, ¿qué recompensa merecen? ¿No hacen lo mismo los publicanos?
+
+    Y si saludan solamente a sus hermanos, ¿qué hacen de extraordinario? ¿No hacen lo mismo los paganos? Por lo tanto, sean perfectos como es perfecto el Padre que está en el cielo.
+  cierre: Palabra del Señor.

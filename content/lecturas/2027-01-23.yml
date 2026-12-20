@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-23'
+celebracion: Sábado de la II semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa María en sábado'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 9, 2-3. 11-14
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    En él se instaló un primer recinto, donde estaban el candelabro, la mesa y los panes de la oblación: era el lugar llamado Santo. Luego, detrás del segundo velo había otro recinto, llamado el Santo de los santos. Cristo, en cambio, ha venido como Sumo Sacerdote de los bienes futuros. Él, a través de una Morada más excelente y perfecta que la antigua –no construida por manos humanas, es decir, no de este mundo creado– entró de una vez por todas en el Santuario, no por la sangre de chivos y terneros, sino por su propia sangre, obteniéndonos así una redención eterna.
+
+    Porque si la sangre de chivos y toros y la ceniza de ternera, con que se rocía a los que están contaminados por el pecado, los santifica, obteniéndoles la pureza externa, ¡cuánto más la sangre de Cristo, que por obra del Espíritu eterno se ofreció sin mancha a Dios, purificará nuestra conciencia de las obras que llevan a la muerte, para permitirnos tributar culto al Dios viviente!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 47
+  estrofas: |-
+    Aplaudan, todos los pueblos,
+    aclamen a Dios con gritos de alegría;
+    porque el Señor, el Altísimo, es temible,
+    es el soberano de toda la tierra.
+
+    Dios asciende entre aclamaciones,
+    asciende al sonido de trompetas.
+    Canten, canten a nuestro Dios,
+    canten, canten a nuestro Rey:
+
+    Dios es el Rey de toda la tierra,
+    cántenle un hermoso himno.
+    Dios reina sobre las naciones,
+    Dios se sienta en su trono sagrado.
+- tipo: Evangelio
+  cita: Marcos 3, 20-21
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús regresó a la casa, y de nuevo se juntó tanta gente que ni siquiera podían comer. Cuando sus parientes se enteraron, salieron para llevárselo, porque decían: «Es un exaltado».
+  cierre: Palabra del Señor.

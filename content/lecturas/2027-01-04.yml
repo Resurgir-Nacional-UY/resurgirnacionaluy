@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-01-04'
+celebracion: Lunes después de la Epifanía
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 3, 22 – 4, 6
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Y él nos concederá todo cuanto le pidamos, porque cumplimos sus mandamientos y hacemos lo que le agrada. Su mandamiento es este: que creamos en el nombre de su Hijo Jesucristo, y nos amemos los unos a los otros como él nos ordenó. El que cumple sus mandamientos permanece en Dios, y Dios permanece en él; y sabemos que él permanece en nosotros, por el Espíritu que nos ha dado. Queridos míos, no crean a cualquiera que se considere inspirado: pongan a prueba su inspiración, para ver si procede de Dios, porque han aparecido en el mundo muchos falsos profetas.
+
+    En esto reconocerán al que está inspirado por Dios: todo el que confiesa a Jesucristo manifestado en la carne, procede de Dios. Y todo el que niega a Jesús, no procede de Dios, sino que está inspirado por el Anticristo, por el que ustedes oyeron decir que vendría y ya está en el mundo. Hijos míos, ustedes son de Dios y han vencido a esos falsos profetas, porque aquel que está en ustedes es más grande que el que está en el mundo.
+
+    Ellos son del mundo, por eso hablan el lenguaje del mundo y el mundo los escucha. Nosotros, en cambio, somos de Dios. El que conoce a Dios nos escucha, pero el que no es de Dios no nos escucha. Y en esto distinguiremos la verdadera de la falsa inspiración.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 2
+  estrofas: |-
+    Voy a proclamar el decreto del Señor:
+    Él me ha dicho: «Tú eres mi hijo,
+    yo te he engendrado hoy.
+    Pídeme, y te daré las naciones como herencia,
+    y como propiedad, los confines de la tierra».
+
+    Por eso, reyes, sean prudentes;
+    aprendan, gobernantes de la tierra.
+    Sirvan al Señor con temor;
+    temblando, ríndanle homenaje.
+- tipo: Evangelio
+  cita: Mateo 4, 12-17. 23-25
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando Jesús se enteró de que Juan había sido arrestado, se retiró a Galilea. Y, dejando Nazaret, se estableció en Cafarnaúm, a orillas del lago, en los confines de Zabulón y Neftalí, para que se cumpliera lo que había sido anunciado por el profeta Isaías: «¡Tierra de Zabulón, tierra de Neftalí, camino del mar, país de la Transjordania, Galilea de las naciones! El pueblo que se hallaba en tinieblas vio una gran luz; sobre los que vivían en las oscuras regiones de la muerte, se levantó una luz».
+
+    A partir de ese momento, Jesús comenzó a proclamar: «Conviértanse, porque el Reino de los Cielos está cerca». Jesús recorría toda la Galilea, enseñando en las sinagogas, proclamando la Buena Noticia del reino y curando todas las enfermedades y dolencias de la gente. Su fama se extendió por toda la Siria, y le llevaban a todos los enfermos, afligidos por diversas enfermedades y sufrimientos: endemoniados, epilépticos y paralíticos, y él los curaba.
+
+    Lo seguían grandes multitudes que llegaban a Galilea, de la Decápolis, de Jerusalén, de Judea y de la Transjordania.
+  cierre: Palabra del Señor.

@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-02-06'
+celebracion: Sábado de la IV semana del Tiempo Ordinario
+santo: 'Memoria obligatoria: San Pablo Miki y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 13, 15-17. 20-21
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Y por medio de él, ofrezcamos sin cesar a Dios un sacrificio de alabanza, es decir, el fruto de los labios que confiesan su Nombre. Hagan siempre el bien y compartan lo que poseen, porque esos son sacrificios agradables a Dios. Obedezcan con docilidad a quienes los dirigen, porque ellos se desvelan por ustedes, como quien tiene que dar cuenta. Así ellos podrán cumplir su deber con alegría y no penosamente, lo cual no les reportaría a ustedes ningún provecho.
+
+    Que el Dios de la paz –el mismo que resucitó de entre los muertos a nuestro Señor Jesús, el gran Pastor de las ovejas, por la sangre de una Alianza eterna– los capacite para cumplir su voluntad, practicando toda clase de bien. Que él haga en nosotros lo que es agradable a sus ojos, por Jesucristo, a quien sea la gloria por los siglos de los siglos. Amén.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 23
+  estrofas: |-
+    El Señor es mi pastor,
+    nada me puede faltar.
+    Él me hace descansar en verdes praderas,
+    me conduce a las aguas tranquilas
+    y repara mis fuerzas;
+
+    Me guía por el recto sendero,
+    por amor de su Nombre.
+    Aunque cruce por oscuras quebradas,
+    no temeré ningún mal,
+    porque tú estás conmigo:
+    tu vara y tu bastón me infunden confianza.
+
+    Tú preparas ante mí una mesa,
+    frente a mis enemigos;
+    unges con óleo mi cabeza
+    y mi copa rebosa.
+
+    Tu bondad y tu gracia me acompañan
+    a lo largo de mi vida;
+    y habitaré en la Casa del Señor,
+    por muy largo tiempo.
+- tipo: Evangelio
+  cita: Marcos 6, 30-34
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Los Apóstoles se reunieron con Jesús y le contaron todo lo que habían hecho y enseñado. Él les dijo: «Vengan ustedes solos a un lugar desierto, para descansar un poco». Porque era tanta la gente que iba y venía, que no tenían tiempo ni para comer. Entonces se fueron solos en la barca a un lugar desierto. Al verlos partir, muchos los reconocieron, y de todas las ciudades acudieron por tierra a aquel lugar y llegaron antes que ellos.
+
+    Al desembarcar, Jesús vio una gran muchedumbre y se compadeció de ella, porque eran como ovejas sin pastor, y estuvo enseñándoles largo rato.
+  cierre: Palabra del Señor.
