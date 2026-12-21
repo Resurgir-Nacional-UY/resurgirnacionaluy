@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-13'
+celebracion: Viernes de la XXVII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Gálatas 3, 7-14
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Reconozcan, entonces, que los verdaderos hijos de Abraham son los que tienen fe. La Escritura, previendo que Dios justificaría a los paganos por la fe, anticipó esta buena noticia a Abraham, prometiéndole: «En ti serán bendecidas todas las naciones». De esa manera, los que creen son los que participan de la bendición de Abraham, el creyente. En efecto, todos los que confían en las obras de la Ley están bajo una maldición, porque dice la Escritura: «Maldito sea el que no cumple fielmente todo lo que está escrito en el libro de la Ley».
+
+    Es evidente que delante de Dios nadie es justificado por la Ley, ya que el justo vivirá por la fe. La Ley no tiene en cuenta la fe, antes bien, el que observa sus preceptos vivirá por ellos. Cristo nos liberó de esta maldición de la Ley, haciéndose él mismo maldición por nosotros, porque también está escrito: «Maldito el que está colgado en el patíbulo». Y esto, para que la bendición de Abraham alcanzara a todos los paganos en Cristo Jesús, y nosotros recibiéramos por la fe el Espíritu prometido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 111
+  estrofas: |-
+    Doy gracias al Señor de todo corazón,
+    en la reunión y en la asamblea de los justos.
+    Grandes son las obras del Señor:
+    los que las aman desean comprenderlas.
+
+    Su obra es esplendor y majestad,
+    su justicia permanece para siempre.
+    Él hizo portentos memorables,
+    el Señor es bondadoso y compasivo.
+
+    Proveyó de alimento a sus fieles
+    y se acuerda eternamente de su alianza.
+    Manifestó a su pueblo el poder de sus obras,
+    dándole la herencia de las naciones.
+- tipo: Evangelio
+  cita: Lucas 11, 15-26
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Pero algunos de ellos decían: «Este expulsa a los demonios por el poder de Belzebul, el Príncipe de los demonios». Otros, para ponerlo a prueba, exigían de él un signo que viniera del cielo. Jesús, que conocía sus pensamientos, les dijo: «Un reino donde hay luchas internas va a la ruina y sus casas caen una sobre otra. Si Satanás lucha contra sí mismo, ¿cómo podrá subsistir su reino? Porque –como ustedes dicen– yo expulso a los demonios con el poder de Belzebul.
+
+    Si yo expulso a los demonios con el poder de Belzebul, ¿con qué poder los expulsan los discípulos de ustedes? Por eso, ustedes los tendrán a ellos como jueces. Pero si yo expulso a los demonios con la fuerza del dedo de Dios, quiere decir que el Reino de Dios ha llegado a ustedes. Cuando un hombre fuerte y bien armado hace guardia en su palacio, todas sus posesiones están seguras, pero si viene otro más fuerte que él y lo domina, le quita el arma en la que confiaba y reparte sus bienes.
+
+    El que no está conmigo, está contra mí; y el que no recoge conmigo, desparrama. Cuando el espíritu impuro sale de un hombre, vaga por lugares desiertos en busca de reposo, y al no encontrarlo, piensa: “Volveré a mi casa, de donde salí”. Cuando llega, la encuentra barrida y ordenada. Entonces va a buscar a otros siete espíritus peores que él; entran y se instalan allí. Y al final, ese hombre se encuentra peor que al principio».
+  cierre: Palabra del Señor.

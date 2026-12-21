@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-17'
+celebracion: Martes de la XXVIII semana del Tiempo Ordinario
+santo: 'Memoria: San Ignacio de Antioquía, obispo y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Gálatas 5, 1-6
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Esta es la libertad que nos ha dado Cristo. Manténganse firmes para no caer de nuevo bajo el yugo de la esclavitud. Yo mismo, Pablo, les digo: si ustedes se hacen circuncidar, Cristo no les servirá de nada. Les vuelvo a insistir: todos los que se circuncidan, están obligados a observar íntegramente la Ley. Si ustedes buscan la justicia por medio de la Ley, han roto con Cristo y quedan fuera del dominio de la gracia.
+
+    Porque a nosotros, el Espíritu, nos hace esperar por la fe los bienes de la justicia. En efecto, en Cristo Jesús, ya no cuenta la circuncisión ni la incircuncisión, sino la fe que obra por medio del amor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Que llegue hasta mí tu misericordia, Señor,
+    y tu salvación conforme a tu promesa.
+
+    No quites de mi boca la palabra verdadera,
+    porque puse mi esperanza en tus juicios.
+
+    Yo cumpliré fielmente tu ley:
+    lo haré siempre, eternamente.
+
+    Y caminaré por un camino espacioso,
+    porque busco tus preceptos.
+
+    Me deleitaré en tus mandamientos
+    que yo amo tanto.
+
+    Elevaré mis manos hacia tus mandamientos
+    y meditaré tus preceptos.
+    .
+- tipo: Evangelio
+  cita: Lucas 11, 37-41
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando terminó de hablar, un fariseo lo invitó a cenar a su casa. Jesús entró y se sentó a la mesa. El fariseo se extrañó de que no se lavara antes de comer. Pero el Señor le dijo: «¡Así son ustedes, los fariseos! Purifican por fuera la copa y el plato, y por dentro están llenos de voracidad y perfidia. ¡Insensatos! El que hizo lo de afuera, ¿no hizo también lo de adentro? Den más bien como limosna lo que tienen y todo será puro».
+  cierre: Palabra del Señor.

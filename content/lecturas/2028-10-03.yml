@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-03'
+celebracion: Martes de la XXVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Job 3, 1-3. 11-17. 20-23
+  presentacion: Lectura del libro de Job.
+  texto: |-
+    Después de esto, Job rompió el silencio y maldijo el día de su nacimiento. Tomó la palabra y exclamó: ¡Desaparezca el día en que nací y la noche que dijo: «Ha sido engendrado un varón»! ¿Por qué no me morí al nacer? ¿Por qué no expiré al salir del vientre materno? ¿Por qué me recibieron dos rodillas y dos pechos me dieron de mamar? Ahora yacería tranquilo estaría dormido y así descansaría, junto con los reyes y consejeros de la tierra que se hicieron construir mausoleos, o con los príncipes que poseían oro y llenaron de plata sus moradas.
+
+    O no existiría, como un aborto enterrado, como los niños que nunca vieron la luz. Allí, los malvados dejan de agitarse, allí descansan los que están extenuados. ¿Para qué dar a luz a un desdichado y la vida a los que están llenos de amargura, a los que ansían en vano la muerte y la buscan más que a un tesoro, a los que se alegrarían de llegar a la tumba y se llenarían de júbilo al encontrar un sepulcro, al hombre que se le cierra el camino y al que Dios cerca por todas partes?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 88
+  estrofas: |-
+    ¡Señor, mi Dios y mi salvador,
+    día y noche estoy clamando ante ti:
+    que mi plegaria llegue a tu presencia;
+    inclina tu oído a mi clamor!
+
+    Porque estoy saturado de infortunios,
+    y mi vida está al borde del Abismo;
+    me cuento entre los que bajaron a la tumba,
+    y soy como un hombre sin fuerzas.
+
+    Yo tengo mi lecho entre los muertos,
+    como los caídos que yacen en el sepulcro,
+    como aquellos en los que tú ya ni piensas,
+    porque fueron arrancados de tu mano.
+
+    Me has puesto en lo más hondo de la fosa,
+    en las regiones oscuras y profundas;
+    tu indignación pesa sobre mí,
+    y me estás ahogando con tu oleaje.
+- tipo: Evangelio
+  cita: Lucas 9, 51-56
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando estaba por cumplirse el tiempo de su elevación al cielo, Jesús se encaminó decididamente hacia Jerusalén y envió mensajeros delante de él. Ellos partieron y entraron en un pueblo de Samaría para prepararle alojamiento. Pero no lo recibieron porque se dirigía a Jerusalén. Cuando sus discípulos Santiago y Juan vieron esto, le dijeron: «Señor, ¿quieres que mandemos caer fuego del cielo para consumirlos?».
+
+    Pero él se dio vuelta y los reprendió. Y se fueron a otro pueblo.
+  cierre: Palabra del Señor.

@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-02'
+celebracion: Memoria de los Santos Ángeles Custodios
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 23, 20-23a
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Yo voy a enviar un ángel delante de ti, para que te proteja en el camino y te conduzca hasta el lugar que te he preparado. Respétalo y escucha su voz. No te rebeles contra él, porque no les perdonará las transgresiones, ya que mi Nombre está en él. Si tú escuchas realmente su voz y haces todo lo que te diga, seré enemigo de tus enemigos y adversario de tus adversarios. Entonces mi ángel irá delante de ti y te introducirá en el país de los amorreos, los hititas, los perizitas, los cananeos, los jivitas y los jebuseos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 91
+  estrofas: |-
+    Tú que vives al amparo del Altísimo
+    y resides a la sombra del Todopoderoso,
+    di al Señor: «Mi refugio y mi baluarte,
+    mi Dios, en quien confío».
+
+    Él te librará de la red del cazador
+    y de la peste perniciosa;
+    te cubrirá con sus plumas,
+    y hallarás un refugio bajo sus alas.
+
+    No temerás los terrores de la noche,
+    ni la flecha que vuela de día,
+    ni la peste que acecha en las tinieblas,
+    ni la plaga que devasta a pleno sol.
+
+    No te alcanzará ningún mal,
+    ninguna plaga se acercará a tu carpa,
+    porque él ha dado órdenes a sus ángeles
+    para que te cuiden en todos tus caminos.
+- tipo: Evangelio
+  cita: Mateo 18, 1-5. 10
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel momento los discípulos se acercaron a Jesús para preguntarle: «¿Quién es el más grande en el Reino de los Cielos?». Jesús llamó a un niño, lo puso en medio de ellos y dijo: «Les aseguro que si ustedes no cambian o no se hacen como niños, no entrarán en el Reino de los Cielos. Por lo tanto, el que se haga pequeño como este niño, será el más grande en el Reino de los Cielos.
+
+    El que recibe a uno de estos pequeños en mi Nombre, me recibe a mí mismo. Cuídense de despreciar a cualquiera de estos pequeños, porque les aseguro que sus ángeles en el cielo están constantemente en presencia de mi Padre celestial».
+  cierre: Palabra del Señor.

@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-12'
+celebracion: Jueves de la XXVII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Gálatas 3, 1-5
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Gálatas insensatos, ¿quién los ha seducido a ustedes, ante quienes fue presentada la imagen de Jesucristo crucificado? Una sola cosa quiero saber: ¿ustedes recibieron el Espíritu por las obras de la Ley o por haber creído en la predicación? ¿Han sido tan insensatos que llegaron al extremo de comenzar por el Espíritu, para acabar ahora en la carne? ¿Habrá sido en vano que recibieron tantos favores? ¡Ojalá no haya sido en vano!
+
+    Aquel que les prodiga el Espíritu y está obrando milagros entre ustedes, ¿lo hace por las obras de la Ley o porque han creído en la predicación?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Lucas 1
+  estrofas: |-
+    Y nos ha dado un poderoso Salvador en la casa de David, su servidor,
+    como lo había anunciado mucho tiempo antes, por boca de sus santos profetas,
+
+    Para salvarnos de nuestros enemigos y de las manos de todos los que nos odian.
+    Así tuvo misericordia de nuestros padres y se acordó de su santa Alianza,
+
+    Del juramento que hizo a nuestro padre Abraham
+    de concedernos que, libres de temor, arrancados de las manos de nuestros enemigos,
+    lo sirvamos en santidad y justicia, bajo su mirada, durante toda nuestra vida.
+- tipo: Evangelio
+  cita: Lucas 11, 5-13
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús agregó: «Supongamos que alguno de ustedes tiene un amigo y recurre a él a medianoche, para decirle: “Amigo, préstame tres panes, porque uno de mis amigos llegó de viaje y no tengo nada que ofrecerle”, y desde adentro él le responde: “No me fastidies; ahora la puerta está cerrada, y mis hijos y yo estamos acostados. No puedo levantarme para dártelos”. Yo les aseguro que aunque él no se levante para dárselos por ser su amigo, se levantará al menos a causa de su insistencia y le dará todo lo necesario.
+
+    También les aseguro: pidan y se les dará, busquen y encontrarán, llamen y se les abrirá. Porque el que pide, recibe; el que busca, encuentra; y al que llama, se le abre. ¿Hay entre ustedes algún padre que da a su hijo una piedra cuando le pide pan? ¿Y si le pide un pescado, le dará en su lugar una serpiente? ¿Y si le pide un huevo, le dará un escorpión? Si ustedes, que son malos, saben dar cosas buenas a sus hijos, cuánto más el Padre del cielo dará el Espíritu Santo a aquellos que se lo pidan».
+  cierre: Palabra del Señor.

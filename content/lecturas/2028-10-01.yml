@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-01'
+celebracion: XXVI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Amós 6, 1a. 4-7
+  presentacion: Lectura de la profecía de Amós.
+  texto: |-
+    ¡Ay de los que se sienten seguros en Sión y de los que viven confiados en la montaña de Samaría! Acostados en lechos de marfil y apoltronados en sus divanes, comen los corderos del rebaño y los terneros sacados del establo. Improvisan al son del arpa, y como David, inventan instrumentos musicales; beben el vino en grandes copas y se ungen con los mejores aceites, pero no se afligen por la ruina de José.
+
+    Por eso, ahora irán al cautiverio al frente de los deportados, y se terminará la orgía de los libertinos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 146
+  estrofas: |-
+    Él mantiene su fidelidad para siempre,
+    hace justicia a los oprimidos
+    y da pan a los hambrientos.
+    El Señor libera a los cautivos.
+
+    Abre los ojos de los ciegos
+    y endereza a los que están encorvados;
+    el Señor ama a los justos.
+    El Señor protege a los extranjeros.
+
+    Sustenta al huérfano y a la viuda
+    y entorpece el camino de los malvados.
+    El Señor reina eternamente,
+    reina tu Dios, Sión,
+    a lo largo de las generaciones.
+- tipo: Segunda lectura
+  cita: 1 Timoteo 6, 11-16
+  presentacion: Lectura de la primera carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    En lo que a ti concierne, hombre de Dios, huye de todo esto. Practica la justicia, la piedad, la fe, el amor, la constancia, la bondad. Pelea el buen combate de la fe, conquista la Vida eterna, a la que has sido llamado y en vista de la cual hiciste una magnífica profesión de fe, en presencia de numerosos testigos. Yo te ordeno delante de Dios, que da vida a todas las cosas, y delante de Cristo Jesús, que dio buen testimonio ante Poncio Pilato: observa lo que está prescrito, manteniéndote sin mancha e irreprensible hasta la Manifestación de nuestro Señor Jesucristo, Manifestación que hará aparecer a su debido tiempo el bienaventurado y único Soberano, el Rey de los reyes y Señor de los señores, el único que posee la inmortalidad y habita en una luz inaccesible, a quien ningún hombre vio ni puede ver. ¡A él sea el honor y el poder para siempre! Amén.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 16, 19-31
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Había un hombre rico que se vestía de púrpura y lino finísimo y cada día hacía espléndidos banquetes. A su puerta, cubierto de llagas, yacía un pobre llamado Lázaro, que ansiaba saciarse con lo que caía de la mesa del rico; y hasta los perros iban a lamer sus llagas. El pobre murió y fue llevado por los ángeles al seno de Abraham. El rico también murió y fue sepultado. En la morada de los muertos, en medio de los tormentos, levantó los ojos y vio de lejos a Abraham, y a Lázaro junto a él.
+
+    Entonces exclamó: “Padre Abraham, ten piedad de mí y envía a Lázaro para que moje la punta de su dedo en el agua y refresque mi lengua, porque estas llamas me atormentan”. “Hijo mío, respondió Abraham, recuerda que has recibido tus bienes en vida y Lázaro, en cambio, recibió males; ahora él encuentra aquí su consuelo, y tú, el tormento. Además, entre ustedes y nosotros se abre un gran abismo. De manera que los que quieren pasar de aquí hasta allí no pueden hacerlo, y tampoco se puede pasar de allí hasta aquí”.
+
+    El rico contestó: “Te ruego entonces, padre, que envíes a Lázaro a la casa de mi padre, porque tengo cinco hermanos: que él los prevenga, no sea que ellos también caigan en este lugar de tormento”. Abraham respondió: “Tienen a Moisés y a los Profetas; que los escuchen”. “No, padre Abraham, insistió el rico. Pero si alguno de los muertos va a verlos, se arrepentirán”. Pero Abraham respondió: “Si no escuchan a Moisés y a los Profetas, aunque resucite alguno de entre los muertos, tampoco se convencerán”».
+  cierre: Palabra del Señor.
