@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-09'
+celebracion: Viernes de la XIV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Agustín Zhao Rong, presbítero, y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 46, 1-7. 28-30
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Israel partió llevándose todos sus bienes. Cuando llegó a Berseba, ofreció sacrificios al Dios de su padre Isaac. Dios dijo a Israel en una visión nocturna: «¡Jacob, Jacob!». Él respondió: «Aquí estoy». Dios continuó: «Yo soy Dios, el Dios de tu padre. No tengas miedo de bajar a Egipto, porque allí haré de ti una gran nación. Yo bajaré contigo a Egipto, y después yo mismo te haré volver; y las manos de José cerrarán tus ojos».
+
+    Cuando Jacob salió de Berseba, los hijos de Israel hicieron subir a su padre, junto con sus hijos y sus mujeres, en los carros que el Faraón había enviado para trasladarlos. Ellos se llevaron también su ganado y las posesiones que habían adquirido en Canaán. Así llegaron a Egipto, Jacob y toda su familia –sus hijos y sus nietos, sus hijas y sus nietas– porque él había llevado consigo a todos sus descendientes.
+
+    Israel hizo que Judá se le adelantara y fuera a ver a José, para anunciarle su llegada a Gosen. Cuando llegaron a la región de Gosen, José hizo enganchar su carruaje y subió hasta allí para encontrarse con su padre Israel. Apenas este apareció ante él, José lo estrechó entre sus brazos, y lloró un largo rato, abrazado a su padre. Entonces Israel dijo a José: «Ahora sí que puedo morir, porque he vuelto a ver tu rostro y que vives todavía».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 37
+  estrofas: |-
+    Confía en el Señor y practica el bien;
+    habita en la tierra y vive tranquilo:
+    que el Señor sea tu único deleite,
+    y él colmará los deseos de tu corazón.
+
+    El Señor se preocupa de los buenos
+    y su herencia permanecerá para siempre;
+    no desfallecerán en los momentos de penuria,
+    y en los tiempos de hambre quedarán saciados.
+
+    Aléjate del mal, practica el bien,
+    y siempre tendrás una morada,
+    porque el Señor ama la justicia
+    y nunca abandona a sus fieles.
+    Los impíos serán aniquilados
+    y su descendencia quedará extirpada.
+
+    La salvación de los justos viene del Señor,
+    él es su refugio en el momento del peligro;
+    el Señor los ayuda y los libera,
+    los salva porque confiaron en él.
+- tipo: Evangelio
+  cita: Mateo 10, 16-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Yo los envío como a ovejas en medio de lobos: sean entonces astutos como serpientes y sencillos como palomas. Cuídense de los hombres, porque los entregarán a los tribunales y los azotarán en las sinagogas. A causa de mí, serán llevados ante gobernadores y reyes, para dar testimonio delante de ellos y de los paganos. Cuando los entreguen, no se preocupen de cómo van a hablar o qué van a decir: lo que deban decir se les dará a conocer en ese momento, porque no serán ustedes los que hablarán, sino que el Espíritu de su Padre hablará en ustedes.
+
+    El hermano entregará a su hermano para que sea condenado a muerte, y el padre a su hijo; los hijos se rebelarán contra sus padres y los harán morir. Ustedes serán odiados por todos a causa de mi Nombre, pero aquel que persevere hasta el fin se salvará. Cuando los persigan en una ciudad, huyan a otra, y si los persiguen en esta, huyan a una tercera. Les aseguro que no acabarán de recorrer las ciudades de Israel, antes que llegue el Hijo del hombre.
+  cierre: Palabra del Señor.

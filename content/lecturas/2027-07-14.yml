@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-14'
+celebracion: Miércoles de la XV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Camilo de Lelis, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 3, 1-6. 9-12
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Moisés, que apacentaba las ovejas de su suegro Jetró, el sacerdote de Madián, llevó una vez el rebaño más allá del desierto y llegó a la montaña de Dios, al Horeb. Allí se le apareció el Ángel del Señor en una llama de fuego, que salía de en medio de la zarza. Al ver que la zarza ardía sin consumirse, Moisés pensó: «Voy a observar este grandioso espectáculo. ¿Por qué será que la zarza no se consume?».
+
+    Cuando el Señor vio que él se apartaba del camino para mirar, lo llamó desde la zarza, diciendo: «¡Moisés, Moisés!». «Aquí estoy», respondió él. Entonces Dios le dijo: «No te acerques hasta aquí. Quítate las sandalias, porque el suelo que estás pisando es una tierra santa». Luego siguió diciendo: «Yo soy el Dios de tu padre, el Dios de Abraham, el Dios de Isaac y el Dios de Jacob». Moisés se cubrió el rostro porque tuvo miedo de ver a Dios.
+
+    El Señor dijo: «El clamor de los israelitas ha llegado hasta mí y he visto cómo son oprimidos por los egipcios. Ahora ve, yo te envío al Faraón para que saques de Egipto a mi pueblo, a los israelitas». Pero Moisés dijo a Dios: «¿Quién soy yo para presentarme ante el Faraón y hacer salir de Egipto a los israelitas?». «Yo estaré contigo –le dijo Dios– y esta es la señal de que soy yo el que te envía: después que hagas salir de Egipto al pueblo, ustedes darán culto a Dios en esta montaña».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Bendice al Señor, alma mía,
+    que todo mi ser bendiga a su santo Nombre;
+    bendice al Señor, alma mía,
+    y nunca olvides sus beneficios.
+
+    Él perdona todas tus culpas
+    y cura todas tus dolencias;
+    rescata tu vida del sepulcro,
+    te corona de amor y de ternura.
+
+    El Señor hace obras de justicia
+    y otorga el derecho a los oprimidos;
+    él mostró sus caminos a Moisés
+    y sus proezas al pueblo de Israel.
+- tipo: Evangelio
+  cita: Mateo 11, 25-27
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En esa oportunidad, Jesús dijo: «Te alabo, Padre, Señor del cielo y de la tierra, por haber ocultado estas cosas a los sabios y a los prudentes y haberlas revelado a los pequeños. Sí, Padre, porque así lo has querido. Todo me ha sido dado por mi Padre, y nadie conoce al Hijo sino el Padre, así como nadie conoce al Padre sino el Hijo y aquel a quien el Hijo se lo quiera revelar».
+  cierre: Palabra del Señor.

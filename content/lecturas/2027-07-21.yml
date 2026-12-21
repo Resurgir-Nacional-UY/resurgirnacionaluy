@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-21'
+celebracion: Miércoles de la XVI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Lorenzo de Brindis, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 16, 1-5. 9-15
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Luego partieron de Elim, y el día quince del segundo mes después de su salida de Egipto, toda la comunidad de los israelitas llegó al desierto de Sin, que está entre Elim y el Sinaí. En el desierto, los israelitas comenzaron a protestar contra Moisés y Aarón. «Ojalá el Señor nos hubiera hecho morir en Egipto –les decían– cuando nos sentábamos delante de las ollas de carne y comíamos pan hasta saciarnos. Porque ustedes nos han traído a este desierto para matar de hambre a toda esta asamblea».
+
+    Entonces el Señor dijo a Moisés: «Yo haré caer pan para ustedes desde lo alto del cielo, y el pueblo saldrá cada día a recoger su ración diaria. Así los pondré a prueba, para ver si caminan o no de acuerdo con mi ley. El sexto día de la semana, cuando preparen lo que hayan juntado, tendrán el doble de lo que recojan cada día». Moisés dijo a Aarón: «Da esta orden a toda la comunidad de los israelitas: “Preséntense ante el Señor, porque él ha escuchado sus protestas”».
+
+    Mientras Aarón les estaba hablando, ellos volvieron su mirada hacia el desierto, y la gloria del Señor se apareció en la nube. Y el Señor dijo a Moisés: «Yo escuché las protestas de los israelitas. Por eso, háblales en estos términos: “A la hora del crepúsculo ustedes comerán carne, y por la mañana se hartarán de pan. Así sabrán que yo, el Señor, soy su Dios”». Efectivamente, aquella misma tarde se levantó una bandada de codornices que cubrieron el campamento; y a la mañana siguiente había una capa de rocío alrededor de él.
+
+    Cuando esta se disipó, apareció sobre la superficie del desierto una cosa tenue y granulada, fina como la escarcha sobre la tierra. Al verla, los israelitas se preguntaron unos a otros: «¿Qué es esto?». Porque no sabían lo que era. Entonces Moisés les explicó: «Este es el pan que el Señor les ha dado como alimento».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 78
+  estrofas: |-
+    Tentaron a Dios en sus corazones,
+    pidiendo comida a su antojo.
+    Hablaron contra Dios, diciendo:
+    «¿Acaso tiene Dios poder suficiente
+    para preparar una mesa en el desierto?»
+
+    Entonces mandó a las nubes en lo alto
+    y abrió las compuertas del cielo:
+    hizo llover sobre ellos el maná,
+    les dio como alimento un trigo celestial.
+
+    Todos comieron pan de ángeles,
+    les dio comida hasta saciarlos.
+    Hizo soplar desde el cielo el viento del este,
+    atrajo con su poder el viento del sur.
+
+    Hizo llover sobre ellos carne como polvo
+    y pájaros como arena del mar:
+    los dejó caer en medio del campamento,
+    alrededor de sus carpas.
+- tipo: Evangelio
+  cita: Mateo 13, 1-9
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Aquel día, Jesús salió de la casa y se sentó a orillas del mar. Una gran multitud se reunió junto a él, de manera que debió subir a una barca y sentarse en ella, mientras la multitud permanecía en la costa. Entonces él les habló extensamente por medio de parábolas. Les decía: «El sembrador salió a sembrar. Al esparcir las semillas, algunas cayeron al borde del camino y los pájaros las comieron.
+
+    Otras cayeron en terreno pedregoso, donde no había mucha tierra, y brotaron en seguida, porque la tierra era poco profunda; pero cuando salió el sol, se quemaron y, por falta de raíz, se secaron. Otras cayeron entre espinas, y estas, al crecer, las ahogaron. Otras cayeron en tierra buena y dieron fruto: unas cien, otras sesenta, otras treinta. ¡El que tenga oídos, que oiga!».
+  cierre: Palabra del Señor.

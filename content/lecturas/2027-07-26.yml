@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-26'
+celebracion: Lunes de la XVII semana del Tiempo Ordinario
+santo: 'Memoria: Santos Joaquín y Ana, padres de la Santísima Virgen María'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 44, 1. 10-15
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Elogiemos a los hombres ilustres, a los antepasados de nuestra raza. No sucede así con aquellos, los hombres de bien, cuyas obras de justicia no han sido olvidadas. Con su descendencia se perpetúa la rica herencia que procede de ellos. Su descendencia fue fiel a las alianzas y también sus nietos, gracias a ellos. Su descendencia permanecerá para siempre, y su gloria no se extinguirá.
+
+    Sus cuerpos fueron sepultados en paz, y su nombre sobrevive a través de las generaciones. Los pueblos proclaman su sabiduría, y la asamblea anuncia su alabanza.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 132
+  estrofas: |-
+    El Señor hizo un juramento a David,
+    una firme promesa, de la que no se retractará:
+    «Yo pondré sobre tu trono
+    a uno de tus descendientes».
+
+    Porque el Señor eligió a Sión,
+    y la deseó para que fuera su Morada.
+    «Este es mi Reposo para siempre;
+    aquí habitaré, porque lo he deseado».
+
+    «Allí haré germinar el poder de David:
+    yo preparé una lámpara para mi ungido.
+    Cubriré de vergüenza a sus enemigos,
+    y su insignia real florecerá sobre él».
+- tipo: Evangelio
+  cita: Mateo 13, 16-17
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Felices, en cambio, los ojos de ustedes, porque ven; felices sus oídos, porque oyen. Les aseguro que muchos profetas y justos desearon ver lo que ustedes ven y no lo vieron, oír lo que ustedes oyen, y no lo oyeron.
+  cierre: Palabra del Señor.

@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-07'
+celebracion: Miércoles de la XIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 41, 55-57; 42, 5-7. 17-24a
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Cuando también los egipcios y el pueblo sintieron hambre, y el pueblo pidió a gritos al Faraón que le diera de comer, este respondió: «Vayan a ver a José y hagan lo que él les diga». Como el hambre se había extendido por todo el país, José abrió los graneros y distribuyó raciones a los egipcios, ya que el hambre se hacía cada vez más intensa. Y de todas partes iban a Egipto a comprar cereales a José, porque el hambre asolaba toda la tierra.
+
+    Así llegaron los hijos de Israel en medio de otra gente que también iba a procurarse víveres, porque en Canaán se pasaba hambre. José tenía plenos poderes sobre el país y distribuía raciones a toda la población. Sus hermanos se presentaron ante él y se postraron con el rostro en tierra. Al verlos, él los reconoció en seguida, pero los trató como si fueran extraños y les habló duramente. «¿De dónde vienen?», les preguntó. Ellos respondieron: «Venimos de Canaán para abastecernos de víveres».
+
+    E inmediatamente, los puso bajo custodia durante tres días. Al tercer día, José les dijo: «Si quieren salvar la vida, hagan lo que les digo, porque yo soy un hombre temeroso de Dios. Para probar que ustedes son sinceros, uno de sus hermanos quedará como rehén en la prisión donde están bajo custodia, mientras el resto llevará los víveres, para aliviar el hambre de sus familias. Después me traerán a su hermano menor. Así se pondrá de manifiesto que ustedes han dicho la verdad y no morirán». Ellos estuvieron de acuerdo.
+
+    Pero en seguida comenzaron a decirse unos a otros: «¡Verdaderamente estamos expiando lo que hicimos contra nuestro hermano! Porque nosotros vimos su angustia cuando nos pedía que tuviéramos compasión, y no quisimos escucharlo. Por eso nos sucede esta desgracia». Rubén les respondió: «¿Acaso no les advertí que no cometieran ese delito contra el muchacho? Pero ustedes no quisieron hacer caso, y ahora se nos pide cuenta de su sangre».
+
+    Ellos ignoraban que José los entendía, porque antes habían hablado por medio de un intérprete. José se alejó de ellos para llorar.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    Alaben al Señor con la cítara,
+    toquen en su honor el arpa de diez cuerdas;
+    entonen para él un canto nuevo,
+    toquen con arte, profiriendo aclamaciones.
+
+    El Señor frustra el designio de las naciones
+    y deshace los planes de los pueblos,
+    pero el designio del Señor permanece para siempre,
+    y sus planes, a lo largo de las generaciones.
+
+    Los ojos del Señor están fijos sobre sus fieles,
+    sobre los que esperan en su misericordia,
+    para librar sus vidas de la muerte
+    y sustentarlos en el tiempo de indigencia.
+- tipo: Evangelio
+  cita: Mateo 10, 1-7
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús convocó a sus doce discípulos y les dio el poder de expulsar a los espíritus impuros y de curar cualquier enfermedad o dolencia. Los nombres de los doce Apóstoles son: en primer lugar, Simón, de sobrenombre Pedro, y su hermano Andrés; luego, Santiago, hijo de Zebedeo, y su hermano Juan; Felipe y Bartolomé; Tomás y Mateo, el publicano; Santiago, hijo de Alfeo, y Tadeo; Simón, el Cananeo, y Judas Iscariote, el mismo que lo entregó.
+
+    A estos Doce, Jesús los envió con las siguientes instrucciones: «No vayan a regiones paganas, ni entren en ninguna ciudad de los samaritanos. Vayan, en cambio, a las ovejas perdidas del pueblo de Israel. Por el camino, proclamen que el Reino de los Cielos está cerca».
+  cierre: Palabra del Señor.
