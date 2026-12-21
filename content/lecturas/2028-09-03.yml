@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-03'
+celebracion: XXII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 3, 17-18. 20. 28-29
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Hijo mío, realiza tus obras con modestia y serás amado por los que agradan a Dios. Cuanto más grande seas, más humilde debes ser, y así obtendrás el favor del Señor, porque el poder del Señor es grande y él es glorificado por los humildes. No hay remedio para el mal del orgulloso, porque una planta maligna ha echado raíces en él. El corazón inteligente medita los proverbios y el sabio desea tener un oído atento.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 68
+  estrofas: |-
+    Pero los justos se regocijan,
+    gritan de gozo delante de Dios
+    y se llenan de alegría.
+    ¡Canten a Dios,
+    entonen un himno a su Nombre!
+    ¡Abranle paso al que cabalga sobre las nubes!
+
+    Dios en su santa Morada
+    es padre de los huérfanos y defensor de las viudas:
+    él instala en un hogar a los solitarios
+    y hace salir con felicidad a los cautivos,
+
+    Tú derramaste una lluvia generosa, Señor:
+    tu herencia estaba exhausta y tú la reconfortaste;
+    allí se estableció tu familia,
+    y tú, Señor, la afianzarás
+    por tu bondad para con el pobre.
+- tipo: Segunda lectura
+  cita: Hebreos 12, 18-19. 22-24a
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Ustedes, en efecto, no se han acercado a algo tangible: fuego ardiente, oscuridad, tinieblas, tempestad, sonido de trompeta, y un estruendo tal de palabras, que aquellos que lo escuchaban no quisieron que se les siguiera hablando. Ustedes, en cambio, se han acercado a la montaña de Sión, a la Ciudad del Dios viviente, a la Jerusalén celestial, a una multitud de ángeles, a una fiesta solemne, a la asamblea de los primogénitos cuyos nombres están escritos en el cielo. Se han acercado a Dios, que es el Juez del universo, y a los espíritus de los justos que ya han llegado a la perfección, a Jesús, el mediador de la Nueva Alianza.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 14, 1. 7-14
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un sábado, Jesús entró a comer en casa de uno de los principales fariseos. Ellos lo observaban atentamente. Y al notar cómo los invitados buscaban los primeros puestos, les dijo esta parábola: «Si te invitan a un banquete de bodas, no te coloques en el primer lugar, porque puede suceder que haya sido invitada otra persona más importante que tú, y cuando llegue el que los invitó a los dos, tenga que decirte: “Déjale el sitio”, y así, lleno de vergüenza, tengas que ponerte en el último lugar.
+
+    Al contrario, cuando te inviten, ve a colocarte en el último sitio, de manera que cuando llegue el que te invitó, te diga: “Amigo, acércate más”, y así quedarás bien delante de todos los invitados. Porque todo el que ensalza será humillado, y el que se humilla será ensalzado». Después dijo al que lo había invitado: «Cuando des un almuerzo o una cena, no invites a tus amigos, ni a tus hermanos, ni a tus parientes, ni a los vecinos ricos, no sea que ellos te inviten a su vez, y así tengas tu recompensa.
+
+    Al contrario, cuando des un banquete, invita a los pobres, a los lisiados, a los paralíticos, a los ciegos. ¡Feliz de ti, porque ellos no tienen cómo retribuirte, y así tendrás tu recompensa en la resurrección de los justos!».
+  cierre: Palabra del Señor.

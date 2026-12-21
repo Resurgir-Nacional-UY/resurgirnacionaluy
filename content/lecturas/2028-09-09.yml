@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-09'
+celebracion: Sábado de la XXII semana del Tiempo Ordinario
+santo: 'Memoria: San Pedro Claver, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 4, 6b-15
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Aprendan de nosotros el refrán: «No vayamos más allá de lo que está escrito», y así nadie tome partido orgullosamente en favor de uno contra otro. En efecto, ¿con qué derecho te distingues de los demás? ¿Y qué tienes que no hayas recibido? Y si lo has recibido, ¿por qué te glorías como si no lo hubieras recibido? ¡Será que ustedes ya están satisfechos! ¡Será que se han enriquecido o que se han convertido en reyes, sin necesidad de nosotros! ¡Ojalá que así fuera, para que nosotros pudiéramos reinar con ustedes!
+
+    Pienso que a nosotros, los Apóstoles, Dios nos ha puesto en el último lugar, como condenados a muerte, ya que hemos llegado a ser un espectáculo para el mundo, para los ángeles y los hombres. Nosotros somos tenidos por necios, a causa de Cristo, y en cambio, ustedes son sensatos en Cristo. Nosotros somos débiles, y ustedes, fuertes. Ustedes gozan de prestigio, y nosotros somos despreciados.
+
+    Hasta ahora sufrimos hambre, sed y frío. Somos maltratados y vivimos errantes. Nos agotamos, trabajando con nuestras manos. Nos insultan y deseamos el bien. Padecemos persecución y la soportamos. Nos calumnian y consolamos a los demás. Hemos llegado a ser como la basura del mundo, objeto de desprecio para todos hasta el día de hoy. No les escribo estas cosas para avergonzarlos, sino para reprenderlos como a hijos muy queridos.
+
+    Porque, aunque tengan diez mil preceptores en Cristo, no tienen muchos padres: soy yo el que los ha engendrado en Cristo Jesús, mediante la predicación de la Buena Noticia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    El Señor es justo en todos sus caminos
+    y bondadoso en todas sus acciones.
+    El Señor está cerca de aquellos que lo invocan,
+    de aquellos que lo invocan de verdad;
+
+    Cumple los deseos de sus fieles,
+    escucha su clamor y los salva;
+    el Señor protege a todos sus amigos
+    y destruye a los malvados.
+
+    Mi boca proclamará la alabanza del Señor:
+    que todos los vivientes bendigan su santo Nombre,
+    desde ahora y para siempre.
+- tipo: Evangelio
+  cita: Lucas 6, 1-5
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un sábado, en que Jesús atravesaba unos sembrados, sus discípulos arrancaban espigas y, frotándolas entre las manos, las comían. Algunos fariseos les dijeron: «¿Por qué ustedes hacen lo que no está permitido en sábado?». Jesús les respondió: «¿Ni siquiera han leído lo que hizo David cuando él y sus compañeros tuvieron hambre, cómo entró en la Casa de Dios y, tomando los panes de la ofrenda, que sólo pueden comer los sacerdotes, comió él y dio de comer a sus compañeros?».
+
+    Después les dijo: «El Hijo del hombre es dueño del sábado».
+  cierre: Palabra del Señor.
