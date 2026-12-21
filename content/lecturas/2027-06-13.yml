@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-13'
+celebracion: XI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 17, 22-24
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Así habla el Señor: Yo también tomaré la copa de un gran cedro, cortaré un brote de la más alta de sus ramas, y lo plantaré en una montaña muy elevada: lo plantaré en la montaña más alta de Israel. Él echará ramas y producirá frutos, y se convertirá en un magnífico cedro. Pájaros de todas clases anidarán en él, habitarán a la sombra de sus ramas. Y todos los árboles del campo sabrán que yo, el Señor, humillo al árbol elevado y exalto al árbol humillado, hago secar el árbol verde y reverdecer al árbol seco. Yo, el Señor, lo he dicho y lo haré.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 92
+  estrofas: |-
+    Es bueno dar gracias al Señor,
+    y cantar, Dios Altísimo, a tu Nombre;
+    proclamar tu amor de madrugada,
+    y tu fidelidad en las vigilias de la noche.
+
+    El justo florecerá como la palmera,
+    crecerá como los cedros del Líbano:
+    trasplantado en la Casa del Señor,
+    florecerá en los atrios de nuestro Dios.
+
+    En la vejez seguirá dando frutos,
+    se mantendrá fresco y frondoso,
+    para proclamar qué justo es el Señor,
+    mi Roca, en quien no existe la maldad.
+- tipo: Segunda lectura
+  cita: 2 Corintios 5, 6-10
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Por eso, nos sentimos plenamente seguros, sabiendo que habitar en este cuerpo es vivir en el exilio, lejos del Señor; porque nosotros caminamos en la fe y todavía no vemos claramente. Sí, nos sentimos plenamente seguros, y por eso, preferimos dejar este cuerpo para estar junto al Señor; en definitiva, sea que vivamos en este cuerpo o fuera de él, nuestro único deseo es agradarlo.
+
+    Porque todos debemos comparecer ante el tribunal de Cristo, para que cada uno reciba, de acuerdo con sus obras buenas o malas, lo que mereció durante su vida mortal.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 4, 26-34
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y decía: «El Reino de Dios es como un hombre que echa la semilla en la tierra: sea que duerma o se levante, de noche y de día, la semilla germina y va creciendo, sin que él sepa cómo. La tierra por sí misma produce primero un tallo, luego una espiga, y al fin grano abundante en la espiga. Cuando el fruto está a punto, él aplica en seguida la hoz, porque ha llegado el tiempo de la cosecha».
+
+    También decía: «¿Con qué podríamos comparar el Reino de Dios? ¿Qué parábola nos servirá para representarlo? Se parece a un grano de mostaza. Cuando se la siembra, es la más pequeña de todas las semillas de la tierra, pero, una vez sembrada, crece y llega a ser la más grande de todas las hortalizas, y extiende tanto sus ramas que los pájaros del cielo se cobijan a su sombra». Y con muchas parábolas como estas les anunciaba la Palabra, en la medida en que ellos podían comprender.
+
+    No les hablaba sino en parábolas, pero a sus propios discípulos, en privado, les explicaba todo.
+  cierre: Palabra del Señor.

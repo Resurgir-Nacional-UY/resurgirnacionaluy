@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-21'
+celebracion: Lunes de la XII semana del Tiempo Ordinario
+santo: 'Memoria: San Luis Gonzaga, religioso'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 12, 1-9
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    El Señor dijo a Abram: «Deja tu tierra natal y la casa de tu padre, y ve al país que yo te mostraré. Yo haré de ti una gran nación y te bendeciré; engrandeceré tu nombre y serás una bendición. Bendeciré a los que te bendigan y maldeciré al que te maldiga, y por ti se bendecirán todos los pueblos de la tierra». Abram partió, como el Señor se lo había ordenado, y Lot se fue con él. Cuando salió de Jarán, Abram tenía setenta y cinco años.
+
+    Tomó a su esposa Sarai, a su sobrino Lot, con todos los bienes que habían adquirido y todas las personas que habían reunido en Jarán, y se encaminaron hacia la tierra de Canaán. Al llegar a Canaán, Abram recorrió el país hasta el lugar santo de Siquem, hasta la encina de Moré. En ese tiempo, los cananeos ocupaban el país. Entonces el Señor se apareció a Abram y le dijo: «Yo daré esta tierra a tu descendencia». Allí Abram erigió un altar al Señor, que se le había aparecido.
+
+    Después se trasladó hasta la región montañosa que está al este de Betel, que quedaba al oeste, y Ai, al este. También allí erigió un altar al Señor e invocó su Nombre. Luego siguió avanzando por etapas hasta el Négueb.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    ¡Feliz la nación cuyo Dios es el Señor,
+    el pueblo que él se eligió como herencia!
+    El Señor observa desde el cielo
+    y contempla a todos los hombres.
+
+    Los ojos del Señor están fijos sobre sus fieles,
+    sobre los que esperan en su misericordia,
+    para librar sus vidas de la muerte
+    y sustentarlos en el tiempo de indigencia.
+
+    Nuestra alma espera en el Señor;
+    él es nuestra ayuda y nuestro escudo.
+    Señor, que tu amor descienda sobre nosotros,
+    conforme a la esperanza que tenemos en ti.
+- tipo: Evangelio
+  cita: Mateo 7, 1-5
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No juzguen, para no ser juzgados. Porque con el criterio con que ustedes juzguen se los juzgará, y la medida con que midan se usará para ustedes. ¿Por qué te fijas en la paja que está en el ojo de tu hermano y no adviertes la viga que está en el tuyo? ¿Cómo puedes decirle a tu hermano: «Deja que te saque la paja de tu ojo», si hay una viga en el tuyo? Hipócrita, saca primero la viga de tu ojo, y entonces verás claro para sacar la paja del ojo de tu hermano.
+  cierre: Palabra del Señor.
