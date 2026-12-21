@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-06'
+celebracion: Martes de la IX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Pedro 3, 12-15a. 17-18
+  presentacion: Lectura de la segunda carta del apóstol san Pedro.
+  texto: |-
+    Queridos hermanos: ¡Qué santa y piadosa debe ser la conducta de ustedes, esperando y acelerando la venida del Día del Señor! Entonces se consumirán los cielos y los elementos quedarán fundidos por el fuego. Pero nosotros, de acuerdo con la promesa del Señor, esperamos un cielo nuevo y una tierra nueva donde habitará la justicia. Por eso, queridos hermanos, mientras esperan esto, procuren vivir de tal manera que él los encuentre en paz, sin mancha ni reproche.
+
+    Tengan en cuenta que la paciencia del Señor es para nuestra salvación. Hermanos míos, ustedes están prevenidos. Manténganse en guardia, no sea que, arrastrados por el extravío de los que hacen el mal, pierdan su firmeza. Crezcan en la gracia y en el conocimiento de nuestro Señor y Salvador Jesucristo. ¡A él sea la gloria, ahora y en la eternidad!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 90
+  estrofas: |-
+    Antes que fueran engendradas las montañas,
+    antes que nacieran la tierra y el mundo,
+    desde siempre y para siempre, tú eres Dios.
+
+    Tú haces que los hombres vuelvan al polvo,
+    con sólo decirles: «Vuelvan, seres humanos».
+    Porque mil años son ante tus ojos
+    como el día de ayer, que ya pasó,
+    como una vigilia de la noche.
+
+    Enséñanos a calcular nuestros años,
+    para que nuestro corazón alcance la sabiduría.
+    ¡Vuélvete, Señor! ¿Hasta cuándo...?
+    Ten compasión de tus servidores.
+
+    Sácianos en seguida con tu amor,
+    y cantaremos felices toda nuestra vida.
+    Que tu obra se manifieste a tus servidores,
+    y que tu esplendor esté sobre tus hijos.
+- tipo: Evangelio
+  cita: Marcos 12, 13-17
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Le enviaron después a unos fariseos y herodianos para sorprenderlo en alguna de sus afirmaciones. Ellos fueron y le dijeron: «Maestro, sabemos que eres sincero y no tienes en cuenta la condición de las personas, porque no te fijas en la categoría de nadie, sino que enseñas con toda fidelidad el camino de Dios. ¿Está permitido pagar el impuesto al César o no? ¿Debemos pagarla o no?».
+
+    Pero él, conociendo su hipocresía, les dijo: «¿Por qué me tienden una trampa? Muéstrenme un denario». Cuando se lo mostraron, preguntó: «¿De quién es esta figura y esta inscripción?». Respondieron: «Del César». Entonces Jesús les dijo: «Den al César lo que es del César, y a Dios, lo que es de Dios». Y ellos quedaron sorprendidos por la respuesta.
+  cierre: Palabra del Señor.

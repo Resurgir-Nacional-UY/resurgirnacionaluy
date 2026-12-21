@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-19'
+celebracion: Lunes de la XI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Romualdo, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 21, 1-16
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Después de esto, sucedió lo siguiente: Nabot, el izreelita, tenía una viña en Izreel, al lado del palacio de Ajab, rey de Samaría. Ajab dijo a Nabot: «Dame tu viña para hacerme una huerta, ya que está justo al lado de mi casa. Yo te daré a cambio una viña mejor o, si prefieres, te pagaré su valor en dinero». Pero Nabot respondió a Ajab: «¡El Señor me libre de cederte la herencia de mis padres!».
+
+    Ajab se fue a su casa malhumorado y muy irritado por lo que le había dicho Nabot, el izreelita: «No te daré la herencia de mis padres». Se tiró en su lecho, dio vuelta la cara y no quiso probar bocado. Entonces fue a verlo su esposa Jezabel y le preguntó: «¿Por qué estás tan malhumorado y no comes nada?». Él le dijo: «Porque le hablé a Nabot, el izreelita, y le propuse: “Véndeme tu viña o, si quieres, te daré otra a cambio”. Pero él respondió: “No te daré mi viña”».
+
+    Su esposa Jezabel le dijo: «¿Así ejerces tú la realeza sobre Israel? ¡Levántate, come y alégrate! ¡Yo te daré la viña de Nabot, el izreelita!». En seguida escribió una carta en nombre de Ajab, la selló con el sello del rey y la envió a los ancianos y a los notables de la ciudad, conciudadanos de Nabot. En esa carta escribió: «Proclamen un ayuno y en la asamblea del pueblo hagan sentar a Nabot en primera fila.
+
+    Hagan sentar enfrente a dos malvados, que atestigüen contra él, diciendo: “Tú has maldecido a Dios y al rey”. Luego sáquenlo afuera y mátenlo a pedradas». Los hombres de la ciudad, los ancianos y notables, conciudadanos de Nabot, obraron de acuerdo con lo que les había mandado Jezabel, según lo que estaba escrito en la carta que les había enviado. Proclamaron un ayuno e hicieron sentar a Nabot en primera fila.
+
+    En seguida llegaron dos malvados que se le sentaron enfrente y atestiguaron contra él diciendo: «Nabot ha maldecido a Dios y al rey». Entonces lo sacaron fuera de la ciudad y lo mataron a pedradas. Y mandaron decir a Jezabel: «Nabot fue apedreado y murió». Cuando Jezabel se enteró de que Nabot había sido matado a pedradas, dijo a Ajab: «Ya puedes tomar posesión de la viña de Nabot, esa que él se negaba a venderte, porque Nabot ya no vive: está muerto».
+
+    Apenas oyó Ajab que Nabot estaba muerto, bajó a la viña de Nabot, el izreelita, para tomar posesión de ella.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 5
+  estrofas: |-
+    Señor, escucha mis palabras,
+    atiende a mis gemidos;
+    oye mi clamor, mi Rey y mi Dios,
+    porque te estoy suplicando.
+
+    Tú no eres un Dios que ama la maldad;
+    ningún impío será tu huésped,
+    ni los orgullosos podrán resistir
+    delante de tu mirada.
+    Tú detestas a los que hacen el mal.
+
+    Y destruyes a los mentirosos.
+    ¡Al hombre sanguinario y traicionero
+    lo abomina el Señor!
+- tipo: Evangelio
+  cita: Mateo 5, 38-42
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Ustedes han oído que se dijo: «Ojo por ojo y diente por diente». Pero yo les digo que no hagan frente al que les hace mal: al contrario, si alguien te da una bofetada en la mejilla derecha, preséntale también la otra. Al que quiere hacerte un juicio para quitarte la túnica, déjale también el manto; y si te exige que lo acompañes un kilómetro, camina dos con él. Da al que te pide, y no le vuelvas la espalda al que quiere pedirte algo prestado.
+  cierre: Palabra del Señor.

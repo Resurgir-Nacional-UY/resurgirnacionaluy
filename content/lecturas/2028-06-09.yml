@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-09'
+celebracion: Viernes de la IX semana del Tiempo Ordinario
+santo: 'Memoria: San Efrén, diácono y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Timoteo 3, 10-17
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Tú, en cambio, has seguido de cerca mi enseñanza, mi modo de vida y mis proyectos, mi fe, mi paciencia, mi amor y mi constancia, así como también, las persecuciones y sufrimientos que debía soportar en Antioquía, Iconio y Listra. ¡Qué persecuciones no he tenido que padecer! Pero de todas me libró el Señor. Por lo demás, Jesús, tendrán que sufrir persecución. Los pecadores y los impostores, en cambio, irán de mal en peor, y engañando a los demás, se engañarán a sí mismos.
+
+    Pero tú permanece fiel a la doctrina que aprendiste y de la que estás plenamente convencido: tú sabes de quiénes la has recibido. Recuerda que desde la niñez conoces las Sagradas Escrituras: ellas pueden darte la sabiduría que conduce a la salvación, mediante la fe en Cristo Jesús. Toda la Escritura está inspirada por Dios, y es útil para enseñar y para argüir, para corregir y para educar en la justicia, a fin de que el hombre de Dios sea perfecto y esté preparado para hacer siempre el bien.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Son muchos los que me persiguen y me oprimen,
+    pero yo no me desvié de tus prescripciones.
+
+    Lo primordial de tu palabra es la verdad,
+    y tus justos juicios permanecen para siempre.
+
+    Los poderosos me persiguen sin motivo,
+    pero yo temo únicamente tu palabra.
+
+    Los que aman tu ley gozan de una gran paz,
+    nada los hace tropezar.
+
+    Yo espero tu salvación, Señor,
+    y cumplo tus mandamientos.
+
+    Yo observo tus mandamientos y tus prescripciones,
+    porque tú conoces todos mis caminos.
+    .
+- tipo: Evangelio
+  cita: Marcos 12, 35-37
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús se puso a enseñar en el Templo y preguntaba: «¿Cómo pueden decir los escribas que el Mesías es hijo de David? El mismo David ha dicho, movido por el Espíritu Santo: Dijo el Señor a mi Señor: Siéntate a mi derecha, hasta que ponga a tus enemigos debajo de tus pies. Si el mismo David lo llama Señor, ¿cómo puede ser hijo suyo?». La multitud escuchaba a Jesús con agrado.
+  cierre: Palabra del Señor.

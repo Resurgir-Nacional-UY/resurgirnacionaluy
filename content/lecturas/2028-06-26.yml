@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-26'
+celebracion: Lunes de la XII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Josemaría Escrivá de Balaguer, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Reyes 17, 5-8. 13-15a. 18
+  presentacion: Lectura del segundo libro de los Reyes.
+  texto: |-
+    Luego invadió todo el país, subió contra Samaría y la sitió durante tres años. En el noveno año de Oseas, el rey de Asiria conquistó Samaría y deportó a los israelitas a Asiria. Los estableció en Jalaj y sobre el Jabor, río de Gozán, y en las ciudades de Media. Esto sucedió porque los israelitas pecaron contra el Señor, su Dios, que los había hecho subir del país de Egipto, librándolos del poder del Faraón, rey de Egipto, y porque habían venerado a otros dioses.
+
+    Ellos imitaron las costumbres de las naciones que el Señor había desposeído delante de los israelitas, y las que habían introducido los reyes de Israel. El Señor había advertido solemnemente a Israel y a Judá por medio de todos los profetas y videntes, diciendo: «Vuelvan de su mala conducta y observen mis mandamientos y mis preceptos, conforme a toda la Ley que prescribí a sus padres y que transmití por medio de mis servidores los profetas».
+
+    Pero ellos no escucharon, y se obstinaron como sus padres, que no creyeron en el Señor, su Dios. Rechazaron sus preceptos y la alianza que el Señor había hecho con sus padres, sin tener en cuenta sus advertencias. El Señor se irritó tanto contra Israel, que lo arrojó lejos de su presencia. Sólo quedó la tribu de Judá.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 60
+  estrofas: |-
+    ¡Oh Dios, tú nos has rechazado, nos has deshecho!
+    Estabas irritado: ¡vuélvete a nosotros!
+
+    Hiciste temblar la tierra, la agrietaste:
+    repara sus grietas, porque se desmorona.
+    Impusiste a tu pueblo una dura prueba,
+    nos hiciste beber un vino embriagador.
+
+    Si tú, oh Dios, nos has rechazado
+    y ya no sales con nuestro ejército?
+    Danos tu ayuda contra el adversario,
+    porque es inútil el auxilio de los hombres.
+- tipo: Evangelio
+  cita: Mateo 7, 1-5
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No juzguen, para no ser juzgados. Porque con el criterio con que ustedes juzguen se los juzgará, y la medida con que midan se usará para ustedes. ¿Por qué te fijas en la paja que está en el ojo de tu hermano y no adviertes la viga que está en el tuyo? ¿Cómo puedes decirle a tu hermano: «Deja que te saque la paja de tu ojo», si hay una viga en el tuyo? Hipócrita, saca primero la viga de tu ojo, y entonces verás claro para sacar la paja del ojo de tu hermano.
+  cierre: Palabra del Señor.

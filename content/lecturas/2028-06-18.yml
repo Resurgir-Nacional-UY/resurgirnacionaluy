@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-18'
+celebracion: Solemnidad del Santísimo Cuerpo y Sangre de Cristo
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 14, 18-20
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Y Melquisedec, rey de Salem, que era sacerdote de Dios, el Altísimo, hizo traer pan y vino, y bendijo a Abram, diciendo: «¡Bendito sea Abram de parte de Dios, el Altísimo, creador del cielo y de la tierra! ¡Bendito sea Dios, el Altísimo, que entregó a tus enemigos en tus manos!». Y Abram le dio el diezmo de todo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 110
+  estrofas: |-
+    Dijo el Señor a mi Señor:
+    «Siéntate a mi derecha,
+    mientras yo pongo a tus enemigos
+    como estrado de tus pies».
+
+    El Señor extenderá el poder de tu cetro:
+    «¡Domina desde Sión, en medio de tus enemigos!».
+
+    «Tú eres príncipe desde tu nacimiento,
+    con esplendor de santidad;
+    yo mismo te engendré como rocío,
+    desde el seno de la aurora».
+
+    El Señor lo ha jurado y no se retractará:
+    «Tú eres sacerdote para siempre,
+    a la manera de Melquisedec».
+- tipo: Segunda lectura
+  cita: 1 Corintios 11, 23-26
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Lo que yo recibí del Señor, y a mi vez les he transmitido, es lo siguiente: El Señor Jesús, la noche en que fue entregado, tomó el pan, dio gracias, lo partió y dijo: «Esto es mi Cuerpo, que se entrega por ustedes. Hagan esto en memoria mía». De la misma manera, después de cenar, tomó la copa, diciendo: «Esta copa es la Nueva Alianza que se sella con mi Sangre. Siempre que la beban, háganlo en memoria mía».
+
+    Y así, siempre que coman este pan y beban esta copa, proclamarán la muerte del Señor hasta que él vuelva.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 9, 11b-17
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús los recibió, les habló del Reino de Dios y devolvió la salud a los que tenían necesidad de ser curados. Al caer la tarde, se acercaron los Doce y le dijeron: «Despide a la multitud, para que vayan a los pueblos y caseríos de los alrededores en busca de albergue y alimento, porque estamos en un lugar desierto». Él les respondió: «Denles de comer ustedes mismos». Pero ellos dijeron: «No tenemos más que cinco panes y dos pescados, a no ser que vayamos nosotros a comprar alimentos para toda esta gente».
+
+    Porque eran alrededor de cinco mil hombres. Entonces Jesús les dijo a sus discípulos: «Háganlos sentar en grupos de cincuenta». Y ellos hicieron sentar a todos. Jesús tomó los cinco panes y los dos pescados y, levantando los ojos al cielo, pronunció sobre ellos la bendición, los partió y los fue entregando a sus discípulos para que se los sirviera a la multitud. Todos comieron hasta saciarse y con lo que sobró se llenaron doce canastas.
+  cierre: Palabra del Señor.
