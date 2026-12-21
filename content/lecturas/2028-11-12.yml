@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-11-12'
+celebracion: XXXII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Macabeos 7, 1-2. 9-14
+  presentacion: Lectura del segundo libro de los Macabeos.
+  texto: |-
+    También fueron detenidos siete hermanos, junto con su madre. El rey, flagelándolos con azotes y tendones de buey, trató de obligarlos a comer carne de cerdo, prohibida por la Ley. Pero uno de ellos, hablando en nombre de todos, le dijo: «¿Qué quieres preguntar y saber de nosotros? Estamos dispuestos a morir, antes que violar las leyes de nuestros padres». Y cuando estaba por dar el último suspiro, dijo: «Tú, malvado, nos privas de la vida presente, pero el Rey del universo nos resucitará a una vida eterna, ya que nosotros morimos por sus leyes».
+
+    Después de este, fue castigado el tercero. Apenas se lo pidieron, presentó su lengua, extendió decididamente sus manos y dijo con valentía: «Yo he recibido estos miembros como un don del Cielo, pero ahora los desprecio por amor a sus leyes y espero recibirlos nuevamente de él». El rey y sus acompañantes estaban sorprendidos del valor de aquel joven, que no hacía ningún caso de sus sufrimientos.
+
+    Una vez que murió este, sometieron al cuarto a la misma tortura y a los mismos suplicios. Y cuando ya estaba próximo a su fin, habló así: «Es preferible morir a manos de los hombres, con la esperanza puesta en Dios de ser resucitados por él. Tú, en cambio, no resucitarás para la vida».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 17
+  estrofas: |-
+    Escucha, Señor, mi justa demanda,
+    atiende a mi clamor;
+    presta oído a mi plegaria,
+    porque en mis labios no hay falsedad.
+
+    Y mis pies se mantuvieron firmes
+    en los caminos señalados:
+    ¡mis pasos nunca se apartaron de tus huellas!
+    Yo te invoco, Dios mío, porque tú me respondes:
+    inclina tu oído hacia mí y escucha mis palabras.
+
+    Escóndeme a la sombra de tus alas.
+    Pero yo, por tu justicia, contemplaré tu rostro,
+    y al despertar, me saciaré de tu presencia.
+- tipo: Segunda lectura
+  cita: 2 Tesalonicenses 2, 16 – 3, 5
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Que nuestro Señor Jesucristo y Dios, nuestro Padre, que nos amó y nos dio gratuitamente un consuelo eterno y una feliz esperanza, los reconforte y fortalezca en toda obra y en toda palabra buena. Finalmente, hermanos, rueguen por nosotros, para que la Palabra del Señor se propague rápidamente y sea glorificada como lo es entre ustedes. Rueguen también para que nos vemos libres de los hombres malvados y perversos, ya que no todos tienen fe.
+
+    Pero el Señor es fiel: él los fortalecerá y los preservará del Maligno. Nosotros tenemos plena confianza en el Señor de que ustedes cumplen y seguirán cumpliendo nuestras disposiciones. Que el Señor los encamine hacia el amor de Dios y les dé la perseverancia de Cristo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 20, 27-38
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Se le acercaron algunos saduceos, que niegan la resurrección, y le dijeron: «Maestro, Moisés nos ha ordenado: “Si alguien está casado y muere sin tener hijos, que su hermano, para darle descendencia, se case con la viuda”. Ahora bien, había siete hermanos. El primero se casó y murió sin tener hijos. El segundo se casó con la viuda, y luego el tercero. Y así murieron los siete sin dejar descendencia.
+
+    Finalmente, también murió la mujer. Cuando resuciten los muertos, ¿de quién será esposa, ya que los siete la tuvieron por mujer?». Jesús les respondió: «En este mundo los hombres y las mujeres se casan, pero los que sean juzgados dignos de participar del mundo futuro y de la resurrección, no se casarán. Ya no pueden morir, porque son semejantes a los ángeles y son hijos de Dios, al ser hijos de la resurrección.
+
+    Que los muertos van a resucitar, Moisés lo ha dado a entender en el pasaje de la zarza, cuando llama al Señor el Dios de Abraham, el Dios de Isaac y el Dios de Jacob. Porque él no es Dios de muertos, sino de vivientes; todos, en efecto, viven para él».
+  cierre: Palabra del Señor.

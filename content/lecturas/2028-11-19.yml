@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-11-19'
+celebracion: XXXIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Malaquías 3, 19-20a
+  presentacion: Lectura de la profecía de Malaquías.
+  texto: |-
+    Porque llega el Día, abrasador como un horno. Todos los arrogantes y los que hacen el mal serán como paja; el Día que llega los consumirá, dice el Señor de los ejércitos, hasta no dejarles raíz ni rama. Pero para ustedes, los que temen mi Nombre, brillará el sol de justicia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor con el arpa
+    y al son de instrumentos musicales;
+    con clarines y sonidos de trompeta
+    aclamen al Señor, que es Rey.
+
+    Resuene el mar y todo lo que hay en él,
+    el mundo y todos sus habitantes;
+    aplaudan las corrientes del océano,
+    griten de gozo las montañas al unísono.
+    Griten de gozo delante del Señor,
+
+    Porque él viene a gobernar la tierra;
+    él gobernará al mundo con justicia.
+- tipo: Segunda lectura
+  cita: 2 Tesalonicenses 3, 7-12
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Porque ustedes ya saben cómo deben seguir nuestro ejemplo. Cuando estábamos entre ustedes, no vivíamos como holgazanes, y nadie nos regalaba el pan que comíamos. Al contrario, trabajábamos duramente, día y noche, hasta cansarnos, con tal de no ser una carga para ninguno de ustedes. Aunque teníamos el derecho de proceder de otra manera, queríamos darles un ejemplo para imitar. En aquella ocasión les impusimos esta regla: el que no quiera trabajar, que no coma.
+
+    Ahora, sin embargo, nos enteramos de que algunos de ustedes viven ociosamente, no haciendo nada y entrometiéndose en todo. A estos les mandamos y los exhortamos en el Señor Jesucristo que trabajen en paz para ganarse su pan.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 21, 5-19
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Y como algunos, hablando del Templo, decían que estaba adornado con hermosas piedras y ofrendas votivas, Jesús dijo: «De todo lo que ustedes contemplan, un día no quedará piedra sobre piedra: todo será destruido». Ellos le preguntaron: «Maestro, ¿cuándo tendrá lugar esto, y cuál será la señal de que va a suceder?». Jesús respondió: «Tengan cuidado, no se dejen engañar, porque muchos se presentarán en mi Nombre, diciendo: “Soy yo”, y también: “El tiempo está cerca”. No los sigan.
+
+    Cuando oigan hablar de guerras y revoluciones no se alarmen; es necesario que esto ocurra antes, pero no llegará tan pronto el fin». Después les dijo: «Se levantará nación contra nación y reino contra reino. Habrá grandes terremotos; peste y hambre en muchas partes; se verán también fenómenos aterradores y grandes señales en el cielo. Pero antes de todo eso, los detendrán, los perseguirán, los entregarán a las sinagogas y serán encarcelados; los llevarán ante reyes y gobernadores a causa de mi Nombre, y esto les sucederá para que puedan dar testimonio de mí.
+
+    Tengan bien presente que no deberán preparar su defensa, porque yo mismo les daré una elocuencia y una sabiduría que ninguno de sus adversarios podrá resistir ni contradecir. Serán entregados hasta por sus propios padres y hermanos, por sus parientes y amigos; y a muchos de ustedes los matarán. Serán odiados por todos a causa de mi Nombre. Pero ni siquiera un cabello se les caerá de la cabeza.
+
+    Gracias a la constancia salvarán sus vidas».
+  cierre: Palabra del Señor.
