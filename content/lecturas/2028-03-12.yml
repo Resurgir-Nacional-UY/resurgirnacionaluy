@@ -1,0 +1,62 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-12'
+celebracion: II Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 15, 5-12. 17-18
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Luego lo llevó afuera y continuó diciéndole: «Mira hacia el cielo y si puedes, cuenta las estrellas». Y añadió: «Así será tu descendencia». Abram creyó en el Señor, y el Señor se lo tuvo en cuenta para su justificación. Entonces el Señor le dijo: «Yo soy el Señor que te hice salir de Ur de los caldeos para darte en posesión esta tierra». «Señor, respondió Abram, ¿cómo sabré que la voy a poseer?».
+
+    El Señor le respondió: «Tráeme una ternera, una cabra y un carnero, todos ellos de tres años, y también una tórtola y un pichón de paloma». Él trajo todos estos animales, los cortó por la mitad y puso cada mitad una frente a otra, pero no dividió los pájaros. Las aves de rapiña se abalanzaron sobre los animales muertos, pero Abram los espantó. Al ponerse el sol, Abram cayó en un profundo sueño, y lo invadió un gran temor, una densa oscuridad.
+
+    Cuando se puso el sol y estuvo completamente oscuro, un horno humeante y una antorcha encendida pasaron en medio de los animales descuartizados. Aquel día, el Señor hizo una alianza con Abram diciendo: «Yo he dado esta tierra a tu descendencia desde el Torrente de Egipto hasta el Gran Río, el río Eufrates».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 27
+  estrofas: |-
+    El Señor es mi luz y mi salvación,
+    ¿a quién temeré?
+    El Señor es el baluarte de mi vida,
+    ¿ante quién temblaré?
+
+    ¡Escucha, Señor, yo te invoco en alta voz,
+    apiádate de mí y respóndeme!
+    Mi corazón sabe que dijiste:
+
+    «Busquen mi rostro».
+    Yo busco tu rostro, Señor,
+    no lo apartes de mí.
+    No alejes con ira a tu servidor,
+    tú, que eres mi ayuda;
+
+    Yo creo que contemplaré la bondad del Señor
+    en la tierra de los vivientes.
+    Espera en el Señor y sé fuerte;
+    ten valor y espera en el Señor.
+- tipo: Segunda lectura
+  cita: Filipenses 3, 17 – 4, 1
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Sigan mi ejemplo, hermanos, y observen atentamente a los que siguen el ejemplo que yo les he dado. Porque ya les advertí frecuentemente y ahora les repito llorando: hay muchos que se portan como enemigos de la cruz de Cristo. Su fin es la predicción, su dios es el vientre, su gloria está en aquello que los cubre de vergüenza, y no aprecian sino las cosas de la tierra. En cambio, nosotros somos ciudadanos del cielo, y esperamos ardientemente que venga de allí como Salvador el Señor Jesucristo.
+
+    Él transformará nuestro pobre cuerpo mortal, haciéndolo semejante a su cuerpo glorioso, con el poder que tiene para poner todas las cosas bajo su dominio. Por eso, hermanos míos muy queridos, a quienes tanto deseo ver, ustedes que son mi alegría y mi corona, amados míos, perseveren firmemente en el Señor.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 9, 28b-36
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús tomó a Pedro, Juan y Santiago, y subió a la montaña para orar. Mientras oraba, su rostro cambió de aspecto y sus vestiduras se volvieron de una blancura deslumbrante. Y dos hombres conversaban con él: eran Moisés y Elías, que aparecían revestidos de gloria y hablaban de la partida de Jesús, que iba a cumplirse en Jerusalén. Pedro y sus compañeros tenían mucho sueño, pero permanecieron despiertos, y vieron la gloria de Jesús y a los dos hombres que estaban con él.
+
+    Mientras estos se alejaban, Pedro dijo a Jesús: «¡Maestro, ¡qué bien estamos aquí! Hagamos tres carpas, una para ti, otra para Moisés y otra para Elías». Él no sabía lo que decía. Mientras hablaba, una nube los cubrió con su sombra y al entrar en ella, los discípulos se llenaron de temor. Desde la nube se oyó entonces una voz que decía: «Este es mi Hijo, el Elegido, escúchenlo».
+
+    Y cuando se oyó la voz, Jesús estaba solo. Los discípulos callaron y durante todo ese tiempo no dijeron a nadie lo que habían visto.
+  cierre: Palabra del Señor.

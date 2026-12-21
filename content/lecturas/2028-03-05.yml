@@ -1,0 +1,64 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-05'
+celebracion: I Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 26, 4-10
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    El sacerdote tomará la canasta que tú le entregues, la depositará ante el altar, y tú pronunciarás estas palabras en presencia del Señor, tu Dios. «Mi padre era un arameo errante que bajó a Egipto y se refugió allí con unos pocos hombres, pero luego se convirtió en una nación grande, fuerte y numerosa. Los egipcios nos maltrataron, nos oprimieron y nos impusieron una dura servidumbre.
+
+    Entonces pedimos auxilio al Señor, el Dios de nuestros padres, y él escuchó nuestra voz. Él vio nuestra miseria, nuestro cansancio y nuestra opresión, y nos hizo salir de Egipto con el poder de su mano y la fuerza de su brazo, en medio de un gran terror, de signos y prodigios. El nos trajo a este lugar y nos dio esta tierra que mana leche y miel. Por eso ofrezco ahora las primicias de los frutos del suelo que tú, Señor, me diste». Tú depositarás las primicias ante el Señor, tu Dios, y te postrarás ante el Señor, tu Dios, y te postrarás delante de él.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 91
+  estrofas: |-
+    Tú que vives al amparo del Altísimo
+    y resides a la sombra del Todopoderoso,
+    di al Señor: «Mi refugio y mi baluarte,
+    mi Dios, en quien confío».
+
+    No te alcanzará ningún mal,
+    ninguna plaga se acercará a tu carpa,
+    porque él ha dado órdenes a sus ángeles
+    para que te cuiden en todos tus caminos.
+
+    Ellos te llevarán en sus manos
+    para que no tropieces contra ninguna piedra;
+    caminarás sobre leones y víboras,
+    pisotearás cachorros de león y serpientes.
+
+    «Él se entregó a mí,
+    por eso, yo lo glorificaré;
+    lo protegeré, porque conoce mi Nombre;
+    me invocará, y yo le responderé.
+    Estaré con él en el peligro,
+    lo defenderé y lo glorificaré».
+- tipo: Segunda lectura
+  cita: Romanos 10, 8-13
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    ¿Pero qué es lo que dice la justicia?: La palabra está cerca de ti, en tu boca y en tu corazón, es decir la palabra de la fe que nosotros predicamos. Porque si confiesas con tu boca que Jesús es el Señor y crees en tu corazón que Dios lo resucitó de entre los muertos, serás salvado. Con el corazón se cree para alcanzar la justicia, y con la boca se confiesa para obtener la salvación.
+
+    Así lo afirma la Escritura: «El que cree en él, no quedará confundido». Porque no hay distinción entre judíos y los que no lo son: todos tienen el mismo Señor, que colma de bienes a quienes lo invocan. Ya que todo el que invoque el nombre del Señor se salvará.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 4, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús, lleno del Espíritu Santo, regresó de las orillas del Jordán y fue conducido por el Espíritu al desierto, donde fue tentado por el demonio durante cuarenta días. No comió nada durante esos días, y al cabo de ellos tuvo hambre. El demonio le dijo entonces: «Si tú eres Hijo de Dios, manda a esta piedra que se convierta en pan». Pero Jesús le respondió: «Dice la Escritura: “El hombre no vive solamente de pan”».
+
+    Luego el demonio lo llevó a un lugar más alto, le mostró en un instante todos los reinos de la tierra y le dijo: «Te daré todo este poder y esplendor de estos reinos, porque me han sido entregados, y yo los doy a quien quiero. Si tú te postras delante de mí, todo eso te pertenecerá». Pero Jesús le respondió: «Está escrito: “Adorarás al Señor, tu Dios, y a él solo rendirás culto”».
+
+    Después el demonio lo condujo a Jerusalén, lo puso en la parte más alta del Templo y le dijo: «Si tú eres Hijo de Dios, tírate de aquí abajo, porque está escrito: “Él dará órdenes a sus ángeles para que ellos te cuiden”. Y también: “Ellos te llevarán en sus manos para que tu pie no tropiece con ninguna piedra”». Pero Jesús le respondió: «Está escrito: “No tentarás al Señor, tu Dios”».
+
+    Una vez agotadas todas las formas de tentación, el demonio se alejó de él, hasta el momento oportuno.
+  cierre: Palabra del Señor.

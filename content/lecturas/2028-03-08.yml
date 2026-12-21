@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-08'
+celebracion: Miércoles de la I semana de Cuaresma
+santo: 'Memoria libre: San Juan de Dios, religioso'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jonás 3, 1-10
+  presentacion: Lectura de la profecía de Jonás.
+  texto: |-
+    La palabra del Señor fue dirigida por segunda vez a Jonás, en estos términos: «Parte ahora mismo para Nínive, la gran ciudad, y anúnciale el mensaje que yo te indicaré». Jonás partió para Nínive, conforme a la palabra del Señor. Nínive era una ciudad enormemente grande: se necesitaban tres días para recorrerla. Jonás comenzó a internarse en la ciudad y caminó durante todo un día, proclamando: «Dentro de cuarenta días, Nínive será destruida».
+
+    Los ninivitas creyeron en Dios, decretaron un ayuno y se vistieron con ropa de penitencia, desde el más grande hasta el más pequeño. Cuando la noticia llegó al rey de Nínive, este se levantó de su trono, se quitó su vestidura real, se vistió con ropa de penitencia y se sentó sobre ceniza. Además, mandó proclamar en Nínive el siguiente anuncio: «Por decreto del rey y de sus funcionarios, ningún hombre ni animal, ni el ganado mayor ni el menor, deberán probar bocado: no pasten ni beban agua; vístanse con ropa de penitencia hombres y animales; clamen a Dios con todas sus fuerzas y conviértase cada uno de su mala conducta y de la violencia que hay en sus manos.
+
+    Tal vez Dios se vuelva atrás y se arrepienta, y aplaque el ardor de su ira, de manera que no perezcamos». Al ver todo lo que los ninivitas hacían para convertirse de su mala conducta, Dios se arrepintió de las amenazas que les había hecho y no las cumplió.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Los sacrificios no te satisfacen;
+    si ofrezco un holocausto, no lo aceptas:
+    mi sacrificio es un espíritu contrito,
+    tú no desprecias el corazón contrito y humillado.
+- tipo: Evangelio
+  cita: Lucas 11, 29-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Al ver Jesús que la multitud se apretujaba, comenzó a decir: «Esta es una generación malvada. Pide un signo y no le será dado otro que el de Jonás. Así como Jonás fue un signo para los ninivitas, también el Hijo del hombre lo será para esta generación. El día del Juicio, la Reina del Sur se levantará contra los hombres de esta generación y los condenará, porque ella vino de los confines de la tierra para escuchar la sabiduría de Salomón y aquí hay alguien que es más que Salomón.
+
+    El día del Juicio, los hombres de Nínive se levantarán contra esta generación y la condenarán, porque ellos se convirtieron por la predicación de Jonás y aquí hay alguien que es más que Jonás.»
+  cierre: Palabra del Señor.

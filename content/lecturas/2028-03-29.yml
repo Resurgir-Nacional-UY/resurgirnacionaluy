@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-29'
+celebracion: Miércoles de la IV semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 49, 8-15
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Así habla el Señor: En el tiempo favorable, yo te respondí, en el día de la salvación, te socorrí. Yo te formé y te destiné a ser la alianza del pueblo, para restaurar el país, para repartir las herencias devastadas, para decir a los cautivos: «¡Salgan!», y a los que están en las tinieblas: «¡Manifiéstense!». Ellos se apacentarán a lo largo de los caminos, tendrán sus pastizales hasta en las cumbres desiertas.
+
+    No tendrán hambre, ni sufrirán sed, el viento ardiente y el sol no los dañarán, porque el que se compadece de ellos los guiará y los llevará hasta las vertientes de agua. De todas mis montañas yo haré un camino y mis senderos serán nivelados. Sí, ahí vienen de lejos, unos del norte y del oeste, y otros, del país de Siním. ¡Griten de alegría, cielos, regocíjate, tierra! ¡Montañas, prorrumpan en gritos de alegría, porque el Señor consuela a su pueblo y se compadece de sus pobres!
+
+    Sión decía: «El Señor me abandonó, mi Señor se ha olvidado de mí». ¿Se olvida una madre de su criatura, no se compadece del hijo de sus entrañas? ¡Pero aunque ella se olvide, yo no te olvidaré!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    el Señor es bueno con todos
+    y tiene compasión de todas sus criaturas.
+
+    El Señor es fiel en todas sus palabras
+    y bondadoso en todas sus acciones.
+    El Señor sostiene a los que caen
+    y endereza a los que están encorvados.
+
+    El Señor es justo en todos sus caminos
+    y bondadoso en todas sus acciones.
+    El Señor está cerca de aquellos que lo invocan,
+    de aquellos que lo invocan de verdad.
+- tipo: Evangelio
+  cita: Juan 5, 17-30
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Él les respondió: «Mi Padre trabaja siempre, y yo también trabajo». Pero para los judíos esta era una razón más para matarlo, porque no sólo violaba el sábado, sino que se hacía igual a Dios, llamándolo su propio Padre. Entonces Jesús tomó la palabra diciendo: «Les aseguro que el Hijo no puede hacer nada por sí mismo sino solamente lo que ve hacer al Padre; lo que hace el Padre, lo hace igualmente el Hijo.
+
+    Porque el Padre ama al Hijo y le muestra todo lo que hace. Y le mostrará obras más grandes aún, para que ustedes queden maravillados. Así como el Padre resucita a los muertos y les da vida, del mismo modo el Hijo da vida al que él quiere. Porque el Padre no juzga a nadie: él ha puesto todo juicio en manos de su Hijo, para que todos honren al Hijo como honran al Padre. El que no honra al Hijo, no honra al Padre que lo envió.
+
+    Les aseguro que el que escucha mi palabra y cree en aquel que me ha enviado, tiene Vida eterna y no está sometido al juicio, sino que ya ha pasado de la muerte a la Vida. Les aseguro que la hora se acerca, y ya ha llegado, en que los muertos oirán la voz del Hijo de Dios; y los que la oigan, vivirán. Así como el Padre dispone de la Vida, del mismo modo ha concedido a su Hijo disponer de ella, y le dio autoridad para juzgar porque él es el Hijo del hombre.
+
+    No se asombren: se acerca la hora en que todos los que están en las tumbas oirán su voz y saldrán de ellas: los que hayan hecho el bien, resucitarán para la Vida; los que hayan hecho el mal, resucitarán para el juicio. Nada puedo hacer por mí mismo. Yo juzgo de acuerdo con lo que oigo, y mi juicio es justo, porque lo que yo busco no es hacer mi voluntad, sino la de aquel que me envió».
+  cierre: Palabra del Señor.

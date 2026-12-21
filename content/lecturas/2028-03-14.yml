@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-14'
+celebracion: Martes de la II semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 1, 10. 16-20
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Escuchen la palabra del Señor, jefes de Sodoma! ¡Presten atención a la instrucción de nuestro Dios, pueblo de Gomorra! ¡Lávense, purifíquense, aparten de mi vista la maldad de sus acciones! ¡Cesen de hacer el mal, aprendan a hacer el bien! ¡Busquen el derecho, socorran al oprimido, hagan justicia al huérfano, defiendan a la viuda! Vengan, y discutamos –dice el Señor–. Aunque sus pecados sean como la escarlata, se volverán blancos como la nieve; aunque sean rojos como la púrpura, serán como la lana.
+
+    Si están dispuestos a escuchar, comerán los bienes del país; pero si rehúsan hacerlo y se rebelan, serán devorados por la espada, porque ha hablado la boca del Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+    Pero yo no necesito los novillos de tu casa
+    ni los cabritos de tus corrales.
+
+    «¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+
+    Haces esto, ¿y yo me voy a callar?
+    ¿Piensas acaso que soy como tú?
+    Te acusaré y te argüiré cara a cara.
+    El que ofrece sacrificios de alabanza
+    me honra de verdad;
+    y al que va por el buen camino
+    le haré gustar la salvación de Dios».
+- tipo: Evangelio
+  cita: Mateo 23, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces Jesús dijo a la multitud y a sus discípulos: «Los escribas y fariseos ocupan la cátedra de Moisés; ustedes hagan y cumplan todo lo que ellos les digan, pero no se guíen por sus obras, porque no hacen lo que dicen. Atan pesadas cargas y las ponen sobre los hombros de los demás, mientras que ellos no quieren moverlas ni siquiera con el dedo. Todo lo hacen para que los vean: agrandan las filacterias y alargan los flecos de sus mantos; les gusta ocupar los primeros puestos en los banquetes y los primeros asientos en las sinagogas, ser saludados en las plazas y oírse llamar “mi maestro” por la gente.
+
+    En cuanto a ustedes, no se hagan llamar “maestro”, porque no tienen más que un Maestro y todos ustedes son hermanos. A nadie en el mundo llamen “padre”, porque no tienen sino uno, el Padre celestial. No se dejen llamar tampoco “doctores”, porque sólo tienen un Doctor, que es el Mesías. Que el más grande de entre ustedes se haga servidor de los otros, porque el que se ensalza será humillado, y el que se humilla será ensalzado».
+  cierre: Palabra del Señor.

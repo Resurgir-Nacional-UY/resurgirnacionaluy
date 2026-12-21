@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-27'
+celebracion: Lunes de la IV semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 65, 17-21
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Sí, yo voy a crear un cielo nuevo y una tierra nueva. No quedará el recuerdo del pasado ni se lo traerá a la memoria, sino que se regocijarán y se alegrarán para siempre por lo que yo voy a crear: porque voy a crear a Jerusalén para la alegría y a su pueblo para el gozo. Jerusalén será mi alegría, yo estaré gozoso a causa de mi pueblo, y nunca más se escucharán en ella ni llantos ni alaridos.
+
+    Ya no habrá allí niños que vivan pocos días ni ancianos que no completen sus años, porque el más joven morirá a los cien años y al que no llegue a esa edad se lo tendrá por maldito. Edificarán casas y las habitarán, plantarán viñas y comerán sus frutos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 30
+  estrofas: |-
+    Yo te glorifico, Señor, porque tú me libraste
+    y no quisiste que mis enemigos se rieran de mí.
+    Tú, Señor, me levantaste del Abismo
+    y me hiciste revivir,
+    cuando estaba entre los que bajan al sepulcro.
+
+    Canten al Señor, sus fieles;
+    den gracias a su santo Nombre,
+    porque su enojo dura un instante,
+    y su bondad, toda la vida:
+    si por la noche se derraman lágrimas,
+    por la mañana renace la alegría.
+
+    Escucha, Señor, ten piedad de mí;
+    ven a ayudarme, Señor.
+    Tú convertiste mi lamento en júbilo,
+    me quitaste el luto y me vestiste de fiesta,
+    para que mi corazón te cante sin cesar.
+    ¡Señor, Dios mío, te daré gracias eternamente!
+- tipo: Evangelio
+  cita: Juan 4, 43-54
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Transcurridos los dos días, Jesús partió hacia Galilea. Él mismo había declarado que un profeta no goza de prestigio en su propio pueblo. Pero cuando llegó, los galileos lo recibieron bien, porque habían visto todo lo que había hecho en Jerusalén durante la Pascua; ellos también, en efecto, habían ido a la fiesta. Y fue otra vez a Caná de Galilea, donde había convertido el agua en vino. Había allí un funcionario real, que tenía su hijo enfermo en Cafarnaúm.
+
+    Cuando supo que Jesús había llegado de Judea y se encontraba en Galilea, fue a verlo y le suplicó que bajara a curar a su hijo moribundo. Jesús le dijo: «Si no ven signos y prodigios, ustedes no creen». El funcionario le respondió: «Señor, baja antes que mi hijo se muera». «Vuelve a tu casa, tu hijo vive», le dijo Jesús. El hombre creyó en la palabra que Jesús le había dicho y se puso en camino.
+
+    Mientras descendía, le salieron al encuentro sus servidores y le anunciaron que su hijo vivía. Él les preguntó a qué hora se había sentido mejor. «Ayer, a la una de la tarde, se le fue la fiebre», le respondieron. El padre recordó que era la misma hora en que Jesús le había dicho: «Tu hijo vive». Y entonces creyó él y toda su familia. Este fue el segundo signo que hizo Jesús cuando volvió de Judea a Galilea.
+  cierre: Palabra del Señor.

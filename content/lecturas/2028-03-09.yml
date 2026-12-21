@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-09'
+celebracion: Jueves de la I semana de Cuaresma
+santo: 'Memoria libre: Santa Francisca Romana, religiosa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ester C, 12. 14-16. 23-25a
+  presentacion: Lectura del libro de Ester.
+  texto: |-
+    La reina Ester, presa de una angustia mortal, también buscó refugio en el Señor. Luego oró al Señor, Dios de Israel, diciendo: «¡Señor mío, nuestro Rey, tú eres el Único! Ven a socorrerme, porque estoy sola, no tengo otra ayuda fuera de ti y estoy expuesta al peligro. Yo aprendí desde mi infancia, en mi familia paterna, que tú, Señor, elegiste a Israel entre todos los pueblos, y a nuestros padres entre todos sus antepasados, para que fueran tu herencia eternamente. ¡Y tú has hecho por ellos lo que habías prometido!
+
+    ¡Acuérdate, Señor, y manifiéstate en el momento de nuestra aflicción! Y a mí, dame valor, Rey de los dioses y Señor de todos los que tienen autoridad. Coloca en mis labios palabras armoniosas cuando me encuentre delante del león, y cámbiale el corazón para que deteste al que nos combate y acabe con él y con sus partidarios. ¡Líbranos de ellos con tu mano y ven a socorrerme, porque estoy sola, y no tengo a nadie fuera de ti, Señor!»
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 138
+  estrofas: |-
+    Te doy gracias, Señor, de todo corazón,
+    te cantaré en presencia de los ángeles.
+    Me postraré ante tu santo Templo,
+
+    y daré gracias a tu Nombre
+    por tu amor y tu fidelidad,
+    porque tu promesa ha superado tu renombre.
+    Me respondiste cada vez que te invoqué
+    y aumentaste la fuerza de mi alma.
+
+    Tu derecha me salva.
+    El Señor lo hará todo por mí.
+    Señor, tu amor es eterno,
+    ¡no abandones la obra de tus manos!
+- tipo: Evangelio
+  cita: Mateo 7, 7-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Pidan y se les dará; busquen y encontrarán; llamen y se les abrirá. Porque todo el que pide, recibe; el que busca, encuentra; y al que llama, se le abrirá. ¿Quién de ustedes, cuando su hijo le pide pan, le da una piedra? ¿O si le pide un pez, le da una serpiente? Si ustedes, que son malos, saben dar cosas buenas a sus hijos, ¡cuánto más el Padre celestial dará cosas buenas a aquellos que se las pidan!
+
+    Todos los que deseen que los demás hagan por ustedes, háganlo por ellos: en esto consiste la Ley y los Profetas.
+  cierre: Palabra del Señor.

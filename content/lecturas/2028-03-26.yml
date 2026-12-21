@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-26'
+celebracion: IV Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Josué 5, 9a. 10-12
+  presentacion: Lectura del libro de Josué.
+  texto: |-
+    Entonces el Señor dijo a Josué: «Hoy he quitado de encima de ustedes el oprobio de Egipto». Los israelitas acamparon en Guilgal, y el catorce del mes, por la tarde, celebraron la Pascua en la llanura de Jericó. Al día siguiente de la Pascua, comieron de los productos del país –pan sin levadura y granos tostados– ese mismo día. El maná dejó de caer al día siguiente, cuando comieron los productos del país. Ya no hubo más maná para los israelitas, y aquel año comieron los frutos de la tierra de Canaán.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 34
+  estrofas: |-
+    Bendeciré al Señor en todo tiempo,
+    su alabanza estará siempre en mis labios.
+    Mi alma se gloría en el Señor;
+    que lo oigan los humildes y se alegren.
+
+    Glorifiquen conmigo al Señor,
+    alabemos su Nombre todos juntos.
+    Busqué al Señor: él me respondió
+    y me libró de todos mis temores.
+
+    Miren hacia él y quedarán resplandecientes,
+    y sus rostros no se avergonzarán.
+    Este pobre hombre invocó al Señor:
+    él lo escuchó y lo salvó de sus angustias.
+- tipo: Segunda lectura
+  cita: 2 Corintios 5, 17-21
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    El que vive en Cristo es una nueva criatura: lo antiguo ha desaparecido, un ser nuevo se ha hecho presente. Y todo esto procede de Dios, que nos reconcilió con él por intermedio de Cristo y nos confió el ministerio de la reconciliación. Porque es Dios el que estaba en Cristo, reconciliando al mundo consigo, no teniendo en cuenta los pecados de los hombres, y confiándonos la palabra de la reconciliación.
+
+    Nosotros somos, entonces, embajadores de Cristo, y es Dios el que exhorta a los hombres por intermedio nuestro. Por eso, les suplicamos en nombre de Cristo: Déjense reconciliar con Dios. A aquel que no conoció el pecado, Dios lo identificó con el pecado en favor nuestro, a fin de que nosotros seamos justificados por él.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 15, 1-3. 11-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Todos los publicanos y pecadores se acercaban a Jesús para escucharlo. Los fariseos y los escribas murmuraban, diciendo: «Este hombre recibe a los pecadores y come con ellos». Jesús les dijo entonces esta parábola: «Un hombre tenía dos hijos. El menor de ellos dijo a su padre: “Padre, dame la parte de herencia que me corresponde”. Y el padre les repartió sus bienes.
+
+    Pocos días después, el hijo menor recogió todo lo que tenía y se fue a un país lejano, donde malgastó sus bienes en una vida licenciosa. Ya había gastado todo, cuando sobrevino mucha miseria en aquel país, y comenzó a sufrir privaciones. Entonces se puso al servicio de uno de los habitantes de esa región, que lo envió a su campo para cuidar cerdos. Él hubiera deseado calmar su hambre con las bellotas que comían los cerdos, pero nadie se las daba.
+
+    Entonces recapacitó y dijo: “¡Cuántos jornaleros de mi padre tienen pan en abundancia, y yo estoy aquí muriéndome de hambre!”. Ahora mismo iré a la casa de mi padre y le diré: “Padre, pequé contra el Cielo y contra ti; ya no merezco ser llamado hijo tuyo, trátame como a uno de tus jornaleros”. Entonces partió y volvió a la casa de su padre. Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente, corrió a su encuentro, lo abrazó y lo besó.
+
+    El joven le dijo: “Padre, pequé contra el Cielo y contra ti; no merezco ser llamado hijo tuyo”. Pero el padre dijo a sus servidores: “Traigan enseguida la mejor ropa y vístanlo, pónganle un anillo en el dedo y sandalias en los pies. Traigan el ternero engordado y mátenlo. Comamos y festejemos, porque mi hijo estaba muerto y ha vuelto a la vida, estaba perdido y fue encontrado”. Y comenzó la fiesta.
+
+    El hijo mayor estaba en el campo. Al volver, ya cerca de la casa, oyó la música y los coros que acompañaban la danza. Y llamando a uno de los sirvientes, le preguntó qué significaba eso. Él le respondió: “Tu hermano ha regresado, y tu padre hizo matar el ternero engordado, porque lo ha recobrado sano y salvo”. Él se enojó y no quiso entrar. Su padre salió para rogarle que entrara, pero él le respondió: “Hace tantos años que te sirvo sin haber desobedecido jamás ni una sola de tus órdenes, y nunca me diste un cabrito para hacer una fiesta con mis amigos.
+
+    ¡Y ahora que ese hijo tuyo ha vuelto, después de haber gastado tus bienes con mujeres, haces matar para él el ternero engordado!”. Pero el padre le dijo: “Hijo mío, tú estás siempre conmigo, y todo lo mío es tuyo. Es justo que haya fiesta y alegría, porque tu hermano estaba muerto y ha vuelto a la vida, estaba perdido y ha sido encontrado”».
+  cierre: Palabra del Señor.
