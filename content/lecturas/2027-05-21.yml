@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-21'
+celebracion: Viernes de la VII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Cristóbal Magallanes, presbítero, y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 6, 5-17
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Las palabras dulces multiplican los amigos y un lenguaje amable favorece las buenas relaciones. Que sean muchos los que te saludan, pero el que te aconseja, sea uno entre mil. Si ganas un amigo, gánalo en la prueba, y no le des confianza demasiado pronto. Porque hay amigos ocasionales, que dejan de serlo en el día de aflicción. Hay amigos que se vuelven enemigos, y para avergonzarte, revelan el motivo de la disputa.
+
+    Hay amigos que comparten tu mesa y dejan de serlo en el día de la aflicción. Mientras te vaya bien, serán como tú mismo y hablarán abiertamente con tus servidores; pero si te va mal, se pondrán contra ti y se esconderán de tu vista. Sepárate de tus enemigos y sé precavido con tus amigos. Un amigo fiel no tiene precio, no hay manera de estimar su valor.
+
+    Un amigo fiel es un bálsamo de vida, que encuentran los que temen al Señor. El que teme al Señor encamina bien su amistad, porque como es él, así también será su amigo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Tú eres bendito, Señor:
+    enséñame tus preceptos.
+
+    Mi alegría está en tus preceptos:
+    no me olvidaré de tu palabra.
+
+    Abre mis ojos,
+    para que contemple las maravillas de tu ley.
+
+    Instrúyeme en el camino de tus leyes,
+    y yo meditaré tus maravillas.
+
+    Instrúyeme, para que observe tu ley
+    y la cumpla de todo corazón.
+
+    Condúceme por la senda de tus mandamientos,
+    porque en ella tengo puesta mi alegría.
+- tipo: Evangelio
+  cita: Marcos 10, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después que partió de allí, Jesús fue a la región de Judea y al otro lado del Jordán. Se reunió nuevamente la multitud alrededor de él y, como de costumbre, les estuvo enseñando una vez más. Se acercaron algunos fariseos y, para ponerlo a prueba, le plantearon esta cuestión: «¿Es lícito al hombre divorciarse de su mujer?». Él les respondió: «¿Qué es lo que Moisés les ha ordenado?».
+
+    Ellos dijeron: «Moisés permitió redactar una declaración de divorcio y separarse de ella». Entonces Jesús les respondió: «Si Moisés les dio esta prescripción fue debido a la dureza del corazón de ustedes. Pero desde el principio de la creación, Dios los hizo varón y mujer. Por eso, el hombre dejará a su padre y a su madre, y los dos no serán sino una sola carne. De manera que ya no son dos, sino una sola carne.
+
+    Que el hombre no separe lo que Dios ha unido». Cuando regresaron a la casa, los discípulos le volvieron a preguntar sobre esto. Él les dijo: «El que se divorcia de su mujer y se casa con otra, comete adulterio contra aquella; y si una mujer se divorcia de su marido y se casa con otro, también comete adulterio».
+  cierre: Palabra del Señor.

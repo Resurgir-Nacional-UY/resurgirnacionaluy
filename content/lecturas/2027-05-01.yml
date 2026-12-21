@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-01'
+celebracion: Sábado de la V semana de Pascua
+santo: 'Memoria libre: San José Obrero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 16, 1-10
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Pablo llegó luego a Derbe y más tarde a Listra, donde había un discípulo llamado Timoteo, hijo de una judía convertida a la fe y de padre pagano. Timoteo gozaba de buena fama entre los hermanos de Listra y de Iconio. Pablo quería llevarlo consigo, y por eso lo hizo circuncidar en consideración a los judíos que había allí, ya que todo el mundo sabía que su padre era pagano. Por las ciudades donde pasaban, transmitían las decisiones tomadas en Jerusalén por los Apóstoles y los presbíteros, recomendando que las observaran.
+
+    Así, las Iglesias se consolidaban en la fe, y su número crecía día tras día. Como el Espíritu Santo les había impedido anunciar la Palabra en la provincia de Asia, atravesaron Frigia y la región de Galacia. Cuando llegaron a los límites de Misia, trataron de entrar en Bitinia, pero el Espíritu de Jesús no se lo permitió. Pasaron entonces por Misia y descendieron a Tróade. Durante la noche, Pablo tuvo una visión. Vio a un macedonio de pie, que le rogaba: «Ven hasta Macedonia y ayúdanos».
+
+    Apenas tuvo esa visión, tratamos de partir para Macedonia, convencidos de que Dios nos llamaba para que la evangelizáramos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 100
+  estrofas: |-
+    Aclame al Señor toda la tierra,
+    sirvan al Señor con alegría,
+    lleguen hasta él con cantos jubilosos.
+
+    Reconozcan que el Señor es Dios:
+    él nos hizo y a él pertenecemos;
+    somos su pueblo y ovejas de su rebaño.
+
+    ¡Qué bueno es el Señor!
+    Su misericordia permanece para siempre,
+    y su fidelidad por todas las generaciones.
+- tipo: Evangelio
+  cita: Juan 15, 18-21
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Si el mundo los odia, sepan que antes me ha odiado a mí. Si ustedes fueran del mundo, el mundo los amaría como cosa suya. Pero como no son del mundo, sino que yo los elegí y los saqué de él, el mundo los odia. Acuérdense de lo que les dije: el servidor no es más grande que su señor. Si me persiguieron a mí, también los perseguirán a ustedes; si fueron fieles a mi palabra, también serán fieles a la de ustedes.
+
+    Pero los tratarán así a causa de mi Nombre, porque no conocen al que me envió.
+  cierre: Palabra del Señor.

@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-12'
+celebracion: Miércoles de la VII semana de Pascua
+santo: 'Memoria libre: Santos Nereo y Aquileo, mártires, y San Pancracio, mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 20, 28-38
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    «Velen por ustedes, y por todo el rebaño sobre el cual el Espíritu Santo los ha constituido guardianes para apacentar a la Iglesia de Dios, que él adquirió al precio de su propia sangre. Yo sé que después de mi partida se introducirán entre ustedes lobos rapaces que no perdonarán al rebaño. Y aun de entre ustedes mismos, surgirán hombres que tratarán de arrastrar a los discípulos con doctrinas perniciosas.
+
+    Velen, entonces, y recuerden que durante tres años, de noche y de día, no he cesado de aconsejar con lágrimas a cada uno de ustedes. Ahora los encomiendo al Señor y a la Palabra de su gracia, que tiene poder para construir el edificio y darles la parte de la herencia que les corresponde, con todos los que han sido santificados. En cuanto a mí, no he deseado ni plata ni oro ni los bienes de nadie.
+
+    Ustedes saben que con mis propias manos he atendido a mis necesidades y a las de mis compañeros. De todas las maneras posibles, les he mostrado que así, trabajando duramente, se debe ayudar a los débiles, y que es preciso recordar las palabras del Señor Jesús: “La felicidad está más en dar que en recibir”». Después de decirles esto, se arrodilló y oró junto a ellos. Todos se pusieron a llorar, abrazaron a Pablo y lo besaron afectuosamente, apenados sobre todo porque les había dicho que ya no volverían a verlo. Después lo acompañaron hasta el barco.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 68
+  estrofas: |-
+    Tu Dios ha desplegado tu poder:
+    ¡sé fuerte, Dios, tú que has actuado por nosotros!
+    A causa de tu Templo, que está en Jerusalén,
+    los reyes te presentarán tributo.
+
+    ¡Canten al Señor, reinos de la tierra,
+    entonen un himno a Dios,
+    al que cabalga por el cielo,
+    por el cielo antiquísimo!
+    Él hace oír su voz poderosa,
+    ¡reconozcan el poder de Dios!
+    Su majestad brilla sobre Israel
+    y su poder, sobre las nubes.
+
+    Tú eres temible, oh Dios, desde tus santuarios.
+    El Dios de Israel concede a su pueblo
+    el poder y la fuerza.
+    ¡Bendito sea Dios!
+- tipo: Evangelio
+  cita: Juan 17, 11b-19
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús, levantando los ojos al cielo, dijo: «Padre santo, cuida en tu Nombre a aquellos que me diste, para que sean uno, como nosotros. Mientras estaba con ellos, cuidaba en tu Nombre a los que me diste; yo los protegía y no se perdió ninguno de ellos, excepto el que debía perderse, para que se cumpliera la Escritura. Pero ahora voy a ti, y digo esto estando en el mundo, para que mi gozo sea el de ellos y su gozo sea perfecto.
+
+    Yo les comuniqué tu palabra, y el mundo los odió porque ellos no son del mundo, como tampoco yo soy del mundo. No te pido que los saques del mundo, sino que los preserves del Maligno. Ellos no son del mundo, como tampoco yo soy del mundo. Conságralos en la verdad: tu palabra es verdad. Así como tú me enviaste al mundo, yo también los envío al mundo. Por ellos me consagro, para que también ellos sean consagrados en la verdad».
+  cierre: Palabra del Señor.

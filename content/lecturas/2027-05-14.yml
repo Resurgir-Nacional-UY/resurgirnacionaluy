@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-14'
+celebracion: Fiesta de San Matías, apóstol
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 1, 15-17. 20-26
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Uno de esos días, Pedro se puso de pie en medio de los hermanos –los que estaban reunidos eran alrededor de ciento veinte personas– y dijo: «Hermanos, era necesario que se cumpliera la Escritura en la que el Espíritu Santo, por boca de David, habla de Judas, que fue el jefe de los que apresaron a Jesús. Él era uno de los nuestros y había recibido su parte en nuestro ministerio. En el libro de los Salmos está escrito: “Que su casa quede desierta y nadie la habite”. Y más adelante: “Que otro ocupe su cargo”.
+
+    Es necesario que uno de los que han estado en nuestra compañía durante todo el tiempo que el Señor Jesús permaneció con nosotros, desde el bautismo de Juan hasta el día de la ascensión, sea constituido junto con nosotros testigo de su resurrección». Se propusieron dos: José, llamado Barsabás, de sobrenombre el Justo, y Matías. Y oraron así: «Señor, tú que conoces los corazones de todos, muéstranos a cuál de los dos elegiste para desempeñar el ministerio del apostolado, dejado por Judas al irse al lugar que le correspondía».
+
+    Echaron suertes, y la elección cayó sobre Matías, que fue agregado a los once Apóstoles.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 113
+  estrofas: |-
+    ¡Aleluya! Alaben, servidores del Señor,
+    alaben el nombre del Señor.
+    Bendito sea el nombre del Señor,
+    desde ahora y para siempre.
+
+    Desde la salida del sol hasta su ocaso,
+    sea alabado el nombre del Señor.
+    El Señor está sobre todas las naciones,
+    su gloria se eleva sobre el cielo.
+
+    ¿Quién es como el Señor, nuestro Dios,
+    que tiene su morada en las alturas,
+    y se inclina para contemplar
+    el cielo y la tierra?
+
+    Él levanta del polvo al desvalido,
+    alza al pobre de su miseria,
+    para hacerlo sentar entre los nobles,
+    entre los nobles y su pueblo.
+- tipo: Evangelio
+  cita: Juan 15, 9-17
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Como el Padre me amó, también yo los he amado a ustedes. Permanezcan en mi amor. Si cumplen mis mandamientos, permanecerán en mi amor, como yo cumplí los mandamientos de mi Padre y permanezco en su amor. Les he dicho esto para que mi gozo sea el de ustedes, y ese gozo sea perfecto. Este es mi mandamiento: Ámense los unos a los otros, como yo los he amado. No hay amor más grande que dar la vida por los amigos.
+
+    Ustedes son mis amigos si hacen lo que yo les mando. Ya no los llamo servidores, porque el servidor ignora lo que hace su señor; yo los llamo amigos, porque les he dado a conocer todo lo que oí de mi Padre. No son ustedes los que me eligieron a mí, sino yo el que los elegí a ustedes, y los destiné para que vayan y den fruto, y ese fruto sea duradero. Así todo lo que pidan al Padre en mi Nombre, él se lo concederá.
+
+    Lo que yo les mando es que se amen los unos a los otros.
+  cierre: Palabra del Señor.

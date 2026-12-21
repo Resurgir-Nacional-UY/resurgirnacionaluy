@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-22'
+celebracion: Sábado de la VII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Rita de Casia, religiosa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 17, 1-15
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    El Señor creó al hombre de la tierra y lo hace volver de nuevo a ella. Le señaló un número de días y un tiempo determinado, y puso bajo su dominio las cosas de la tierra. Lo revistió de una fuerza semejante a la suya y lo hizo según su propia imagen. Hizo que todos los vivientes lo temieran, para que él dominara las fieras y los pájaros. [Ellos recibieron el uso de las cinco operaciones del Señor; como sexto don, les concedió la inteligencia; y como séptimo, el lenguaje que interpreta las obras de Dios.]
+
+    Le dio una lengua, ojos y oídos, el poder de discernir y un corazón para pensar. Él colmó a los hombres de saber y entendimiento, y les mostró el bien y el mal. Les infundió su propia luz, para manifestarles la grandeza de sus obras, y les permitió gloriarse eternamente de sus maravillas: así alabarán su Nombre santo, proclamando la grandeza de sus obras. Les concedió además la ciencia y les dio como herencia una Ley de vida; estableció con ellos una alianza eterna y les hizo conocer sus decretos.
+
+    Ellos vieron con sus ojos la grandeza de su gloria y oyeron con sus oídos la gloria de su voz. Él les dijo: «Cuídense de toda injusticia», y dio a cada uno preceptos acerca del prójimo. Los caminos de los hombres están siempre ante él y no pueden ocultarse a sus ojos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Como un padre cariñoso con sus hijos,
+    así es cariñoso el Señor con sus fieles;
+    él conoce de qué estamos hechos,
+    sabe muy bien que no somos más que polvo.
+
+    Los días del hombre son como la hierba:
+    él florece como las flores del campo;
+    las roza el viento, y ya no existen más,
+    ni el sitio donde estaban las verá otra vez.
+
+    Pero el amor del Señor permanece para siempre,
+    y su justicia llega hasta los hijos y los nietos
+    de los que lo temen y observan su alianza.
+- tipo: Evangelio
+  cita: Marcos 10, 13-16
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Le trajeron entonces a unos niños para que los tocara, pero los discípulos los reprendieron. Al ver esto, Jesús se enojó y les dijo: «Dejen que los niños se acerquen a mí y no se lo impidan, porque el Reino de Dios pertenece a los que son como ellos. Les aseguro que el que no recibe el Reino de Dios como un niño, no entrará en él». Después los abrazó y los bendijo, imponiéndoles las manos.
+  cierre: Palabra del Señor.

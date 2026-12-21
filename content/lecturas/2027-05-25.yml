@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-25'
+celebracion: Martes de la VIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Beda el Venerable, presbítero y doctor de la Iglesia; San Gregorio VII, papa; Santa María Magdalena de Pazzi, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 35, 1-12
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Observar la Ley es como presentar muchas ofrendas y ser fiel a los mandamientos es ofrecer un sacrificio de comunión; devolver un favor es hacer una oblación de harina y hacer limosna es ofrecer un sacrificio de alabanza. La manera de agradar al Señor es apartarse del mal, y apartarse de la injusticia es un sacrificio de expiación. No te presentes ante el Señor con las manos vacías, porque todo esto lo prescriben los mandamientos.
+
+    Cuando la ofrenda del justo engrasa el altar, su fragancia llega a la presencia del Altísimo. El sacrificio del justo es aceptado y su memorial no caerá en el olvido. Glorifica al Señor con generosidad y no mezquines las primicias de tus manos. Da siempre con el rostro radiante y consagra el diezmo con alegría. Da al Altísimo según lo que él te dio, y con generosidad, conforme a tus recursos, porque el Señor sabe retribuir y te dará siete veces más.
+
+    No pretendas sobornarlo con un don, porque no lo aceptaría, y no te apoyes en un sacrificio injusto. Porque el Señor es juez y no hace distinción de personas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    «Reúnanme a mis amigos,
+    a los que sellaron mi alianza con un sacrificio».
+    ¡Que el cielo proclame su justicia,
+    porque Dios es el único Juez!
+
+    «Escucha, pueblo mío, yo te hablo;
+    Israel, voy a alegar contra ti:
+    yo soy el Señor, tu Dios.
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+
+    Ofrece al Señor un sacrificio de alabanza
+    y cumple tus votos al Altísimo.
+    El que ofrece sacrificios de alabanza
+    me honra de verdad;
+    y al que va por el buen camino
+    le haré gustar la salvación de Dios».
+- tipo: Evangelio
+  cita: Marcos 10, 28-31
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Pedro le dijo: «Tú sabes que nosotros lo hemos dejado todo y te hemos seguido». Jesús respondió: «Les aseguro que el que haya dejado casa, hermanos y hermanas, madre y padre, hijos o campos por mí y por la Buena Noticia, desde ahora, en este mundo, recibirá el ciento por uno en casas, hermanos y hermanas, madres, hijos, campos, en medio de las persecuciones; y en el mundo futuro recibirá la Vida eterna.
+
+    Muchos de los primeros serán los últimos y los últimos serán los primeros».
+  cierre: Palabra del Señor.
