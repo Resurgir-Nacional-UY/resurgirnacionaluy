@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-01'
+celebracion: Miércoles de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Colosenses 1, 1-8
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Pablo, Apóstol de Jesucristo por la voluntad de Dios, y el hermano Timoteo saludan a los santos de Colosas, sus fieles hermanos en Cristo. Llegue a ustedes la gracia y la paz que proceden de Dios, nuestro Padre. Damos gracias a Dios, el Padre de nuestro Señor Jesucristo, orando sin cesar por ustedes, desde que nos hemos enterado de la fe que tienen en Cristo Jesús y del amor que demuestran a todos los santos, a causa de la esperanza que les está reservada en el cielo. Ustedes oyeron anunciar esta esperanza por medio de la Palabra de la verdad, de la Buena Noticia que han recibido y que se extiende y fructifica en el mundo entero. Eso mismo sucede entre ustedes, desde que oyeron y comprendieron la gracia de Dios en toda su verdad, al ser instruidos por Epafras, nuestro querido compañero en el servicio de Dios. Él es para ustedes un fiel ministro de Cristo, y por él conocimos el amor que el Espíritu les inspira.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 52
+  estrofas: |-
+    Yo, en cambio, como un olivo frondoso
+    en la Casa de Dios,
+    he puesto para siempre mi confianza
+    en la misericordia de Dios.
+
+    Te daré gracias eternamente
+    por lo que has hecho,
+    y proclamaré la bondad de tu Nombre
+    delante de tus fieles.
+- tipo: Evangelio
+  cita: Lucas 4, 38-44
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Al salir de la sinagoga, entró en la casa de Simón. La suegra de Simón tenía mucha fiebre, y le pidieron que hiciera algo por ella. Inclinándose sobre ella, Jesús increpó a la fiebre y esta desapareció. En seguida, ella se levantó y se puso a servirlos. Al atardecer, todos los que tenían enfermos afectados de diversas dolencias se los llevaron, y él, imponiendo las manos sobre cada uno de ellos, los curaba.
+
+    De muchos salían demonios, gritando: «¡Tú eres el Hijo de Dios!». Pero él los increpaba y no los dejaba hablar, porque ellos sabían que era el Mesías. Cuando amaneció, Jesús salió y se fue a un lugar desierto. La multitud comenzó a buscarlo y, cuando lo encontraron, querían retenerlo para que no se alejara de ellos. Pero él les dijo: «También a las otras ciudades debo anunciar la Buena Noticia del Reino de Dios, porque para eso he sido enviado».
+
+    Y predicaba en las sinagogas de toda la Judea.
+  cierre: Palabra del Señor.

@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-10'
+celebracion: Viernes de la XXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Timoteo 1, 1-2. 12-14
+  presentacion: Lectura de la primera carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Pablo, Apóstol de Jesucristo por mandato de Dios, nuestro Salvador, y de Cristo Jesús, nuestra esperanza, saluda a Timoteo, su verdadero hijo en la fe. Te deseo la gracia, la misericordia y la paz que proceden de Dios Padre y de Cristo Jesús, nuestro Señor. Doy gracias a nuestro Señor Jesucristo, porque me ha fortalecido y me ha considerado digno de confianza, llamándome a su servicio a pesar de mis blasfemias, persecuciones e insolencias anteriores. Pero fui tratado con misericordia, porque cuando no tenía fe, actuaba así por ignorancia.
+
+    Y sobreabundó a mí la gracia de nuestro Señor, junto con la fe y el amor de Cristo Jesús.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    Protégeme, Dios mío,
+    porque me refugio en ti.
+    Yo digo al Señor:
+    «Señor, tú eres mi bien,
+    no hay nada superior a ti».
+
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+
+    Bendeciré al Señor que me aconseja,
+    ¡hasta de noche me instruye mi conciencia!
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Me harás conocer el camino de la vida,
+    saciándome de gozo en tu presencia,
+    de felicidad eterna a tu derecha.
+- tipo: Evangelio
+  cita: Lucas 6, 39-42
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Les hizo también esta comparación: «¿Puede un ciego guiar a otro ciego? ¿No caerán los dos en un pozo? El discípulo no es superior al maestro; cuando el discípulo llegue a ser perfecto, será como su maestro. ¿Por qué miras la paja que hay en el ojo de tu hermano y no ves la viga que está en el tuyo? ¿Cómo puedes decir a tu hermano: “Hermano, deja que te saque la paja de tu ojo”, tú, que no ves la viga que tienes en el tuyo? ¡Hipócrita, saca primero la viga de tu ojo, y entonces verás claro para sacar la paja del ojo de tu hermano».
+  cierre: Palabra del Señor.

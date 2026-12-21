@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-28'
+celebracion: Martes de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Wenceslao, mártir, y Santos Lorenzo Ruiz y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Zacarías 8, 20-23
+  presentacion: Lectura de la profecía de Zacarías.
+  texto: |-
+    Así habla el Señor de los ejércitos: Vendrán asimismo pueblos y habitantes de muchas ciudades. Los habitantes de una ciudad irán a otra, diciendo: «Vamos a apaciguar el rostro del Señor y a buscar al Señor de los ejércitos; yo también quiero ir». Pueblos numerosos y naciones poderosas vendrán a Jerusalén a buscar al Señor de los ejércitos y a apaciguar el rostro del Señor. Así habla el Señor de los ejércitos: En aquellos días, diez hombres de todas las lenguas que hablan las naciones, tomarán a un judío por el borde de sus vestiduras y le dirán: «Queremos ir con ustedes, porque hemos oído que Dios está con ustedes».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 87
+  estrofas: |-
+    ¡Esta es la ciudad que fundó el Señor
+    sobre las santas Montañas!
+    Él ama las puertas de Sión
+    más que a todas las moradas de Jacob.
+    Cosas admirables se dicen de ti, Ciudad de Dios:
+
+    «Contaré a Egipto y a Babilonia
+    entre aquellos que me conocen;
+    filisteos, tirios y etíopes han nacido en ella».
+    Así se hablará de Sión:
+    «Este, y también aquél, han nacido en ella,
+    y el Altísimo en persona la ha fundado».
+
+    Al registrar a los pueblos, el Señor escribirá:
+    «Este ha nacido en ella».
+    Y todos cantarán, mientras danzan:
+    «Todas mis fuentes de vida están en ti».
+- tipo: Evangelio
+  cita: Lucas 9, 51-56
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando estaba por cumplirse el tiempo de su elevación al cielo, Jesús se encaminó decididamente hacia Jerusalén y envió mensajeros delante de él. Ellos partieron y entraron en un pueblo de Samaría para prepararle alojamiento. Pero no lo recibieron porque se dirigía a Jerusalén. Cuando sus discípulos Santiago y Juan vieron esto, le dijeron: «Señor, ¿quieres que mandemos caer fuego del cielo para consumirlos?».
+
+    Pero él se dio vuelta y los reprendió. Y se fueron a otro pueblo.
+  cierre: Palabra del Señor.

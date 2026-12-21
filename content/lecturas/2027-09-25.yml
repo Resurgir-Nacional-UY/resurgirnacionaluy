@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-25'
+celebracion: Sábado de la XXV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Zacarías 2, 5-9. 14-15a
+  presentacion: Lectura de la profecía de Zacarías.
+  texto: |-
+    Yo levanté los ojos, y tuve una visión: Había un hombre que tenía en la mano una cuerda de medir. Entonces le pregunté: «¿A dónde vas?». Él me respondió: «Voy a medir Jerusalén, para ver cuánto tiene de ancho y cuánto de largo». Mientras el ángel que hablaba conmigo estaba allí, otro ángel le salió a su encuentro y le dijo: «Corre, habla a ese joven y dile: “Jerusalén será una ciudad abierta por la gran cantidad de hombres y animales que habrá en ella.
+
+    Yo seré para ella –oráculo del Señor– una muralla de fuego a su alrededor, y seré su Gloria en medio de ella”». Grita de júbilo y alégrate, hija de Sión: porque yo vengo a habitar en medio de ti –oráculo del Señor–. Aquel día, muchas naciones se unirán al Señor: ellas serán un pueblo para él.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Jeremías 31
+  estrofas: |-
+    ¡Escuchen, naciones, la palabra del Señor,
+    anúncienla en las costas más lejanas!
+    Digan: «El que dispersó a Israel lo reunirá
+    y lo cuidará como un pastor a su rebaño».
+
+    Porque el Señor ha rescatado a Jacob,
+    lo redimió de una mano más fuerte que él.
+    Llegarán gritando de alegría a la altura de Sión,
+    afluirán hacia los bienes del Señor,
+    hacia el trigo, el vino nuevo y el aceite,
+    hacia las crías de ovejas y de vacas.
+
+    Entonces la joven danzará alegremente,
+    los jóvenes y los viejos se regocijarán;
+    yo cambiaré su duelo en alegría,
+    los alegraré y los consolaré de su aflicción.
+- tipo: Evangelio
+  cita: Lucas 9, 43b-45
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras todos se admiraban por las cosas que hacía, Jesús dijo a sus discípulos: «Escuchen bien esto que les digo: El Hijo del hombre va a ser entregado en manos de los hombres». Pero ellos no entendían estas palabras: su sentido les estaba velado de manera que no podían comprenderlas, y temían interrogar a Jesús acerca de esto.
+  cierre: Palabra del Señor.
