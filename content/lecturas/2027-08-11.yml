@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-11'
+celebracion: Miércoles de la XIX semana del Tiempo Ordinario
+santo: 'Memoria: Santa Clara, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 34, 1-12
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Moisés subió de las estepas de Moab al monte Nebo, a la cima del Pisgá, frente a Jericó, y el Señor le mostró todo el país: Galaad hasta Dan, todo Neftalí, el territorio de Efraím y Manasés, todo el territorio de Judá hasta el mar Occidental, el Négueb, el Distrito y el valle de Jericó –la Ciudad de las Palmeras– hasta Soar. Y el Señor le dijo: «Esta es la tierra que prometí con juramento a Abraham, a Isaac y a Jacob, cuando les dije: “Yo se la daré a tus descendientes”. Te he dejado verla con tus propios ojos, pero tú no entrarás en ella».
+
+    Allí murió Moisés, el servidor del Señor, en territorio de Moab, como el Señor lo había dispuesto. Él mismo lo enterró en el Valle, en el país de Moab, frente a Bet Peor, y nadie, hasta el día de hoy, conoce el lugar donde fue enterrado. Cuando murió, Moisés tenía ciento veinte años, pero sus ojos no se habían debilitado, ni había disminuido su vigor. Los israelitas lloraron a Moisés durante treinta días en las estepas de Moab. Así se cumplió el período de llanto y de duelo por la muerte de Moisés.
+
+    Josué, hijo de Nun, estaba lleno del espíritu de sabiduría, porque Moisés había impuesto sus manos sobre él; y los israelitas le obedecieron, obrando de acuerdo con la orden que el Señor había dado a Moisés. Nunca más surgió en Israel un profeta igual a Moisés –con quien el Señor departía cara a cara– ya sea por todas las señales y prodigios que el Señor le mandó realizar en Egipto contra el Faraón, contra todos sus servidores y contra todo su país, ya sea por la gran fuerza y el terrible poder que él manifestó en presencia de todo Israel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 66
+  estrofas: |-
+    ¡Aclame a Dios toda la tierra!
+    ¡Canten la gloria de su Nombre!
+    Tribútenle una alabanza gloriosa,
+    digan a Dios: «¡Qué admirables son tus obras!».
+
+    Vengan a ver las obras de Dios,
+    las cosas admirables que hizo por los hombres.
+
+    Bendigan, pueblos, a nuestro Dios,
+    hagan oír bien alto su alabanza.
+
+    Los que temen a Dios, vengan a escuchar,
+    yo les contaré lo que hizo por mí:
+    apenas mi boca clamó hacia él,
+    mi lengua comenzó a alabarlo.
+- tipo: Evangelio
+  cita: Mateo 18, 15-20
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Si tu hermano peca, ve y corrígelo en privado. Si te escucha, habrás ganado a tu hermano. Si no te escucha, busca una o dos personas más, para que el asunto se decida por la declaración de dos o tres testigos. Si se niega a hacerles caso, dilo a la comunidad. Y si tampoco quiere escuchar a la comunidad, considéralo como pagano o publicano. Les aseguro que todo lo que ustedes aten en la tierra, quedará atado en el cielo, y lo que desaten en la tierra, quedará desatado en el cielo.
+
+    También les aseguro que si dos de ustedes se unen en la tierra para pedir algo, mi Padre que está en el cielo se lo concederá. Porque donde hay dos o tres reunidos en mi Nombre, yo estoy presente en medio de ellos.
+  cierre: Palabra del Señor.

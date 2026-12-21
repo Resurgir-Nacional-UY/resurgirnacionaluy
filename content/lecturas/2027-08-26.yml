@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-26'
+celebracion: Jueves de la XXI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Tesalonicenses 3, 7-13
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Por eso, hermanos, a pesar de las angustias y contrariedades, nos sentimos reconfortados por ustedes, al comprobar su fe. Sí, ahora volveremos a vivir, sabiendo que ustedes permanecen firmes en el Señor. ¿Cómo podremos dar gracias a Dios por ustedes, por todo el gozo que nos hacen sentir en la presencia de nuestro Dios? Día y noche, le pedimos con insistencia que podamos verlos de nuevo personalmente, para completar lo que todavía falta a su fe.
+
+    Que el mismo Dios, nuestro Padre, y nuestro Señor Jesucristo, nos allanen el camino para ir allí. Que el Señor los haga crecer cada vez más en el amor mutuo y hacia todos los demás, semejante al que nosotros tenemos por ustedes. Que él fortalezca sus corazones en la santidad y los haga irreprochables delante de Dios, nuestro Padre, el día de la Venida del Señor Jesús con todos sus santos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 90
+  estrofas: |-
+    Tú haces que los hombres vuelvan al polvo,
+    con sólo decirles: «Vuelvan, seres humanos».
+    Porque mil años son ante tus ojos
+    como el día de ayer, que ya pasó,
+    como una vigilia de la noche.
+    Tú los arrebatas, y son como un sueño.
+
+    Enséñanos a calcular nuestros años,
+    para que nuestro corazón alcance la sabiduría.
+    ¡Vuélvete, Señor! ¿Hasta cuándo...?
+    Ten compasión de tus servidores.
+
+    Sácianos en seguida con tu amor,
+    y cantaremos felices toda nuestra vida.
+    Que descienda hasta nosotros la bondad del Señor;
+    que el Señor, nuestro Dios, haga prosperar la obra de nuestras manos.
+- tipo: Evangelio
+  cita: Mateo 24, 42-51
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Estén prevenidos, porque ustedes no saben qué día vendrá su Señor. Entiéndanlo bien: si el dueño de casa supiera a qué hora de la noche va a llegar el ladrón, velaría y no dejaría perforar las paredes de su casa. Ustedes también estén preparados, porque el Hijo del hombre vendrá a la hora menos pensada. ¿Cuál es, entonces, el servidor fiel y previsor, a quien el Señor ha puesto al frente de su personal, para distribuir el alimento en el momento oportuno?
+
+    Feliz aquel servidor a quien su señor, al llegar, encuentre ocupado en este trabajo. Les aseguro que lo hará administrador de todos sus bienes. Pero si es un mal servidor, que piensa: «Mi señor tardará», y se dedica a golpear a sus compañeros, a comer y a beber con los borrachos, su señor llegará el día y la hora menos pensada, y lo castigará. Entonces él correrá la misma suerte que los hipócritas. Allí habrá llanto y rechinar de dientes.
+  cierre: Palabra del Señor.

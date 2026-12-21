@@ -1,0 +1,58 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-19'
+celebracion: Jueves de la XX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Juan Eudes, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jueces 11, 29-39a
+  presentacion: Lectura del libro de los Jueces.
+  texto: |-
+    El espíritu del Señor descendió sobre Jefté, y este recorrió Galaad y Manasés, pasó por Mispá de Galaad y desde allí avanzó hasta el país de los amonitas. Entonces hizo al Señor el siguiente voto: «Si entregas a los amonitas en mis manos, el primero que salga de la puerta de mi casa a recibirme, cuando yo vuelva victorioso, pertenecerá al Señor y lo ofreceré en holocausto». Luego atacó a los amonitas, y el Señor los entregó en sus manos.
+
+    Jefté los derrotó, desde Aroer hasta cerca de Minit –eran en total veinte ciudades– y hasta Abel Queramím. Les infligió una gran derrota, y así los amonitas quedaron sometidos a los israelitas. Cuando Jefté regresó a su casa, en Mispá, le salió al encuentro su hija, bailando al son de panderetas. Era su única hija; fuera de ella, Jefté no tenía hijos ni hijas. Al verla, rasgó sus vestiduras y exclamó: «¡Hija mía, me has destrozado! ¿Tenías que ser tú la causa de mi desgracia? Yo hice una promesa al Señor, y ahora no puedo retractarme».
+
+    Ella le respondió: «Padre, si has prometido algo al Señor, tienes que hacer conmigo lo que prometiste, ya que el Señor te ha permitido vengarte de tus enemigos, los amonitas». Después añadió: «Sólo te pido un favor: dame un plazo de dos meses para ir por las montañas a llorar con mis amigas por no haber tenido hijos». Su padre le respondió: «Puedes hacerlo». Ella se fue a las montañas con sus amigas, y se lamentó por haber quedado virgen.
+
+    Al cabo de los dos meses regresó, y su padre cumplió con ella el voto que había hecho.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 40
+  estrofas: |-
+    ¡Feliz el que pone en el Señor
+    toda su confianza,
+    y no se vuelve hacia los rebeldes
+    que se extravían tras la mentira!
+
+    Tú no quisiste víctima ni oblación;
+    pero me diste un oído atento;
+    no pediste holocaustos ni sacrificios,
+    entonces dije: «Aquí estoy.
+
+    En el libro de la Ley está escrito
+    lo que tengo que hacer:
+    yo amo, Dios mío, tu voluntad,
+    y tu ley está en mi corazón».
+
+    Proclamé gozosamente tu justicia
+    en la gran asamblea;
+    no, no mantuve cerrados mis labios,
+    tú lo sabes, Señor.
+- tipo: Evangelio
+  cita: Mateo 22, 1-14
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús les habló otra vez en parábolas, diciendo: «El Reino de los Cielos se parece a un rey que celebraba las bodas de su hijo. Envió entonces a sus servidores para avisar a los invitados, pero estos se negaron a ir. De nuevo envió a otros servidores con el encargo de decir a los invitados: “Mi banquete está preparado; ya han sido matados mis terneros y mis mejores animales, y todo está a punto: Vengan a las bodas”.
+
+    Pero ellos no tuvieron en cuenta la invitación, y se fueron, uno a su campo, otro a su negocio; y los demás se apoderaron de los servidores, los maltrataron y los mataron. Al enterarse, el rey se indignó y envió a sus tropas para que acabaran con aquellos homicidas e incendiaran su ciudad. Luego dijo a sus servidores: “El banquete nupcial está preparado, pero los invitados no eran dignos de él.
+
+    Salgan a los cruces de los caminos e inviten a todos los que encuentren”. Los servidores salieron a los caminos y reunieron a todos los que encontraron, buenos y malos, y la sala nupcial se llenó de convidados. Cuando el rey entró para ver a los comensales, encontró a un hombre que no tenía el traje de fiesta. “Amigo –le dijo–, ¿cómo has entrado aquí sin el traje de fiesta?”. El otro permaneció en silencio.
+
+    Entonces el rey dijo a los guardias: “Atenlo de pies y manos, y arrójenlo afuera, a las tinieblas. Allí habrá llanto y rechinar de dientes”. Porque muchos son llamados, pero pocos son elegidos».
+  cierre: Palabra del Señor.

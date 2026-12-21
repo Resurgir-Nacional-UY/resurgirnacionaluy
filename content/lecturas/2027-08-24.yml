@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-24'
+celebracion: Fiesta de San Bartolomé, apóstol
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Apocalipsis 21, 9b-14
+  presentacion: Lectura del libro del Apocalipsis.
+  texto: |-
+    Luego se acercó uno de los siete Ángeles que tenían las siete copas llenas de las siete últimas plagas, y me dijo: «Ven que te mostraré a la novia, a la esposa del Cordero». Me llevó en espíritu a una montaña de enorme altura, y me mostró la Ciudad santa, Jerusalén, que descendía del cielo y venía de Dios. La gloria de Dios estaba en ella y resplandecía como la más preciosa de las perlas, como una piedra de jaspe cristalino.
+
+    Estaba rodeada por una muralla de gran altura que tenía doce puertas: sobre ellas había doce ángeles y estaban escritos los nombres de las doce tribus de Israel. Tres puertas miraban al este, otras tres al norte, tres al sur, y tres al oeste. La muralla de la Ciudad se asentaba sobre doce cimientos, y cada uno de ellos tenía el nombre de uno de los doce Apóstoles del Cordero.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Así manifestarán a los hombres tu fuerza
+    y el glorioso esplendor de tu reino:
+    Tu reino es un reino eterno,
+    y tu dominio permanece para siempre.
+
+    El Señor es justo en todos sus caminos
+    y bondadoso en todas sus acciones.
+    El Señor está cerca de aquellos que lo invocan,
+    de aquellos que lo invocan de verdad.
+- tipo: Evangelio
+  cita: Juan 1, 45-51
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Felipe encontró a Natanael y le dijo: «Hemos hallado a aquel de quien se habla en la Ley de Moisés y en los Profetas. Es Jesús, el hijo de José de Nazaret». Natanael le preguntó: «¿Acaso puede salir algo bueno de Nazaret?». «Ven y verás», le dijo Felipe. Al ver llegar a Natanael, Jesús dijo: «Este es un verdadero israelita, un hombre sin doblez». «¿De dónde me conoces?», le preguntó Natanael. Jesús le respondió: «Yo te vi antes que Felipe te llamara, cuando estabas debajo de la higuera».
+
+    Natanael le respondió: «Maestro, tú eres el Hijo de Dios, tú eres el Rey de Israel». Jesús continuó: «¿Porque te dije: “Te vi debajo de la higuera”, crees? Verás cosas más grandes todavía». Y agregó: «Les aseguro que verán el cielo abierto, y a los ángeles de Dios subir y bajar sobre el Hijo del hombre».
+  cierre: Palabra del Señor.

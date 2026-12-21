@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-02'
+celebracion: Lunes de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Eusebio de Vercelli, obispo, y San Pedro Julián Eymard, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Números 11, 4b-15
+  presentacion: Lectura del libro de los Números.
+  texto: |-
+    Los israelitas se sentaron a llorar a gritos, diciendo: «¡Si al menos tuviéramos carne para comer! ¡Cómo recordamos los pescados que comíamos gratis en Egipto, y los pepinos, los melones, los puerros, las cebollas y los ajos! ¡Ahora nuestras gargantas están resecas! ¡Estamos privados de todo, y nuestros ojos no ven nada más que el maná!». El maná se parecía a la semilla de cilantro y su color era semejante al del bedelio.
+
+    El pueblo tenía que ir a buscarlo; una vez recogido, lo trituraban con piedras de moler o lo machacaban en un mortero, lo cocían en una olla, y lo preparaban en forma de galletas. Su sabor era como el de un pastel apetitoso. De noche, cuando el rocío caía sobre el campamento, también caía el maná. Moisés oyó llorar al pueblo, que se había agrupado por familias, cada uno a la entrada de su carpa. El Señor se llenó de una gran indignación, pero Moisés, vivamente contrariado, le dijo: «¿Por qué tratas tan duramente a tu servidor? ¿Por qué no has tenido compasión de mí, y me has cargado con el peso de todo este pueblo?
+
+    ¿Acaso he sido yo el que concibió a todo este pueblo, o el que lo dio a luz, para que me digas: “Llévalo en tu regazo, como la nodriza lleva a un niño de pecho, hasta la tierra que juraste dar a sus padres”? ¿De dónde voy a sacar carne para dar de comer a todos los que están llorando a mi lado y me dicen: “Danos carne para comer”? Yo solo no puedo soportar el peso de todo este pueblo: mis fuerzas no dan para tanto.
+
+    Si me vas a seguir tratando de ese modo, mátame de una vez. Así me veré libre de mis males».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 81
+  estrofas: |-
+    Pero mi pueblo no escuchó mi voz,
+    Israel no me quiso obedecer;
+    por eso los entregué a su obstinación,
+    para que se dejaran llevar por sus caprichos.
+
+    ¡Ojalá mi pueblo me escuchara,
+    e Israel siguiera mis caminos!
+    Yo sometería a sus adversarios en un instante,
+    y volvería mi mano contra sus opresores.
+
+    Los enemigos del Señor tendrían que adularlo,
+    y ese sería su destino para siempre;
+    yo alimentaría a mi pueblo con lo mejor del trigo
+    y lo saciaría con miel silvestre.
+- tipo: Evangelio
+  cita: Mateo 14, 13-21
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al enterarse de eso, Jesús se alejó en una barca a un lugar desierto para estar a solas. Apenas lo supo la gente, dejó las ciudades y lo siguió a pie. Cuando desembarcó, Jesús vio una gran muchedumbre y, compadeciéndose de ella, curó a los enfermos. Al atardecer, los discípulos se acercaron y le dijeron: «Este es un lugar desierto y ya se hace tarde; despide a la multitud para que vaya a las ciudades a comprarse alimentos».
+
+    Pero Jesús les dijo: «No es necesario que se vayan, denles de comer ustedes mismos». Ellos respondieron: «Aquí no tenemos más que cinco panes y dos pescados». «Tráiganmelos aquí», les dijo. Y después de ordenar a la multitud que se sentara sobre el pasto, tomó los cinco panes y los dos pescados, y levantando los ojos al cielo, pronunció la bendición, partió los panes, los dio a sus discípulos, y ellos los distribuyeron entre la multitud.
+
+    Todos comieron hasta saciarse y con los pedazos que sobraron se llenaron doce canastas. Los que comieron fueron unos cinco mil hombres, sin contar las mujeres y los niños.
+  cierre: Palabra del Señor.
