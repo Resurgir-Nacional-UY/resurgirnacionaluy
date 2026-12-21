@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-03-14'
+celebracion: V Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 31, 31-34
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Llegarán los días –oráculo del Señor– en que estableceré una nueva Alianza con la casa de Israel y la casa de Judá. No será como la Alianza que establecí con sus padres el día en que los tomé de la mano para hacerlos salir del país de Egipto, mi Alianza que ellos rompieron, aunque yo era su dueño –oráculo del Señor–. Esta es la Alianza que estableceré con la casa de Israel, después de aquellos días –oráculo del Señor–: pondré mi Ley dentro de ellos, y la escribiré en sus corazones; yo seré su Dios y ellos serán mi Pueblo.
+
+    Y ya no tendrán que enseñarse mutuamente, diciéndose el uno al otro: «Conozcan al Señor». Porque todos me conocerán, del más pequeño al más grande –oráculo del Señor–. Porque yo habré perdonado su iniquidad y no me acordaré más de su pecado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    yo enseñaré tu camino a los impíos
+    y los pecadores volverán a ti.
+- tipo: Segunda lectura
+  cita: Hebreos 5, 7-9
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Él dirigió durante su vida terrena súplicas y plegarias, con fuertes gritos y lágrimas, a aquel que podía salvarlo de la muerte, y fue escuchado por su humilde sumisión. Y, aunque era Hijo de Dios, aprendió por medio de sus propios sufrimientos qué significa obedecer. De este modo, él alcanzó la perfección y llegó a ser causa de salvación eterna para todos los que le obedecen.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 12, 20-33
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Entre los que habían subido para adorar durante la fiesta, había unos griegos que se acercaron a Felipe, el de Betsaida de Galilea, y le dijeron: «Señor, queremos ver a Jesús». Felipe fue a decírselo a Andrés, y ambos se lo dijeron a Jesús. Él les respondió: «Ha llegado la hora en que el Hijo del hombre va a ser glorificado. Les aseguro que si el grano de trigo que cae en la tierra no muere, queda solo; pero si muere, da mucho fruto.
+
+    El que tiene apego a su vida la perderá; y el que no está apegado a su vida en este mundo, la conservará para la Vida eterna. El que quiera servirme que me siga, y donde yo esté, estará también mi servidor. El que quiera servirme, será honrado por mi Padre. Mi alma ahora está turbada. ¿Y qué diré: “Padre, líbrame de esta hora”? ¡Sí, para eso he llegado a esta hora! ¡Padre, glorifica tu Nombre!». Entonces se oyó una voz del cielo: «Ya lo he glorificado y lo volveré a glorificar».
+
+    La multitud que estaba presente y oyó estas palabras, pensaba que era un trueno. Otros decían: «Le ha hablado un ángel». Jesús respondió: «Esta voz no se oyó por mí, sino por ustedes. Ahora ha llegado el juicio de este mundo, ahora el Príncipe de este mundo será arrojado afuera; y cuando yo sea levantado en alto sobre la tierra, atraeré a todos hacia mí». Jesús decía esto para indicar cómo iba a morir.
+  cierre: Palabra del Señor.

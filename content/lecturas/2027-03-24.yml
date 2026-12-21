@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-03-24'
+celebracion: Miércoles de Semana Santa
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 50, 4-9a
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    El mismo Señor me ha dado una lengua de discípulo, para que yo sepa reconfortar al fatigado con una palabra de aliento. Cada mañana, él despierta mi oído para que yo escuche como un discípulo. El Señor abrió mi oído y yo no me resistí ni me volví atrás. Ofrecí mi espalda a los que golpeaban y mis mejillas, a los que me arrancaban la barba; no retiré mi rostro cuando me ultrajaban y escupían.
+
+    Pero el Señor viene en mi ayuda: por eso, no quedé confundido; por eso, endurecí mi rostro como el pedernal, y sé muy bien que no seré defraudado. Está cerca el que me hace justicia: ¿quién me va a procesar? ¡Comparezcamos todos juntos! ¿Quién será mi adversario en el juicio? ¡Que se acerque hasta mí! Sí, el Señor viene en mi ayuda: ¿quién me va a condenar?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Por ti he soportado afrentas
+    y la vergüenza cubrió mi rostro;
+    me convertí en un extraño para mis hermanos,
+    fui un extranjero para los hijos de mi madre:
+    porque el celo de tu Casa me devora,
+    y caen sobre mí los ultrajes de los que te agravian.
+
+    La vergüenza me destroza el corazón,
+    y no tengo remedio.
+    Espero compasión y no la encuentro,
+    en vano busco un consuelo:
+    pusieron veneno en mi comida,
+    y cuando tuve sed me dieron vinagre.
+
+    Así alabaré con cantos el nombre de Dios,
+    y proclamaré su grandeza dando gracias;
+    Que lo vean los humildes y se alegren,
+    que vivan los que buscan a Dios:
+    porque el Señor escucha a los pobres
+    y no desprecia a sus cautivos.
+- tipo: Evangelio
+  cita: Mateo 26, 14-25
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces uno de los Doce, llamado Judas Iscariote, fue a ver a los sumos sacerdotes y les dijo: «¿Cuánto me darán si se lo entrego?». Y resolvieron darle treinta monedas de plata. Desde ese momento, Judas buscaba una ocasión favorable para entregarlo. El primer día de los Acimos, los discípulos fueron a preguntar a Jesús: «¿Dónde quieres que te preparemos la comida pascual?». Él respondió: «Vayan a la ciudad, a la casa de tal persona, y díganle: “El Maestro dice: Se acerca mi hora, voy a celebrar la Pascua en tu casa con mis discípulos”».
+
+    Ellos hicieron como Jesús les había ordenado y prepararon la Pascua. Al atardecer, estaba a la mesa con los Doce y, mientras comían, Jesús les dijo: «Les aseguro que uno de ustedes me entregará». Profundamente apenados, ellos empezaron a preguntarle uno por uno: «¿Seré yo, Señor?». Él respondió: «El que acaba de servirse de la misma fuente que yo, ese me va a entregar. El Hijo del hombre se va, como está escrito de él, pero ¡ay de aquel por quien el Hijo del hombre será entregado: más le valdría no haber nacido!».
+
+    Judas, el que lo iba a entregar, le preguntó: «¿Seré yo, Maestro?». «Tú lo has dicho», le respondió Jesús.
+  cierre: Palabra del Señor.
