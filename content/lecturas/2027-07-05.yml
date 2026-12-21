@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-05'
+celebracion: Lunes de la XIV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Antonio María Zaccaria, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 28, 10-22a
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Jacob partió de Berseba y se dirigió hacia Jarán. De pronto llegó a un lugar, y se detuvo en él para pasar la noche, porque ya se había puesto el sol. Tomó una de las piedras del lugar, se la puso como almohada y se acostó allí. Entonces tuvo un sueño: vio una escalinata que estaba apoyada sobre la tierra, y cuyo extremo superior tocaba el cielo. Por ella subían y bajaban ángeles de Dios.
+
+    Y el Señor, de pie junto a él, le dijo: «Yo soy el Señor, el Dios de Abraham, tu padre, y el Dios de Isaac. A ti y a tu descendencia les daré la tierra donde estás acostado. Tu descendencia será numerosa como el polvo de la tierra; te extenderás hacia el este y el oeste, el norte y el sur; y por ti y tu descendencia, se bendecirán todas las familias de la tierra. Yo estoy contigo: te protegeré dondequiera que vayas, y te haré volver a esta tierra. No te abandonaré hasta haber cumplido todo lo que te prometo».
+
+    Jacob se despertó de su sueño y exclamó: «¡Verdaderamente el Señor está en este lugar, y yo no lo sabía!». Y lleno de temor, añadió: «¡Qué temible es este lugar! Es nada menos que la casa de Dios y la puerta del cielo». A la madrugada del día siguiente, Jacob tomó la piedra que le había servido de almohada, la erigió como piedra conmemorativa, y derramó aceite sobre ella. Y a ese lugar, que antes se llamaba Luz, lo llamó Betel, que significa «Casa de Dios».
+
+    Luego Jacob hizo este voto: «Si Dios me acompaña y me protege durante el viaje que estoy realizando, si me da pan para comer y ropa para vestirme, y si puedo regresar sano y salvo a la casa de mi padre, el Señor será mi Dios. Y esta piedra conmemorativa que acabo de erigir, será la casa de Dios».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 91
+  estrofas: |-
+    Tú que vives al amparo del Altísimo
+    y resides a la sombra del Todopoderoso,
+    di al Señor: «Mi refugio y mi baluarte,
+    mi Dios, en quien confío».
+
+    Él te librará de la red del cazador
+    y de la peste perniciosa;
+    te cubrirá con sus plumas,
+    y hallarás un refugio bajo sus alas.
+
+    «Él se entregó a mí,
+    por eso, yo lo glorificaré;
+    lo protegeré, porque conoce mi Nombre;
+    me invocará, y yo le responderé.
+    Estaré con él en el peligro,
+    lo defenderé y lo glorificaré».
+- tipo: Evangelio
+  cita: Mateo 9, 18-26
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Mientras Jesús les estaba diciendo estas cosas, se presentó un alto jefe y, postrándose ante él, le dijo: «Señor, mi hija acaba de morir, pero ven a imponerle tu mano y vivirá». Jesús se levantó y lo siguió con sus discípulos. Entonces se le acercó por detrás una mujer que padecía de hemorragias desde hacía doce años, y le tocó los flecos de su manto, pensando: «Con sólo tocar su manto, quedaré curada».
+
+    Jesús se dio vuelta, y al verla, le dijo: «Ten confianza, hija, tu fe te ha salvado». Y desde ese instante la mujer quedó curada. Al llegar a la casa del jefe, Jesús vio a los que tocaban música fúnebre y a la gente que gritaba, y dijo: «Retírense, la niña no está muerta, sino que duerme». Y se reían de él. Cuando hicieron salir a la gente, él entró, la tomó de la mano, y ella se levantó.
+
+    Y esta noticia se divulgó por aquella región.
+  cierre: Palabra del Señor.

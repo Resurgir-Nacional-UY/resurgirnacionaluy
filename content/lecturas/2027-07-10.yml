@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-07-10'
+celebracion: Sábado de la XIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 49, 29-32; 50, 15-26a
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Luego les dio esta orden: «Yo estoy a punto de ir a reunirme con los míos. Entiérrenme junto con mis padres, en la caverna que está en el campo de Efrón, el hitita, en el campo de Macpelá, frente a Mamré, en la tierra de Canaán, el campo que Abraham compró a Efrón, el hitita, para tenerlo como sepulcro familiar. Allí fueron enterrados Isaac y Rebeca, su esposa; y allí también sepulté a Lía.
+
+    Ese campo y la caverna que hay en él fueron comprados a los hititas». Al ver que su padre había muerto, los hermanos de José se dijeron: «¿Y si José nos guarda rencor y nos devuelve todo el mal que le hicimos?». Por eso le enviaron este mensaje: «Antes de morir, tu padre dejó esta orden: “Díganle a José: Perdona el crimen y el pecado de tus hermanos, que te hicieron tanto mal”. Por eso, perdona el crimen de los servidores del Dios de tu padre». Al oír estas palabras, José se puso a llorar.
+
+    Luego sus hermanos fueron personalmente, se postraron ante él y le dijeron: «Aquí nos tienes: somos tus esclavos». Pero José les respondió: «No tengan miedo. ¿Acaso yo puedo hacer las veces de Dios? El designio de Dios ha transformado en bien el mal que ustedes pensaron hacerme, a fin de cumplir lo que hoy se realiza: salvar la vida a un pueblo numeroso. Por eso, no teman. Yo velaré por ustedes y por las personas que están a su cargo». Y los reconfortó, hablándoles afectuosamente.
+
+    José permaneció en Egipto junto con la familia de su padre, y vivió ciento diez años. Así pudo ver a los hijos de Efraím hasta la tercera generación; y los hijos de Maquir, hijo de Manasés, también nacieron sobre las rodillas de José. Finalmente, José dijo a sus hermanos: «Yo estoy a punto de morir, pero Dios los visitará y los llevará de este país a la tierra que prometió con un juramento a Abraham, a Isaac y a Jacob».
+
+    Luego hizo prestar un juramento a los hijos de Israel, diciéndoles: «Cuando Dios los visite, lleven de aquí mis restos». José murió a la edad de ciento diez años.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    ¡Den gracias al Señor, invoquen su Nombre,
+    hagan conocer entre los pueblos sus proezas;
+    canten al Señor con instrumentos musicales,
+    pregonen todas sus maravillas!
+
+    ¡Gloríense en su santo Nombre,
+    alégrense los que buscan al Señor!
+    ¡Recurran al Señor y a su poder,
+    busquen constantemente su rostro.
+
+    Descendientes de Abraham, su servidor,
+    hijos de Jacob, su elegido:
+    el Señor es nuestro Dios,
+    en toda la tierra rigen sus decretos.
+- tipo: Evangelio
+  cita: Mateo 10, 24-33
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    El discípulo no es más que el maestro ni el servidor más que su dueño. Al discípulo le basta ser como su maestro y al servidor como su dueño. Si al dueño de casa lo llamaron Belzebul, ¡cuánto más a los de su casa! No les teman. No hay nada oculto que no deba ser revelado, y nada secreto que no deba ser conocido. Lo que yo les digo en la oscuridad, repítanlo en pleno día; y lo que escuchen al oído, proclámenlo desde lo alto de las casas.
+
+    No teman a los que matan el cuerpo, pero no pueden matar el alma. Teman más bien a aquel que puede arrojar el alma y el cuerpo a la Gehena. ¿Acaso no se vende un par de pájaros por unas monedas? Sin embargo, ni uno solo de ellos cae en tierra, sin el consentimiento del Padre que está en el cielo. Ustedes tienen contados todos sus cabellos. No teman entonces, porque valen más que muchos pájaros.
+
+    Al que me reconozca abiertamente ante los hombres, yo lo reconoceré ante mi Padre que está en el cielo. Pero yo renegaré ante mi Padre que está en el cielo de aquel que reniegue de mí ante los hombres.
+  cierre: Palabra del Señor.
