@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-01'
+celebracion: Viernes de la XXI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 1, 17-25
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Porque Cristo no me envió a bautizar, sino a anunciar la Buena Noticia, y esto sin recurrir a la elocuencia humana, para que la cruz de Cristo no pierda su eficacia. El mensaje de la cruz es una locura para los que se pierden, pero para los que se salvan –para nosotros– es fuerza de Dios. Porque está escrito: «Destruiré la sabiduría de los sabios y rechazaré la ciencia de los inteligentes».
+
+    ¿Dónde está el sabio? ¿Dónde el hombre culto? ¿Dónde el razonador sutil de este mundo? ¿Acaso Dios no ha demostrado que la sabiduría del mundo es una necedad? En efecto, ya que el mundo, con su sabiduría, no reconoció a Dios en las obras que manifiestan su sabiduría, Dios quiso salvar a los que creen por la locura de la predicación. Mientras los judíos piden milagros y los griegos van en busca de sabiduría, nosotros, en cambio, predicamos a un Cristo crucificado, escándalo para los judíos y locura para los paganos, pero fuerza y sabiduría de Dios para los que han sido llamados, tanto judíos como griegos.
+
+    Porque la locura de Dios es más sabia que la sabiduría de los hombres, y la debilidad de Dios es más fuerte que la fortaleza de los hombres.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    Aclamen, justos, al Señor;
+    es propio de los buenos alabarlo.
+    Alaben al Señor con la cítara,
+    toquen en su honor el arpa de diez cuerdas;
+
+    Porque la palabra del Señor es recta
+    y él obra siempre con lealtad;
+    él ama la justicia y el derecho,
+    y la tierra está llena de su amor.
+
+    El Señor frustra el designio de las naciones
+    y deshace los planes de los pueblos,
+    pero el designio del Señor permanece para siempre,
+    y sus planes, a lo largo de las generaciones.
+- tipo: Evangelio
+  cita: Mateo 25, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Por eso, el Reino de los Cielos será semejante a diez jóvenes que fueron con sus lámparas al encuentro del esposo. Cinco de ellas eran necias y cinco, prudentes. Las necias tomaron sus lámparas, pero sin proveerse de aceite, mientras que las prudentes tomaron sus lámparas y también llenaron de aceite sus frascos. Como el esposo se hacía esperar, les entró sueño a todas y se quedaron dormidas.
+
+    Pero a medianoche se oyó un grito: «¡Ya viene el esposo, salgan a su encuentro!». Entonces las jóvenes se despertaron y prepararon sus lámparas. Las necias dijeron a las prudentes: «¿Podrían darnos un poco de aceite, porque nuestras lámparas se apagan?». Pero estas les respondieron: «No va a alcanzar para todas. Es mejor que vayan a comprarlo al mercado». Mientras tanto, llegó el esposo: las que estaban preparadas entraron con él en la sala nupcial y se cerró la puerta.
+
+    Después llegaron las otras jóvenes y dijeron: «Señor, señor, ábrenos», pero él respondió: «Les aseguro que no las conozco». Estén prevenidos, porque no saben el día ni la hora.
+  cierre: Palabra del Señor.

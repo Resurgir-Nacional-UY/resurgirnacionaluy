@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-05'
+celebracion: Martes de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 2, 10b-16
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    El Espíritu lo penetra todo, hasta lo más íntimo de Dios. ¿Quién puede conocer lo más íntimo del hombre, sino el espíritu del mismo hombre? De la misma manera, nadie conoce los secretos de Dios, sino el Espíritu de Dios. Y nosotros no hemos recibido el espíritu del mundo, sino el Espíritu que viene de Dios, para que reconozcamos los dones gratuitos que Dios nos ha dado. Nosotros no hablamos de estas cosas con palabras aprendidas de la sabiduría humana, sino con el lenguaje que el Espíritu de Dios nos ha enseñado, expresando en términos espirituales las realidades del Espíritu.
+
+    El hombre puramente natural no valora lo que viene del Espíritu de Dios: es una locura para él y no lo puede entender, porque para juzgarlo necesita del Espíritu. El hombre espiritual, en cambio, todo lo juzga, y no puede ser juzgado por nadie. Porque ¿quién penetró en el pensamiento del Señor, para poder enseñarle? Pero nosotros tenemos el pensamiento de Cristo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    el Señor es bueno con todos
+    y tiene compasión de todas sus criaturas.
+
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Así manifestarán a los hombres tu fuerza
+    y el glorioso esplendor de tu reino.
+    Tu reino es un reino eterno,
+    y tu dominio permanece para siempre.
+
+    El Señor es fiel en todas sus palabras
+    y bondadoso en todas sus acciones.
+    El Señor sostiene a los que caen
+    y endereza a los que están encorvados.
+- tipo: Evangelio
+  cita: Lucas 4, 31-37
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús bajó a Cafarnaúm, ciudad de Galilea, y enseñaba los sábados. Y todos estaban asombrados de su enseñanza, porque hablaba con autoridad. En la sinagoga había un hombre que estaba poseído por el espíritu de un demonio impuro; y comenzó a gritar con fuerza: «¿Qué quieres de nosotros, Jesús Nazareno? ¿Has venido para acabar con nosotros? Ya sé quién eres: el Santo de Dios». Pero Jesús lo increpó, diciendo: «Cállate y sal de este hombre». El demonio salió de él, arrojándolo al suelo en medio de todos, sin hacerle ningún daño.
+
+    El temor se apoderó de todos, y se decían unos a otros: «¿Qué tiene su palabra? ¡Manda con autoridad y poder a los espíritus impuros, y ellos salen!». Y su fama se extendía por todas partes en aquella región.
+  cierre: Palabra del Señor.

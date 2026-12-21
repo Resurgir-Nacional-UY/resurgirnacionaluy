@@ -1,0 +1,61 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-10'
+celebracion: XXIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 9, 13-18
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    ¿Qué hombre puede conocer los designios de Dios o hacerse una idea de lo que quiere el Señor? Los pensamientos de los mortales son indecisos y sus reflexiones, precarias, porque un cuerpo corruptible pesa sobre el alma y esta morada de arcilla oprime a la mente con muchas preocupaciones. Nos cuesta conjeturar lo que hay sobre la tierra, y lo que está a nuestro alcance lo descubrimos con el esfuerzo; pero ¿quién ha explorado lo que está en el cielo?
+
+    ¿Y quién habría conocido tu voluntad si tú mismo no hubieras dado la Sabiduría y enviado desde lo alto tu santo espíritu? Así se enderezaron los caminos de los que están sobre la tierra, así aprendieron los hombres lo que te agrada y, por la Sabiduría, fueron salvados.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 90
+  estrofas: |-
+    Tú haces que los hombres vuelvan al polvo,
+    con sólo decirles: «Vuelvan, seres humanos».
+    Porque mil años son ante tus ojos
+    como el día de ayer, que ya pasó,
+    como una vigilia de la noche.
+
+    Tú los arrebatas, y son como un sueño,
+    como la hierba que brota de mañana:
+    por la mañana brota y florece,
+    y por la tarde se seca y se marchita.
+
+    Enséñanos a calcular nuestros años,
+    para que nuestro corazón alcance la sabiduría.
+    ¡Vuélvete, Señor! ¿Hasta cuándo...?
+    Ten compasión de tus servidores.
+
+    Sácianos en seguida con tu amor,
+    y cantaremos felices toda nuestra vida.
+    Que descienda hasta nosotros la bondad del Señor;
+    que el Señor, nuestro Dios, haga prosperar la obra de nuestras manos.
+- tipo: Segunda lectura
+  cita: Filemón 1, 9-10. 12-17
+  presentacion: Lectura de la carta del apóstol san Pablo a Filemón.
+  texto: |-
+    Prefiero suplicarte en nombre del amor, Yo, Pablo, ya anciano y ahora prisionero a causa de Cristo Jesús, te suplico en favor de mi hijo Onésimo, al que engendré en la prisión. Te lo envío como si fuera yo mismo. Con gusto lo hubiera retenido a mi lado, para que me sirviera en tu nombre mientras estoy prisionero a causa del Evangelio. Pero no he querido realizar nada sin tu consentimiento, para que el beneficio que me haces no sea forzado, sino voluntario.
+
+    Tal vez, él se apartó de ti por un instante, a fin de que lo recuperes para siempre, no ya como un esclavo, sino como algo mucho mejor, como un hermano querido. Si es tan querido para mí, cuánto más lo será para ti, que estás unido a él por lazos humanos y en el Señor. Por eso, si me consideras un amigo, recíbelo como a mí mismo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 14, 25-33
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Junto con Jesús iba un gran gentío, y él, dándose vuelta, les dijo: «Cualquiera que venga a mí y no me ame más que a su padre y a su madre, a su mujer y a sus hijos, a sus hermanos y hermanas, y hasta a su propia vida, no puede ser mi discípulo. El que no carga con su cruz y me sigue, no puede ser mi discípulo. ¿Quién de ustedes, si quiere edificar una torre, no se sienta primero a calcular los gastos, para ver si tiene con qué terminarla?
+
+    No sea que una vez puestos los cimientos, no pueda acabar y todos los que lo vean se rían de él, diciendo: “Este comenzó a edificar y no pudo terminar”. ¿Y qué rey, cuando sale en campaña contra otro, no se sienta antes a considerar si con diez mil hombres puede enfrentar al que viene contra él con veinte mil? Por el contrario, mientras el otro rey está todavía lejos, envía una embajada para negociar la paz.
+
+    De la misma manera, cualquiera de ustedes que no renuncie a todo lo que posee, no puede ser mi discípulo».
+  cierre: Palabra del Señor.

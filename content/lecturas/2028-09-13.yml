@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-13'
+celebracion: Miércoles de la XXIII semana del Tiempo Ordinario
+santo: 'Memoria: San Juan Crisóstomo, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 7, 25-31
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Acerca de la virginidad, no tengo ningún precepto del Señor. Pero hago una advertencia, como quien, por la misericordia del Señor, es digno de confianza. Considero que, por las dificultades del tiempo presente, lo mejor para el hombre es vivir sin casarse. ¿Estás unido a una mujer? No te separes de ella. ¿No tienes mujer? No la busques. Si te casas, no pecas. Y si una joven se casa, tampoco peca. Pero los que lo hagan, sufrirán tribulaciones en su carne que yo quisiera evitarles.
+
+    Lo que quiero decir, hermanos, es esto: queda poco tiempo. Mientras tanto, los que tienen mujer vivan como si no la tuvieran; los que lloran, como si no lloraran; lo que se alegran, como si no se alegraran; los que compran, como si no poseyeran nada; los que disfrutan del mundo, como si no disfrutaran. Porque la apariencia de este mundo es pasajera.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 45
+  estrofas: |-
+    ¡Escucha, hija mía, mira y presta atención!
+    Olvida tu pueblo y tu casa paterna,
+    y el rey se prendará de tu hermosura.
+    Él es tu señor: inclínate ante él;
+
+    Embellecida con corales engarzados en oro
+    y vestida de brocado, es llevada hasta el rey.
+    Las vírgenes van detrás, sus compañeras la guían,
+
+    Con gozo y alegría entran al palacio real.
+    Tus hijos ocuparán el lugar de tus padres,
+    y los pondrás como príncipes por toda la tierra.
+- tipo: Evangelio
+  cita: Lucas 6, 20-26
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Entonces Jesús, fijando la mirada en sus discípulos, dijo: «¡Felices ustedes, los pobres, porque el Reino de Dios les pertenece! ¡Felices ustedes, los que ahora tienen hambre, porque serán saciados! ¡Felices ustedes, los que ahora lloran, porque reirán! ¡Felices ustedes, cuando los hombres los odien, los excluyan, los insulten y los proscriban, considerándolos infames a causa del Hijo del hombre!
+
+    ¡Alégrense y llénense de gozo en ese día, porque la recompensa de ustedes será grande en el cielo: de la misma manera los padres de ellos trataban a los profetas! Pero ¡ay de ustedes los ricos, porque ya tienen su consuelo! ¡Ay de ustedes, los que ahora están satisfechos, porque tendrán hambre! ¡Ay de ustedes, los que ahora ríen, porque conocerán la aflicción y las lágrimas! ¡Ay de ustedes cuando todos los elogien! ¡De la misma manera los padres de ellos trataban a los falsos profetas!»
+  cierre: Palabra del Señor.

@@ -1,0 +1,42 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-16'
+celebracion: Sábado de la XXIII semana del Tiempo Ordinario
+santo: 'Memoria: Santos Cornelio, papa, y Cipriano, obispo, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 10, 14-22
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Por esto, queridos míos, eviten la idolatría. Les hablo como a gente sensata; juzguen ustedes mismos lo que voy a decirles. La copa de bendición que bendecimos, ¿no es acaso comunión con la Sangre de Cristo? Y el pan que partimos, ¿no es comunión con el Cuerpo de Cristo? Ya que hay un solo pan, todos nosotros, aunque somos muchos, formamos un solo Cuerpo, porque participamos de ese único pan.
+
+    Pensemos en Israel según la carne: aquellos que comen las víctimas, ¿no están acaso en comunión con el altar? ¿Quiero decir con esto que la carne sacrificada a los ídolos tiene algún valor, o que el ídolo es algo? No, afirmo sencillamente que los paganos ofrecen sus sacrificios a los demonios y no a Dios. Ahora bien, yo no quiero que ustedes entren en comunión con los demonios. Ustedes no pueden beber de la copa del Señor y de la copa de los demonios; tampoco pueden sentarse a la mesa del Señor y a la mesa de los demonios.
+
+    ¿O es que queremos provocar los celos del Señor? ¿Pretendemos ser más fuertes que él?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    ¿Con qué pagaré al Señor
+    todo el bien que me hizo?
+    Alzaré la copa de la salvación
+    e invocaré el nombre del Señor.
+
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+- tipo: Evangelio
+  cita: Lucas 6, 43-49
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «No hay árbol bueno que dé frutos malos, ni árbol malo que dé frutos buenos: cada árbol se reconoce por su fruto. No se recogen higos de los espinos ni se cosechan uvas de las zarzas. El hombre bueno saca el bien del tesoro de bondad que tiene en su corazón. El malo saca el mal de su maldad, porque de la abundancia del corazón habla la boca. ¿Por qué ustedes me llaman: “Señor, Señor”, y no hacen lo que les digo?
+
+    Yo les diré a quién se parece todo aquel que viene a mí, escucha mis palabras y las practica. Se parece a un hombre que, queriendo construir una casa, cavó profundamente y puso los cimientos sobre la roca. Cuando vino la creciente, las aguas se precipitaron con fuerza contra esa casa, pero no pudieron derribarla, porque estaba bien construida. En cambio, el que escucha la Palabra y no la pone en práctica, se parece a un hombre que construyó su casa sobre tierra, sin cimientos. Cuando las aguas se precipitaron contra ella, en seguida se derrumbó, y el desastre que sobrevino a esa casa fue grande».
+  cierre: Palabra del Señor.

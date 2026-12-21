@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-11'
+celebracion: Lunes de la XXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 5, 1-8
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Es cosa pública que se cometen entre ustedes actos deshonestos, como no se encuentran ni siquiera entre los paganos, ¡a tal extremo que uno convive con la mujer de su padre! ¡Y todavía se enorgullecen, en lugar de estar de duelo para que se expulse al que cometió esa acción! En lo que a mí respecta, estando ausente con el cuerpo pero presente con el espíritu, ya lo he juzgado, como si yo mismo estuviera allí.
+
+    Es necesario que ustedes y yo nos reunamos espiritualmente, en el nombre y con el poder de nuestro Señor Jesús, para que este hombre sea entregado a Satanás: así se perderá su carne, pero se salvará su espíritu en el Día del Señor. ¡No es como para gloriarse! ¿No saben que «un poco de levadura hace fermentar toda la masa»? Despójense de la vieja levadura, para ser una nueva masa, ya que ustedes mismos son como el pan sin levadura. Porque Cristo, nuestra Pascua, ha sido inmolado.
+
+    Celebremos, entonces, nuestra Pascua, no con la vieja levadura de la malicia y la perversidad, sino con los panes sin levadura de la pureza y la verdad.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 5
+  estrofas: |-
+    Tú no eres un Dios que ama la maldad;
+    ningún impío será tu huésped,
+    ni los orgullosos podrán resistir
+    delante de tu mirada.
+    Tú detestas a los que hacen el mal.
+
+    Y destruyes a los mentirosos.
+    ¡Al hombre sanguinario y traicionero
+    lo abomina el Señor!
+
+    Así se alegrarán los que en ti se refugian
+    y siempre cantarán jubilosos;
+    tú proteges a los que aman tu Nombre,
+    y ellos se llenarán de gozo.
+- tipo: Evangelio
+  cita: Lucas 6, 6-11
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Otro sábado, entró en la sinagoga y comenzó a enseñar. Había allí un hombre que tenía la mano derecha paralizada. Los escribas y los fariseos observaban atentamente a Jesús para ver si curaba en sábado, porque querían encontrar algo de qué acusarlo. Pero Jesús, conociendo sus intenciones, dijo al hombre que tenía la mano paralizada: «Levántate y quédate de pie delante de todos». Él se levantó y permaneció de pie.
+
+    Luego les dijo: «Yo les pregunto: ¿Está permitido en sábado, hacer el bien o el mal, salvar una vida o perderla?». Y dirigiendo una mirada a todos, dijo al hombre: «Extiende tu mano». Él la extendió y su mano quedó curada. Pero ellos se enfurecieron, y deliberaban entre sí para ver qué podían hacer contra Jesús.
+  cierre: Palabra del Señor.

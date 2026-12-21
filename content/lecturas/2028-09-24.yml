@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-24'
+celebracion: XXV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Amós 8, 4-7
+  presentacion: Lectura de la profecía de Amós.
+  texto: |-
+    Escuchen esto, ustedes, los que pisotean al indigente para hacer desaparecer a los pobres del país. Ustedes dicen: «¿Cuándo pasará el novilunio para que podamos vender el grano, y el sábado, para dar salida al trigo? Disminuiremos la medida, aumentaremos el precio, falsearemos las balanzas para defraudar; compraremos a los débiles con dinero y al indigente por un par de sandalias, y venderemos hasta los desechos del trigo».
+
+    El Señor lo ha jurado por el orgullo de Jacob: Jamás olvidaré ninguna de sus acciones.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 113
+  estrofas: |-
+    Alaben, servidores del Señor,
+    alaben el nombre del Señor.
+    Bendito sea el nombre del Señor,
+    desde ahora y para siempre.
+
+    El Señor está sobre todas las naciones,
+    su gloria se eleva sobre el cielo,
+    ¿Quién es como el Señor, nuestro Dios,
+    que tiene su morada en las alturas,
+    y se inclina para contemplar
+    el cielo y la tierra?
+
+    Él levanta del polvo al desvalido,
+    alza al pobre de su miseria,
+    para hacerlo sentar entre los nobles,
+    entre los nobles y su pueblo.
+- tipo: Segunda lectura
+  cita: 1 Timoteo 2, 1-8
+  presentacion: Lectura de la primera carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Ante todo, te recomiendo que se hagan peticiones, oraciones, súplicas y acciones de gracias por todos los hombres, por los soberanos y por todas las autoridades, para que podamos disfrutar de paz y de tranquilidad, y llevar una vida piadosa y digna. Esto es bueno y agradable a Dios, nuestro Salvador, porque él quiere que todos se salven y lleguen al conocimiento de la verdad. Hay un solo Dios y un solo mediador entre Dios y los hombres: Jesucristo, hombre él también, que se entregó a sí mismo para rescatar a todos. Este es el testimonio que él dio a su debido tiempo, y del cual fui constituido heraldo y Apóstol para enseñar a los paganos la verdadera fe. Digo la verdad, y no miento.
+
+    Por lo tanto, quiero que los hombres oren constantemente, levantando las manos al cielo con recta intención, sin arrebatos ni discusiones.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 16, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Decía también a los discípulos: «Había un hombre rico que tenía un administrador, al cual acusaron de malgastar sus bienes. Lo llamó y le dijo: “¿Qué es lo que me han contado de ti? Dame cuenta de tu administración, porque ya no ocuparás más ese puesto”. El administrador pensó entonces: “¿Qué voy a hacer ahora que mi señor me quita el cargo? ¿Cavar? No tengo fuerzas. ¿Pedir limosna? Me da vergüenza.
+
+    ¡Ya sé lo que voy a hacer para que, al dejar el puesto, haya quienes me reciban en su casa!”. Llamó uno por uno a los deudores de su señor y preguntó al primero: “¿Cuánto debes a mi señor?”. “Veinte barriles de aceite”, le respondió. El administrador le dijo: “Toma tu recibo, siéntate en seguida, y anota diez”. Después preguntó a otro: “Y tú, ¿cuánto debes?”. “Cuatrocientos quintales de trigo”, le respondió. El administrador le dijo: “Toma tu recibo y anota trescientos”.
+
+    Y el señor alabó a este administrador deshonesto, por haber obrado tan hábilmente. Porque los hijos de este mundo son más astutos en su trato con los demás que los hijos de la luz. Pero yo les digo: Gánense amigos con el dinero de la injusticia, para que el día en que este les falte, ellos los reciban en las moradas eternas. El que es fiel en lo poco, también es fiel en lo mucho, y el que es deshonesto en lo poco, también es deshonesto en lo mucho.
+
+    Si ustedes no son fieles en el uso del dinero injusto, ¿quién les confiará el verdadero bien? Y si no son fieles con lo ajeno, ¿quién les confiará lo que les pertenece a ustedes? Ningún servidor puede servir a dos señores, porque aborrecerá a uno y amará al otro, o bien se interesará por el primero y menospreciará al segundo. No puede servir a Dios y al Dinero».
+  cierre: Palabra del Señor.

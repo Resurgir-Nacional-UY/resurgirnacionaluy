@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-25'
+celebracion: Lunes de la XXV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Proverbios 3, 27-34
+  presentacion: Lectura del libro de los Proverbios.
+  texto: |-
+    No niegues un beneficio al que lo necesite, siempre que esté en tus manos hacerlo. No digas a tu prójimo: «Vuelve después, mañana te daré», si tienes con qué ayudarlo. No trames el mal contra tu prójimo, mientras vive confiado junto a ti. No litigues con un hombre sin motivo, si no te ha causado ningún mal. No envidies al hombre violento ni elijas ninguno de sus caminos. Porque el hombre perverso es abominable para el Señor, y él reserva su intimidad para los rectos.
+
+    La maldición del Señor está en la casa del malvado, pero él bendice la morada de los justos. Él se burla de los insolentes y concede su favor a los humildes.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 15
+  estrofas: |-
+    El que procede rectamente y practica la justicia;
+    el que dice la verdad de corazón
+    y no calumnia con su lengua. El que no hace mal a su prójimo
+    ni agravia a su vecino,
+
+    El que no estima a quien Dios reprueba
+    y honra a los que temen al Señor.
+
+    El que no presta su dinero a usura
+    ni acepta soborno contra el inocente.
+    El que procede así, nunca vacilará.
+- tipo: Evangelio
+  cita: Lucas 8, 16-18
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «No se enciende una lámpara para cubrirla con un recipiente o para ponerla debajo de la cama, sino que se la coloca sobre un candelero, para que los que entren vean la luz. Porque no hay nada oculto que no se descubra algún día, ni nada secreto que no deba ser conocido y divulgado. Presten atención y oigan bien, porque al que tiene, se le dará, pero al que no tiene, se le quitará hasta lo que cree tener».
+  cierre: Palabra del Señor.

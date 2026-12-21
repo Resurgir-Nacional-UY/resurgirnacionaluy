@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-20'
+celebracion: Miércoles de la XXIV semana del Tiempo Ordinario
+santo: 'Memoria: Santos Andrés Kim Taegon, presbítero, Pablo Chong Hasang y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 12, 31 – 13, 13
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Ustedes, por su parte, aspiren a los dones más perfectos. Y ahora voy a mostrarles un camino más perfecto todavía. Aunque yo hablara todas las lenguas de los hombres y de los ángeles, si no tengo amor, soy como una campana que resuena o un platillo que retiñe. Aunque tuviera el don de la profecía y conociera todos los misterios y toda la ciencia, aunque tuviera toda la fe, una fe capaz de trasladar montañas, si no tengo amor, no soy nada.
+
+    Aunque repartiera todos mis bienes para alimentar a los pobres y entregara mi cuerpo a las llamas, si no tengo amor, no me sirve para nada. El amor es paciente, es servicial; el amor no es envidioso, no hace alarde, no se envanece, no procede con bajeza, no busca su propio interés, no se irrita, no tienen en cuenta el mal recibido, no se alegra de la injusticia, sino que se regocija con la verdad.
+
+    El amor todo lo disculpa, todo lo cree, todo lo espera, todo lo soporta. El amor no pasará jamás. Las profecías acabarán, el don de lenguas terminará, la ciencia desaparecerá; porque nuestra ciencia es imperfecta y nuestras profecías, limitadas. Cuando llegue lo que es perfecto, cesará lo que es imperfecto. Mientras yo era niño, hablaba como un niño, sentía como un niño, razonaba como un niño, pero cuando me hice hombre, dejé a un lado las cosas de niño. Ahora vemos como en un espejo, confusamente; después veremos cara a cara. Ahora conozco todo imperfectamente; después conoceré como Dios me conoce a mí.
+
+    En una palabra, ahora existen tres cosas: la fe, la esperanza y el amor, pero la más grande todas es el amor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    Alaben al Señor con la cítara,
+    toquen en su honor el arpa de diez cuerdas;
+    entonen para él un canto nuevo,
+    toquen con arte, profiriendo aclamaciones.
+
+    Porque la palabra del Señor es recta
+    y él obra siempre con lealtad;
+    él ama la justicia y el derecho,
+    y la tierra está llena de su amor.
+
+    ¡Feliz la nación cuyo Dios es el Señor,
+    el pueblo que él se eligió como herencia!
+    Señor, que tu amor descienda sobre nosotros,
+    conforme a la esperanza que tenemos en ti.
+- tipo: Evangelio
+  cita: Lucas 7, 31-35
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «¿Con quién puedo comparar a los hombres de esta generación? ¿A quién se parecen? Se parecen a esos muchachos que están sentados en la plaza y se dicen entre ellos:“¡Les tocamos la flauta, y ustedes no bailaron! ¡Entonamos cantos fúnebres, y no lloraron!”. Porque llegó Juan el Bautista, que no come pan ni bebe vino, y ustedes dicen: “¡Ha perdido la cabeza!”. Llegó el Hijo del hombre, que come y bebe, y dicen: “¡Es un glotón y un borracho, amigo de publicanos y pecadores!”.
+
+    Pero la Sabiduría ha sido reconocida como justa por todos sus hijos».
+  cierre: Palabra del Señor.

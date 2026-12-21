@@ -1,0 +1,67 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-09-17'
+celebracion: XXIV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 32, 7-11. 13-14
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    El Señor dijo a Moisés: «Baja en seguida, porque tu pueblo, ese que hiciste salir de Egipto, se ha pervertido. Ellos se han apartado rápidamente del camino que yo les había señalado, y se han fabricado un ternero de metal fundido. Después se postraron delante de él, le ofrecieron sacrificios y exclamaron: “Este es tu Dios, Israel, el que te hizo salir de Egipto”». Luego le siguió diciendo: «Ya veo que este es un pueblo obstinado.
+
+    Por eso, déjame obrar: mi ira arderá contra ellos y los exterminaré. De ti, en cambio, suscitaré una gran nación». Pero Moisés trató de aplacar al Señor con estas palabras: «¿Por qué, Señor, arderá tu ira contra tu pueblo, ese pueblo que tú mismo hiciste salir de Egipto con gran firmeza y mano poderosa? Acuérdate de Abraham, de Isaac y de Jacob, tus servidores, a quienes juraste por ti mismo diciendo: “Yo multiplicaré su descendencia como las estrellas del cielo, y les daré toda esta tierra de la que hablé, para que la tengan siempre como herencia”».
+
+    Y el Señor se arrepintió del mal con que había amenazado a su pueblo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Abre mis labios, Señor,
+    y mi boca proclamará tu alabanza.
+    mi sacrificio es un espíritu contrito,
+    tú no desprecias el corazón contrito y humillado.
+- tipo: Segunda lectura
+  cita: 1 Timoteo 1, 12-17
+  presentacion: Lectura de la primera carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Doy gracias a nuestro Señor Jesucristo, porque me ha fortalecido y me ha considerado digno de confianza, llamándome a su servicio a pesar de mis blasfemias, persecuciones e insolencias anteriores. Pero fui tratado con misericordia, porque cuando no tenía fe, actuaba así por ignorancia. Y sobreabundó a mí la gracia de nuestro Señor, junto con la fe y el amor de Cristo Jesús. Es doctrina cierta y digna de fe que Jesucristo vino al mundo para salvar a los pecadores, y yo soy el peor de ellos.
+
+    Si encontré misericordia, fue para que Jesucristo demostrara en mí toda su paciencia, poniéndome como ejemplo de los que van a creer en él para alcanzar la Vida eterna. ¡Al Rey eterno y universal, al Dios incorruptible, invisible y único, honor y gloria por los siglos de los siglos! Amén.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 15, 1-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Todos los publicanos y pecadores se acercaban a Jesús para escucharlo. Los fariseos y los escribas murmuraban, diciendo: «Este hombre recibe a los pecadores y come con ellos». Jesús les dijo entonces esta parábola: «Si alguien tiene cien ovejas y pierde una, ¿no deja acaso las noventa y nueve en el campo y va a buscar la que se había perdido, hasta encontrarla? Y cuando la encuentra, la carga sobre sus hombros, lleno de alegría, y al llegar a su casa llama a sus amigos y vecinos, y les dice: “Alégrense conmigo, porque encontré la oveja que se me había perdido”.
+
+    Les aseguro que, de la misma manera, habrá más alegría en el cielo por un solo pecador que se convierta, que por noventa y nueve justos que no necesitan convertirse». Y les dijo también: «Si una mujer tiene diez dracmas y pierde una, ¿no enciende acaso la lámpara, barre la casa y busca con cuidado hasta encontrarla? Y cuando la encuentra, llama a sus amigas y vecinas, y les dice: “Alégrense conmigo, porque encontré la dracma que se me había perdido”.
+
+    Les aseguro que, de la misma manera, se alegran los ángeles de Dios por un solo pecador que se convierte». Jesús dijo también: «Un hombre tenía dos hijos. El menor de ellos dijo a su padre: “Padre, dame la parte de herencia que me corresponde”. Y el padre les repartió sus bienes. Pocos días después, el hijo menor recogió todo lo que tenía y se fue a un país lejano, donde malgastó sus bienes en una vida licenciosa.
+
+    Ya había gastado todo, cuando sobrevino mucha miseria en aquel país, y comenzó a sufrir privaciones. Entonces se puso al servicio de uno de los habitantes de esa región, que lo envió a su campo para cuidar cerdos. Él hubiera deseado calmar su hambre con las bellotas que comían los cerdos, pero nadie se las daba. Entonces recapacitó y dijo: “¡Cuántos jornaleros de mi padre tienen pan en abundancia, y yo estoy aquí muriéndome de hambre!”.
+
+    Ahora mismo iré a la casa de mi padre y le diré: “Padre, pequé contra el Cielo y contra ti; ya no merezco ser llamado hijo tuyo, trátame como a uno de tus jornaleros”. Entonces partió y volvió a la casa de su padre. Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente, corrió a su encuentro, lo abrazó y lo besó. El joven le dijo: “Padre, pequé contra el Cielo y contra ti; no merezco ser llamado hijo tuyo”.
+
+    Pero el padre dijo a sus servidores: “Traigan enseguida la mejor ropa y vístanlo, pónganle un anillo en el dedo y sandalias en los pies. Traigan el ternero engordado y mátenlo. Comamos y festejemos, porque mi hijo estaba muerto y ha vuelto a la vida, estaba perdido y fue encontrado”. Y comenzó la fiesta. El hijo mayor estaba en el campo. Al volver, ya cerca de la casa, oyó la música y los coros que acompañaban la danza.
+
+    Y llamando a uno de los sirvientes, le preguntó qué significaba eso. Él le respondió: “Tu hermano ha regresado, y tu padre hizo matar el ternero engordado, porque lo ha recobrado sano y salvo”. Él se enojó y no quiso entrar. Su padre salió para rogarle que entrara, pero él le respondió: “Hace tantos años que te sirvo sin haber desobedecido jamás ni una sola de tus órdenes, y nunca me diste un cabrito para hacer una fiesta con mis amigos.
+
+    ¡Y ahora que ese hijo tuyo ha vuelto, después de haber gastado tus bienes con mujeres, haces matar para él el ternero engordado!”. Pero el padre le dijo: “Hijo mío, tú estás siempre conmigo, y todo lo mío es tuyo. Es justo que haya fiesta y alegría, porque tu hermano estaba muerto y ha vuelto a la vida, estaba perdido y ha sido encontrado”».
+  cierre: Palabra del Señor.
