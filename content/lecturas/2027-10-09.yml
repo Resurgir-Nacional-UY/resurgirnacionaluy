@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-09'
+celebracion: Sábado de la XXVII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Dionisio, obispo, y compañeros, mártires; San Juan Leonardi, presbítero; San Juan Enrique Newman, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Joel 4, 12-21
+  presentacion: Lectura de la profecía de Joel.
+  texto: |-
+    ¡Que despierten y suban las naciones al valle de Josafat! Porque allí me sentaré para juzgar a todas las naciones de alrededor. Pongan mano a la hoz: la mies está madura; vengan a pisar: el lagar está lleno; las cubas desbordan: ¡tan grande es su maldad! ¡Multitudes innumerables en el valle de la Decisión! Porque se acerca el Día del Señor en el valle de la Decisión. El sol y la luna se oscurecen, las estrellas pierden su brillo.
+
+    El Señor ruge desde Sión y desde Jerusalén hace oír su voz: ¡tiemblan el cielo y la tierra! ¡Pero el Señor será un refugio para su pueblo, un resguardo para los israelitas! Así ustedes sabrán que yo soy el Señor, su Dios, que habito en Sión, mi santa Montaña. Jerusalén será un lugar santo, y los extranjeros no pasarán más por ella. Aquel día, las montañas destilarán vino nuevo y manará leche de las colinas; por todos los torrentes de Judá correrán las aguas, y brotará un manantial de la Casa del Señor, que regará el valle de las Acacias.
+
+    Egipto se convertirá en una desolación y Edom en un desierto desolado, a causa de la violencia cometida contra los hijos de Judá, cuya sangre inocente derramaron en su país. Pero Judá será habitada para siempre y Jerusalén por todas las generaciones. Yo vengaré su sangre, no la dejaré impune, y el Señor tendrá su morada en Sión.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 97
+  estrofas: |-
+    ¡El Señor reina! Alégrese la tierra,
+    regocíjense las islas incontables.
+    Nubes y Tinieblas lo rodean,
+    la Justicia y el Derecho son la base de su trono.
+
+    Las montañas se derriten como cera
+    delante del Señor, que es el dueño de toda la tierra.
+    Los cielos proclaman su justicia
+    y todos los pueblos contemplan su gloria.
+
+    Nace la luz para el justo,
+    y la alegría para los rectos de corazón.
+    Alégrense, justos, en el Señor
+    y alaben su santo Nombre.
+- tipo: Evangelio
+  cita: Lucas 11, 27-28
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando Jesús terminó de hablar, una mujer levantó la voz en medio de la multitud y le dijo: «¡Feliz el seno que te llevó y los pechos que te amamantaron!». Jesús le respondió: «Felices más bien los que escuchan la Palabra de Dios y la practican».
+  cierre: Palabra del Señor.

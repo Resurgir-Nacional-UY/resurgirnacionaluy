@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-21'
+celebracion: Jueves de la XXIX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 6, 19-23
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Voy a hablarles de una manera humana, teniendo en cuenta la debilidad natural de ustedes. Si antes entregaron sus miembros, haciéndolos esclavos de la impureza y del desorden hasta llegar a sus excesos, pónganlos ahora al servicio de la justicia para alcanzar la santidad. Cuando eran esclavos del pecado, ustedes estaban libres con respecto de la justicia. Pero, ¿qué provecho sacaron entonces de las obras que ahora los avergüenzan? El resultado de esas obras es la muerte.
+
+    Ahora, en cambio, ustedes están libres del pecado y sometidos a Dios: el fruto de esto es la santidad y su resultado, la Vida eterna. Porque el salario del pecado es la muerte, mientras que el don gratuito de Dios es la Vida eterna, en Cristo Jesús, nuestro Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 1
+  estrofas: |-
+    ¡Feliz el hombre
+    que no sigue el consejo de los malvados,
+    ni se detiene en el camino de los pecadores,
+    ni se sienta en la reunión de los impíos,
+    sino que se complace en la ley del Señor
+    y la medita de día y de noche!
+
+    Él es como un árbol
+    plantado al borde de las aguas,
+    que produce fruto a su debido tiempo,
+    y cuyas hojas nunca se marchitan:
+    todo lo que haga le saldrá bien.
+
+    No sucede así con los malvados:
+    ellos son como paja que se lleva el viento;
+    porque el Señor cuida el camino de los justos,
+    pero el camino de los malvados termina mal.
+- tipo: Evangelio
+  cita: Lucas 12, 49-53
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Yo he venido a traer fuego sobre la tierra, ¡y cómo desearía que ya estuviera ardiendo! Tengo que recibir un bautismo, ¡y qué angustia siento hasta que esto se cumpla plenamente! ¿Piensan ustedes que he venido a traer la paz a la tierra? No, les digo que he venido a traer la división. De ahora en adelante, cinco miembros de una familia estarán divididos, tres contra dos y dos contra tres: el padre contra el hijo y el hijo contra el padre, la madre contra la hija y la hija contra la madre, la suegra contra la nuera y la nuera contra la suegra».
+  cierre: Palabra del Señor.

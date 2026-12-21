@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-30'
+celebracion: Sábado de la XXX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 11, 1-2a. 11-12. 25-29
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Entonces me pregunto: ¿Dios habrá rechazado a su Pueblo? ¡Nada de eso! Yo mismo soy israelita, descendiente de Abraham y miembro de la tribu de Benjamín. Dios no ha rechazado a su Pueblo, al que eligió de antemano. Yo me pregunto entonces: ¿El tropiezo de Israel significará su caída definitiva? De ninguna manera. Por el contrario, a raíz de su caída, la salvación llegó a los paganos, a fin de provocar los celos de Israel.
+
+    Ahora bien, si su caída enriqueció al mundo y su disminución a los paganos, ¿qué no conseguirá su conversión total? Hermanos, no quiero que ignoren este misterio, a fin de que no presuman de ustedes mismos: el endurecimiento de una parte de Israel durará hasta que haya entrado la totalidad de los paganos. Y entonces todo Israel será salvado, según lo que dice la Escritura: «De Sión vendrá el Libertador. Él apartará la impiedad de Jacob.
+
+    Y esta será mi alianza con ellos, cuando los purifique de sus pecados». Ahora bien, en lo que se refiere a la Buena Noticia, ellos son enemigos de Dios, a causa de ustedes; pero desde el punto de vista de la elección divina, son amados en atención a sus padres. Porque los dones y el llamado de Dios son irrevocables.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 94
+  estrofas: |-
+    Feliz el que es educado por ti, Señor,
+    aquel a quien instruyes con tu ley,
+    para darle un descanso después de la adversidad,
+    mientras se cava una fosa para el malvado.
+
+    Porque el Señor no abandona a su pueblo
+    ni deja desamparada a su herencia:
+    la justicia volverá a los tribunales
+    y los rectos de corazón la seguirán.
+
+    Si el Señor no me hubiera ayudado,
+    ya estaría habitando en la región del silencio.
+    Cuando pienso que voy a resbalar,
+    tu misericordia, Señor, me sostiene.
+- tipo: Evangelio
+  cita: Lucas 14, 1. 7-11
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un sábado, Jesús entró a comer en casa de uno de los principales fariseos. Ellos lo observaban atentamente. Y al notar cómo los invitados buscaban los primeros puestos, les dijo esta parábola: «Si te invitan a un banquete de bodas, no te coloques en el primer lugar, porque puede suceder que haya sido invitada otra persona más importante que tú, y cuando llegue el que los invitó a los dos, tenga que decirte: “Déjale el sitio”, y así, lleno de vergüenza, tengas que ponerte en el último lugar.
+
+    Al contrario, cuando te inviten, ve a colocarte en el último sitio, de manera que cuando llegue el que te invitó, te diga: “Amigo, acércate más”, y así quedarás bien delante de todos los invitados. Porque todo el que ensalza será humillado, y el que se humilla será ensalzado».
+  cierre: Palabra del Señor.

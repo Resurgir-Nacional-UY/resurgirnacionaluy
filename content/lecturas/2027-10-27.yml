@@ -1,0 +1,42 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-27'
+celebracion: Miércoles de la XXX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 8, 26-30
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Igualmente, el mismo Espíritu viene en ayuda de nuestra debilidad porque no sabemos orar como es debido; pero el Espíritu intercede por nosotros con gemidos inefables. Y el que sondea los corazones conoce el deseo del Espíritu y sabe que su intercesión en favor de los santos está de acuerdo con la voluntad divina. Sabemos, además, que Dios dispone todas las cosas para el bien de los que lo aman, de aquellos que él llamó según su designio.
+
+    En efecto, a los que Dios conoció de antemano, los predestinó a reproducir la imagen de su Hijo, para que él fuera el Primogénito entre muchos hermanos; y a los que predestinó, también los llamó; y a los que llamó, también los justificó; y a los que justificó, también los glorificó.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 13
+  estrofas: |-
+    ¡Mírame, respóndeme, Señor, Dios mío!
+    Ilumina mis ojos,
+    para que no caiga en el sueño de la muerte,
+    para que mi enemigo no pueda decir: «Lo he vencido»,
+    ni mi adversario se alegre de mi fracaso.
+
+    Yo confío en tu misericordia:
+    que mi corazón se alegre porque me salvaste.
+    ¡Cantaré al Señor porque me ha favorecido!
+- tipo: Evangelio
+  cita: Lucas 13, 22-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús iba enseñando por las ciudades y pueblos, mientras se dirigía a Jerusalén. Una persona le preguntó: «Señor, ¿es verdad que son pocos los que se salvan?». Él respondió: «Traten de entrar por la puerta estrecha, porque les aseguro que muchos querrán entrar y no lo conseguirán. En cuanto el dueño de casa se levante y cierre la puerta, ustedes, desde afuera, se pondrán a golpear la puerta, diciendo: “Señor, ábrenos”. Y él les responderá: “No sé de dónde son ustedes”.
+
+    Entonces comenzarán a decir: “Hemos comido y bebido contigo, y tú enseñaste en nuestras plazas”. Pero él les dirá: “No sé de dónde son ustedes; ¡apártense de mí todos los que hacen el mal!”. Allí habrá llantos y rechinar de dientes, cuando vean a Abraham, a Isaac, a Jacob y a todos los profetas en el Reino de Dios, y ustedes sean arrojados afuera. Y vendrán muchos de Oriente y de Occidente, del Norte y del Sur, a ocupar su lugar en el banquete del Reino de Dios.
+
+    Hay algunos que son los últimos y serán los primeros, y hay otros que son los primeros y serán los últimos».
+  cierre: Palabra del Señor.

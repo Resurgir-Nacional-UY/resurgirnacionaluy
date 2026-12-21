@@ -1,0 +1,41 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-12'
+celebracion: Martes de la XXVIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 1, 16-25
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Yo no me avergüenzo del Evangelio, porque es el poder de Dios para la salvación de todos los que creen: de los judíos en primer lugar, y después de los que no lo son. En el Evangelio se revela la justicia de Dios, por la fe y para la fe, conforme a lo que dice la Escritura: El justo vivirá por la fe. En efecto, la ira de Dios se revela desde el cielo contra la impiedad y la injusticia de los hombres, que por su injusticia retienen prisionera la verdad.
+
+    Porque todo cuanto se puede conocer acerca de Dios está patente ante ellos: Dios mismo se lo dio a conocer, ya que sus atributos invisibles –su poder eterno y su divinidad– se hacen visibles a los ojos de la inteligencia, desde la creación del mundo, por medio de sus obras. Por lo tanto, aquellos no tienen ninguna excusa. En efecto, habiendo conocido a Dios, no lo glorificaron ni le dieron gracias como corresponde. Por el contrario, se extraviaron en vanos razonamientos y su mente insensata quedó en la oscuridad.
+
+    Haciendo alarde de sabios se convirtieron en necios, y cambiaron la gloria del Dios incorruptible por imágenes que representan a hombres corruptibles, aves, cuadrúpedos y reptiles. Por eso, dejándolos abandonados a los deseos de su corazón, Dios los entregó a una impureza que deshonraba sus propios cuerpos, ya que han sustituido la verdad de Dios por la mentira, adorando y sirviendo a las criaturas en lugar del Creador, que es bendito eternamente. Amén.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    El cielo proclama la gloria de Dios
+    y el firmamento anuncia la obra de sus manos;
+    un día transmite al otro este mensaje
+    y las noches se van dando la noticia.
+
+    Sin hablar, sin pronunciar palabras,
+    sin que se escuche su voz,
+    resuena su eco por toda la tierra
+    y su lenguaje, hasta los confines del mundo.
+    Allí puso una carpa para el sol.
+- tipo: Evangelio
+  cita: Lucas 11, 37-41
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando terminó de hablar, un fariseo lo invitó a cenar a su casa. Jesús entró y se sentó a la mesa. El fariseo se extrañó de que no se lavara antes de comer. Pero el Señor le dijo: «¡Así son ustedes, los fariseos! Purifican por fuera la copa y el plato, y por dentro están llenos de voracidad y perfidia. ¡Insensatos! El que hizo lo de afuera, ¿no hizo también lo de adentro? Den más bien como limosna lo que tienen y todo será puro».
+  cierre: Palabra del Señor.

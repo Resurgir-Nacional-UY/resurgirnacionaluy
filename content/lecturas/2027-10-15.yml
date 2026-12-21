@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-15'
+celebracion: Viernes de la XXVIII semana del Tiempo Ordinario
+santo: 'Memoria: Santa Teresa de Jesús, virgen y doctora de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 4, 1-8
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    ¿Y qué diremos de Abraham, nuestro padre según la carne? Si él hubiera sido justificado por las obras tendría de qué gloriarse, pero no delante de Dios. Porque, ¿qué dice la Escritura?: Abraham creyó en Dios y esto le fue tenido en cuenta para su justificación. Ahora bien, al que trabaja no se le da el salario como un regalo, sino como algo que se le debe. Pero al que no hace nada, sino que cree en aquel que justifica al impío, se le tiene en cuenta la fe para su justificación.
+
+    Por eso David proclama la felicidad de aquel a quien Dios confiere la justicia sin las obras, diciendo: «Felices aquellos a quienes fueron perdonadas sus faltas y cuyos pecados han sido cubiertos. Feliz el hombre a quien Dios no le tiene en cuenta su pecado».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 32
+  estrofas: |-
+    ¡Feliz el que ha sido absuelto de su pecado
+    y liberado de su falta!
+    ¡Feliz el hombre a quien el Señor
+    no le tiene en cuenta las culpas,
+    y en cuyo espíritu no hay doblez!
+
+    Pero yo reconocí mi pecado,
+    no te escondí mi culpa,
+    pensando: «Confesaré mis faltas al Señor».
+    ¡Y tú perdonaste mi culpa y mi pecado!
+
+    ¡Alégrense en el Señor, regocíjense los justos!
+    ¡Canten jubilosos los rectos de corazón!
+- tipo: Evangelio
+  cita: Lucas 12, 1-7
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras tanto se reunieron miles de personas, hasta el punto de atropellarse unos a otros. Jesús comenzó a decir, dirigiéndose primero a sus discípulos: «Cuídense de la levadura de los fariseos, que es la hipocresía. No hay nada oculto que no deba ser revelado, ni nada secreto que no deba ser conocido. Por eso, todo lo que ustedes han dicho en la oscuridad, será escuchado en pleno día; y lo que han hablado al oído, en las habitaciones más ocultas, será proclamado desde lo alto de las casas.
+
+    A ustedes, mis amigos, les digo: No teman a los que matan el cuerpo y después no pueden hacer nada más. Yo les indicaré a quién deben temer: teman a aquel que, después de matar, tiene el poder de arrojar a la Gehena. Sí, les repito, teman a ese. ¿No se venden acaso cinco pájaros por dos monedas? Sin embargo, Dios no olvida a ninguno de ellos. Ustedes tienen contados todos sus cabellos: no teman, porque valen más que muchos pájaros».
+  cierre: Palabra del Señor.
