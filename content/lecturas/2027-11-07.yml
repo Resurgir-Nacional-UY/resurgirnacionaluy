@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-07'
+celebracion: XXXII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 17, 10-16
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Elías partió y se fue a Sarepta. Al llegar a la entrada de la ciudad, vio a una viuda que estaba juntando leña. La llamó y le dijo: «Por favor, tráeme en un jarro un poco de agua para beber». Mientras ella lo iba a buscar, la llamó y le dijo: «Tráeme también en la mano un pedazo de pan». Pero ella respondió: «¡Por la vida del Señor, tu Dios! No tengo pan cocido, sino sólo un puñado de harina en el tarro y un poco de aceite en el frasco. Apenas recoja un manojo de leña, entraré a preparar un pan para mí y para mi hijo; lo comeremos, y luego moriremos».
+
+    Elías le dijo: «No temas. Ve a hacer lo que has dicho, pero antes prepárame con eso una pequeña galleta y tráemela; para ti y para tu hijo lo harás después. Porque así habla el Señor, el Dios de Israel: El tarro de harina no se agotará ni el frasco de aceite se vaciará, hasta el día en que el Señor haga llover sobre la superficie del suelo». Ella se fue e hizo lo que le había dicho Elías, y comieron ella, él y su hijo, durante un tiempo.
+
+    El tarro de harina no se agotó ni se vació el frasco de aceite, conforme a la palabra que había pronunciado el Señor por medio de Elías.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 146
+  estrofas: |-
+    Él mantiene su fidelidad para siempre,
+    hace justicia a los oprimidos
+    y da pan a los hambrientos.
+    El Señor libera a los cautivos.
+
+    Abre los ojos de los ciegos
+    y endereza a los que están encorvados;
+    el Señor ama a los justos.
+    El Señor protege a los extranjeros.
+
+    Sustenta al huérfano y a la viuda
+    y entorpece el camino de los malvados.
+    El Señor reina eternamente,
+    reina tu Dios, Sión,
+    a lo largo de las generaciones.
+- tipo: Segunda lectura
+  cita: Hebreos 9, 24-28
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Cristo, en efecto, no entró en un Santuario erigido por manos humanas –simple figura del auténtico Santuario– sino en el cielo, para presentarse delante de Dios en favor nuestro. Y no entró para ofrecerse a sí mismo muchas veces, como lo hace el Sumo Sacerdote que penetra cada año en el Santuario con una sangre que no es la suya. Porque en ese caso, hubiera tenido que padecer muchas veces desde la creación del mundo. En cambio, ahora él se ha manifestado una sola vez, en la consumación de los tiempos, para abolir el pecado por medio de su Sacrificio.
+
+    Y así como el destino de los hombres es morir una sola vez, después de lo cual viene el Juicio, así también Cristo, después de haberse ofrecido una sola vez para quitar los pecados de la multitud, aparecerá por segunda vez, ya no en relación con el pecado, sino para salvar a los que lo esperan.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 12, 38-44
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y él les enseñaba: «Cuídense de los escribas, a quienes les gusta pasearse con largas vestiduras, ser saludados en las plazas y ocupar los primeros asientos en las sinagogas y los banquetes; que devoran los bienes de las viudas y fingen hacer largas oraciones. Estos serán juzgados con más severidad». Jesús se sentó frente a la sala del tesoro del Templo y miraba cómo la gente depositaba su limosna. Muchos ricos daban en abundancia.
+
+    Llegó una viuda de condición humilde y colocó dos pequeñas monedas de cobre. Entonces él llamó a sus discípulos y les dijo: «Les aseguro que esta pobre viuda ha puesto más que cualquiera de los otros, porque todos han dado de lo que les sobraba, pero ella, de su indigencia, dio todo lo que poseía, todo lo que tenía para vivir».
+  cierre: Palabra del Señor.

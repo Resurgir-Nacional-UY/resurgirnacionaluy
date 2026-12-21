@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-24'
+celebracion: Miércoles de la XXXIV semana del Tiempo Ordinario
+santo: 'Memoria: Santos Andrés Dung-Lac, presbítero, y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 5, 1-6. 13-14. 16-17. 23-28
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    El rey Baltasar ofreció un gran banquete a mil de sus dignatarios, y bebió vino en la presencia de esos mil. Estimulado por el vino, Baltasar mandó traer los vasos de oro y plata que Nabucodonosor, su padre, había sacado del Templo de Jerusalén, para que bebieran en ellos el rey y sus dignatarios, sus mujeres y sus concubinas. Entonces trajeron los vasos de oro que habían sido sacados del Templo, de la Casa de Dios en Jerusalén, y bebieron en ellos el rey y sus dignatarios, sus mujeres y sus concubinas.
+
+    Mientras bebían vino, glorificaban a los dioses de oro y plata, de bronce, hierro, madera y piedra. De pronto, aparecieron unos dedos de mano humana, que escribían sobre el estuco del muro del palacio real, frente al candelabro, y el rey veía el extremo de esa mano que escribía. Entonces el rey cambió de color y sus pensamientos lo llenaron de espanto; se le aflojaron todos los miembros y se entrechocaban sus rodillas.
+
+    Daniel fue introducido en la presencia del rey, y este, tomando la palabra, le dijo: «¿Así que tú eres Daniel, uno de los deportados judíos que el rey, mi padre, hizo venir de Judá? Yo he oído decir que en ti reside el espíritu de los dioses, y que se han hallado en ti clarividencia, perspicacia y una sabiduría superior. Yo he oído de ti que puedes dar interpretaciones y resolver problemas. Si tú ahora puedes leer la inscripción y me haces conocer su interpretación, te vestirás de púrpura, llevarás un collar de oro en tu cuello y ocuparás el tercer puesto en el reino».
+
+    Daniel tomó la palabra y dijo en presencia del rey: «Puedes guardar para ti tus dones y dar a otros tus regalos; de todas maneras, yo leeré al rey la inscripción y le haré conocer su interpretación. Te has exaltado contra el Señor del cielo: han traído a tu presencia los vasos de su Casa, y han bebido vino en ellos, tú y tus dignatarios, tus mujeres y tus concubinas; has glorificado a los dioses de plata y oro, de bronce, hierro, madera y piedra, que no ven, ni oyen, ni entienden, pero no has celebrado al Dios que tiene en su mano tu aliento y a quien pertenecen todos tus caminos.
+
+    Por eso ha sido enviada esta mano de parte de él, y ha sido trazada esta inscripción. Esta es la inscripción que ha sido trazada: Mené, Tequel, Parsín. Y esta es la interpretación de las palabras: Mené: Dios ha contado los días de tu reinado y les ha puesto fin; Tequel: tú has sido pesado en la balanza y hallado falto de peso; Parsín: tu reino ha sido dividido y entregado a los medos y a los persas».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Daniel 3
+  estrofas: |-
+    Sol y luna, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Astros del cielo, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Lluvias y rocíos, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Todos los vientos, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Fuego y calor, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Frío y heladas, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+- tipo: Evangelio
+  cita: Lucas 21, 12-19
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Pero antes de todo eso, los detendrán, los perseguirán, los entregarán a las sinagogas y serán encarcelados; los llevarán ante reyes y gobernadores a causa de mi Nombre, y esto les sucederá para que puedan dar testimonio de mí. Tengan bien presente que no deberán preparar su defensa, porque yo mismo les daré una elocuencia y una sabiduría que ninguno de sus adversarios podrá resistir ni contradecir.
+
+    Serán entregados hasta por sus propios padres y hermanos, por sus parientes y amigos; y a muchos de ustedes los matarán. Serán odiados por todos a causa de mi Nombre. Pero ni siquiera un cabello se les caerá de la cabeza. Gracias a la constancia salvarán sus vidas».
+  cierre: Palabra del Señor.

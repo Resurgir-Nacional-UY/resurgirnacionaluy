@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-28'
+celebracion: I Domingo de Adviento
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 33, 14-16
+  presentacion: Lectura del libro de Jeremías.
+  texto: |-
+    Llegarán los días –oráculo del Señor– en que yo cumpliré la promesa que pronuncié acerca de la casa de Israel y la casa de Judá. En aquellos días y en aquel tiempo, haré brotar para David un germen justo, y él practicará la justicia y el derecho en el país. En aquellos días, estará a salvo Judá y Jerusalén habitará segura. Y la llamarán así: «El Señor es nuestra justicia».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 25
+  estrofas: |-
+    Muéstrame, Señor, tus caminos,
+    enséñame tus senderos.
+    Guíame por el camino de tu fidelidad;
+    enséñame, porque tú eres mi Dios y mi salvador,
+    y yo espero en ti todo el día.
+
+    El Señor es bondadoso y recto:
+    por eso muestra el camino a los extraviados;
+    él guía a los humildes para que obren rectamente
+    y enseña su camino a los pobres.
+
+    Todos los senderos del Señor son amor y fidelidad,
+    para los que observan los preceptos de su alianza.
+
+    El Señor da su amistad a los que lo temen
+    y les hace conocer su alianza.
+- tipo: Segunda lectura
+  cita: 1 Tesalonicenses 3, 12 – 4, 2
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Que el Señor los haga crecer cada vez más en el amor mutuo y hacia todos los demás, semejante al que nosotros tenemos por ustedes. Que él fortalezca sus corazones en la santidad y los haga irreprochables delante de Dios, nuestro Padre, el día de la Venida del Señor Jesús con todos sus santos. Por lo demás, hermanos, los rogamos y los exhortamos en el Señor Jesús, que vivan conforme a lo que han aprendido de nosotros sobre la manera de comportarse para agradar a Dios. De hecho, ustedes ya viven así: hagan mayores progresos todavía.
+
+    Ya conocen las instrucciones que les he dado en nombre del Señor Jesús.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 21, 25-28. 34-36
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Habrá señales en el sol, en la luna y en las estrellas; y en la tierra, los pueblos serán presa de la angustia ante el rugido del mar y la violencia de las olas. Los hombres desfallecerán de miedo por lo que sobrevendrá al mundo, porque los astros se conmoverán. Entonces se verá al Hijo del hombre venir sobre una nube, lleno de poder y de gloria. Cuando comience a suceder esto, tengan ánimo y levanten la cabeza, porque está por llegarles la liberación.
+
+    Tengan cuidado de no dejarse aturdir por los excesos, la embriaguez y las preocupaciones de la vida, para que ese día no caiga de improviso sobre ustedes como una trampa, porque sobrevendrá a todos los hombres en toda la tierra. Estén prevenidos y oren incesantemente, para quedar a salvo de todo lo que ha de ocurrir. Así podrán comparecer seguros ante el Hijo del hombre».
+  cierre: Palabra del Señor.

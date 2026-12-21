@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-04'
+celebracion: Jueves de la XXXI semana del Tiempo Ordinario
+santo: 'Memoria: San Carlos Borromeo, obispo'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 14, 7-12
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Ninguno de nosotros vive para sí, ni tampoco muere para sí. Si vivimos, vivimos para el Señor, y si morimos, morimos para el Señor: tanto en la vida como en la muerte, pertenecemos al Señor. Porque Cristo murió y volvió a la vida para ser Señor de los vivos y de los muertos. Entonces, ¿con qué derecho juzgas a tu hermano? ¿Por qué lo desprecias? Todos, en efecto, tendremos que comparecer ante el tribunal de Dios, porque está escrito: «Juro que toda rodilla se doblará ante mí y toda lengua dará gloria a Dios», dice el Señor.
+
+    Por lo tanto, cada uno de nosotros tendrá que rendir cuenta de sí mismo a Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 27
+  estrofas: |-
+    El Señor es mi luz y mi salvación,
+    ¿a quién temeré?
+    El Señor es el baluarte de mi vida,
+    ¿ante quién temblaré?
+
+    Una sola cosa he pedido al Señor,
+    y esto es lo que quiero:
+    vivir en la Casa del Señor
+    todos los días de mi vida,
+    para gozar de la dulzura del Señor
+    y contemplar su Templo.
+
+    Yo creo que contemplaré la bondad del Señor
+    en la tierra de los vivientes.
+    Espera en el Señor y sé fuerte;
+    ten valor y espera en el Señor.
+- tipo: Evangelio
+  cita: Lucas 15, 1-10
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Todos los publicanos y pecadores se acercaban a Jesús para escucharlo. Los fariseos y los escribas murmuraban, diciendo: «Este hombre recibe a los pecadores y come con ellos». Jesús les dijo entonces esta parábola: «Si alguien tiene cien ovejas y pierde una, ¿no deja acaso las noventa y nueve en el campo y va a buscar la que se había perdido, hasta encontrarla? Y cuando la encuentra, la carga sobre sus hombros, lleno de alegría, y al llegar a su casa llama a sus amigos y vecinos, y les dice: “Alégrense conmigo, porque encontré la oveja que se me había perdido”.
+
+    Les aseguro que, de la misma manera, habrá más alegría en el cielo por un solo pecador que se convierta, que por noventa y nueve justos que no necesitan convertirse». Y les dijo también: «Si una mujer tiene diez dracmas y pierde una, ¿no enciende acaso la lámpara, barre la casa y busca con cuidado hasta encontrarla? Y cuando la encuentra, llama a sus amigas y vecinas, y les dice: “Alégrense conmigo, porque encontré la dracma que se me había perdido”.
+
+    Les aseguro que, de la misma manera, se alegran los ángeles de Dios por un solo pecador que se convierte».
+  cierre: Palabra del Señor.
