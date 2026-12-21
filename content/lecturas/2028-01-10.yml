@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-10'
+celebracion: Lunes de la I semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Samuel 1, 1-8
+  presentacion: Lectura del primer libro de Samuel.
+  texto: |-
+    Había un hombre de Ramataim, un sufita de la montaña de Efraím, que se llamaba Elcaná, hijo de Ierojam, hijo de Eliú, hijo de Toju, hijo de Suf, efraimita. Él tenía dos mujeres: una se llamaba Ana y la otra Peniná. Peniná tenía hijos, pero Ana no tenía ninguno. Este hombre subía cada año desde su ciudad, para adorar y ofrecer sacrificios al Señor en Silo. Allí eran sacerdotes del Señor, Jofni y Pinjás, los dos hijos de Elí.
+
+    El día en que Elcaná ofrecía su sacrificio, daba a su esposa Peniná, y a todos sus hijos e hijas, porciones de la víctima. Pero a Ana le daba una porción especial, porque la amaba, aunque el Señor la había hecho estéril. Su rival la afligía constantemente para humillarla, por el Señor la había hecho estéril. Así sucedía año tras año cada vez que ella subía a la Casa del Señor, la otra la afligía de la misma manera. Entonces Ana se ponía a llorar y no quería comer.
+
+    Pero Elcaná, su marido, le dijo: «Ana, ¿por qué lloras y no quieres comer? ¿Por qué estas triste? ¿No valgo yo para ti más que diez hijos?».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    ¿Con qué pagaré al Señor
+    todo el bien que me hizo?
+    Alzaré la copa de la salvación
+    e invocaré el nombre del Señor.
+
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+    ¡Qué penosa es para el Señor
+    la muerte de sus amigos!
+    Yo, Señor, soy tu servidor,
+    tu servidor, lo mismo que mi madre:
+    por eso rompiste mis cadenas.
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo,
+    en los atrios de la Casa del Señor,
+    en medio de ti, Jerusalén.
+- tipo: Evangelio
+  cita: Marcos 1, 14-20
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después que Juan fue arrestado, Jesús se dirigió a Galilea. Allí proclamaba la Buena Noticia de Dios, diciendo: «El tiempo se ha cumplido: el Reino de Dios está cerca. Conviértanse y crean en la Buena Noticia». Los primeros discípulos Mientras iba por la orilla del mar de Galilea, vio a Simón y a su hermano Andrés, que echaban las redes en el agua, porque eran pescadores. Jesús les dijo: «Síganme, y yo los haré pescadores de hombres».
+
+    Inmediatamente, ellos dejaron sus redes y lo siguieron. Y avanzando un poco, vio a Santiago, hijo de Zebedeo, y a su hermano Juan, que estaban también en su barca arreglando las redes. En seguida los llamó, y con ellos, dejando en la barca a su padre Zebedeo con los jornaleros, lo siguieron.
+  cierre: Palabra del Señor.

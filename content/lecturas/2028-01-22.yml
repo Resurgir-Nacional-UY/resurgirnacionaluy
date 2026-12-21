@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-22'
+celebracion: Sábado de la II semana del Tiempo Ordinario
+santo: 'Memoria libre: San Vicente, diácono y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 1, 1-4. 11-12. 17. 19. 23-27
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    Después de la muerte de Saúl, David volvió de derrotar a los amalecitas y permaneció dos días en Siquelag. Al tercer día, llegó un hombre del campamento de Saúl, con la ropa hecha jirones y la cabeza cubierta de polvo. Cuando se presentó ante David, cayó con el rostro en tierra y se postró. «¿De dónde vienes?», le preguntó David. Él le respondió: «Me he escapado del campamento de Israel».
+
+    David añadió: «¿Qué ha sucedido? Cuéntame todo». Entonces él dijo: «La tropa huyó del campo de batalla y muchos del pueblo cayeron en el combate; también murieron Saúl y su hijo Jonatán». Entonces David rasgó sus vestiduras, y lo mismo hicieron todos los hombres que estaban con él. Se lamentaron, lloraron y ayunaron hasta el atardecer por Saúl, por su hijo Jonatán, por el pueblo del Señor y por la casa de Israel, porque habían caído al filo de la espada.
+
+    David entonó este canto fúnebre por Saúl y su hijo Jonatán, «¡Tu esplendor ha sucumbido, Israel, en las alturas de tus montañas! ¡Cómo han caído los héroes! ¡Saúl y Jonatán, amigos tan queridos, inseparables en la vida y en la muerte! Eran más veloces que águilas, más fuertes que leones. Hijas de Israel, lloren por Saúl, el que las vestía de púrpura y de joyas y les prendía alhajas de oro en los vestidos.
+
+    ¡Cómo han caído los héroes en medio del combate! ¡Han sucumbido Jonatán en lo alto de tus montañas! ¡Cuánto dolor siento por ti, Jonatán, hermano mío muy querido! Tu amistad era para mí más maravillosa que el amor de las mujeres. ¡Cómo han caído los héroes, cómo han perecido las armas del combate!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 80
+  estrofas: |-
+    Escucha, Pastor de Israel,
+    tú que guías a José como a un rebaño;
+    tú que tienes el trono sobre los querubines,
+    resplandece entre Efraím, Benjamín y Manasés;
+    reafirma tu poder y ven a salvarnos.
+
+    Señor, Dios de los ejércitos,
+    ¿hasta cuándo durará tu enojo,
+    a pesar de las súplicas de tu pueblo?
+    Les diste de comer un pan de lágrimas,
+    les hiciste beber lágrimas a raudales;
+    nos entregaste a las disputas de nuestros vecinos,
+    y nuestros enemigos se burlan de nosotros.
+- tipo: Evangelio
+  cita: Marcos 3, 20-21
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús regresó a la casa, y de nuevo se juntó tanta gente que ni siquiera podían comer. Cuando sus parientes se enteraron, salieron para llevárselo, porque decían: «Es un exaltado».
+  cierre: Palabra del Señor.

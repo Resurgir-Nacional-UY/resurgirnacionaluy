@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-29'
+celebracion: Sábado de la III semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 12, 1-7. 10-17
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    Entonces el Señor le envió al profeta Natán. Él se presentó a David y le dijo: «Había dos hombres en una misma ciudad, uno rico y el otro pobre. El rico tenía una enorme cantidad de ovejas y de bueyes. El pobre no tenía nada, fuera de una sola oveja pequeña que había comprado. La iba criando, y ella crecía junto a él y a sus hijos: comía de su pan, bebía de su copa y dormía en su regazo. ¡Era para él como una hija!
+
+    Pero llegó un viajero a la casa del hombre rico, y este no quiso sacrificar un animal de su propio ganado para agasajar al huésped que había recibido. Tomó en cambio la oveja del hombre pobre, y se la preparó al que le había llegado de visita». David se enfureció contra aquel hombre y dijo a Natán: «¡Por la vida del Señor, el hombre que ha hecho eso merece la muerte! Pagará cuatro veces el valor de la oveja, por haber obrado así y no haber tenido compasión».
+
+    Entonces Natán dijo a David: «¡Ese hombre eres tú! Así habla el Señor, el Dios de Israel: Yo te ungí rey de Israel y te libré de las manos de Saúl. Por eso, la espada nunca más se apartará de tu casa, ya que me has despreciado y has tomado por esposa a la mujer de Urías, el hitita. Así habla el Señor: “Yo haré surgir de tu misma casa la desgracia contra ti. Arrebataré a tus mujeres ante tus propios ojos y se las daré a otro, que se acostará con ellas en pleno día.
+
+    Porque tú has obrado ocultamente, pero yo lo haré delante de todo Israel y a la luz del sol”». David dijo a Natán: «¡He pecado contra el Señor!». Natán le respondió: «El Señor, por su parte, ha borrado tu pecado: no morirás. No obstante, porque con esto has ultrajado gravemente al Señor, el niño que te ha nacido morirá sin remedio». Y Natán se fue a su casa. El Señor hirió al niño que la mujer de Urías había dado a David, y él cayó gravemente enfermo.
+
+    David recurrió a Dios en favor del niño: ayunó rigurosamente, y cuando se retiraba por la noche, se acostaba en el suelo. Los ancianos de su casa le insistieron para que se levantara del suelo, pero él se negó y no quiso comer nada con ellos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    yo enseñaré tu camino a los impíos
+    y los pecadores volverán a ti.
+
+    ¡Líbrame de la muerte, Dios, salvador mío,
+    y mi lengua anunciará tu justicia!
+    Abre mis labios, Señor,
+    y mi boca proclamará tu alabanza.
+- tipo: Evangelio
+  cita: Marcos 4, 35-41
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Al atardecer de ese mismo día, les dijo: «Crucemos a la otra orilla». Ellos, dejando a la multitud, lo llevaron a la barca, así como estaba. Había otras barcas junto a la suya. Entonces se desató un fuerte vendaval, y las olas entraban en la barca, que se iba llenando de agua. Jesús estaba en la popa, durmiendo sobre el cabezal. Lo despertaron y le dijeron: «¡Maestro! ¿No te importa que nos ahoguemos?». Despertándose, él increpó al viento y dijo al mar: «¡Silencio! ¡Cállate!». El viento se aplacó y sobrevino una gran calma.
+
+    Después les dijo: «¿Por qué tienen miedo? ¿Cómo no tienen fe?». Entonces quedaron atemorizados y se decían unos a otros: «¿Quién es este, que hasta el viento y el mar le obedecen?».
+  cierre: Palabra del Señor.
