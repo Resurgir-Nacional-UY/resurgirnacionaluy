@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-18'
+celebracion: Martes de la II semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Samuel 16, 1-13
+  presentacion: Lectura del primer libro de Samuel.
+  texto: |-
+    El Señor dijo a Samuel: «¿Hasta cuándo vas a estar lamentándote por Saúl, si yo lo he rechazado para que no reine más sobre Israel? ¡Llena tu frasco de aceite y parte! Yo te envío a Jesé, el de Belén, porque he visto entre sus hijos al que quiero como rey». Samuel respondió: «¿Cómo voy a ir? Si se entera Saúl, me matará». Pero el Señor replicó: «Llevarás contigo una ternera y dirás: “Vengo a ofrecer un sacrificio al Señor”.
+
+    Invitarás a Jesé al sacrificio, y yo te indicaré lo que debes hacer: tú me ungirás al que yo te diga». Samuel hizo lo que el Señor le había dicho. Cuando llegó a Belén, los ancianos de la ciudad salieron a su encuentro muy atemorizados, y le dijeron: «¿Vienes en son de paz, vidente?». «Sí, respondió él; vengo a ofrecer un sacrificio al Señor. Purifíquense y vengan conmigo al sacrificio». Luego purificó a Jesé y a sus hijos y los invitó al sacrificio.
+
+    Cuando ellos se presentaron, Samuel vio a Eliab y pensó: «Seguro que el Señor tiene ante él a su ungido». Pero el Señor dijo a Samuel: «No te fijes en su aspecto ni en lo elevado de su estatura, porque yo lo he descartado. Dios no mira como mira el hombre; porque el hombre ve las apariencias, pero Dios ve el corazón». Jesé llamó a Abinadab y lo hizo pasar delante de Samuel, el cual dijo: «Tampoco a este ha elegido el Señor».
+
+    Luego hizo pasar a Sammá; pero Samuel dijo: «Tampoco a este ha elegido el Señor». Así Jesé hizo pasar ante Samuel a siete de sus hijos, pero Samuel dijo a Jesé: «El Señor no ha elegido a ninguno de estos». Entonces Samuel preguntó a Jesé: «¿Están aquí todos los muchachos?». Él respondió: «Queda todavía el más joven, que ahora está apacentando el rebaño». Samuel dijo a Jesé: «Manda a buscarlos, porque no nos sentaremos a la mesa hasta que llegue aquí».
+
+    Jesé lo hizo venir: era de tez clara, de hermosos ojos y buena presencia. Entonces el Señor dijo a Samuel: «Levántate y úngelo, porque es este». Samuel tomó el frasco de óleo y lo ungió en presencia de sus hermanos. Y desde aquel día, el espíritu del Señor descendió sobre David. Samuel, por su parte, partió y se fue a Ramá.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 89
+  estrofas: |-
+    Tú hablaste una vez en una visión
+    y dijiste a tus amigos:
+    «Impuse la corona a un valiente,
+    exalté a un guerrero del pueblo.
+
+    Encontré a David, mi servidor,
+    y lo ungí con el óleo sagrado,
+    para que mi mano esté siempre con él
+    y mi brazo lo haga poderoso.
+
+    Él me dirá: “Tú eres mi padre,
+    mi Dios, mi Roca salvadora”.
+    Yo lo constituiré mi primogénito,
+    el más alto de los reyes de la tierra».
+- tipo: Evangelio
+  cita: Marcos 2, 23-28
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Un sábado en que Jesús atravesaba unos sembrados, sus discípulos comenzaron a arrancar espigas al pasar. Entonces los fariseos le dijeron: «¡Mira! ¿Por qué hacen en sábado lo que no está permitido?». Él les respondió: «¿Ustedes no han leído nunca lo que hizo David, cuando él y sus compañeros se vieron obligados por el hambre, cómo entró en la Casa de Dios, en el tiempo del Sumo Sacerdote Abiatar, y comió y dio a sus compañeros los panes de la ofrenda, que sólo pueden comer los sacerdotes?».
+
+    Y agregó: «El sábado ha sido hecho para el hombre, y no el hombre para el sábado. De manera que el Hijo del hombre es dueño también del sábado».
+  cierre: Palabra del Señor.

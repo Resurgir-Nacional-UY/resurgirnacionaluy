@@ -1,0 +1,64 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-30'
+celebracion: IV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 1, 4-5. 17-19
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    La palabra del Señor llegó a mí en estos términos: «Antes de formarte en el vientre materno, yo te conocía; antes de que salieras del seno, yo te había consagrado, te había constituido profeta para las naciones. En cuanto a ti, cíñete la cintura, levántate y diles todo lo que yo te ordene. No te dejes intimidar por ellos, no sea que te intimide yo delante de ellos. Mira que hoy hago de ti una plaza fuerte, una columna de hierro, una muralla de bronce, frente a todo el país: frente a los reyes de Judá y a sus jefes, a sus sacerdotes y al pueblo del país.
+
+    Ellos combatirán contra ti, pero no te derrotarán, porque yo estoy contigo para librarte –oráculo del Señor–».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 71
+  estrofas: |-
+    Yo me refugio en ti, Señor,
+    ¡que nunca tenga que avergonzarme!
+    Por tu justicia, líbrame y rescátame,
+    inclina tu oído hacia mí, y sálvame.
+
+    Sé para mí una roca protectora,
+    tú que decidiste venir siempre en mi ayuda,
+    porque tú eres mi Roca y mi fortaleza.
+    ¡Líbrame, Dios mío, de las manos del impío,
+
+    Porque tú, Señor, eres mi esperanza
+    y mi seguridad desde mi juventud.
+    En ti me apoyé desde las entrañas de mi madre;
+    desde el seno materno fuiste mi protector,
+
+    Mi boca anunciará incesantemente
+    tus actos de justicia y salvación,
+    Dios mío, tú me enseñaste desde mi juventud,
+    y hasta hoy he narrado tus maravillas.
+- tipo: Segunda lectura
+  cita: 1 Corintios 12, 31 – 13, 13
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Ustedes, por su parte, aspiren a los dones más perfectos. Y ahora voy a mostrarles un camino más perfecto todavía. Aunque yo hablara todas las lenguas de los hombres y de los ángeles, si no tengo amor, soy como una campana que resuena o un platillo que retiñe. Aunque tuviera el don de la profecía y conociera todos los misterios y toda la ciencia, aunque tuviera toda la fe, una fe capaz de trasladar montañas, si no tengo amor, no soy nada.
+
+    Aunque repartiera todos mis bienes para alimentar a los pobres y entregara mi cuerpo a las llamas, si no tengo amor, no me sirve para nada. El amor es paciente, es servicial; el amor no es envidioso, no hace alarde, no se envanece, no procede con bajeza, no busca su propio interés, no se irrita, no tienen en cuenta el mal recibido, no se alegra de la injusticia, sino que se regocija con la verdad.
+
+    El amor todo lo disculpa, todo lo cree, todo lo espera, todo lo soporta. El amor no pasará jamás. Las profecías acabarán, el don de lenguas terminará, la ciencia desaparecerá; porque nuestra ciencia es imperfecta y nuestras profecías, limitadas. Cuando llegue lo que es perfecto, cesará lo que es imperfecto. Mientras yo era niño, hablaba como un niño, sentía como un niño, razonaba como un niño, pero cuando me hice hombre, dejé a un lado las cosas de niño. Ahora vemos como en un espejo, confusamente; después veremos cara a cara. Ahora conozco todo imperfectamente; después conoceré como Dios me conoce a mí.
+
+    En una palabra, ahora existen tres cosas: la fe, la esperanza y el amor, pero la más grande todas es el amor.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 4, 21-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Entonces comenzó a decirles: «Hoy se ha cumplido este pasaje de la Escritura que acaban de oír». Todos daban testimonio a favor de él y estaban llenos de admiración por las palabras de gracia que salían de su boca. Y decían: «¿No es este el hijo de José?». Pero él les respondió: «Sin duda ustedes me citarán el refrán: “Médico, cúrate a ti mismo”. Realiza también aquí, en tu patria, todo lo que hemos oído que sucedió en Cafarnaúm».
+
+    Después agregó: «Les aseguro que ningún profeta es bien recibido en su tierra. Yo les aseguro que había muchas viudas en Israel en el tiempo de Elías, cuando durante tres años y seis meses no hubo lluvia del cielo y el hambre azotó a todo el país. Sin embargo, a ninguna de ellas fue enviado Elías, sino a una viuda de Sarepta, en el país de Sidón. También había muchos leprosos en Israel, en el tiempo del profeta Eliseo, pero ninguno de ellos fue curado, sino Naamán, el sirio».
+
+    Al oír estas palabras, todos los que estaban en la sinagoga se enfurecieron y, levantándose, lo empujaron fuera de la ciudad, hasta un lugar escarpado de la colina sobre la que se levantaba la ciudad, con intención de despeñarlo. Pero Jesús, pasando en medio de ellos, continuó su camino.
+  cierre: Palabra del Señor.

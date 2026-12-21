@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-08'
+celebracion: Sábado después de la Epifanía
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 5, 14-21
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Tenemos plena confianza de que Dios nos escucha si le pedimos algo conforme a su voluntad. Y sabiendo que él nos escucha en todo lo que le pedimos, sabemos que ya poseemos lo que le hemos pedido. El que ve a su hermano cometer un pecado que no lleva a la muerte, que ore y le dará la Vida. Me refiero a los que cometen pecados que no conducen a la muerte, porque hay un pecado que lleva a la muerte; por este no les pido que oren.
+
+    Aunque toda maldad es pecado, no todo pecado lleva a la muerte. Sabemos que el que ha nacido de Dios no peca, sino que el Hijo de Dios lo protege, y el Maligno no le puede hacer nada. Sabemos que somos de Dios, y que el mundo entero está bajo el poder del Maligno. Y sabemos también que el Hijo de Dios ha venido y nos ha dado inteligencia para que conozcamos al que es Verdadero; y nosotros permanecemos en el que es Verdadero, en su Hijo Jesucristo. Él es el Dios verdadero y la Vida eterna.
+
+    Hijitos míos, cuídense de los ídolos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 149
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    resuene su alabanza en la asamblea de los fieles;
+    que Israel se alegre por su Creador
+    y los hijos de Sión se regocijen por su Rey.
+
+    Celebren su Nombre con danzas,
+    cántenle con el tambor y la cítara,
+    porque el Señor tiene predilección por su pueblo
+    y corona con el triunfo a los humildes.
+
+    Que los fieles se alegren por su gloria
+    y canten jubilosos en sus fiestas.
+    Glorifiquen a Dios con sus gargantas,
+    esta es la victoria de todos sus fieles.
+- tipo: Evangelio
+  cita: Juan 3, 22-30
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Después de esto, Jesús fue con sus discípulos a Judea. Permaneció allí con ellos y bautizaba. Juan seguía bautizando en Enón, cerca de Salim, porque había mucha agua en ese lugar y la gente acudía para hacerse bautizar. Juan no había sido encarcelado todavía Se originó entonces una discusión entre los discípulos de Juan y un judío, acerca de la purificación. Fueron a buscar a Juan y le dijeron: «Maestro, el que estaba contigo al otro lado del Jordán y del que tú has dado testimonio, también bautiza y todos acuden a él».
+
+    Juan respondió: «Nadie puede atribuirse nada que no haya recibido del cielo. Ustedes mismos son testigos de que he dicho: “Yo no soy el Mesías, pero he sido enviado delante de él”. En las bodas, el que se casa es el esposo; pero el amigo del esposo, que está allí y lo escucha, se llena de alegría al oír su voz. Por eso mi gozo es ahora perfecto. Es necesario que él crezca y que yo disminuya».
+  cierre: Palabra del Señor.

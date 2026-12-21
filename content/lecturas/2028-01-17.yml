@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-17'
+celebracion: Lunes de la II semana del Tiempo Ordinario
+santo: 'Memoria: San Antonio, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Samuel 15, 16-23
+  presentacion: Lectura del primer libro de Samuel.
+  texto: |-
+    Entonces Samuel dijo a Saúl: «¡Basta! Voy a anunciarte lo que el Señor me dijo anoche». «Habla», replicó él. Samuel añadió: «Aunque tú mismo te consideres poca cosa, ¿no estás al frente de las tribus de Israel? El Señor te ha ungido rey de Israel. El te mandó hacer una expedición y le dijo: Ve y consagra al exterminio a esos pecadores, los amalecitas; combátelos hasta acabar con ellos.
+
+    ¿Por qué entonces no has escuchado la voz del Señor? ¿Por qué te has lanzado sobre el botín y has hecho lo malo a los ojos del Señor?». Saúl le replicó: «¡Yo escuché la voz del Señor! Hice la expedición que él me había encomendado; traje a Agad, rey de Amalec, consagré al exterminio a los amalecitas, y el pueblo tomó del botín ovejas y vacas, lo mejor de lo destinado al exterminio, para ofrecer sacrificios al Señor, tu Dios, en Guilgal».
+
+    Samuel respondió: «¿Quiere el Señor holocaustos y sacrificios o quiere que se obedezca su voz? La obediencia vale más que el sacrificio; la docilidad, más que la grasa de carneros. Como pecado de hechicería es la rebeldía; como crimen de idolatría es la contumacia. Porque tú has rechazado la palabra del Señor, él te ha rechazado a ti para que no seas rey».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+    Pero yo no necesito los novillos de tu casa
+    ni los cabritos de tus corrales.
+
+    «¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+
+    Haces esto, ¿y yo me voy a callar?
+    ¿Piensas acaso que soy como tú?
+    Te acusaré y te argüiré cara a cara.
+    El que ofrece sacrificios de alabanza
+    me honra de verdad;
+    y al que va por el buen camino
+    le haré gustar la salvación de Dios».
+- tipo: Evangelio
+  cita: Marcos 2, 18-22
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Un día en que los discípulos de Juan y los fariseos ayunaban, fueron a decirle a Jesús: «¿Por qué tus discípulos no ayunan, como lo hacen los discípulos de Juan y los discípulos de los fariseos?». Jesús les respondió: «¿Acaso los amigos del esposo pueden ayunar cuando el esposo está con ellos? Es natural que no ayunen, mientras tienen consigo al esposo. Llegará el momento en que el esposo les será quitado, y entonces ayunarán.
+
+    Nadie usa un pedazo de género nuevo para remendar un vestido viejo, porque el pedazo añadido tira del vestido viejo y la rotura se hace más grande. Tampoco se pone vino nuevo en odres viejos, porque hará reventar los odres, y ya no servirán más ni el vino ni los odres. ¡A vino nuevo, odres nuevos!».
+  cierre: Palabra del Señor.

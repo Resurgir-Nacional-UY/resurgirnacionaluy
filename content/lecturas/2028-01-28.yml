@@ -1,0 +1,58 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-01-28'
+celebracion: Viernes de la III semana del Tiempo Ordinario
+santo: 'Memoria: Santo Tomás de Aquino, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 11, 1-4. 5-10. 13-17
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    Al comienzo del año, en la época en que los reyes salen de campaña, David envió a Joab con sus servidores y todo Israel, y ellos arrasaron a los amonitas y sitiaron Rabá. Mientras tanto, David permanecía en Jerusalén. Una tarde, después que se levantó de la siesta, David se puso a caminar por la azotea del palacio real, y desde allí vio a una mujer que se estaba bañando. La mujer era muy hermosa.
+
+    David mandó a averiguar quién era esa mujer, y le dijeron: «¡Pero si es Betsabé, hija de Eliam, la mujer de Urías, el hitita!». Entonces David mandó unos mensajeros para que se la trajeran. La mujer vino, y David se acostó con ella, que acababa de purificarse de su menstruación. Después ella volvió a su casa. La mujer quedó embarazada y envió a David este mensaje: «Estoy embarazada».
+
+    Entonces David mandó decir a Joab: «Envíame a Urías, el hitita». Joab se lo envió, y cuando Urías se presentó ante el rey, David le preguntó cómo estaban Joab y la tropa y cómo iba la guerra. Luego David dijo a Urías: «Baja a tu casa y lávate los pies». Urías salió de la casa del rey y le mandaron detrás un obsequio de la mesa real. Pero Urías se acostó a la puerta de la casa del rey junto a todos los servidores de su señor, y no bajó a su casa.
+
+    Cuando informaron a David que Urías no había bajado a su casa, el rey le dijo: «Tú acabas de llegar de viaje. ¿Por qué no has bajado a tu casa?». David lo invitó a comer y a beber en su presencia y lo embriagó. A la noche, Urías salió y se acostó junto a los servidores de su señor, pero no bajó a su casa. A la mañana siguiente, David escribió una carta a Joab y se la mandó por intermedio de Urías.
+
+    En esa carta, había escrito lo siguiente: «Pongan a Urías en primera línea, donde el combate sea más encarnizado, y después déjenlo solo, para que sea herido y muera». Joab, que tenía cercada la ciudad, puso a Urías en el sitio donde sabía que estaban los soldados más aguerridos. Los hombres de la ciudad hicieron una salida y atacaron a Joab. Así cayeron unos cuantos servidores de David, y también murió Urías, el hitita.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Porque yo reconozco mis faltas
+    y mi pecado está siempre ante mí.
+    Contra ti, contra ti solo pequé.
+
+    E hice lo que es malo a tus ojos.
+    Por eso, será justa tu sentencia
+    y tu juicio será irreprochable;
+    yo soy culpable desde que nací;
+    pecador me concibió mi madre.
+
+    Anúnciame el gozo y la alegría:
+    que se alegren los huesos quebrantados.
+    Aparta tu vista de mis pecados
+    y borra todas mis culpas.
+- tipo: Evangelio
+  cita: Marcos 4, 26-34
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y decía: «El Reino de Dios es como un hombre que echa la semilla en la tierra: sea que duerma o se levante, de noche y de día, la semilla germina y va creciendo, sin que él sepa cómo. La tierra por sí misma produce primero un tallo, luego una espiga, y al fin grano abundante en la espiga. Cuando el fruto está a punto, él aplica en seguida la hoz, porque ha llegado el tiempo de la cosecha».
+
+    También decía: «¿Con qué podríamos comparar el Reino de Dios? ¿Qué parábola nos servirá para representarlo? Se parece a un grano de mostaza. Cuando se la siembra, es la más pequeña de todas las semillas de la tierra, pero, una vez sembrada, crece y llega a ser la más grande de todas las hortalizas, y extiende tanto sus ramas que los pájaros del cielo se cobijan a su sombra». Y con muchas parábolas como estas les anunciaba la Palabra, en la medida en que ellos podían comprender.
+
+    No les hablaba sino en parábolas, pero a sus propios discípulos, en privado, les explicaba todo.
+  cierre: Palabra del Señor.
