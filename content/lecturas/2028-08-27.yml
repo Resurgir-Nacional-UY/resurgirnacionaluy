@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-27'
+celebracion: XXI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 66, 18-21
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Entonces, yo mismo vendré a reunir a todas las naciones y a todas las lenguas, y ellas vendrán y verán mi gloria. Yo les daré una señal, y a algunos de sus sobrevivientes los enviaré a las naciones: a Tarsis, Put, Lud, Mésec, Ros, Tubal y Javán, a las costas lejanas que no han oído hablar de mí ni han visto mi gloria. Y ellos anunciarán mi gloria a las naciones. Ellos traerán a todos los hermanos de ustedes, como una ofrenda al Señor, hasta mi Montaña santa de Jerusalén. Los traerán en caballos, carros y literas, a lomo de mulas o en dromedarios –dice el Señor– como los israelitas llevan la ofrenda a la Casa del Señor en un recipiente puro.
+
+    Y también de entre ellos tomaré sacerdotes y levitas, dice el Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 117
+  estrofas: |-
+    ¡Alaben al Señor, todas las naciones,
+    glorifíquenlo, todos los pueblos!
+
+    Porque es inquebrantable su amor por nosotros,
+    y su fidelidad permanece para siempre.
+- tipo: Segunda lectura
+  cita: Hebreos 12, 5-7. 11-13
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Ustedes se han olvidado de la exhortación que Dios les dirige como a hijos suyos: «Hijo mío, no desprecies la corrección del Señor, y cuando te reprenda, no te desalientes. Porque el Señor corrige al que ama y castiga a todo aquel que recibe por hijo». Si ustedes tienen que sufrir es para su corrección; porque Dios los trata como a hijos, y ¿hay algún hijo que no sea corregido por su padre?
+
+    Es verdad que toda corrección, en el momento de recibirla, es motivo de tristeza y no de alegría; pero más tarde, produce frutos de paz y de justicia en los que han sido adiestrados por ella. Por eso, que recobren su vigor las manos que desfallecen y las rodillas que flaquean. Y ustedes, avancen por un camino llano, para que el rengo no caiga, sino que se cure.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 13, 22-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús iba enseñando por las ciudades y pueblos, mientras se dirigía a Jerusalén. Una persona le preguntó: «Señor, ¿es verdad que son pocos los que se salvan?». Él respondió: «Traten de entrar por la puerta estrecha, porque les aseguro que muchos querrán entrar y no lo conseguirán. En cuanto el dueño de casa se levante y cierre la puerta, ustedes, desde afuera, se pondrán a golpear la puerta, diciendo: “Señor, ábrenos”. Y él les responderá: “No sé de dónde son ustedes”.
+
+    Entonces comenzarán a decir: “Hemos comido y bebido contigo, y tú enseñaste en nuestras plazas”. Pero él les dirá: “No sé de dónde son ustedes; ¡apártense de mí todos los que hacen el mal!”. Allí habrá llantos y rechinar de dientes, cuando vean a Abraham, a Isaac, a Jacob y a todos los profetas en el Reino de Dios, y ustedes sean arrojados afuera. Y vendrán muchos de Oriente y de Occidente, del Norte y del Sur, a ocupar su lugar en el banquete del Reino de Dios.
+
+    Hay algunos que son los últimos y serán los primeros, y hay otros que son los primeros y serán los últimos».
+  cierre: Palabra del Señor.

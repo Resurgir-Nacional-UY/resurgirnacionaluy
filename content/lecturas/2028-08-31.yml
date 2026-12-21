@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-31'
+celebracion: Jueves de la XXI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 1, 1-9
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Pablo, llamado a ser Apóstol de Jesucristo por la voluntad de Dios, y el hermano Sóstenes, saludan a la Iglesia de Dios que reside en Corinto, a los que han sido santificados en Cristo Jesús y llamados a ser santos, junto con todos aquellos que en cualquier parte invocan el nombre de Jesucristo, nuestro Señor, Señor de ellos y nuestro. Llegue a ustedes la gracia y la paz que proceden de Dios, nuestro Padre, y del Señor Jesucristo.
+
+    No dejo de dar gracias a Dios por ustedes, por la gracia que él les ha concedido en Cristo Jesús. En efecto, ustedes han sido colmados en él con toda clase de riquezas, las de la palabra y las del conocimiento, en la medida que el testimonio de Cristo se arraigó en ustedes. Por eso, mientras esperan la Revelación de nuestro Señor Jesucristo, no les falta ningún don de la gracia.
+
+    El los mantendrá firmes hasta el fin, para que sean irreprochables en el día de la Venida de nuestro Señor Jesucristo. Porque Dios es fiel, y él los llamó a vivir en comunión con su Hijo Jesucristo, nuestro Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Día tras día te bendeciré,
+    y alabaré tu Nombre sin cesar.
+    ¡Grande es el Señor y muy digno de alabanza:
+    su grandeza es insondable!
+
+    Cada generación celebra tus acciones
+    y le anuncia a las otras tus portentos:
+    Ellas publican sus tremendos prodigios
+    y narran tus grandes proezas;
+
+    : Ellas publican tus tremendos prodigios
+    y narran tus grandes proezas.
+    divulgan el recuerdo de tu inmensa bondad
+    y cantan alegres por tu victoria.
+- tipo: Evangelio
+  cita: Mateo 24, 42-51
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Estén prevenidos, porque ustedes no saben qué día vendrá su Señor. Entiéndanlo bien: si el dueño de casa supiera a qué hora de la noche va a llegar el ladrón, velaría y no dejaría perforar las paredes de su casa. Ustedes también estén preparados, porque el Hijo del hombre vendrá a la hora menos pensada. ¿Cuál es, entonces, el servidor fiel y previsor, a quien el Señor ha puesto al frente de su personal, para distribuir el alimento en el momento oportuno?
+
+    Feliz aquel servidor a quien su señor, al llegar, encuentre ocupado en este trabajo. Les aseguro que lo hará administrador de todos sus bienes. Pero si es un mal servidor, que piensa: «Mi señor tardará», y se dedica a golpear a sus compañeros, a comer y a beber con los borrachos, su señor llegará el día y la hora menos pensada, y lo castigará. Entonces él correrá la misma suerte que los hipócritas. Allí habrá llanto y rechinar de dientes.
+  cierre: Palabra del Señor.

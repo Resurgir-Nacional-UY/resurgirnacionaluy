@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-26'
+celebracion: Sábado de la XX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 43, 1-7ab
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    El hombre me llevó hacia la puerta que miraba al oriente, y yo vi que la gloria del Dios de Israel venía desde el oriente, con un ruido semejante al de las aguas caudalosas, y la tierra se iluminó con su Gloria. Esta visión era como la que yo había visto cuando el Señor vino a destruir la ciudad, y como la que había visto junto al río Quebar. Entonces caí con el rostro en tierra.
+
+    La gloria del Señor entró en la Casa por la puerta que daba al oriente. El espíritu me levantó y me introdujo en el atrio interior, y yo vi que la gloria del Señor llenaba la Casa. Y oí que alguien me hablaba desde la Casa, mientras el hombre permanecía de pie junto a mí. La voz me dijo: «Hijo de hombre, este es el lugar de mi trono, el lugar donde se asienta la planta de mis pies. Aquí habitaré para siempre en medio de los israelitas. El pueblo de Israel no profanará más mi Nombre: ni ellos ni sus reyes con sus prostituciones».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 85
+  estrofas: |-
+    Voy a proclamar lo que dice el Señor:
+    el Señor promete la paz,
+    Su salvación está muy cerca de sus fieles,
+    y la Gloria habitará en nuestra tierra.
+
+    El Amor y la Verdad se encontrarán,
+    la Justicia y la Paz se abrazarán;
+    la Verdad brotará de la tierra
+    y la Justicia mirará desde el cielo.
+
+    El mismo Señor nos dará sus bienes
+    y nuestra tierra producirá sus frutos.
+    La Justicia irá delante de él,
+    y la Paz, sobre la huella de sus pasos.
+- tipo: Evangelio
+  cita: Mateo 23, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces Jesús dijo a la multitud y a sus discípulos: «Los escribas y fariseos ocupan la cátedra de Moisés; ustedes hagan y cumplan todo lo que ellos les digan, pero no se guíen por sus obras, porque no hacen lo que dicen. Atan pesadas cargas y las ponen sobre los hombros de los demás, mientras que ellos no quieren moverlas ni siquiera con el dedo. Todo lo hacen para que los vean: agrandan las filacterias y alargan los flecos de sus mantos; les gusta ocupar los primeros puestos en los banquetes y los primeros asientos en las sinagogas, ser saludados en las plazas y oírse llamar “mi maestro” por la gente.
+
+    En cuanto a ustedes, no se hagan llamar “maestro”, porque no tienen más que un Maestro y todos ustedes son hermanos. A nadie en el mundo llamen “padre”, porque no tienen sino uno, el Padre celestial. No se dejen llamar tampoco “doctores”, porque sólo tienen un Doctor, que es el Mesías. Que el más grande de entre ustedes se haga servidor de los otros, porque el que se ensalza será humillado, y el que se humilla será ensalzado».
+  cierre: Palabra del Señor.
