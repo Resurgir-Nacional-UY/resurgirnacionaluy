@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-28'
+celebracion: Solemnidad de la Ascensión del Señor
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 1, 1-11
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    En mi primer Libro, querido Teófilo, me referí a todo lo que hizo y enseñó Jesús, desde el comienzo, hasta el día en que subió al cielo, después de haber dado, por medio del Espíritu Santo, sus últimas instrucciones a los Apóstoles que había elegido. Después de su Pasión, Jesús se manifestó a ellos dándoles numerosas pruebas de que vivía, y durante cuarenta días se le apareció y les habló del Reino de Dios.
+
+    En una ocasión, mientras estaba comiendo con ellos, les recomendó que no se alejaran de Jerusalén y esperaran la promesa del Padre: «La promesa, les dijo, que yo les he anunciado. Porque Juan bautizó con agua, pero ustedes serán bautizados en el Espíritu Santo, dentro de pocos días». Los que estaban reunidos le preguntaron: «Señor, ¿es ahora cuando vas a restaurar el reino de Israel?».
+
+    Él les respondió: «No les corresponde a ustedes conocer el tiempo y el momento que el Padre ha establecido con su propia autoridad. Pero recibirán la fuerza del Espíritu Santo que descenderá sobre ustedes, y serán mis testigos en Jerusalén, en toda Judea y Samaría, y hasta los confines de la tierra». Dicho esto, los Apóstoles lo vieron elevarse, y una nube lo ocultó de la vista de ellos.
+
+    Como permanecían con la mirada puesta en el cielo mientras Jesús subía, se les aparecieron dos hombres vestidos de blanco, que les dijeron: «Hombres de Galilea, ¿por qué siguen mirando al cielo? Este Jesús que les ha sido quitado y fue elevado al cielo, vendrá de la misma manera que lo han visto partir».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 47
+  estrofas: |-
+    Aplaudan, todos los pueblos,
+    aclamen a Dios con gritos de alegría;
+    porque el Señor, el Altísimo, es temible,
+    es el soberano de toda la tierra.
+
+    Dios asciende entre aclamaciones,
+    asciende al sonido de trompetas.
+    Canten, canten a nuestro Dios,
+    canten, canten a nuestro Rey:
+
+    Dios es el Rey de toda la tierra,
+    cántenle un hermoso himno.
+    Dios reina sobre las naciones,
+    Dios se sienta en su trono sagrado.
+- tipo: Segunda lectura
+  cita: Efesios 1, 17-23
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Que el Dios de nuestro Señor Jesucristo, el Padre de la gloria, les conceda un espíritu de sabiduría y de revelación que les permita conocerlo verdaderamente. Que él ilumine sus corazones, para que ustedes puedan valorar la esperanza a la que han sido llamados, los tesoros de gloria que encierra su herencia entre los santos, y la extraordinaria grandeza del poder con que él obra en nosotros, los creyentes, por la eficacia de su fuerza. Este es el mismo poder que Dios manifestó en Cristo, cuando lo resucitó de entre los muertos y lo hizo sentar a su derecha en el cielo, elevándolo por encima de todo Principado, Potestad, Poder y Dominación, y de cualquier otra dignidad que pueda mencionarse tanto en este mundo como en el futuro.
+
+    El puso todas las cosas bajo sus pies y lo constituyó, por encima de todo, Cabeza de la Iglesia, que es su Cuerpo y la Plenitud de aquel que llena completamente todas las cosas.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 24, 46-53
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús dijo a sus discípulos: «Así está escrito: el Mesías debía sufrir y resucitar de entre los muertos al tercer día, y comenzando por Jerusalén, en su Nombre debía predicarse a todas las naciones la conversión para el perdón de los pecados. Ustedes son testigos de todo esto. Y yo les enviaré lo que mi Padre les ha prometido. Permanezcan en la ciudad, hasta que sean revestidos con la fuerza que viene de lo alto».
+
+    Después Jesús los llevó hasta las proximidades de Betania y, elevando sus manos, los bendijo. Mientras los bendecía, se separó de ellos y fue llevado al cielo. Los discípulos, que se habían postrado delante de él, volvieron a Jerusalén con gran alegría, y permanecían continuamente en el Templo alabando a Dios.
+  cierre: Palabra del Señor.

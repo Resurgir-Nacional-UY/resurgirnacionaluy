@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-26'
+celebracion: Viernes de la VI semana de Pascua
+santo: 'Memoria: San Felipe Neri, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 18, 9-18
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Una noche, el Señor dijo a Pablo en una visión: «No temas. Sigue predicando y no te calles. Yo estoy contigo. Nadie pondrá la mano sobre ti para dañarte, porque en esta ciudad hay un pueblo numeroso que me está reservado». Pablo se radicó allí un año y medio, enseñando la Palabra de Dios. Durante el gobierno del procónsul Galión en Acaya, los judíos se confabularon contra Pablo y lo condujeron ante el tribunal, diciendo: «Este hombre induce a la gente a que adore a Dios de una manera contraria a la Ley».
+
+    Pablo estaba por hablar, cuando Galión dijo a los judíos: «Si se tratara de algún crimen o de algún delito grave, sería razonable que los atendiera. Pero tratándose de discusiones sobre palabras y nombres, y sobre la Ley judía, el asunto les concierne a ustedes; yo no quiero ser juez en estas cosas». Y los hizo salir del tribunal. Entonces todos se apoderaron de Sóstenes, el jefe de la sinagoga, y lo golpearon ante el tribunal. Pero a Galión todo esto lo tuvo sin cuidado.
+
+    Pablo permaneció todavía un cierto tiempo en Corinto. Después se despidió de sus hermanos y se embarcó hacia Siria en compañía de Priscila y de Aquila. En Cencreas, a raíz de un voto que había hecho, se hizo cortar el cabello.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 47
+  estrofas: |-
+    Aplaudan, todos los pueblos,
+    aclamen a Dios con gritos de alegría;
+    porque el Señor, el Altísimo, es temible,
+    es el soberano de toda la tierra.
+
+    Él puso a los pueblos bajo nuestro yugo,
+    y a las naciones bajo nuestros pies;
+    él eligió para nosotros una herencia,
+    que es el orgullo de Jacob, su predilecto.
+
+    Dios asciende entre aclamaciones,
+    asciende al sonido de trompetas.
+    Canten, canten a nuestro Dios,
+    canten, canten a nuestro Rey.
+- tipo: Evangelio
+  cita: Juan 16, 20-23
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Les aseguro que ustedes van a llorar y se van a lamentar; el mundo, en cambio, se alegrará. Ustedes estarán tristes, pero esa tristeza se convertirá en gozo. La mujer, cuando va a dar a luz, siente angustia porque le llegó la hora; pero cuando nace el niño, se olvida de su dolor, por la alegría que siente al ver que ha venido un hombre al mundo. También ustedes ahora están tristes, pero yo los volveré a ver, y tendrán una alegría que nadie les podrá quitar.
+
+    Aquél día no me harán más preguntas. Les aseguro que todo lo que pidan al Padre, él se lo concederá en mi Nombre.
+  cierre: Palabra del Señor.
