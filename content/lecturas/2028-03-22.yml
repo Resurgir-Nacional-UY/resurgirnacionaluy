@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-03-22'
+celebracion: Miércoles de la III semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 4, 1. 5-9
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Y ahora, Israel, escucha los preceptos y las leyes que yo les enseño para que las pongan en práctica. Así ustedes vivirán y entrarán a tomar posesión de la tierra que les da el Señor, el Dios de sus padres. Tengan bien presente que ha sido el Señor, mi Dios, el que me ordenó enseñarles los preceptos y las leyes que ustedes deberán cumplir en la tierra de la que van a tomar posesión.
+
+    Obsérvenlos y pónganlos en práctica, porque así serán sabios y prudentes a los ojos de los pueblos, que al oír todas estas leyes, dirán: «¡Realmente es un pueblo sabio y prudente esta gran nación!». ¿Existe acaso una nación tan grande que tenga sus dioses cerca de ella, como el Señor, nuestro Dios, está cerca de nosotros siempre que lo invocamos? ¿Y qué gran nación tiene preceptos y costumbres tan justas como esta Ley que hoy promulgo en presencia de ustedes?
+
+    Pero presta atención y ten cuidado, para no olvidar las cosas que has visto con tus propios ojos, ni dejar que se aparten de tu corazón un sólo instante. Enséñalas a tus hijos y a tus nietos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 147
+  estrofas: |-
+    ¡Glorifica al Señor, Jerusalén,
+    alaba a tu Dios, Sión!
+    Él reforzó los cerrojos de tus puertas
+    y bendijo a tus hijos dentro de ti;
+
+    Envía su mensaje a la tierra,
+    su palabra corre velozmente;
+    reparte la nieve como lana
+    y esparce la escarcha como ceniza.
+
+    Revela su palabra a Jacob,
+    sus preceptos y mandatos a Israel:
+    a ningún otro pueblo trató así
+    ni le dio a conocer sus mandamientos.
+- tipo: Evangelio
+  cita: Mateo 5, 17-19
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No piensen que vine para abolir la Ley o los Profetas: yo no he venido a abolir, sino a dar cumplimiento. Les aseguro que no desaparecerá ni una i ni una coma de la Ley, antes que desaparezcan el cielo y la tierra, hasta que todo se realice. El que no cumpla el más pequeño de estos mandamientos, y enseñe a los otros a hacer lo mismo, será considerado el menor en el Reino de los Cielos. En cambio, el que los cumpla y enseñe, será considerado grande en el Reino de los Cielos.
+  cierre: Palabra del Señor.
