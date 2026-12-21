@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-08'
+celebracion: XXVII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Habacuc 1, 2-3; 2, 2-4
+  presentacion: Lectura de la profecía de Habacuc.
+  texto: |-
+    ¿Hasta cuándo, Señor, pediré auxilio sin que tú escuches, clamaré hacia ti: «¡Violencia», sin que tú salves? ¿Por qué me haces ver la iniquidad y te quedas mirando la opresión? No veo más que saqueo y violencia, hay contiendas y aumenta la discordia. El Señor me respondió y dijo: Escribe la visión, grábala sobre unas tablas para que se la pueda leer de corrido. Porque la visión aguarda el momento fijado, ansía llegar a término y no fallará; si parece que se demora, espérala, porque vendrá seguramente, y no tardará.
+
+    El que no tiene el alma recta, sucumbirá, pero el justo vivirá por su fidelidad.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 95
+  estrofas: |-
+    ¡Vengan, cantemos con júbilo al Señor,
+    aclamemos a la Roca que nos salva!
+    ¡Lleguemos hasta él dándole gracias,
+    aclamemos con música al Señor!
+
+    ¡Entren, inclinémonos para adorarlo!
+    ¡Doblemos la rodilla ante el Señor que nos creó!
+    Porque él es nuestro Dios,
+    y nosotros, el pueblo que él apacienta,
+    las ovejas conducidas por su mano.
+    Ojalá hoy escuchen la voz del Señor:
+
+    «No endurezcan su corazón como en Meribá,
+    como en el día de Masá, en el desierto,
+    cuando sus padres me tentaron y provocaron,
+    aunque habían visto mis obras».
+- tipo: Segunda lectura
+  cita: 2 Timoteo 1, 6-8. 13-14
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Por eso te recomiendo que reavives el don de Dios que has recibido por la imposición de mis manos. Porque el Espíritu que Dios nos ha dado no es un espíritu de temor, sino de fortaleza, de amor y de sobriedad. No te avergüences del testimonio de nuestro Señor, ni tampoco de mí, que soy su prisionero. Al contrario, comparte conmigo los sufrimientos que es necesario padecer por Evangelio, animado con la fortaleza de Dios.
+
+    Toma como norma las saludables lecciones de fe y de amor a Cristo Jesús que has escuchado de mí. Conserva lo que se te ha confiado, con la ayuda del Espíritu Santo que habita en nosotros.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 17, 5-10
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Los Apóstoles dijeron al Señor: «Auméntanos la fe». Él respondió: «Si ustedes tuvieran fe del tamaño de un grano de mostaza, y dijeran a esa morera que está ahí: “Arráncate de raíz y plántate en el mar”, ella les obedecería. Supongamos que uno de ustedes tiene un servidor para arar o cuidar el ganado. Cuando este regresa del campo, ¿acaso le dirá: “Ven pronto y siéntate a la mesa”?
+
+    ¿No le dirá más bien: “Prepárame la cena y recógete la túnica para servirme hasta que yo haya comido y bebido, y tú comerás y beberás después”? ¿Deberá mostrarse agradecido con el servidor porque hizo lo que se le mandó? Así también ustedes, cuando hayan hecho todo lo que se les mande, digan: “Somos simples servidores, no hemos hecho más que cumplir con nuestro deber”».
+  cierre: Palabra del Señor.

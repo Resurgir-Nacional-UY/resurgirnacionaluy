@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-15'
+celebracion: XXVIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Reyes 5, 14-17
+  presentacion: Lectura del segundo libro de los Reyes.
+  texto: |-
+    Entonces bajó y se sumergió siete veces en el Jordán, conforme a la palabra del hombre de Dios; así su carne se volvió como la de un muchacho joven y quedó limpio. Luego volvió con toda su comitiva adonde estaba el hombre de Dios. Al llegar, se presentó delante de él y le dijo: «Ahora reconozco que no hay Dios en toda la tierra, a no ser en Israel. Acepta, te lo ruego, un presente de tu servidor».
+
+    Pero Eliseo replicó: «Por la vida del Señor, a quien sirvo, no aceptaré nada». Naamán le insistió para que aceptara, pero él se negó. Naamán dijo entonces: «De acuerdo; pero permite al menos que le den a tu servidor un poco de esta tierra, la carga de dos mulas, porque tu servidor no ofrecerá holocaustos ni sacrificios a otros dioses, fuera del Señor».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    El Señor manifestó su victoria,
+    reveló su justicia a los ojos de las naciones:
+    se acordó de su amor y su fidelidad
+    en favor del pueblo de Israel.
+
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+- tipo: Segunda lectura
+  cita: 2 Timoteo 2, 8-13
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Acuérdate de Jesucristo, que resucitó de entre los muertos y es descendiente de David. Esta es la Buena Noticia que yo predico, por la cual sufro y estoy encadenado como un malhechor. Pero la palabra de Dios no está encadenada. Por eso soporto estas pruebas por amor a los elegidos, a fin de que ellos también alcancen la salvación que está en Cristo Jesús y participen de la gloria eterna.
+
+    Esta doctrina es digna de fe: Si hemos muerto con él, viviremos con él. Si somos constantes, reinaremos con él. Si renegamos de él, él también renegará de nosotros. Si somos infieles, él es fiel, porque no puede renegar de sí mismo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 17, 11-19
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras se dirigía a Jerusalén, Jesús pasaba a través de Samaría y Galilea. Al entrar en un poblado, le salieron al encuentro diez leprosos, que se detuvieron a distancia y empezaron a gritarle: «¡Jesús, Maestro, ten compasión de nosotros!». Al verlos, Jesús les dijo: «Vayan a presentarse a los sacerdotes». Y en el camino quedaron purificados. Uno de ellos, al comprobar que estaba curado, volvió atrás alabando a Dios en voz alta y se arrojó a los pies de Jesús con el rostro en tierra, dándole gracias. Era un samaritano.
+
+    Jesús le dijo entonces: «¿Cómo, no quedaron purificados los diez? Los otros nueve, ¿dónde están? ¿Ninguno volvió a dar gracias a Dios, sino este extranjero?». Y agregó: «Levántate y vete, tu fe te ha salvado».
+  cierre: Palabra del Señor.

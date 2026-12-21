@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-09'
+celebracion: Lunes de la XXVII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Dionisio, obispo, y compañeros, mártires; San Juan Leonardi, presbítero; San Juan Enrique Newman, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Gálatas 1, 6-12
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Me sorprende que ustedes abandonen tan pronto al que los llamó por la gracia de Cristo, para seguir otro evangelio. No es que haya otro, sino que hay gente que los está perturbando y quiere alterar el Evangelio de Cristo. Pero si nosotros mismos o un ángel del cielo les anuncia un evangelio distinto del que les hemos anunciado, ¡que sea expulsado! Ya se lo dijimos antes, y ahora les vuelvo a repetir: el que les predique un evangelio distinto del que ustedes han recibido, ¡que sea expulsado!
+
+    ¿Acaso yo busco la aprobación de los hombres o la de Dios? ¿Piensan que quiero congraciarme con los hombres? Si quisiera quedar bien con los hombres, no sería servidor de Cristo. Quiero que sepan, hermanos, que la Buena Noticia que les prediqué no es cosa de los hombres, porque yo no la recibí ni aprendí de ningún hombre, sino por revelación de Jesucristo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 111
+  estrofas: |-
+    Doy gracias al Señor de todo corazón,
+    en la reunión y en la asamblea de los justos.
+
+    Grandes son las obras del Señor:
+    los que las aman desean comprenderlas.
+
+    Las obras de sus manos son verdad y justicia;
+    todos sus preceptos son indefectibles:
+    están afianzados para siempre
+    y establecidos con lealtad y rectitud.
+
+    Él envió la redención a su pueblo,
+    promulgó su alianza para siempre.
+    Su Nombre es santo y temible.
+    Su alabanza por siempre permanece.
+- tipo: Evangelio
+  cita: Lucas 10, 25-37
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un doctor de la Ley se levantó y le preguntó para ponerlo a prueba: «Maestro, ¿qué tengo que hacer para heredar la Vida eterna?». Jesús le preguntó a su vez: «¿Qué está escrito en la Ley? ¿Qué lees en ella?». Él le respondió: «Amarás al Señor, tu Dios, con todo tu corazón, con toda tu alma, con todas tus fuerzas y con todo tu espíritu, y a tu prójimo como a ti mismo».
+
+    «Has respondido exactamente –le dijo Jesús–; obra así y alcanzarás la vida». Pero el doctor de la Ley, para justificar su intervención, le hizo esta pregunta: «¿Y quién es mi prójimo?». Jesús volvió a tomar la palabra y le respondió: «Un hombre bajaba de Jerusalén a Jericó y cayó en manos de unos ladrones, que lo despojaron de todo, lo hirieron y se fueron, dejándolo medio muerto.
+
+    Casualmente bajaba por el mismo camino un sacerdote: lo vio y siguió de largo. También pasó por allí un levita: lo vio y siguió su camino. Pero un samaritano que viajaba por allí, al pasar junto a él, lo vio y se conmovió. Entonces se acercó y vendó sus heridas, cubriéndolas con aceite y vino; después lo puso sobre su propia montura, lo condujo a un albergue y se encargó de cuidarlo.
+
+    Al día siguiente, sacó dos denarios y se los dio al dueño del albergue, diciéndole: “Cuídalo, y lo que gastes de más, te lo pagaré al volver”. ¿Cuál de los tres te parece que se portó como prójimo del hombre asaltado por los ladrones?». «El que tuvo compasión de él», le respondió el doctor. Y Jesús le dijo: «Ve, y procede tú de la misma manera».
+  cierre: Palabra del Señor.

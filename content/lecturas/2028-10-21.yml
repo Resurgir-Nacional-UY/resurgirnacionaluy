@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-21'
+celebracion: Sábado de la XXVIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Efesios 1, 15-23
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Por eso, habiéndome enterado de la fe que ustedes tienen en el Señor Jesús y del amor que demuestran por todos los hermanos, doy gracias sin cesar por ustedes recordándoles siempre en mis oraciones Que el Dios de nuestro Señor Jesucristo, el Padre de la gloria, les conceda un espíritu de sabiduría y de revelación que les permita conocerlo verdaderamente. Que él ilumine sus corazones, para que ustedes puedan valorar la esperanza a la que han sido llamados, los tesoros de gloria que encierra su herencia entre los santos, y la extraordinaria grandeza del poder con que él obra en nosotros, los creyentes, por la eficacia de su fuerza. Este es el mismo poder que Dios manifestó en Cristo, cuando lo resucitó de entre los muertos y lo hizo sentar a su derecha en el cielo, elevándolo por encima de todo Principado, Potestad, Poder y Dominación, y de cualquier otra dignidad que pueda mencionarse tanto en este mundo como en el futuro.
+
+    El puso todas las cosas bajo sus pies y lo constituyó, por encima de todo, Cabeza de la Iglesia, que es su Cuerpo y la Plenitud de aquel que llena completamente todas las cosas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 8
+  estrofas: |-
+    ¡Señor, nuestro Dios,
+    qué admirable es tu Nombre en toda la tierra!
+    Quiero adorar tu majestad sobre el cielo:
+    con la alabanza de los niños y de los más pequeños,
+
+    Al ver el cielo, obra de tus manos,
+    la luna y las estrellas que has creado:
+    ¿qué es el hombre para que pienses en él,
+    el ser humano para que lo cuides?
+
+    Lo hiciste poco inferior a los ángeles,
+    lo coronaste de gloria y esplendor;
+    le diste dominio sobre la obra de tus manos,
+    todo lo pusiste bajo sus pies.
+- tipo: Evangelio
+  cita: Lucas 12, 8-12
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Les aseguro que aquel que me reconozca abiertamente delante de los hombres, el Hijo del hombre lo reconocerá ante los ángeles de Dios. Pero el que no me reconozca delante de los hombres, no será reconocido ante los ángeles de Dios. Al que diga una palabra contra el Hijo del hombre, se le perdonará; pero al que blasfeme contra el Espíritu Santo, no se le perdonará. Cuando los lleven ante las sinagogas, ante los magistrados y las autoridades, no se preocupen de cómo se van a defender o qué van a decir, porque el Espíritu Santo les enseñará en ese momento lo que deban decir».
+  cierre: Palabra del Señor.

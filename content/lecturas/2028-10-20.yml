@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-10-20'
+celebracion: Viernes de la XXVIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Efesios 1, 11-14
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    En él hemos sido constituidos herederos, y destinados de antemano –según el previo designio del que realiza todas las cosas conforme a su voluntad– a ser aquellos que han puesto su esperanza en Cristo, para alabanza de su gloria. En él, ustedes, los que escucharon la Palabra de la verdad, la Buena Noticia de la salvación, y creyeron en ella, también han sido marcados con un sello por el Espíritu Santo prometido.
+
+    Ese Espíritu es el anticipo de nuestra herencia y prepara la redención del pueblo que Dios adquirió para sí, para alabanza de su gloria.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    Aclamen, justos, al Señor;
+    es propio de los buenos alabarlo.
+    Alaben al Señor con la cítara,
+    toquen en su honor el arpa de diez cuerdas;
+
+    Porque la palabra del Señor es recta
+    y él obra siempre con lealtad;
+    él ama la justicia y el derecho,
+    y la tierra está llena de su amor.
+
+    ¡Feliz la nación cuyo Dios es el Señor,
+    el pueblo que él se eligió como herencia!
+    El Señor observa desde el cielo
+    y contempla a todos los hombres.
+- tipo: Evangelio
+  cita: Lucas 12, 1-7
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras tanto se reunieron miles de personas, hasta el punto de atropellarse unos a otros. Jesús comenzó a decir, dirigiéndose primero a sus discípulos: «Cuídense de la levadura de los fariseos, que es la hipocresía. No hay nada oculto que no deba ser revelado, ni nada secreto que no deba ser conocido. Por eso, todo lo que ustedes han dicho en la oscuridad, será escuchado en pleno día; y lo que han hablado al oído, en las habitaciones más ocultas, será proclamado desde lo alto de las casas.
+
+    A ustedes, mis amigos, les digo: No teman a los que matan el cuerpo y después no pueden hacer nada más. Yo les indicaré a quién deben temer: teman a aquel que, después de matar, tiene el poder de arrojar a la Gehena. Sí, les repito, teman a ese. ¿No se venden acaso cinco pájaros por dos monedas? Sin embargo, Dios no olvida a ninguno de ellos. Ustedes tienen contados todos sus cabellos: no teman, porque valen más que muchos pájaros».
+  cierre: Palabra del Señor.
