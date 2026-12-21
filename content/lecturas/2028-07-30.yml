@@ -1,0 +1,63 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-30'
+celebracion: XVII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 18, 20-32
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Luego el Señor añadió: «El clamor contra Sodoma y Gomorra es tan grande, y su pecado tan grave, que debo bajar a ver si sus acciones son realmente como el clamor que ha llegado hasta mí. Si no es así, lo sabré». Dos de esos hombres partieron de allí y se fueron hacia Sodoma, pero el Señor se quedó de pie frente a Abraham. Entonces Abraham se le acercó y le dijo: «¿Así que vas a exterminar al justo junto con el culpable?
+
+    Tal vez haya en la ciudad cincuenta justos. ¿Y tú vas a arrasar ese lugar, en vez de perdonarlo por amor a los cincuenta justos que hay en él? ¡Lejos de ti hacer semejante cosa! ¡Matar al justo juntamente con el culpable, haciendo que los dos corran la misma suerte! ¡Lejos de ti! ¿Acaso el Juez de toda la tierra no va a hacer justicia?». El Señor respondió: «Si encuentro cincuenta justos en la ciudad de Sodoma, perdonaré a todo ese lugar en atención a ellos».
+
+    Entonces Abraham dijo: «Yo, que no soy más que polvo y ceniza, tengo el atrevimiento de dirigirme a mi Señor. Quizá falten cinco para que los justos lleguen a cincuenta. Por esos cinco ¿vas a destruir toda la ciudad?». «No la destruiré si encuentro allí cuarenta y cinco», respondió el Señor. Pero Abraham volvió a insistir: «Quizá no sean más de cuarenta». Y el Señor respondió: «No lo haré por amor a esos cuarenta».
+
+    «Por favor, dijo entonces Abraham, que mi Señor no lo tome a mal si continúo insistiendo. Quizá sean solamente treinta». Y el Señor respondió: «No lo haré si encuentro allí a esos treinta». Abraham insistió: «Una vez más, me tomo el atrevimiento de dirigirme a mi Señor. Tal vez no sean más que veinte». «No la destruiré en atención a esos veinte», declaró el Señor. «Por favor, dijo entonces Abraham, que mi Señor no se enoje si hablo por última vez. Quizá sean solamente diez». «En atención a esos diez, respondió, no la destruiré».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 138
+  estrofas: |-
+    Te doy gracias, Señor, de todo corazón,
+    te cantaré en presencia de los ángeles.
+    Me postraré ante tu santo Templo,
+
+    y daré gracias a tu Nombre
+    por tu amor y tu fidelidad,
+    porque tu promesa ha superado tu renombre.
+    Me respondiste cada vez que te invoqué
+    y aumentaste la fuerza de mi alma.
+
+    El Señor está en las alturas,
+    pero se fija en el humilde
+    y reconoce al orgulloso desde lejos,
+    Si camino entre peligros, me conservas la vida,
+    extiendes tu mano contra el furor de mi enemigo,
+
+    Tu derecha me salva.
+    El Señor lo hará todo por mí.
+    Señor, tu amor es eterno,
+    ¡no abandones la obra de tus manos!
+- tipo: Segunda lectura
+  cita: Colosenses 2, 12-14
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    En el bautismo, ustedes fueron sepultados con él, y con él resucitaron, por la fe en el poder de Dios que lo resucitó de entre los muertos. Ustedes estaban muertos a causa de sus pecados y de la incircuncisión de su carne, pero Cristo los hizo revivir con él, perdonando todas nuestras faltas. Él canceló el acta de condenación que nos era contraria, con todas sus cláusulas, y la hizo desaparecer clavándola en la cruz.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 11, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un día, Jesús estaba orando en cierto lugar, y cuando terminó, uno de sus discípulos le dijo: «Señor, enséñanos a orar, así como Juan enseñó a sus discípulos». Él les dijo entonces: «Cuando oren, digan: Padre, santificado sea tu Nombre, que venga tu Reino, danos cada día nuestro pan cotidiano; perdona nuestros pecados, porque también nosotros perdonamos a aquellos que nos ofenden; y no nos dejes caer en la tentación».
+
+    Jesús agregó: «Supongamos que alguno de ustedes tiene un amigo y recurre a él a medianoche, para decirle: “Amigo, préstame tres panes, porque uno de mis amigos llegó de viaje y no tengo nada que ofrecerle”, y desde adentro él le responde: “No me fastidies; ahora la puerta está cerrada, y mis hijos y yo estamos acostados. No puedo levantarme para dártelos”. Yo les aseguro que aunque él no se levante para dárselos por ser su amigo, se levantará al menos a causa de su insistencia y le dará todo lo necesario.
+
+    También les aseguro: pidan y se les dará, busquen y encontrarán, llamen y se les abrirá. Porque el que pide, recibe; el que busca, encuentra; y al que llama, se le abre. ¿Hay entre ustedes algún padre que da a su hijo una piedra cuando le pide pan? ¿Y si le pide un pescado, le dará en su lugar una serpiente? ¿Y si le pide un huevo, le dará un escorpión? Si ustedes, que son malos, saben dar cosas buenas a sus hijos, cuánto más el Padre del cielo dará el Espíritu Santo a aquellos que se lo pidan».
+  cierre: Palabra del Señor.

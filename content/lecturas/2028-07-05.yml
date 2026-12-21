@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-05'
+celebracion: Miércoles de la XIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Antonio María Zaccaria, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Amós 5, 14-15. 21-24
+  presentacion: Lectura de la profecía de Amós.
+  texto: |-
+    Busquen el bien y no el mal, para que tengan vida, y así el Señor, Dios de los ejércitos, estará con ustedes, como ustedes dicen. Aborrezcan el mal, amen el bien, y hagan triunfar el derecho en la Puerta: tal vez el Señor, Dios de los ejércitos, tenga piedad del resto de José. Yo aborrezco, desprecio sus fiestas, y me repugnan sus asambleas. Cuando ustedes me ofrecen holocaustos, no me complazco en sus ofrendas ni miro sus sacrificios de terneros cebados.
+
+    Aleja de mí el bullicio de tus cantos, no quiero oír el sonido de tus arpas. Que el derecho corra como el agua, y la justicia como un torrente inagotable.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    Escucha, pueblo mío, yo te hablo;
+    Israel, voy a alegar contra ti:
+    yo soy el Señor, tu Dios.
+
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+    Pero yo no necesito los novillos de tu casa
+    ni los cabritos de tus corrales.
+
+    Porque son mías todas las fieras de la selva,
+    y también el ganado de las montañas más altas.
+    Yo conozco los pájaros de los montes
+    y tengo ante mí todos los animales del campo.
+
+    Si tuviera hambre, no te diría,
+    porque es mío el mundo y todo lo que hay en él.
+    ¿Acaso voy a comer la carne de los toros
+    o a beber la sangre de los cabritos?
+
+    ¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+- tipo: Evangelio
+  cita: Mateo 8, 28-34
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando Jesús llegó a la otra orilla, a la región de los gadarenos, fueron a su encuentro dos endemoniados que salían de los sepulcros. Eran tan feroces, que nadie podía pasar por ese camino. Y comenzaron a gritar: «¿Qué quieres de nosotros, Hijo de Dios? ¿Has venido aquí para atormentarnos antes de tiempo?» A cierta distancia había una gran piara de cerdos paciendo. Los demonios suplicaron a Jesús: «Si vas a expulsarnos, envíanos a esa piara».
+
+    Él les dijo: «Vayan». Ellos salieron y entraron en los cerdos: estos se precipitaron al mar desde lo alto del acantilado, y se ahogaron. Los cuidadores huyeron y fueron a la ciudad para llevar la noticia de todo lo que había sucedido con los endemoniados. Toda la ciudad salió al encuentro de Jesús y, al verlo, le rogaron que se fuera de su territorio.
+  cierre: Palabra del Señor.

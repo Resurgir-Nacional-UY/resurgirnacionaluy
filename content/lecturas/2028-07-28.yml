@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-28'
+celebracion: Viernes de la XVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 3, 14-17
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    ¡Vuelvan, hijos apóstatas –oráculo del Señor– porque yo soy el dueño de ustedes! Yo los tomaré, a uno de una ciudad y a dos de una familia, y los conduciré a Sión. Después les daré pastores según mi corazón, que los apacentarán con ciencia y prudencia. Y cuando ustedes se hayan multiplicado y fructificado en el país, en aquellos días –oráculo del Señor– ya no se hablará más del Arca de la Alianza del Señor, ni se pensará más en ella; no se la recordará, ni se la echará de menos, ni se la volverá a fabricar.
+
+    En aquel tiempo, se llamará a Jerusalén «Trono del Señor»; todas las naciones se reunirán en ella, y ya no seguirán más los impulsos de su corazón obstinado y perverso.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Jeremías 31
+  estrofas: |-
+    ¡Escuchen, naciones, la palabra del Señor,
+    anúncienla en las costas más lejanas!
+    Digan: «El que dispersó a Israel lo reunirá
+    y lo cuidará como un pastor a su rebaño».
+
+    Porque el Señor ha rescatado a Jacob,
+    lo redimió de una mano más fuerte que él.
+    Llegarán gritando de alegría a la altura de Sión,
+    afluirán hacia los bienes del Señor,
+    hacia el trigo, el vino nuevo y el aceite,
+    hacia las crías de ovejas y de vacas.
+
+    Entonces la joven danzará alegremente,
+    los jóvenes y los viejos se regocijarán;
+    yo cambiaré su duelo en alegría,
+    los alegraré y los consolaré de su aflicción.
+- tipo: Evangelio
+  cita: Mateo 13, 18-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Escuchen, entonces, lo que significa la parábola del sembrador. Cuando alguien oye la Palabra del Reino y no la comprende, viene el Maligno y arrebata lo que había sido sembrado en su corazón: este es el que recibió la semilla al borde del camino. El que la recibe en terreno pedregoso es el hombre que, al escuchar la Palabra, la acepta en seguida con alegría, pero no la deja echar raíces, porque es inconstante: en cuanto sobreviene una tribulación o una persecución a causa de la Palabra, inmediatamente sucumbe.
+
+    El que recibe la semilla entre espinas es el hombre que escucha la Palabra, pero las preocupaciones del mundo y la seducción de las riquezas la ahogan, y no puede dar fruto. Y el que la recibe en tierra fértil es el hombre que escucha la Palabra y la comprende. Este produce fruto, ya sea cien, ya sesenta, ya treinta por uno.
+  cierre: Palabra del Señor.

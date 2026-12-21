@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-06'
+celebracion: Jueves de la XIII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa María Goretti, virgen y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Amós 7, 10-17
+  presentacion: Lectura de la profecía de Amós.
+  texto: |-
+    Amasías, el sacerdote de Betel, mandó a decir a Jeroboam, rey de Israel: «Amós conspira contra ti en medio de la casa de Israel; el país ya no puede tolerar todas sus palabras. Porque él anda diciendo: “Jeroboam morirá por la espada e Israel irá al cautiverio lejos de su país”». Después, Amasías dijo a Amós: «Vete de aquí, vidente, refúgiate en el país de Judá, gánate allí la vida y profetiza allí.
+
+    Pero no vuelvas a profetizar en Betel, porque este es un santuario del rey, un templo del reino». Amós respondió a Amasías: «Yo no soy profeta, ni hijo de profetas, sino pastor y cultivador de sicómoros; pero el Señor me sacó de detrás del rebaño y me dijo: “Ve a profetizar a mi pueblo Israel”». Y Ahora, escucha la palabra del Señor. Tú dices: «No profeticen contra Israel, no vaticines contra la casa de Isaac».
+
+    Por eso, dice el Señor: «Tu mujer se prostituirá en plena ciudad, tus hijos y tus hijas caerán bajo la espada; tu suelo será repartido con la cuerda, tú mismo morirás en tierra impura e Israel irá al cautiverio lejos de su país».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    La ley del Señor es perfecta,
+    reconforta el alma;
+    el testimonio del Señor es verdadero,
+    da sabiduría al simple.
+
+    Los preceptos del Señor son rectos,
+    alegran el corazón;
+    los mandamientos del Señor son claros,
+    iluminan los ojos.
+
+    La palabra del Señor es pura,
+    permanece para siempre;
+    los juicios del Señor son la verdad,
+    enteramente justos.
+
+    Son más atrayentes que el oro,
+    que el oro más fino;
+    más dulces que la miel,
+    más que el jugo del panal.
+- tipo: Evangelio
+  cita: Mateo 9, 1-8
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús subió a la barca, atravesó el lago y regresó a su ciudad. Entonces le presentaron a un paralítico tendido en una camilla. Al ver la fe de esos hombres, Jesús dijo al paralítico: «Ten confianza, hijo, tus pecados te son perdonados». Algunos escribas pensaron: «Este hombre blasfema». Jesús, leyendo sus pensamientos, les dijo: «¿Por qué piensan mal? ¿Qué es más fácil decir: “Tus pecados te son perdonados”, o “Levántate y camina”?
+
+    Para que ustedes sepan que el Hijo del hombre tiene sobre la tierra el poder de perdonar los pecados –dijo al paralítico– levántate, toma tu camilla y vete a tu casa». Él se levantó y se fue a su casa. Al ver esto, la multitud quedó atemorizada y glorificaba a Dios por haber dado semejante poder a los hombres.
+  cierre: Palabra del Señor.

@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-13'
+celebracion: Jueves de la XIV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Enrique'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 11, 1-4. 8-9
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    Cuando Israel era niño, yo lo amé, y de Egipto llamé a mi hijo. Pero cuanto más los llamaba, más se alejaban de mí; ofrecían sacrificios a los Baales y quemaban incienso a los ídolos. ¡Y yo había enseñado a caminar a Efraím, lo tomaba por los brazos! Pero ellos no reconocieron que yo los cuidaba. Yo los atraía con lazos humanos, con ataduras de amor; era para ellos como los que alzan a una criatura contra sus mejillas, me inclinaba hacia él y le daba de comer.
+
+    ¿Cómo voy a abandonarte, Efraím? ¿Cómo voy a entregarte, Israel? ¿Cómo voy a tratarte como a Admá o a dejarte igual que Seboím? Mi corazón se subleva contra mí y se enciende toda mi ternura: no daré libre curso al ardor de mi ira, no destruiré otra vez a Efraím. Porque yo soy Dios, no un hombre: soy el Santo en medio de ti, y no vendré con furor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 80
+  estrofas: |-
+    Escucha, Pastor de Israel,
+    tú que tienes el trono sobre los querubines,
+    reafirma tu poder y ven a salvarnos.
+
+    Vuélvete, Dios de los ejércitos,
+    observa desde el cielo y mira:
+    ven a visitar tu vid,
+    la cepa que plantó tu mano,
+    el retoño que tú hiciste vigoroso.
+- tipo: Evangelio
+  cita: Mateo 10, 7-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo a sus apóstoles: «Por el camino, proclamen que el Reino de los Cielos está cerca. Curen a los enfermos, resuciten a los muertos, purifiquen a los leprosos, expulsen a los demonios. Ustedes han recibido gratuitamente, den también gratuitamente. No lleven encima oro ni plata, ni monedas, ni provisiones para el camino, ni dos túnicas, ni calzado, ni bastón; porque el que trabaja merece su sustento. Cuando entren en una ciudad o en un pueblo, busquen a alguna persona respetable y permanezcan en su casa hasta el momento de partir.
+
+    Al entrar en la casa, salúdenla invocando la paz sobre ella. Si esa casa lo merece, que la paz descienda sobre ella; pero si es indigna, que esa paz vuelva a ustedes. Y si no los reciben ni quieren escuchar sus palabras, al irse de esa casa o de esa ciudad, sacudan hasta el polvo de sus pies. Les aseguro que, en el día del Juicio, Sodoma y Gomorra serán tratadas menos rigurosamente que esa ciudad».
+  cierre: Palabra del Señor.

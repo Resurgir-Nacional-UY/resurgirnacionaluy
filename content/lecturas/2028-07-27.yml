@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-27'
+celebracion: Jueves de la XVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 2, 1-3. 7-8. 12-13
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    La palabra del Señor llegó a mí en estos términos: Ve a gritar a los oídos de Jerusalén: Así habla el Señor: Recuerdo muy bien la fidelidad de tu juventud, el amor de tus desposorios, cuando me seguías por el desierto, por una tierra sin cultivar. Israel era algo sagrado para el Señor, las primicias de tu cosecha: todos los que comían de él se hacían culpables, les sobrevenía una desgracia –oráculo del Señor–. Yo los hice entrar en un país de vergeles, para que comieran de sus frutos y sus bienes; pero ustedes entraron y contaminaron mi país e hicieron de mi herencia una abominación.
+
+    Los sacerdotes no preguntaron: “¿Dónde está el Señor?”, los depositarios de la Ley no me conocieron, los pastores se rebelaron contra mí, los profetas profetizaron en nombre de Baal y fueron detrás de los que no sirven de nada. ¡Espántense de esto, cielos, horrorícense y queden paralizados! –oráculo del Señor–. Porque mi pueblo ha cometido dos maldades: me abandonaron a mí, la fuente de agua viva, para cavarse cisternas, cisternas agrietadas, que no retienen el agua.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 36
+  estrofas: |-
+    Tu misericordia, Señor, llega hasta el cielo,
+    tu fidelidad hasta las nubes.
+    Tu justicia es como las altas montañas,
+    tus juicios, como un océano inmenso.
+
+    ¡Qué inapreciable es tu misericordia, oh Dios!
+    Por eso los hombres se refugian a la sombra de tus alas.
+    Se sacian con la abundancia de tu casa,
+    les das de beber del torrente de tus delicia.
+
+    En ti está la fuente de la vida,
+    y por tu luz vemos la luz.
+    Extiende tu gracia sobre los que te reconocen,
+    y tu justicia sobre los rectos del corazón.
+- tipo: Evangelio
+  cita: Mateo 13, 10-17
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Los discípulos se acercaron y le dijeron: «¿Por qué les hablas por medio de parábolas?». Él les respondió: «A ustedes se les ha concedido conocer los misterios del Reino de los Cielos, pero a ellos no. Porque a quien tiene, se le dará más todavía y tendrá en abundancia, pero al que no tiene, se le quitará aun lo que tiene. Por eso les hablo por medio de parábolas: porque miran y no ven, oyen y no escuchan ni entienden.
+
+    Y así se cumple en ellos la profecía de Isaías, que dice: “Por más que oigan, no comprenderán, por más que vean, no conocerán, Porque el corazón de este pueblo se ha endurecido, tienen tapados sus oídos y han cerrado sus ojos, para que sus ojos no vean, y sus oídos no oigan, y su corazón no comprenda, y no se conviertan, y yo no los cure”. Felices, en cambio, los ojos de ustedes, porque ven; felices sus oídos, porque oyen.
+
+    Les aseguro que muchos profetas y justos desearon ver lo que ustedes ven y no lo vieron, oír lo que ustedes oyen, y no lo oyeron».
+  cierre: Palabra del Señor.

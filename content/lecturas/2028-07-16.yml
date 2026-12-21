@@ -1,0 +1,64 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-16'
+celebracion: XV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 30, 10-14
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Todo esto te sucederá porque habrás escuchado la voz del Señor, tu Dios, y observado sus mandamientos y sus leyes, que están escritas en este libro de la Ley, después de haberte convertido al Señor, tu Dios, con todo tu corazón y con toda tu alma. Este mandamiento que hoy te prescribo no es superior a tus fuerzas ni está fuera de tu alcance. No está en el cielo, para que digas: «¿Quién subirá por nosotros al cielo y lo traerá hasta aquí, de manera que podamos escucharlo y ponerlo en práctica?»
+
+    Ni tampoco está más allá del mar, para que digas: «¿Quién cruzará por nosotros a la otra orilla y lo traerá hasta aquí, de manera que podamos escucharlo y ponerlo en práctica?». No, la palabra está muy cerca de ti, en tu boca y en tu corazón, para que la practiques.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Pero mi oración sube hasta ti, Señor,
+    en el momento favorable:
+    respóndeme, Dios mío, por tu gran amor,
+    sálvame, por tu fidelidad.
+    Respóndeme, Señor, por tu bondad y tu amor,
+    por tu gran compasión vuélvete a mí;
+
+    Yo soy un pobre desdichado, Dios mío,
+    que tu ayuda me proteja:
+    así alabaré con cantos el nombre de Dios,
+    y proclamaré su grandeza dando gracias.
+
+    Que lo vean los humildes y se alegren,
+    que vivan los que buscan a Dios:
+    porque el Señor escucha a los pobres
+    y no desprecia a sus cautivos.
+
+    Porque Dios salvará a Sión
+    y volverá a edificar las ciudades de Judá:
+    el linaje de sus servidores la tendrá como herencia,
+    y los que aman su nombre morarán en ella.
+- tipo: Segunda lectura
+  cita: Colosenses 1, 15-20
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Él es la Imagen del Dios invisible, el Primogénito de toda la creación, porque en él fueron creadas todas las cosas, tanto en el cielo como en la tierra, los seres visibles y los invisibles, Tronos, Dominaciones, Principados y Potestades: todo fue creado por medio de él y para él. Él existe antes que todas las cosas y todo subsiste en él. Él es también la Cabeza del Cuerpo, es decir, de la Iglesia. Él es el Principio, el Primero que resucitó de entre los muertos, a fin de que él tuviera la primacía en todo, porque Dios quiso que en él residiera toda la Plenitud.
+
+    Por él quiso reconciliar consigo todo lo que existe en la tierra y en el cielo, restableciendo la paz por la sangre de su cruz.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 10, 25-37
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un doctor de la Ley se levantó y le preguntó para ponerlo a prueba: «Maestro, ¿qué tengo que hacer para heredar la Vida eterna?». Jesús le preguntó a su vez: «¿Qué está escrito en la Ley? ¿Qué lees en ella?». Él le respondió: «Amarás al Señor, tu Dios, con todo tu corazón, con toda tu alma, con todas tus fuerzas y con todo tu espíritu, y a tu prójimo como a ti mismo».
+
+    «Has respondido exactamente –le dijo Jesús–; obra así y alcanzarás la vida». Pero el doctor de la Ley, para justificar su intervención, le hizo esta pregunta: «¿Y quién es mi prójimo?». Jesús volvió a tomar la palabra y le respondió: «Un hombre bajaba de Jerusalén a Jericó y cayó en manos de unos ladrones, que lo despojaron de todo, lo hirieron y se fueron, dejándolo medio muerto.
+
+    Casualmente bajaba por el mismo camino un sacerdote: lo vio y siguió de largo. También pasó por allí un levita: lo vio y siguió su camino. Pero un samaritano que viajaba por allí, al pasar junto a él, lo vio y se conmovió. Entonces se acercó y vendó sus heridas, cubriéndolas con aceite y vino; después lo puso sobre su propia montura, lo condujo a un albergue y se encargó de cuidarlo.
+
+    Al día siguiente, sacó dos denarios y se los dio al dueño del albergue, diciéndole: “Cuídalo, y lo que gastes de más, te lo pagaré al volver”. ¿Cuál de los tres te parece que se portó como prójimo del hombre asaltado por los ladrones?». «El que tuvo compasión de él», le respondió el doctor. Y Jesús le dijo: «Ve, y procede tú de la misma manera».
+  cierre: Palabra del Señor.
