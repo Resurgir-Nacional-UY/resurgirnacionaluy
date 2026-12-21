@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-04-29'
+celebracion: Sábado de la II semana de Pascua
+santo: 'Memoria: Santa Catalina de Siena, virgen y doctora de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 6, 1-7
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    En aquellos días, como el número de discípulos aumentaba, los helenistas comenzaron a murmurar contra los hebreos porque se desatendían a sus viudas en la distribución diaria de los alimentos. Entonces los Doce convocaron a todos los discípulos y les dijeron: «No es justo que descuidemos el ministerio de la Palabra de Dios para ocuparnos de servir las mesas. Es preferible, hermanos, que busquen entre ustedes a siete hombres de buena fama, llenos del Espíritu Santo y de sabiduría, y nosotros les encargaremos esta tarea.
+
+    De esa manera, podremos dedicarnos a la oración y al ministerio de la Palabra». La asamblea aprobó esta propuesta y eligieron a Esteban, hombre lleno de fe y del Espíritu Santo, a Felipe y a Prócoro, a Nicanor y a Timón, a Pármenas y a Nicolás, prosélito de Antioquía. Los presentaron a los Apóstoles, y estos, después de orar, les impusieron las manos. Así la Palabra de Dios se extendía cada vez más, el número de discípulos aumentaba considerablemente en Jerusalén y muchos sacerdotes abrazaban la fe.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    Aclamen, justos, al Señor;
+    es propio de los buenos alabarlo.
+    Alaben al Señor con la cítara,
+    toquen en su honor el arpa de diez cuerdas;
+
+    Porque la palabra del Señor es recta
+    y él obra siempre con lealtad;
+    él ama la justicia y el derecho,
+    y la tierra está llena de su amor.
+
+    Los ojos del Señor están fijos sobre sus fieles,
+    sobre los que esperan en su misericordia,
+    para librar sus vidas de la muerte
+    y sustentarlos en el tiempo de indigencia.
+- tipo: Evangelio
+  cita: Juan 6, 16-21
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al atardecer, sus discípulos bajaron a la orilla del mar y se embarcaron, para dirigirse a Cafarnaúm, que está en la otra orilla. Ya era de noche y Jesús aún no se había reunido con ellos. El mar estaba agitado, porque soplaba un fuerte viento. Cuando habían remado unos cinco kilómetros, vieron a Jesús acercarse a la barca caminando sobre el agua, y tuvieron miedo. Él les dijo: «Soy yo, no teman».
+
+    Ellos quisieron subirlo a la barca, pero esta tocó tierra en seguida en el lugar adonde iban.
+  cierre: Palabra del Señor.

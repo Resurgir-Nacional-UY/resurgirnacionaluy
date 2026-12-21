@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-04-02'
+celebracion: V Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 43, 16-21
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Así habla el Señor, el que abrió un camino a través del mar y un sendero entre las aguas impetuosas; el que hizo salir carros de guerra y caballos, todo un ejército de hombres aguerridos; ellos quedaron tendidos, no se levantarán, se extinguieron, se consumieron como una mecha. No se acuerden de las cosas pasadas, no piensen en las cosas antiguas; yo estoy por hacer algo nuevo: ya está germinando, ¿no se dan cuenta? Sí, pondré un camino en el desierto y ríos en la estepa.
+
+    Me glorificarán las fieras salvajes, los chacales y los avestruces; porque haré brotar agua en el desierto y ríos en la estepa, para dar de beber a mi Pueblo, mi elegido, el Pueblo que yo me formé para que pregonara mi alabanza.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 126
+  estrofas: |-
+    Cuando el Señor cambió la suerte de Sión,
+    nos parecía que soñábamos:
+    nuestra boca se llenó de risas
+    y nuestros labios, de canciones.
+
+    Hasta los mismos paganos decían:
+    «¡El Señor hizo por ellos grandes cosas!».
+    ¡Grandes cosas hizo el Señor por nosotros
+    y estamos rebosantes de alegría!
+
+    ¡Cambia, Señor, nuestra suerte
+    como los torrentes del Négueb!
+    Los que siembran entre lágrimas
+    cosecharán entre canciones.
+
+    El sembrador va llorando
+    cuando esparce la semilla,
+    pero vuelve cantando
+    cuando trae las gavillas.
+- tipo: Segunda lectura
+  cita: Filipenses 3, 8-14
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Más aún, todo me parece una desventaja comparado con el inapreciable conocimiento de Cristo Jesús, mi Señor. Por él he sacrificado todas las cosas, a las que considero como desperdicio, con tal de ganar a Cristo y estar unido a él, no con mi propia justicia –la que procede de la Ley– sino con aquella que nace de la fe en Cristo, la que viene de Dios y se funda en la fe. Así podré conocerlo a él, conocer el poder de su resurrección y participar de sus sufrimientos, hasta hacerme semejante a él en la muerte, a fin de llegar, si es posible, a la resurrección de entre los muertos.
+
+    Esto no quiere decir que haya alcanzado la meta ni logrado la perfección, pero sigo mi carrera con la esperanza de alcanzarla, habiendo sido yo mismo alcanzado por Cristo Jesús. Hermanos, yo no pretendo haberlo alcanzado. Digo solamente esto: olvidándome del camino recorrido, me lanzo hacia adelante y corro en dirección a la meta, para alcanzar el premio del llamado celestial que Dios me ha hecho en Cristo Jesús.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 8, 1-11
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús fue al monte de los Olivos. Al amanecer volvió al Templo, y todo el pueblo acudía a él. Entonces se sentó y comenzó a enseñarles. Los escribas y los fariseos le trajeron a una mujer que había sido sorprendida en adulterio y, poniéndola en medio de todos, dijeron a Jesús: «Maestro, esta mujer ha sido sorprendida en flagrante adulterio. Moisés, en la Ley, nos ordenó apedrear a esta clase de mujeres. Y tú, ¿qué dices?».
+
+    Decían esto para ponerlo a prueba, a fin de poder acusarlo. Pero Jesús, inclinándose, comenzó a escribir en el suelo con el dedo. Como insistían, se enderezó y les dijo: «El que no tenga pecado, que arroje la primera piedra». E inclinándose nuevamente, siguió escribiendo en el suelo. Al oír estas palabras, todos se retiraron, uno tras otro, comenzando por los más ancianos. Jesús quedó solo con la mujer, que permanecía allí, e incorporándose, le preguntó: «Mujer, ¿dónde están tus acusadores? ¿Alguien te ha condenado?».
+
+    Ella le respondió: «Nadie, Señor». «Yo tampoco te condeno –le dijo Jesús–. Vete, no peques más en adelante».
+  cierre: Palabra del Señor.

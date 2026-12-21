@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-04-05'
+celebracion: Miércoles de la V semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 3, 14-20. 24-25. 28
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    Nabucodonosor tomó la palabra y les dijo: «¿Es verdad, Sadrac, Mesac y Abed Negó, que ustedes no sirven a mis dioses y no adoran la estatua de oro que yo erigí? ¿Están dispuestos ahora, apenas oigan el sonido de la trompeta, el pífano, la cítara, la sambuca, el laúd, la cornamusa y de toda clase de instrumentos, a postrarse y adorar la estatua que yo hice? Porque si ustedes no la adoran, serán arrojados inmediatamente dentro de un horno de fuego ardiente. ¿Y qué Dios podrá salvarlos de mi mano?».
+
+    Sadrac, Mesac y Abed Negó respondieron al rey Nabucodonosor, diciendo: «No tenemos necesidad de darte una respuesta acerca de este asunto. Nuestro Dios, a quien servimos, puede salvarnos del horno de fuego ardiente y nos librará de tus manos. Y aunque no lo haga, ten por sabido, rey, que nosotros no serviremos a tus dioses ni adoraremos la estatua de oro que tú has erigido». Nabucodonosor se llenó de furor y la expresión de su rostro se alteró frente a Sadrac, Mesac y Abed Negó. El rey tomó la palabra y ordenó activar el horno siete veces más de lo habitual.
+
+    Luego ordenó a los hombres más fuertes de su ejército que ataran a Sadrac, Mesac y Abed Negó, para arrojarlos en el horno de fuego ardiente. El rey Nabucodonosor quedó estupefacto y se levantó rápidamente. Y tomando la palabra, dijo a sus cortesanos: «¿No eran tres los hombres que fueron atados y arrojados dentro del fuego?». Ellos le respondieron, diciendo: «Así es, rey». Él replicó: «Sin embargo, yo veo cuatro hombres que caminan libremente por el fuego sin sufrir ningún daño, y el aspecto del cuarto se asemeja a un hijo de los dioses».
+
+    Nabucodonosor tomó la palabra y dijo: «Bendito sea el Dios de Sadrac, Mesac y Abed Negó, porque ha enviado a su Ángel y ha salvado a sus servidores, que confiaron en él y, quebrantando la orden del rey, entregaron su cuerpo antes que servir y adorar a cualquier otro dios que no fuera su Dios».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Daniel 3, 52-56
+  estrofas: |-
+    Bendito seas, Señor, Dios de nuestros padres,
+    alabado y exaltado eternamente.
+    Bendito sea tu santo y glorioso Nombre,
+    alabado y exaltado eternamente.
+
+    Bendito seas en el Templo de tu santa gloria,
+    aclamado y glorificado eternamente por encima de todo.
+    Bendito seas en el trono de tu reino,
+    aclamado por encima de todo y exaltado eternamente.
+
+    Bendito seas tú, que sondeas los abismos y te sientas sobre los querubines,
+    alabado y exaltado eternamente por encima de todo.
+    Bendito seas en el firmamento del cielo,
+    aclamado y glorificado eternamente.
+- tipo: Evangelio
+  cita: Juan 8, 31-42
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a aquellos judíos que habían creído en él: «Si ustedes permanecen fieles a mi palabra, serán verdaderamente mis discípulos: conocerán la verdad y la verdad los hará libres». Ellos le respondieron: «Somos descendientes de Abraham y jamás hemos sido esclavos de nadie. ¿Cómo puedes decir entonces: “Ustedes serán libres”?». Jesús les respondió: «Les aseguro que todo el que peca es esclavo del pecado.
+
+    El esclavo no permanece para siempre en la casa; el hijo, en cambio, permanece para siempre. Por eso, si el Hijo los libera, ustedes serán realmente libres. Yo sé que ustedes son descendientes de Abraham, pero tratan de matarme porque mi palabra no penetra en ustedes. Yo digo lo que he visto junto a mi Padre, y ustedes hacen lo que han aprendido de su padre». Ellos le replicaron: «Nuestro padre es Abraham». Y Jesús les dijo: «Si ustedes fueran hijos de Abraham obrarían como él.
+
+    Pero ahora quieren matarme a mí, al hombre que les dice la verdad que ha oído de Dios. Abraham no hizo eso. Pero ustedes obran como su padre». Ellos le dijeron: «Nosotros no hemos nacido de la prostitución; tenemos un solo Padre, que es Dios». Jesús prosiguió: «Si Dios fuera su Padre, ustedes me amarían, porque yo he salido de Dios y vengo de él. No he venido por mí mismo, sino que él me envió».
+  cierre: Palabra del Señor.
