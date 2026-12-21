@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-14'
+celebracion: XXXIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 12, 1-3
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    En aquel tiempo, se alzará Miguel, el gran Príncipe, que está de pie junto a los hijos de tu pueblo. Será un tiempo de tribulación, como no lo hubo jamás, desde que existe una nación hasta el tiempo presente. En aquel tiempo, será liberado tu pueblo: todo el que se encuentre inscrito en el Libro. Y muchos de los que duermen en el suelo polvoriento se despertarán, unos para la vida eterna, y otros para la ignominia, para el horror eterno.
+
+    Los hombres prudentes resplandecerán como el resplandor del firmamento, y los que hayan enseñado a muchos la justicia brillarán como las estrellas, por los siglos de los siglos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Por eso mi corazón se alegra,
+    se regocijan mis entrañas
+    y todo mi ser descansa seguro:
+    porque no me entregarás la Muerte
+    ni dejarás que tu amigo vea el sepulcro.
+
+    Me harás conocer el camino de la vida,
+    saciándome de gozo en tu presencia,
+    de felicidad eterna a tu derecha.
+- tipo: Segunda lectura
+  cita: Hebreos 10, 11-14. 18
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Cada sacerdote se presenta diariamente para cumplir su ministerio y ofrecer muchas veces los mismos sacrificios, que son totalmente ineficaces para quitar el pecado. Cristo, en cambio, después de haber ofrecido por los pecados un único Sacrificio, se sentó para siempre a la derecha de Dios, donde espera que sus enemigos sean puestos debajo de sus pies. Y así, mediante una sola oblación, él ha perfeccionado para siempre a los que santifica.
+
+    Y si los pecados están perdonados, ya no hay necesidad de ofrecer por ellos ninguna oblación.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 13, 24-32
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    «En ese tiempo, después de esta tribulación, el sol se oscurecerá, la luna dejará de brillar, las estrellas caerán del cielo y los astros se conmoverán. Y se verá al Hijo del hombre venir sobre las nubes, lleno de poder y de gloria. Y él enviará a los ángeles para que congreguen a sus elegidos desde los cuatro puntos cardinales, de un extremo al otro del horizonte. Aprendan esta comparación, tomada de la higuera: cuando sus ramas se hacen flexibles y brotan las hojas, ustedes se dan cuenta de que se acerca el verano.
+
+    Así también, cuando vean que suceden todas estas cosas, sepan que el fin está cerca, a la puerta. Les aseguro que no pasará esta generación, sin que suceda todo esto. El cielo y la tierra pasarán, pero mis palabras no pasarán. En cuanto a ese día y a la hora, nadie los conoce, ni los ángeles del cielo, ni el Hijo, nadie sino el Padre».
+  cierre: Palabra del Señor.

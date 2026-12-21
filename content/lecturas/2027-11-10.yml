@@ -1,0 +1,42 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-10'
+celebracion: Miércoles de la XXXII semana del Tiempo Ordinario
+santo: 'Memoria: San León Magno, papa y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 6, 1-11
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    ¡Escuchen, reyes, y comprendan! ¡Aprendan, jueces de los confines de la tierra! ¡Presten atención, los que dominan multitudes y están orgullosos de esa muchedumbre de naciones! Porque el Señor les ha dado el dominio, y el poder lo han recibido del Altísimo: él examinará las obras de ustedes y juzgará sus designios, ya que ustedes, siendo ministros de su reino, no han gobernado con rectitud ni han respetado la Ley ni han obrado según la voluntad de Dios, él caerá sobre ustedes en forma terrible y repentina, ya que un juicio inexorable espera a los que están arriba.
+
+    Al pequeño, por piedad, se le perdona, pero los poderosos serán examinados con rigor. Porque el Señor de todos no retrocede ante nadie, ni lo intimida la grandeza: él hizo al pequeño y al grande, y cuida de todos por igual. Pero los poderosos serán severamente examinados. A ustedes, soberanos, se dirigen mis palabras, para que aprendan la Sabiduría y no incurran en falta; porque los que observen santamente las leyes santas serán reconocidos como santos, y los que se dejen instruir por ellas, también en ellas encontrarán su defensa.
+
+    Deseen, entonces, mis palabras; búsquenlas ardientemente, y serán instruidos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 82
+  estrofas: |-
+    «¡Defiendan al desvalido y al huérfano,
+    hagan justicia al oprimido y al pobre;
+    libren al débil y al indigente,
+    rescátenlos del poder de los impíos!».
+
+    Yo había pensado: «Ustedes son dioses,
+    todos son hijos del Altísimo».
+    Pero morirán como cualquier hombre,
+    caerán como cualquiera de los príncipes.
+- tipo: Evangelio
+  cita: Lucas 17, 11-19
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras se dirigía a Jerusalén, Jesús pasaba a través de Samaría y Galilea. Al entrar en un poblado, le salieron al encuentro diez leprosos, que se detuvieron a distancia y empezaron a gritarle: «¡Jesús, Maestro, ten compasión de nosotros!». Al verlos, Jesús les dijo: «Vayan a presentarse a los sacerdotes». Y en el camino quedaron purificados. Uno de ellos, al comprobar que estaba curado, volvió atrás alabando a Dios en voz alta y se arrojó a los pies de Jesús con el rostro en tierra, dándole gracias. Era un samaritano.
+
+    Jesús le dijo entonces: «¿Cómo, no quedaron purificados los diez? Los otros nueve, ¿dónde están? ¿Ninguno volvió a dar gracias a Dios, sino este extranjero?». Y agregó: «Levántate y vete, tu fe te ha salvado».
+  cierre: Palabra del Señor.

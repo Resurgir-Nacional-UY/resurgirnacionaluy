@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-25'
+celebracion: Jueves de la XXXIV semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Catalina de Alejandría, virgen y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 6, 12-28
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    Aquellos hombres acudieron precipitadamente y encontraron a Daniel orando y suplicando a su Dios. Entonces se presentaron ante el rey y, refiriéndose a la prohibición real, le dijeron: «¿Acaso no has escrito una prohibición según la cual todo el que dirija una oración dentro de los próximos treinta días, a cualquier dios u hombre que no seas tú, rey, debe ser arrojado al foso de los leones?». El rey tomó la palabra y dijo: «Así es, en efecto, según la ley de los medos y de los persas, que es irrevocable».
+
+    Entonces ellos tomaron la palabra y dijeron en presencia del rey: «Daniel, uno de los deportados de Judá, no te ha hecho caso, rey, ni a ti ni a la prohibición que tú has escrito, y tres veces al día hace su oración». Al oír esto, el rey se apenó profundamente y puso todo su empeño por salvar a Daniel: hasta el atardecer se esforzó por librarlo. Pero esos hombres acudieron precipitadamente al rey y le dijeron: «Tienes que saber, rey, que según la ley de los medos y de los persas, ninguna prohibición o edicto promulgado por el rey puede ser modificado».
+
+    Entonces el rey mandó traer a Daniel y arrojarlo al foso de los leones. El rey tomó la palabra y dijo a Daniel: «Tu Dios, al que sirves con tanta constancia, te salvará». Luego trajeron una piedra y la pusieron sobre la abertura del foso; el rey la selló con su anillo y con el anillo de sus dignatarios, para que no se cambiara nada en lo concerniente a Daniel. El rey se retiró a su palacio; ayunó toda la noche, no hizo venir a sus concubinas y se le fue el sueño.
+
+    Al amanecer, apenas despuntado el día, el rey se levantó y fue rápidamente al foso de los leones. Cuando se acercó a él, llamó a Daniel con voz angustiosa. El rey tomó la palabra y dijo a Daniel: «Daniel, servidor del Dios viviente, ¿ha podido tu Dios, al que sirves con tanta constancia, salvarte de los leones?». Daniel dijo al rey: «¡Viva el rey eternamente! Mi Dios ha enviado a su Ángel y ha cerrado las fauces de los leones, y ellos no me han hecho ningún mal, porque yo he sido hallado inocente en su presencia; tampoco ante ti, rey, había cometido ningún mal».
+
+    El rey sintió una gran alegría a causa de Daniel, y ordenó que lo sacaran del foso. Daniel fue sacado del foso, y no se le encontró ni un rasguño, porque había confiado en su Dios. Luego el rey mandó traer a los hombres que habían acusado a Daniel y los hizo arrojar al foso de los leones, con sus hijos y sus mujeres. Y no habían llegado aún al fondo del foso, cuando ya los leones se apoderaron de ellos y les trituraron todos los huesos.
+
+    Entonces el rey Darío escribió a todos los pueblos, naciones y lenguas que habitan sobre la tierra: «¡Tengan ustedes paz en abundancia! Yo ordeno que en todo el dominio de mi reino se tiemble y se sienta temor ante el Dios de Daniel, porque él es el Dios viviente y subsiste para siempre; su reino no será destruido y su dominio durará hasta el fin. Él salva y libera, realiza signos y prodigios en el cielo y sobre la tierra. Él ha salvado a Daniel del poder de los leones».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Daniel 3
+  estrofas: |-
+    Rocíos y escarchas, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Hielos y fríos, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Heladas y nieves, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Noches y días, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Luz y tinieblas, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Rayos y nubes, bendigan al Señor,
+    ¡alábenlo y glorifíquenlo eternamente!
+
+    Que la tierra bendiga al Señor, que lo alabe y glorifique eternamente.
+- tipo: Evangelio
+  cita: Lucas 21, 20-28
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Cuando vean a Jerusalén sitiada por los ejércitos, sepan que su ruina está próxima. Los que estén en Judea, que se refugien en las montañas; los que estén dentro de la ciudad, que se alejen; y los que estén en los campos, que no vuelvan a ella. Porque serán días de escarmiento, en que todo lo que está escrito deberá cumplirse. ¡Ay de las que estén embarazadas o tengan niños de pecho en aquellos días! Será grande la desgracia de este país y la ira de Dios pesará sobre este pueblo.
+
+    Caerán al filo de la espada, serán llevados cautivos a todas las naciones, y Jerusalén será pisoteada por los paganos, hasta que el tiempo de los paganos llegue a su cumplimiento. Habrá señales en el sol, en la luna y en las estrellas; y en la tierra, los pueblos serán presa de la angustia ante el rugido del mar y la violencia de las olas. Los hombres desfallecerán de miedo por lo que sobrevendrá al mundo, porque los astros se conmoverán.
+
+    Entonces se verá al Hijo del hombre venir sobre una nube, lleno de poder y de gloria. Cuando comience a suceder esto, tengan ánimo y levanten la cabeza, porque está por llegarles la liberación».
+  cierre: Palabra del Señor.

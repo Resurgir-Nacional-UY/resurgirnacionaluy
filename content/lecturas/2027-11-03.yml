@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-11-03'
+celebracion: Miércoles de la XXXI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Martín de Porres, religioso'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 13, 8-10
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Que la única deuda con los demás sea la del amor mutuo: el que ama al prójimo ya cumplió toda la Ley. Porque los mandamientos: No cometerás adulterio, no matarás, no robarás, no codiciarás, y cualquier otro, se resumen en este: Amarás a tu prójimo como a ti mismo. El amor no hace mal al prójimo. Por lo tanto, el amor es la plenitud de la Ley.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 112
+  estrofas: |-
+    Feliz el hombre que teme al Señor
+    y se complace en sus mandamientos.
+    Su descendencia será fuerte en la tierra:
+    la posteridad de los justos es bendecida.
+
+    Para los buenos brilla una luz en las tinieblas:
+    es el Bondadoso, el Compasivo y el Justo.
+    Dichoso el que se compadece y da prestado,
+    y administra sus negocios con rectitud.
+
+    Él da abundantemente a los pobres:
+    su generosidad permanecerá para siempre,
+    y alzará su frente con dignidad.
+- tipo: Evangelio
+  cita: Lucas 14, 25-33
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Junto con Jesús iba un gran gentío, y él, dándose vuelta, les dijo: «Cualquiera que venga a mí y no me ame más que a su padre y a su madre, a su mujer y a sus hijos, a sus hermanos y hermanas, y hasta a su propia vida, no puede ser mi discípulo. El que no carga con su cruz y me sigue, no puede ser mi discípulo. ¿Quién de ustedes, si quiere edificar una torre, no se sienta primero a calcular los gastos, para ver si tiene con qué terminarla?
+
+    No sea que una vez puestos los cimientos, no pueda acabar y todos los que lo vean se rían de él, diciendo: “Este comenzó a edificar y no pudo terminar”. ¿Y qué rey, cuando sale en campaña contra otro, no se sienta antes a considerar si con diez mil hombres puede enfrentar al que viene contra él con veinte mil? Por el contrario, mientras el otro rey está todavía lejos, envía una embajada para negociar la paz.
+
+    De la misma manera, cualquiera de ustedes que no renuncie a todo lo que posee, no puede ser mi discípulo».
+  cierre: Palabra del Señor.
