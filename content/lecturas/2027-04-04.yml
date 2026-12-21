@@ -1,0 +1,61 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-04'
+celebracion: II Domingo de Pascua, de la Divina Misericordia
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 4, 32-35
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    La multitud de los creyentes tenía un solo corazón y una sola alma. Nadie consideraba sus bienes como propios, sino que todo era común entre ellos. Los Apóstoles daban testimonio con mucho poder de la resurrección del Señor Jesús y gozaban de gran estima. Ninguno padecía necesidad, porque todos los que poseían tierras o casas las vendían y ponían el dinero a disposición de los Apóstoles, para que se distribuyera a cada uno según sus necesidades.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 118
+  estrofas: |-
+    Que lo diga el pueblo de Israel:
+    ¡es eterno su amor!
+    Que lo diga la familia de Aarón:
+    ¡es eterno su amor!
+    Que lo digan los que temen al Señor:
+    ¡es eterno su amor!
+
+    Me empujaron con violencia para derribarme,
+    pero el Señor vino en mi ayuda.
+    El Señor es mi fuerza y mi protección;
+    él fue mi salvación.
+    Un grito de alegría y de victoria
+    resuena en las carpas de los justos.
+
+    La piedra que desecharon los constructores
+    es ahora la piedra angular.
+    Esto ha sido hecho por el Señor
+    y es admirable a nuestros ojos.
+    Este es el día que hizo el Señor:
+    alegrémonos y regocijémonos en él.
+- tipo: Segunda lectura
+  cita: 1 Juan 5, 1-6
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    El que cree que Jesús es el Cristo ha nacido de Dios; y el que ama al Padre ama también al que ha nacido de él. La señal de que amamos a los hijos de Dios es que amamos a Dios y cumplimos sus mandamientos. El amor a Dios consiste en cumplir sus mandamientos, y sus mandamientos no son una carga, porque el que ha nacido de Dios, vence al mundo. Y la victoria que triunfa sobre el mundo es nuestra fe.
+
+    ¿Quién es el que vence al mundo, sino el que cree que Jesús es el Hijo de Dios? Jesucristo vino por el agua y por la sangre; no solamente con el agua, sino con el agua y con la sangre. Y el Espíritu es la verdad.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 20, 19-31
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al atardecer de ese mismo día, el primero de la semana, estando cerradas las puertas del lugar donde se encontraban los discípulos, por temor a los judíos, llegó Jesús y poniéndose en medio de ellos, les dijo: «¡La paz esté con ustedes!». Mientras decía esto, les mostró sus manos y su costado. Los discípulos se llenaron de alegría cuando vieron al Señor. Jesús les dijo de nuevo: «¡La paz esté con ustedes! Como el Padre me envió a mí, yo también los envío a ustedes».
+
+    Al decirles esto, sopló sobre ellos y añadió: «Reciban al Espíritu Santo. Los pecados serán perdonados a los que ustedes se los perdonen, y serán retenidos a los que ustedes se los retengan». Tomás, uno de los Doce, de sobrenombre el Mellizo, no estaba con ellos cuando llegó Jesús. Los otros discípulos le dijeron: «¡Hemos visto al Señor!». Él les respondió: «Si no veo la marca de los clavos en sus manos, si no pongo el dedo en el lugar de los clavos y la mano en su costado, no lo creeré».
+
+    Ocho días más tarde, estaban de nuevo los discípulos reunidos en la casa, y estaba con ellos Tomás. Entonces apareció Jesús, estando cerradas las puertas, se puso en medio de ellos y les dijo: «¡La paz esté con ustedes!». Luego dijo a Tomás: «Trae aquí tu dedo: aquí están mis manos. Acerca tu mano: métela en mi costado. En adelante no seas incrédulo, sino hombre de fe». Tomás respondió: «¡Señor mío y Dios mío!».
+
+    Jesús le dijo: «Ahora crees, porque me has visto. ¡Felices los que creen sin haber visto!». Jesús realizó además muchos otros signos en presencia de sus discípulos, que no se encuentran relatados en este Libro. Estos han sido escritos para que ustedes crean que Jesús es el Mesías, el Hijo de Dios, y creyendo, tengan Vida en su Nombre.
+  cierre: Palabra del Señor.

@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-03'
+celebracion: Sábado de la Octava de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 4, 13-21
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Los miembros del Sanedrín estaban asombrados de la seguridad con que Pedro y Juan hablaban, a pesar de ser personas poco instruidas y sin cultura. Reconocieron que eran los que habían acompañado a Jesús, pero no podían replicarles nada, porque el hombre que había sido curado estaba de pie, al lado de ellos. Entonces les ordenaron salir del Sanedrín y comenzaron a deliberar, diciendo: «¿Qué haremos con estos hombres? Porque no podemos negar que han realizado un signo bien patente, que es notorio para todos los habitantes de Jerusalén.
+
+    A fin de evitar que la cosa se divulgue más entre el pueblo, debemos amenazarlos, para que de ahora en adelante no hablen de ese Nombre». Los llamaron y les prohibieron terminantemente que dijeran una sola palabra o enseñaran en el nombre de Jesús. Pedro y Juan les respondieron: «Juzguen si está bien a los ojos del Señor que les obedezcamos a ustedes antes que a Dios. Nosotros no podemos callar lo que hemos visto y oído».
+
+    Después de amenazarlos nuevamente, los dejaron en libertad, ya que no sabían cómo castigarlos, por temor al pueblo que alababa a Dios al ver lo que había sucedido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 118
+  estrofas: |-
+    ¡Den gracias al Señor, porque es bueno,
+    porque es eterno su amor!
+    El Señor es mi fuerza y mi protección;
+    él fue mi salvación.
+    Un grito de alegría y de victoria
+    resuena en las carpas de los justos:
+    «La mano del Señor hace proezas,
+
+    la mano del Señor es sublime,
+    la mano del Señor hace proezas».
+    No, no moriré: viviré
+    para publicar lo que hizo el Señor.
+    El Señor me castigó duramente,
+    pero no me entregó a la muerte.
+
+    «Abran las puertas de la justicia
+    y entraré para dar gracias al Señor».
+    «Esta es la puerta del Señor:
+    sólo los justos entran por ella».
+    Yo te doy gracias porque me escuchaste
+    y fuiste mi salvación.
+- tipo: Evangelio
+  cita: Marcos 16, 9-15
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús, que había resucitado a la mañana del primer día de la semana, se apareció primero a María Magdalena, aquella de quien había echado siete demonios. Ella fue a contarlo a los que siempre lo habían acompañado, que estaban afligidos y lloraban. Cuando la oyeron decir que Jesús estaba vivo y que lo había visto, no le creyeron. Después, se mostró con otro aspecto a dos de ellos, que iban caminando hacia un poblado.
+
+    Y ellos fueron a anunciarlo a los demás, pero tampoco les creyeron. En seguida, se apareció a los Once, mientras estaban comiendo, y les reprochó su incredulidad y su obstinación porque no habían creído a quienes lo habían visto resucitado. Entonces les dijo: «Vayan por todo el mundo, anuncien la Buena Noticia a toda la creación».
+  cierre: Palabra del Señor.

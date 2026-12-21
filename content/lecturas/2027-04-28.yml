@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-28'
+celebracion: Miércoles de la V semana de Pascua
+santo: 'Memoria libre: San Pedro Chanel, presbítero y mártir, y San Luis María Grignion de Montfort, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 15, 1-6
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Algunas personas venidas de Judea enseñaban a los hermanos que si no se hacían circuncidar según el rito establecido por Moisés, no podían salvarse. A raíz de esto, se produjo una agitación: Pablo y Bernabé discutieron vivamente con ellos, y por fin, se decidió que ambos, junto con algunos otros, subieran a Jerusalén para tratar esta cuestión con los Apóstoles y los presbíteros.
+
+    Los que habían sido enviados por la Iglesia partieron y atravesaron Fenicia y Samaría, contando detalladamente la conversión de los paganos. Esto causó una gran alegría a todos los hermanos. Cuando llegaron a Jerusalén, fueron bien recibidos por la Iglesia, por los Apóstoles y los presbíteros, y relataron todo lo que Dios había hecho con ellos. Pero se levantaron algunos miembros de la secta de los fariseos que habían abrazado la fe, y dijeron que era necesario circuncidar a los paganos convertidos y obligarlos a observar la Ley de Moisés.
+
+    Los Apóstoles y los presbíteros se reunieron para deliberar sobre este asunto.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 122
+  estrofas: |-
+    ¡Qué alegría cuando me dijeron:
+    «Vamos a la Casa del Señor»!
+    Nuestros pies ya están pisando
+    tus umbrales, Jerusalén.
+
+    Jerusalén, que fuiste construida
+    como ciudad bien compacta y armoniosa.
+    Allí suben las tribus, las tribus del Señor,
+
+    según es norma en Israel,
+    para celebrar el nombre del Señor.
+    Porque allí está el trono de la justicia,
+    el trono de la casa de David.
+- tipo: Evangelio
+  cita: Juan 15, 1-8
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Yo soy la verdadera vid y mi Padre es el viñador. Él corta todos mis sarmientos que no dan fruto; al que da fruto, lo poda para que dé más todavía. Ustedes ya están limpios por la palabra que yo les anuncié. Permanezcan en mí, como yo permanezco en ustedes. Así como el sarmiento no puede dar fruto si no permanece en la vid, tampoco ustedes, si no permanecen en mí. Yo soy la vid, ustedes los sarmientos. El que permanece en mí, y yo en él, da mucho fruto, porque separados de mí, nada pueden hacer.
+
+    Pero el que no permanece en mí, es como el sarmiento que se tira y se seca; después se recoge, se arroja al fuego y arde. Si ustedes permanecen en mí y mis palabras permanecen en ustedes, pidan lo que quieran y lo obtendrán. La gloria de mi Padre consiste en que ustedes den fruto abundante, y así sean mis discípulos».
+  cierre: Palabra del Señor.

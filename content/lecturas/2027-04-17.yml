@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-17'
+celebracion: Sábado de la III semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 9, 31-42
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    La Iglesia, entre tanto, gozaba de paz en toda Judea, Galilea y Samaría. Se iba consolidando, vivía en el temor del Señor y crecía en número, asistida por el Espíritu Santo. Pedro, en una gira por todas las ciudades, visitó también a los santos que vivían en Lida. Allí encontró a un paralítico llamado Eneas, que estaba postrado en cama desde hacía ocho años. Pedro le dijo: «Eneas, Jesucristo te devuelve la salud: levántate, y arregla tú mismo la cama». Él se levantó en seguida, y al verlo, todos los habitantes de Lida y de la llanura de Sarón se convirtieron al Señor.
+
+    Entre los discípulos de Jope había una mujer llamada Tabitá, que quiere decir «gacela». Pasaba su vida haciendo el bien y repartía abundantes limosnas. Pero en esos días se enfermó y murió. Después de haberla lavado, la colocaron en la habitación de arriba. Como Lida está cerca de Jope, los discípulos, enterados de que Pedro estaba allí, enviaron a dos hombres para pedirle que acudiera cuanto antes.
+
+    Pedro salió en seguida con ellos. Apenas llegó, lo llevaron a la habitación de arriba. Todas las viudas lo rodearon y, llorando, le mostraban las túnicas y los abrigos que les había hecho Tabitá cuando vivía con ellas. Pedro hizo salir a todos afuera, se puso de rodillas y comenzó a orar. Volviéndose luego hacia el cadáver, dijo: «Tabitá, levántate». Ella abrió los ojos y, al ver a Pedro, se incorporó.
+
+    Él la tomó de la mano y la hizo levantar. Llamó entonces a los hermanos y a las viudas, y se las devolvió con vida. La noticia se extendió por toda la ciudad de Jope, y muchos creyeron en el Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    ¿Con qué pagaré al Señor
+    todo el bien que me hizo?
+    Alzaré la copa de la salvación
+    e invocaré el nombre del Señor.
+
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+    ¡Qué penosa es para el Señor
+    la muerte de sus amigos!
+
+    Yo, Señor, soy tu servidor,
+    tu servidor, lo mismo que mi madre:
+    por eso rompiste mis cadenas.
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+- tipo: Evangelio
+  cita: Juan 6, 60-69
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Después de oírlo, muchos de sus discípulos decían: «¡Es duro este lenguaje! ¿Quién puede escucharlo?». Jesús, sabiendo lo que sus discípulos murmuraban, les dijo: «¿Esto los escandaliza? ¿Qué pasará entonces, cuando vean al Hijo del hombre subir donde estaba antes? El Espíritu es el que da Vida, la carne de nada sirve. Las palabras que les dije son Espíritu y Vida. Pero hay entre ustedes algunos que no creen». En efecto, Jesús sabía desde el primer momento quiénes eran los que no creían y quién era el que lo iba a entregar.
+
+    Y agregó: «Por eso les he dicho que nadie puede venir a mí, si el Padre no se lo concede». Desde ese momento, muchos de sus discípulos se alejaron de él y dejaron de acompañarlo. Jesús preguntó entonces a los Doce: «¿También ustedes quieren irse?». Simón Pedro le respondió: «Señor, ¿a quién iremos? Tú tienes palabras de Vida eterna. Nosotros hemos creído y sabemos que eres el Santo de Dios».
+  cierre: Palabra del Señor.
