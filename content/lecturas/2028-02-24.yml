@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-24'
+celebracion: Jueves de la VII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 5, 1-6
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Ustedes, los ricos, lloren y giman por las desgracias que les van a sobrevenir. Porque sus riquezas se han echado a perder y sus vestidos están roídos por la polilla. Su oro y su plata se han herrumbrado, y esa herrumbre dará testimonio contra ustedes y devorará sus cuerpos como un fuego. ¡Ustedes han amontonado riquezas, ahora que es el tiempo final! Sepan que el salario que han retenido a los que trabajaron en sus campos está clamando, y el clamor de los cosechadores ha llegado a los oídos del Señor del universo.
+
+    Ustedes llevaron en este mundo una vida de lujo y de placer, y se han cebado a sí mismos para el día de la matanza. Han condenado y han matado al justo, sin que él les opusiera resistencia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 49
+  estrofas: |-
+    Este es el destino de los que tienen riquezas,
+    y el final de la gente insaciable.
+    Serán puestos como ovejas en el Abismo,
+    la Muerte será su pastor;
+
+    Bajarán derecho a la tumba,
+    su figura se desvanecerá
+    y el Abismo será su mansión.
+    Pero Dios rescatará mi vida,
+    me sacará de las garras del Abismo.
+
+    No te preocupes cuando un hombre se enriquece
+    o aumenta el esplendor de su casa:
+    cuando muera, no podrá llevarse nada,
+    su esplendor no bajará con él.
+
+    Aunque en vida se congratulaba, diciendo:
+    «Te alabarán porque lo pasas bien»,
+    igual irá a reunirse con sus antepasados,
+    con esos que nunca verán la luz.
+- tipo: Evangelio
+  cita: Marcos 9, 41-50
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Les aseguro que no quedará sin recompensa el que les dé de beber un vaso de agua por el hecho de que ustedes pertenecen a Cristo. Si alguien llegara a escandalizar a uno de estos pequeños que tienen fe, sería preferible para él que le ataran al cuello una piedra de moler y lo arrojaran al mar. Si tu mano es para ti ocasión de pecado, córtala, porque más te vale entrar en la Vida manco, que ir con tus dos manos a la Gehena, al fuego inextinguible.
+
+    Y si tu pie es para ti ocasión de pecado, córtalo, porque más te vale entrar lisiado en la Vida, que ser arrojado con tus dos pies a la Gehena. Y si tu ojo es para ti ocasión de pecado, arráncalo, porque más te vale entrar con un solo ojo en el Reino de Dios, que ser arrojado con tus dos ojos a la Gehena, donde el gusano no muere y el fuego no se apaga. Porque cada uno será salado por el fuego.
+
+    La sal es una cosa excelente, pero si se vuelve insípida, ¿con qué la volverán a salar? Que haya sal en ustedes mismos y vivan en paz unos con otros.
+  cierre: Palabra del Señor.

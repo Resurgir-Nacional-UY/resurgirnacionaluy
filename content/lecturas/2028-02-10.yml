@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-10'
+celebracion: Jueves de la V semana del Tiempo Ordinario
+santo: 'Memoria: Santa Escolástica, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 11, 4-13
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Así, en la vejez de Salomón, sus mujeres les desviaron el corazón hacia otros dioses, y su corazón ya no perteneció íntegramente al Señor, su Dios, como el de su padre David. Salomón fue detrás de Astarté, la diosa de los sidonios, y detrás de Milcóm, el abominable ídolo de los amonitas. Él hizo lo que es malo a los ojos del Señor, y no siguió plenamente al Señor, como lo había hecho su padre David.
+
+    Fue entonces cuando Salomón erigió, sobre la montaña que está al este de Jerusalén, un lugar alto dedicado a Quemós, el abominable ídolo de Moab, y a Milcóm, el ídolo de los amonitas. Y lo mismo hizo para todas sus mujeres extranjeras, que quemaban incienso y ofrecían sacrificios a sus dioses. El Señor se indignó contra Salomón, porque su corazón se había apartado de él, el Dios de Israel, que se le había aparecido dos veces y le había prohibido ir detrás de otros dioses. Pero Salomón no observó lo que le había mandado el Señor.
+
+    Entonces el Señor dijo a Salomón: «Porque has obrado así y no has observado mi alianza ni los preceptos que yo te prescribí, voy a arrancarte el reino y se lo daré a uno de tus servidores. Sin embargo, no lo haré mientras tú vivas, por consideración a tu padre David: se lo arrancaré de las manos a tu hijo. Pero no le arrancaré todo el reino, sino que le daré a tu hijo una tribu, por consideración a mi servidor David y a Jerusalén, la que yo elegí».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 106
+  estrofas: |-
+    ¡Felices los que proceden con rectitud,
+    los que practican la justicia en todo tiempo!
+    Acuérdate de mí, Señor,
+    por el amor que tienes a tu pueblo;
+    visítame con tu salvación,
+
+    Se mezclaron con los paganos
+    e imitaron sus costumbres;
+    rindieron culto a sus ídolos,
+    que fueron para ellos una trampa.
+
+    Sacrificaron en honor de los demonios
+    a sus hijos y a sus hijas;
+    por eso el Señor se indignó contra su pueblo
+    y abominó de su herencia.
+- tipo: Evangelio
+  cita: Marcos 7, 24-30
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después Jesús partió de allí y fue a la región de Tiro. Entró en una casa y no quiso que nadie lo supiera, pero no pudo permanecer oculto. En seguida una mujer cuya hija estaba poseída por un espíritu impuro, oyó hablar de él y fue a postrarse a sus pies. Esta mujer, que era pagana y de origen sirofenicio, le pidió que expulsara de su hija al demonio. Él le respondió: «Deja que antes se sacien los hijos; no está bien tomar el pan de los hijos para tirárselo a los cachorros».
+
+    Pero ella le respondió: «Es verdad, Señor, pero los cachorros, debajo de la mesa, comen las migajas que dejan caer los hijos». Entonces él le dijo: «A causa de lo que has dicho, puedes irte: el demonio ha salido de tu hija». Ella regresó a su casa y encontró a la niña acostada en la cama y liberada del demonio.
+  cierre: Palabra del Señor.

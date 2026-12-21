@@ -1,0 +1,66 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-06'
+celebracion: V Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 6, 1-2a. 3-8
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    El año de la muerte del rey Ozías, yo vi al Señor sentado en un trono elevado y excelso, y las orlas de su manto llenaban el Templo. Unos serafines estaban de pie por encima de él. Y uno gritaba hacia el otro: «¡Santo, santo, santo es el Señor de los ejércitos! Toda la tierra está llena de su gloria». Los fundamentos de los umbrales temblaron al clamor de su voz, y la Casa se llenó de humo.
+
+    Yo dije: «¡Ay de mí, estoy perdido! Porque soy un hombre de labios impuros, y habito en medio de un pueblo de labios impuros; ¡y mis ojos han visto al Rey, el Señor de los ejércitos!». Uno de los serafines voló hacia mí, llevando en su mano una brasa que había tomado con unas tenazas de encima del altar. Él le hizo tocar mi boca, y dijo: «Mira: esto ha tocado tus labios; tu culpa ha sido borrada y tu pecado ha sido expiado».
+
+    Yo oí la voz del Señor que decía: «¿A quién enviaré y quién irá por nosotros?». Yo respondí: «¡Aquí estoy: envíame!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 138
+  estrofas: |-
+    Te doy gracias, Señor, de todo corazón,
+    te cantaré en presencia de los ángeles.
+    Me postraré ante tu santo Templo,
+
+    y daré gracias a tu Nombre
+    por tu amor y tu fidelidad,
+    porque tu promesa ha superado tu renombre.
+    Me respondiste cada vez que te invoqué
+    y aumentaste la fuerza de mi alma.
+
+    Que los reyes de la tierra te bendigan
+    al oír las palabras de tu boca,
+    y canten los designios del Señor,
+    porque la gloria del Señor es grande.
+
+    Tu derecha me salva.
+    El Señor lo hará todo por mí.
+    Señor, tu amor es eterno,
+    ¡no abandones la obra de tus manos!
+- tipo: Segunda lectura
+  cita: 1 Corintios 15, 1-11
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Hermanos, les recuerdo la Buena Noticia que yo les he predicado, que ustedes han recibido y a la cual permanecen fieles. Por ella son salvados, si la conservan tal como yo se la anuncié; de lo contrario, habrán creído en vano. Les he trasmitido, en primer lugar, lo que yo mismo recibí: Cristo murió por nuestros pecados, conforme a la Escritura. Fue sepultado y resucitó al tercer día, de acuerdo con la Escritura.
+
+    Se apareció a Pedro y después a los Doce. Luego se apareció a más de quinientos hermanos al mismo tiempo, la mayor parte de los cuales vive aún, y algunos han muerto. Además, se apareció a Santiago y de nuevo a todos los Apóstoles. Por último, se me apareció también a mí, que soy como el fruto de un aborto. Porque yo soy el último de los Apóstoles, y ni siquiera merezco ser llamado Apóstol, ya que he perseguido a la Iglesia de Dios.
+
+    Pero por la gracia de Dios soy lo que soy, y su gracia no fue estéril en mí, sino que yo he trabajado más que todos ellos, aunque no he sido yo, sino la gracia de Dios que está conmigo. En resumen, tanto ellos como yo, predicamos lo mismo, y esto es lo que ustedes han creído.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 5, 1-11
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En una oportunidad, la multitud se amontonaba alrededor de Jesús para escuchar la Palabra de Dios, y él estaba de pie a la orilla del lago de Genesaret. Desde allí vio dos barcas junto a la orilla del lago; los pescadores habían bajado y estaban limpiando las redes. Jesús subió a una de las barcas, que era de Simón, y le pidió que se apartara un poco de la orilla; después se sentó, y enseñaba a la multitud desde la barca.
+
+    Cuando terminó de hablar, dijo a Simón: «Navega mar adentro, y echen las redes». Simón le respondió: «Maestro, hemos trabajado la noche entera y no hemos sacado nada, pero si tú lo dices, echaré las redes». Así lo hicieron, y sacaron tal cantidad de peces, que las redes estaban a punto de romperse. Entonces hicieron señas a los compañeros de la otra barca para que fueran a ayudarlos. Ellos acudieron, y llenaron tanto las dos barcas, que casi se hundían.
+
+    Al ver esto, Simón Pedro se echó a los pies de Jesús y le dijo: «Aléjate de mí, Señor, porque soy un pecador». El temor se había apoderado de él y de los que lo acompañaban, por la cantidad de peces que habían recogido; y lo mismo les pasaba a Santiago y a Juan, hijos de Zebedeo, compañeros de Simón. Pero Jesús dijo a Simón: «No temas, de ahora en adelante serás pescador de hombres».
+
+    Ellos atracaron las barcas a la orilla y, abandonándolo todo, lo siguieron.
+  cierre: Palabra del Señor.

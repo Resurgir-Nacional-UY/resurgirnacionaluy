@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-11'
+celebracion: Viernes de la V semana del Tiempo Ordinario
+santo: 'Memoria libre: Nuestra Señora de Lourdes'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 11, 29-32; 12, 19
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    En cierta ocasión, Jeroboam salió de Jerusalén y lo encontró en el camino el profeta Ajías, de Silo; este iba cubierto con un manto nuevo, y los dos estaban solos en el campo. Ajías tomó el manto que llevaba encima y lo desgarró en doce pedazos. Luego dijo a Jeroboam: «Toma para ti diez pedazos, porque así habla el Señor, el Dios de Israel: Yo voy a desgarrar el reino que Salomón tiene en su mano, y te daré las diez tribus.
+
+    Una sola tribu será para él, por consideración a mi servidor David y a Jerusalén, la ciudad que yo elegí entre todas las tribus de Israel». Fue así como Israel se rebeló contra la casa de David hasta el día de hoy.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 81
+  estrofas: |-
+    «No tendrás ningún Dios extraño,
+    no adorarás a ningún dios extranjero:
+    yo, el Señor, soy tu Dios,
+    que te hice subir de la tierra de Egipto».
+
+    Pero mi pueblo no escuchó mi voz,
+    Israel no me quiso obedecer;
+    por eso los entregué a su obstinación,
+    para que se dejaran llevar por sus caprichos.
+
+    ¡Ojalá mi pueblo me escuchara,
+    e Israel siguiera mis caminos!
+    Yo sometería a sus adversarios en un instante,
+    y volvería mi mano contra sus opresores.
+- tipo: Evangelio
+  cita: Marcos 7, 31-37
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando Jesús volvía de la región de Tiro, pasó por Sidón y fue hacia el mar de Galilea, atravesando el territorio de la Decápolis. Entonces le presentaron a un sordomudo y le pidieron que le impusiera las manos. Jesús lo separó de la multitud y, llevándolo aparte, le puso los dedos en las orejas y con su saliva le tocó la lengua. Después, levantando los ojos al cielo, suspiró y dijo: «Efatá», que significa: «Ábrete».
+
+    Y enseguida se abrieron sus oídos, se le soltó la lengua y comenzó a hablar normalmente. Jesús les mandó insistentemente que no dijeran nada a nadie, pero cuanto más insistía, ellos más lo proclamaban y, en el colmo de la admiración, decían: «Todo lo ha hecho bien: hace oír a los sordos y hablar a los mudos».
+  cierre: Palabra del Señor.

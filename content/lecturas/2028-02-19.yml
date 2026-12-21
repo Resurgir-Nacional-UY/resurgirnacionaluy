@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-19'
+celebracion: Sábado de la VI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 3, 1-10
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Hermanos, que no haya mucho entre ustedes que pretendan ser maestros, sabiendo que los que enseñamos seremos juzgados más severamente, porque todos faltamos de muchas maneras. Si alguien no falta con palabras es un hombre perfecto, porque es capaz de dominar toda su persona. Cuando ponemos un freno en la boca de los caballos para que nos obedezcan, dominamos todo su cuerpo. Lo mismo sucede con los barcos: por grandes que sean y a pesar de la violencia de los vientos, mediante un pequeño timón, son dirigidos adonde quiere el piloto.
+
+    De la misma manera, la lengua es un miembro pequeño, y sin embargo, puede jactarse de hacer grandes cosas. Miren cómo una pequeña llama basta para incendiar un gran bosque. También la lengua es un fuego: es un mundo de maldad puesto en nuestros miembros, que contamina todo el cuerpo, y encendida por el mismo infierno, hace arder todo el ciclo de la vida humana. Animales salvajes y pájaros, reptiles y peces de toda clase, han sido y son dominados por el hombre.
+
+    Por el contrario, nadie puede dominar la lengua, que es un flagelo siempre activo y lleno de veneno mortal. Con ella bendecimos al Señor, nuestro Padre, y con ella maldecimos a los hombres, hechos a imagen de Dios. De la misma boca salen la bendición y la maldición. Pero no debe ser así, hermanos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 12
+  estrofas: |-
+    ¡Sálvanos, Señor, porque ya no hay gente buena,
+    ha desaparecido la lealtad entre los hombres!
+    No hacen más que mentirse unos a otros,
+    hablan con labios engañosos y doblez de corazón.
+
+    Que el Señor elimine los labios engañosos
+    y las lenguas jactanciosas de los que dicen:
+    «En la lengua está nuestra fuerza;
+    nuestros labios no defienden, ¿quién nos dominará?».
+
+    Las promesas del Señor son sinceras
+    como plata purificada en el crisol,
+    depurada siete veces.
+    Tú nos protegerás, Señor,
+    nos preservarás para siempre de esa gente.
+- tipo: Evangelio
+  cita: Marcos 9, 2-13
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Seis días después, Jesús tomó a Pedro, Santiago y Juan, y los llevó a ellos solos a un monte elevado. Allí se transfiguró en presencia de ellos. Sus vestiduras se volvieron resplandecientes, tan blancas como nadie en el mundo podría blanquearlas. Y se les aparecieron Elías y Moisés, conversando con Jesús. Pedro dijo a Jesús: «Maestro, ¡qué bien estamos aquí! Hagamos tres carpas, una para ti, otra para Moisés y otra para Elías».
+
+    Pedro no sabía qué decir, porque estaban llenos de temor. Entonces una nube los cubrió con su sombra, y salió de ella una voz: «Este es mi Hijo muy querido, escúchenlo». De pronto miraron a su alrededor y no vieron a nadie, sino a Jesús solo con ellos. Mientras bajaban del monte, Jesús les prohibió contar lo que habían visto, hasta que el Hijo del hombre resucitara de entre los muertos.
+
+    Ellos cumplieron esta orden, pero se preguntaban qué significará «resucitar de entre los muertos». Y le hicieron esta pregunta: «¡Por qué dicen los escribas que antes debe venir Elías?». Jesús les respondió: «Sí, Elías debe venir antes para restablecer el orden en todo. Pero, ¿no dice la Escritura que el Hijo del hombre debe sufrir mucho y ser despreciado? Les aseguro que Elías ya ha venido e hicieron con él lo que quisieron, como estaba escrito».
+  cierre: Palabra del Señor.

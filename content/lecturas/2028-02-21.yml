@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-21'
+celebracion: Lunes de la VII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 3, 13-18
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    El que se tenga por sabio y prudente, demuestre con su buena conducta que sus actos tienen la sencillez propia de la sabiduría. Pero si ustedes están dominados por la rivalidad y por el espíritu de discordia, no se vanagloríen ni falten a la verdad. Semejante sabiduría no desciende de lo alto sino que es terrena, sensual y demoníaca. Porque donde hay rivalidad y discordia, hay también desorden y toda clase de maldad.
+
+    En cambio, la sabiduría que viene de lo alto es, ante todo, pura; y además, pacífica, benévola y conciliadora; está llena de misericordia y dispuesta a hacer el bien; es imparcial y sincera. Un fruto de justicia se siembra pacíficamente para los que trabajan por la paz.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    La ley del Señor es perfecta,
+    reconforta el alma;
+    el testimonio del Señor es verdadero,
+    da sabiduría al simple.
+
+    Los preceptos del Señor son rectos,
+    alegran el corazón;
+    los mandamientos del Señor son claros,
+    iluminan los ojos.
+
+    La palabra del Señor es pura,
+    permanece para siempre;
+    los juicios del Señor son la verdad,
+    enteramente justos.
+
+    ¡Ojalá sean de tu agrado
+    las palabras de mi boca,
+    y lleguen hasta ti mis pensamientos,
+    Señor, mi Roca y mi redentor!
+- tipo: Evangelio
+  cita: Marcos 9, 14-29
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando volvieron a donde estaban los otros discípulos, los encontraron en medio de una gran multitud, discutiendo con algunos escribas. En cuanto la multitud distinguió a Jesús, quedó asombrada y corrieron a saludarlo. Él les preguntó: «¿Sobre qué estaban discutiendo?». Uno de ellos le dijo: «Maestro, te he traído a mi hijo, que está poseído de un espíritu mudo. Cuando se apodera de él, lo tira al suelo y le hace echar espuma por la boca; entonces le crujen sus dientes y se queda rígido. Le pedí a tus discípulos que lo expulsaran pero no pudieron».
+
+    «Generación incrédula, respondió Jesús, ¿hasta cuando estaré con ustedes? ¿Hasta cuando tendré que soportarlos? Tráiganmelo». Y ellos se lo trajeron. En cuanto vio a Jesús, el espíritu sacudió violentamente al niño, que cayó al suelo y se revolcaba, echando espuma por la boca. Jesús le preguntó al padre: «¿Cuánto tiempo hace que está así?». «Desde la infancia, le respondió, y a menudo lo hace caer en el fuego o en el agua para matarlo. Si puedes hacer algo, ten piedad de nosotros y ayúdanos».
+
+    «¡Si puedes...!», respondió Jesús. «Todo es posible para el que cree». Inmediatamente el padre del niño exclamó: «Creo, ayúdame porque tengo poca fe». Al ver que llegaba más gente, Jesús increpó al espíritu impuro, diciéndole: «Espíritu mudo y sordo, yo te lo ordeno, sal de él y no vuelvas más». El demonio gritó, sacudió violentamente al niño y salió de él, dejándolo como muerto, tanto que muchos decían: «Está muerto».
+
+    Pero Jesús, tomándolo de la mano, lo levantó, y el niño se puso de pie. Cuando entró a la casa y quedaron solos, los discípulos le preguntaron: «¿Por qué nosotros no pudimos expulsarlo?». Él les respondió: «Esta clase de demonios se expulsa sólo con la oración».
+  cierre: Palabra del Señor.
