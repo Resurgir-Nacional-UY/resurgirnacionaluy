@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-04-20'
+celebracion: Jueves de la Octava de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 3, 11-26
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Como él no soltaba a Pedro y a Juan, todo el pueblo, lleno de asombro, corrió hacia ellos, que estaban en el pórtico de Salomón. Al ver esto, Pedro dijo al pueblo: «Israelitas, ¿de qué se asombran? ¿Por qué nos miran así, como si fuera por nuestro poder o por nuestra santidad, que hemos hecho caminar a este hombre? El Dios de Abraham, de Isaac y de Jacob, el Dios de nuestros padres, glorificó a su servidor Jesús, a quien ustedes entregaron, renegando de él delante de Pilato, cuando este había resuelto ponerlo en libertad.
+
+    Ustedes renegaron del Santo y del Justo, y pidiendo como una gracia la liberación de un homicida, mataron al autor de la vida. Pero Dios lo resucitó de entre los muertos, de lo cual nosotros somos testigos. Por haber creído en su Nombre, ese mismo Nombre ha devuelto la fuerza al que ustedes ven y conocen. Esta fe que proviene de él, es la que lo ha curado completamente, como ustedes pueden comprobar.
+
+    Ahora bien, hermanos, yo sé que ustedes obraron por ignorancia, lo mismo que sus jefes. Pero así, Dios cumplió lo que había anunciado por medio de todos los profetas: que su Mesías debía padecer. Por lo tanto, hagan penitencia y conviértanse, para que sus pecados sean perdonados. Así el Señor les concederá el tiempo del consuelo y enviará a Jesús, el Mesías destinado para ustedes.
+
+    Él debe permanecer en el cielo hasta el momento de la restauración universal, que Dios anunció antiguamente por medio de sus santos profetas. Moisés, en efecto, dijo: “El Señor Dios suscitará para ustedes, de entre sus hermanos, un profeta semejante a mí, y ustedes obedecerán a todo lo que él les diga. El que no escuche a ese profeta será excluido del pueblo”. Y todos los profetas que han hablado a partir de Samuel, anunciaron también estos días.
+
+    Ustedes son los herederos de los profetas y de la Alianza que Dios hizo con sus antepasados, cuando dijo a Abraham: “En tu descendencia serán bendecidos todos los pueblos de la tierra”. Ante todo para ustedes Dios resucitó a su Servidor, y lo envió para bendecirlos y para que cada uno se aparte de sus iniquidades».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 8
+  estrofas: |-
+    ¡Señor, nuestro Dios,
+    qué admirable es tu Nombre en toda la tierra!
+    ¿Qué es el hombre para que pienses en él,
+    el ser humano para que lo cuides?
+
+    Lo hiciste poco inferior a los ángeles,
+    lo coronaste de gloria y esplendor;
+    le diste dominio sobre la obra de tus manos,
+    todo lo pusiste bajo sus pies.
+
+    Todos los rebaños y ganados,
+    y hasta los animales salvajes;
+    las aves del cielo, los peces del mar
+    y cuanto surca los senderos de las aguas.
+- tipo: Evangelio
+  cita: Lucas 24, 35-48
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Ellos, por su parte, contaron lo que les había pasado en el camino y cómo lo habían reconocido al partir el pan. Todavía estaban hablando de esto, cuando Jesús se apareció en medio de ellos y les dijo: «La paz esté con ustedes». Atónitos y llenos de temor, creían ver un espíritu, pero Jesús les preguntó: «¿Por qué están turbados y se les presentan esas dudas? Miren mis manos y mis pies, soy yo mismo. Tóquenme y vean. Un espíritu no tiene carne ni huesos, como ven que yo tengo».
+
+    Y diciendo esto, les mostró sus manos y sus pies. Era tal la alegría y la admiración de los discípulos, que se resistían a creer. Pero Jesús les preguntó: «¿Tienen aquí algo para comer?». Ellos le presentaron un trozo de pescado asado; él lo tomó y lo comió delante de todos. Después les dijo: «Cuando todavía estaba con ustedes, yo les decía: Es necesario que se cumpla todo lo que está escrito de mí en la Ley de Moisés, en los Profetas y en los Salmos».
+
+    Entonces les abrió la inteligencia para que pudieran comprender las Escrituras, y añadió: «Así está escrito: el Mesías debía sufrir y resucitar de entre los muertos al tercer día, y comenzando por Jerusalén, en su Nombre debía predicarse a todas las naciones la conversión para el perdón de los pecados. Ustedes son testigos de todo esto».
+  cierre: Palabra del Señor.

@@ -1,0 +1,62 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-04-13'
+celebracion: Jueves Santo
+santo: Misa vespertina de la Cena del Señor
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 12, 1-8. 11-14
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Luego el Señor dijo a Moisés y a Aarón en la tierra de Egipto: «Este mes será para ustedes el mes inicial, el primero de los meses del año. Digan a toda la comunidad de Israel: El diez de este mes, consíganse cada uno un animal del ganado menor, uno para cada familia. Si la familia es demasiado reducida para consumir un animal entero, se unirá con la del vecino que viva más cerca de su casa. En la elección del animal tengan en cuenta, además del número de comensales, lo que cada uno come habitualmente.
+
+    Elijan un animal sin ningún defecto, macho y de un año; podrá ser cordero o cabrito. Deberán guardarlo hasta el catorce de este mes, y a la hora del crepúsculo, lo inmolará toda la asamblea de la comunidad de Israel. Después tomarán un poco de su sangre, y marcarán con ella los dos postes y el dintel de la puerta de las casas donde lo coman. Y esa misma noche comerán la carne asada al fuego, con panes sin levadura y verduras amargas.
+
+    Deberán comerlo así: ceñidos con un cinturón, calzados con sandalias y con el bastón en la mano. Y lo comerán rápidamente: es la Pascua del Señor. Esa noche yo pasaré por el país de Egipto para exterminar a todos sus primogénitos, tanto hombres como animales, y daré un justo escarmiento a los dioses de Egipto. Yo soy el Señor. La sangre les servirá de señal para indicar las casas donde ustedes estén. Al verla, yo pasaré de largo, y así ustedes se librarán del golpe del Exterminador, cuando yo castigue al país de Egipto.
+
+    Este será para ustedes un día memorable y deberán solemnizarlo con una fiesta en honor del Señor. Lo celebrarán a lo largo de las generaciones como una institución perpetua».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    ¿Con qué pagaré al Señor
+    todo el bien que me hizo?
+    Alzaré la copa de la salvación
+    e invocaré el nombre del Señor.
+
+    ¡Qué penosa es para el Señor
+    la muerte de sus amigos!
+    Yo, Señor, soy tu servidor,
+    tu servidor, lo mismo que mi madre:
+    por eso rompiste mis cadenas.
+
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+- tipo: Segunda lectura
+  cita: 1 Corintios 11, 23-26
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Lo que yo recibí del Señor, y a mi vez les he transmitido, es lo siguiente: El Señor Jesús, la noche en que fue entregado, tomó el pan, dio gracias, lo partió y dijo: «Esto es mi Cuerpo, que se entrega por ustedes. Hagan esto en memoria mía». De la misma manera, después de cenar, tomó la copa, diciendo: «Esta copa es la Nueva Alianza que se sella con mi Sangre. Siempre que la beban, háganlo en memoria mía».
+
+    Y así, siempre que coman este pan y beban esta copa, proclamarán la muerte del Señor hasta que él vuelva.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 13, 1-15
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Antes de la fiesta de Pascua, sabiendo Jesús que había llegado la hora de pasar de este mundo al Padre, él, que había amado a los suyos que quedaban en el mundo, los amó hasta el fin. Durante la Cena, cuando el demonio ya había inspirado a Judas Iscariote, hijo de Simón, el propósito de entregarlo, sabiendo Jesús que el Padre había puesto todo en sus manos y que él había venido de Dios y volvía a Dios, se levantó de la mesa, se sacó el manto y tomando una toalla se la ató a la cintura.
+
+    Luego echó agua en un recipiente y empezó a lavar los pies a los discípulos y a secárselos con la toalla que tenía en la cintura. Cuando se acercó a Simón Pedro, este le dijo: «¿Tú, Señor, me vas a lavar los pies a mí?». Jesús le respondió: «No puedes comprender ahora lo que estoy haciendo, pero después lo comprenderás». «No –le dijo Pedro–, ¡tú jamás me lavarás los pies a mí!». Jesús le respondió: «Si yo no te lavo, no podrás compartir mi suerte».
+
+    «Entonces, Señor –le dijo Simón Pedro–, ¡no sólo los pies, sino también las manos y la cabeza!». Jesús le dijo: «El que se ha bañado no necesita lavarse más que los pies, porque está completamente limpio. Ustedes también están limpios, aunque no todos». Él sabía quién lo iba a entregar, y por eso había dicho: «No todos ustedes están limpios». Después de haberles lavado los pies, se puso el manto, volvió a la mesa y les dijo: «¿Comprenden lo que acabo de hacer con ustedes?
+
+    Ustedes me llaman Maestro y Señor, y tienen razón, porque lo soy. Si yo, que soy el Señor y el Maestro, les he lavado los pies, ustedes también deben lavarse los pies unos a otros. Les he dado el ejemplo, para que hagan lo mismo que yo hice con ustedes».
+  cierre: Palabra del Señor.
