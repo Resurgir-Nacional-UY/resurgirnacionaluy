@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-08'
+celebracion: Jueves de la IX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Timoteo 2, 8-15
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Acuérdate de Jesucristo, que resucitó de entre los muertos y es descendiente de David. Esta es la Buena Noticia que yo predico, por la cual sufro y estoy encadenado como un malhechor. Pero la palabra de Dios no está encadenada. Por eso soporto estas pruebas por amor a los elegidos, a fin de que ellos también alcancen la salvación que está en Cristo Jesús y participen de la gloria eterna.
+
+    Esta doctrina es digna de fe: Si hemos muerto con él, viviremos con él. Si somos constantes, reinaremos con él. Si renegamos de él, él también renegará de nosotros. Si somos infieles, él es fiel, porque no puede renegar de sí mismo. No dejes de enseñar estas cosas, ni de exhortar delante de Dios a que se eviten las discusiones inútiles, que sólo sirven para perdición de quienes las escuchan.
+
+    Esfuérzate en ser digno de la aprobación de Dios, presentándote ante él como un obrero que no tienen de qué avergonzarse y como un fiel dispensador de la Palabra de verdad.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 25
+  estrofas: |-
+    Enséñame tus senderos.
+    Guíame por el camino de tu fidelidad;
+    enséñame, porque tú eres mi Dios y mi salvador.
+
+    El Señor es bondadoso y recto:
+    por eso muestra el camino a los extraviados;
+    él guía a los humildes para que obren rectamente
+    y enseña su camino a los pobres.
+
+    Todos los senderos del Señor son amor y fidelidad,
+    para los que observan los preceptos de su alianza.
+    El Señor da su amistad a los que lo temen
+    y les hace conocer su alianza.
+- tipo: Evangelio
+  cita: Marcos 12, 28-34
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Un escriba que los oyó discutir, al ver que les había respondido bien, se acercó y le preguntó: «¿Cuál es el primero de los mandamientos?». Jesús respondió: «El primero es: “Escucha, Israel: el Señor nuestro Dios es el único Señor; y tú amarás al Señor, tu Dios, con todo tu corazón y con toda tu alma, con todo tu espíritu y con todas tus fuerzas”. El segundo es: “Amarás a tu prójimo como a ti mismo”. No hay otro mandamiento más grande que estos».
+
+    El escriba le dijo: «Muy bien, Maestro, tienes razón al decir que hay un solo Dios y no hay otro más que él, y que amarlo con todo el corazón, con toda la inteligencia y con todas las fuerzas, y amar al prójimo como a sí mismo, vale más que todos los holocaustos y todos los sacrificios». Jesús, al ver que había respondido tan acertadamente, le dijo: «Tú no estás lejos del Reino de Dios». Y nadie se atrevió a hacerle más preguntas.
+  cierre: Palabra del Señor.

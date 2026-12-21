@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-13'
+celebracion: Martes de la X semana del Tiempo Ordinario
+santo: 'Memoria: San Antonio de Padua, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 17, 7-16
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Pero, al cabo de un tiempo, el torrente se secó porque no había llovido en la región. Entonces la palabra del Señor llegó a Elías en estos términos: «Ve a Sarepta, que pertenece a Sidón, y establécete allí; ahí yo he ordenado a una viuda que te provea de alimento». Elías partió y se fue a Sarepta. Al llegar a la entrada de la ciudad, vio a una viuda que estaba juntando leña. La llamó y le dijo: «Por favor, tráeme en un jarro un poco de agua para beber».
+
+    Mientras ella lo iba a buscar, la llamó y le dijo: «Tráeme también en la mano un pedazo de pan». Pero ella respondió: «¡Por la vida del Señor, tu Dios! No tengo pan cocido, sino sólo un puñado de harina en el tarro y un poco de aceite en el frasco. Apenas recoja un manojo de leña, entraré a preparar un pan para mí y para mi hijo; lo comeremos, y luego moriremos». Elías le dijo: «No temas. Ve a hacer lo que has dicho, pero antes prepárame con eso una pequeña galleta y tráemela; para ti y para tu hijo lo harás después.
+
+    Porque así habla el Señor, el Dios de Israel: El tarro de harina no se agotará ni el frasco de aceite se vaciará, hasta el día en que el Señor haga llover sobre la superficie del suelo». Ella se fue e hizo lo que le había dicho Elías, y comieron ella, él y su hijo, durante un tiempo. El tarro de harina no se agotó ni se vació el frasco de aceite, conforme a la palabra que había pronunciado el Señor por medio de Elías.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 4
+  estrofas: |-
+    Respóndeme cuando te invoco, Dios, mi defensor,
+    tú, que en la angustia me diste un desahogo:
+    ten piedad de mí y escucha mi oración.
+    Y ustedes, señores,
+    ¿hasta cuando ultrajarán al que es mi Gloria,
+    amarán lo que falso y buscarán lo engañoso?
+
+    Sepan que el Señor hizo maravillas por su amigo:
+    él me escucha siempre que lo invoco.
+    Tiemblen, y no pequen más;
+    reflexionen en sus lechos y guarden silencio,
+
+    Hay muchos que preguntan:
+    «¿Quién nos mostrará la felicidad,
+    si la luz de tu rostro, Señor,
+    se ha alejado de nosotros?».
+    Pero tú has puesto en mi corazón más alegría
+    que cuando abundan el trigo y el vino.
+- tipo: Evangelio
+  cita: Mateo 5, 13-16
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Ustedes son la sal de la tierra. Pero si la sal pierde su sabor, ¿con qué se la volverá a salar? Ya no sirve para nada, sino para ser tirada y pisada por los hombres. Ustedes son la luz del mundo. No se puede ocultar una ciudad situada en la cima de una montaña. Y no se enciende una lámpara para meterla debajo de un cajón, sino que se la pone sobre el candelero para que ilumine a todos los que están en la casa.
+
+    Así debe brillar ante los ojos de los hombres la luz que hay en ustedes, a fin de que ellos vean sus buenas obras y glorifiquen al Padre que está en el cielo.
+  cierre: Palabra del Señor.

@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-11'
+celebracion: Solemnidad de la Santísima Trinidad
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Proverbios 8, 22-31
+  presentacion: Lectura del libro de los Proverbios.
+  texto: |-
+    El Señor me creó como primicia de sus caminos, antes de sus obras, desde siempre. Yo fui formada desde la eternidad, desde el comienzo, antes de los orígenes de la tierra. Yo nací cuando no existían los abismos, cuando no había fuentes de aguas caudalosas. Antes que fueran cimentadas las montañas, antes que las colinas, yo nací, cuando él no había hecho aún la tierra ni los espacios ni los primeros elementos del mundo.
+
+    Cuando él afianzaba el cielo, yo estaba allí; cuando trazaba el horizonte sobre el océano, cuando condensaba las nubes en lo alto, cuando infundía poder a las fuentes del océano, cuando fijaba su límite al mar para que las aguas no transgredieran sus bordes, cuando afirmaba los cimientos de la tierra, yo estaba a su lado como un hijo querido y lo deleitaba día tras día, recreándome delante de él en todo tiempo, recreándome sobre la faz de la tierra, y mi delicia era estar con los hijos de los hombres.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 8
+  estrofas: |-
+    Al ver el cielo, obra de tus manos,
+    la luna y las estrellas que has creado:
+    ¿qué es el hombre para que pienses en él,
+    el ser humano para que lo cuides?
+
+    Lo hiciste poco inferior a los ángeles,
+    lo coronaste de gloria y esplendor;
+    le diste dominio sobre la obra de tus manos,
+    todo lo pusiste bajo sus pies:
+
+    Todos los rebaños y ganados,
+    y hasta los animales salvajes;
+    las aves del cielo, los peces del mar
+    y cuanto surca los senderos de las aguas.
+- tipo: Segunda lectura
+  cita: Romanos 5, 1-5
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Justificados, entonces, por la fe, estamos en paz con Dios, por medio de nuestro Señor Jesucristo. Por él hemos alcanzado, mediante la fe, la gracia en la que estamos afianzados, y por él nos gloriamos en la esperanza de la gloria de Dios. Más aún, nos gloriamos hasta de las mismas tribulaciones, porque sabemos que la tribulación produce la constancia; la constancia, la virtud probada; la virtud probada, la esperanza.
+
+    Y la esperanza no quedará defraudada, porque el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo, que nos ha sido dado.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 16, 12-15
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Todavía tengo muchas cosas que decirles, pero ustedes no las pueden comprender ahora. Cuando venga el Espíritu de la Verdad, él los introducirá en toda la verdad, porque no hablará por sí mismo, sino que dirá lo que ha oído y les anunciará lo que irá sucediendo. Él me glorificará, porque recibirá de lo mío y se lo anunciará a ustedes. Todo lo que es del Padre es mío. Por eso les digo: «Recibirá de lo mío y se lo anunciará a ustedes».
+  cierre: Palabra del Señor.

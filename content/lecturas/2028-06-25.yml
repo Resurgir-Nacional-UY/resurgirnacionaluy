@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-25'
+celebracion: XII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Zacarías 12, 10-11; 13, 1
+  presentacion: Lectura de la profecía de Zacarías.
+  texto: |-
+    Derramaré sobre la casa de David y sobre los habitantes de Jerusalén un espíritu de gracia y de súplica; y ellos mirarán hacia mí, En cuanto al que ellos traspasaron, se lamentarán por él como por un hijo único y lo llorarán amargamente como se llora al primogénito. Aquel día, habrá un gran lamento en Jerusalén, como el lamento de Hadad Rimón, en la llanura de Meguido. Aquel día, habrá una fuente abierta para la casa de David y para los habitantes de Jerusalén, a fin de lavar el pecado y la impureza.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 63
+  estrofas: |-
+    Oh Dios, tú eres mi Dios, yo te busco ardientemente;
+    mi alma tiene sed de ti,
+    por ti suspira mi carne
+    como tierra sedienta, reseca y sin agua.
+
+    Sí, yo te contemplé en el Santuario
+    para ver tu poder y tu gloria.
+    Porque tu amor vale más que la vida,
+    mis labios te alabarán.
+
+    Así te bendeciré mientras viva
+    y alzaré mis manos en tu Nombre.
+    Mi alma quedará saciada
+    como con un manjar delicioso,
+    y mi boca te alabará
+    con júbilo en los labios.
+
+    Veo que has sido mi ayuda
+    y soy feliz a la sombra de tus alas.
+    Mi alma está unida a ti,
+    tu mano me sostiene.
+- tipo: Segunda lectura
+  cita: Gálatas 3, 26-29
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Porque todos ustedes son hijos de Dios por la fe en Cristo Jesús, ya que todos ustedes, que fueron bautizados en Cristo, han sido revestidos de Cristo. Por lo tanto, ya no hay judío ni pagano, esclavo ni hombre libre, varón ni mujer, porque todos ustedes no son más que uno en Cristo Jesús. Y si ustedes pertenecen a Cristo, entonces son descendientes de Abraham, herederos en virtud de la promesa.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 9, 18-24
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un día en que Jesús oraba a solas y sus discípulos estaban con él, les preguntó: «¿Quién dice la gente que soy yo?». Ellos le respondieron: «Unos dicen que eres Juan el Bautista; otros, Elías; y otros, alguno de los antiguos profetas que ha resucitado». «Pero ustedes –les preguntó–, ¿quién dicen que soy yo?». Pedro, tomando la palabra, respondió: «Tú eres el Mesías de Dios». Y él les ordenó terminantemente que no lo dijeran a nadie.
+
+    «El Hijo del hombre, les dijo, debe sufrir mucho, ser rechazado por los ancianos, los sumos sacerdotes y los escribas, ser condenado a muerte y resucitar al tercer día». Después dijo a todos: «El que quiera venir detrás de mí, que renuncie a sí mismo, que cargue con su cruz cada día y me siga. Porque el que quiera salvar su vida, la perderá y el que pierda su vida por mí, la salvará».
+  cierre: Palabra del Señor.

@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-12'
+celebracion: Lunes de la X semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 17, 1-6
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Elías el tisbita, de Tisbé en Galaad, dijo a Ajab: «¡Por la vida del Señor, el Dios de Israel, a quien yo sirvo, no habrá estos años rocío ni lluvia, a menos que yo lo diga!». La palabra del Señor le llegó en estos términos: «Vete de aquí; encamínate hacia el Oriente y escóndete junto al torrente Querit, que está al este del Jordán. Beberás del torrente, y yo he mandado a los cuervos que te provean allí de alimento».
+
+    Él partió y obró según la palabra del Señor: fue a establecerse junto al torrente Querit, que está al este del Jordán. Los cuervos le traían pan por la mañana y carne por la tarde, y él bebía del torrente.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 121
+  estrofas: |-
+    Levanto mis ojos a las montañas:
+    ¿de dónde me vendrá la ayuda?
+    La ayuda me viene del Señor,
+    que hizo el cielo y la tierra.
+
+    Él no dejará que resbale tu pie:
+    ¡tu guardián no duerme!
+    No, no duerme ni dormita
+    el guardián de Israel.
+
+    El Señor es tu guardián,
+    es la sombra protectora a tu derecha:
+    de día, no te dañará el sol,
+    ni la luna de noche.
+
+    El Señor te protegerá de todo mal
+    y cuidará tu vida.
+    Él te protegerá en la partida y el regreso,
+    ahora y para siempre.
+- tipo: Evangelio
+  cita: Mateo 5, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al ver a la multitud, Jesús subió a la montaña, se sentó, y sus discípulos se acercaron a él. Entonces tomó la palabra y comenzó a enseñarles, diciendo: «Felices los que tienen alma de pobres, porque a ellos les pertenece el Reino de los Cielos. Felices los pacientes, porque recibirán la tierra en herencia. Felices los afligidos, porque serán consolados. Felices los que tienen hambre y sed de justicia, porque serán saciados.
+
+    Felices los misericordiosos, porque obtendrán misericordia. Felices los que tienen el corazón puro, porque verán a Dios. Felices los que trabajan por la paz, porque serán llamados hijos de Dios. Felices los que son perseguidos por practicar la justicia, porque a ellos les pertenece el Reino de los Cielos. Felices ustedes, cuando sean insultados y perseguidos, y cuando se los calumnie en toda forma a causa de mí.
+
+    Alégrense y regocíjense entonces, porque ustedes tendrán una gran recompensa en el cielo; de la misma manera persiguieron a los profetas que los precedieron».
+  cierre: Palabra del Señor.

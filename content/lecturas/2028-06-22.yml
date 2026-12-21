@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-06-22'
+celebracion: Jueves de la XI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Paulino de Nola, obispo; Santos Juan Fisher, obispo, y Tomás Moro, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 48, 1-15
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Después surgió como un fuego el profeta Elías, su palabra quemaba como una antorcha. Él atrajo el hambre sobre ellos y con su celo los diezmó. Por la palabra del Señor, cerró el cielo, y también hizo caer tres veces fuego de lo alto. ¡Qué glorioso te hiciste, Elías, con tus prodigios! ¿Quién puede jactarse de ser igual a ti? Tú despertaste a un hombre de la muerte y de la morada de los muertos, por la palabra de Altísimo.
+
+    Tú precipitaste a reyes en la ruina y arrojaste de su lecho a hombres insignes: tú escuchaste un reproche en el Sinaí y en el Horeb una sentencia de condenación; tú ungiste reyes para ejercer la venganza y profetas para ser tus sucesores Tú fuiste arrebatado en un torbellino de fuego, por un carro con caballos de fuego. De ti está escrito que en los castigos futuros aplacarás la ira antes que estalle, para hacer volver el corazón de los padres hacia los hijos y restablecer las tribus de Jacob.
+
+    ¡Felices los que te verán y los que se durmieron en el amor, porque también nosotros poseeremos la vida! Cuando Elías fue llevado en un torbellino, Eliseo quedó lleno de su espíritu. Durante su vida ningún jefe lo hizo temblar, y nadie pudo someterlo. Nada era demasiado difícil para él y hasta en la tumba profetizó su cuerpo. En su vida, hizo prodigios y en su muerte, realizó obras admirables.
+
+    A pesar de todo esto, el pueblo no se convirtió ni se apartó de sus pecados, hasta que fue deportado lejos de su país, y dispersado por toda la tierra.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 97
+  estrofas: |-
+    ¡El Señor reina! Alégrese la tierra,
+    regocíjense las islas incontables.
+    Nubes y Tinieblas lo rodean,
+    la Justicia y el Derecho son la base de su trono.
+
+    Un fuego avanza ante él
+    y abrasa a los enemigos a su paso;
+    sus relámpagos iluminan el mundo;
+    al verlo, la tierra se estremece.
+
+    Las montañas se derriten como cera
+    delante del Señor, que es el dueño de toda la tierra.
+    Los cielos proclaman su justicia
+    y todos los pueblos contemplan su gloria.
+
+    Se avergüenzan los que sirven a los ídolos,
+    los que se glorían en dioses falsos;
+    todos los dioses se postran ante él.
+- tipo: Evangelio
+  cita: Mateo 6, 7-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando oren, no hablen mucho, como hacen los paganos: ellos creen que por mucho hablar serán escuchados. No hagan como ellos, porque el Padre que está en el cielo sabe bien qué es lo que les hace falta, antes de que se lo pidan. Ustedes oren de esta manera: Padre nuestro, que estás en el cielo, santificado sea tu Nombre, que venga tu Reino, que se haga tu voluntad en la tierra como en el cielo.
+
+    Danos hoy nuestro pan de cada día. Perdona nuestras ofensas, como nosotros perdonamos a los que nos han ofendido. No nos dejes caer en la tentación, sino líbranos del mal. Si perdonan sus faltas a los demás, el Padre que está en el cielo también los perdonará a ustedes. Pero si no perdonan a los demás, tampoco el Padre los perdonará a ustedes.
+  cierre: Palabra del Señor.
