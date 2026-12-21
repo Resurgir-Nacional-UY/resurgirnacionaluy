@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-12-12'
+celebracion: III Domingo de Adviento (Gaudete)
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sofonías 3, 14-18a
+  presentacion: Lectura de la profecía de Sofonías.
+  texto: |-
+    ¡Grita de alegría, hija de Sión! ¡Aclama, Israel! ¡Alégrate y regocíjate de todo corazón, hija de Jerusalén! El Señor ha retirado las sentencias que pesaban sobre ti y ha expulsado a tus enemigos. El Rey de Israel, el Señor, está en medio de ti: ya no temerás ningún mal. Aquel día, se dirá a Jerusalén: ¡No temas, Sión, que no desfallezcan tus manos! ¡El Señor, tu Dios, está en medio de ti, es un guerrero victorioso! Él exulta de alegría a causa de ti, te renueva con su amor y lanza por ti gritos de alegría, como en los días de fiesta.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Isaías 12
+  estrofas: |-
+    Este es el Dios de mi salvación:
+    yo tengo confianza y no temo,
+    porque el Señor es mi fuerza y mi protección;
+    él fue mi salvación.
+    Ustedes sacarán agua con alegría
+    de las fuentes de la salvación.
+
+    Den gracias al Señor, invoquen su Nombre,
+    anuncien entre los pueblos sus proezas,
+    proclamen qué sublime es su Nombre.
+
+    Canten al Señor porque ha hecho algo grandioso:
+    ¡que sea conocido en toda la tierra!
+    ¡Aclama y grita de alegría, habitante de Sión,
+    porque es grande en medio de ti el Santo de Israel!
+- tipo: Segunda lectura
+  cita: Filipenses 4, 4-7
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Alégrense siempre en el Señor. Vuelvo a insistir, alégrense. Que la bondad de ustedes sea conocida por todos los hombres. El Señor está cerca. No se angustien por nada, y en cualquier circunstancia, recurran a la oración y a la súplica, acompañadas de acción de gracias, para presentar sus peticiones a Dios. Entonces la paz de Dios, que supera todo lo que podemos pensar, tomará bajo su cuidado los corazones y los pensamientos de ustedes en Cristo Jesús.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 3, 10-18
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    La gente le preguntaba: «¿Qué debemos hacer entonces?». Él les respondía: «El que tenga dos túnicas, dé una al que no tiene; y el que tenga qué comer, haga otro tanto». Algunos publicanos vinieron también a hacer bautizar y le preguntaron: «Maestro, ¿qué debemos hacer?». Él les respondió: «No exijan más de lo estipulado». A su vez, unos soldados le preguntaron: «Y nosotros, ¿qué debemos hacer?». Juan les respondió: «No extorsionen a nadie, no hagan falsas denuncias y conténtense con su sueldo».
+
+    Como el pueblo estaba a la expectativa y todos se preguntaban si Juan no sería el Mesías, él tomó la palabra y les dijo: «Yo los bautizo con agua, pero viene uno que es más poderoso que yo, y yo ni siquiera soy digno de desatar la correa de sus sandalias; él los bautizará en el Espíritu Santo y en el fuego. Tiene en su mano la horquilla para limpiar su era y recoger el trigo en su granero. Pero consumirá la paja en el fuego inextinguible».
+
+    Y por medio de muchas otras exhortaciones, anunciaba al pueblo la Buena Noticia.
+  cierre: Palabra del Señor.

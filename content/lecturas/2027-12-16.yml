@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-12-16'
+celebracion: Jueves de la III semana de Adviento
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 54, 1-10
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Grita de alegría, estéril, tú que no has dado a luz; prorrumpe en gritos de alegría, aclama, tú que no has conocido los dolores del parto! Porque los hijos de la mujer desamparada, son más numerosos que los de la desposada, dice el Señor. ¡Ensancha el espacio de tu carpa, despliega tus lonas sin mezquinar, alarga tus cuerdas, afirma tus estacas! Porque te expandirás a derecha y a izquierda, tu descendencia poseerá naciones enteras y poblará ciudades desoladas.
+
+    No temas, porque no te avergonzarás: no te sonrojes, porque no serás confundida: olvidarás la ignominia de tu adolescencia y no te acordarás del oprobio de tu viudez. Porque tu esposo es aquel que te hizo: su nombre es Señor de los ejércitos; tu redentor es el Santo de Israel: él se llama «Dios de toda la tierra». Sí, como a una esposa abandonada y afligida te ha llamado el Señor: «¿Acaso se puede despreciar a la esposa de la juventud?», dice el Señor.
+
+    Por un breve instante te dejé abandonada, pero con gran ternura te uniré conmigo; en un arrebato de indignación, te oculté mi rostro por un instante, pero me compadecí de ti con amor eterno, dice tu redentor, el Señor. Me sucederá como en los días de Noé, cuando juré que las aguas de Noé no inundarían de nuevo la tierra: así he jurado no irritarme más contra ti ni amenazarte nunca más.
+
+    Aunque se aparten las montañas y vacilen las colinas, mi amor no se apartará de ti, mi alianza de paz no vacilará, dice el Señor, que se compadeció de ti.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 30
+  estrofas: |-
+    Yo te glorifico, Señor, porque tú me libraste
+    y no quisiste que mis enemigos se rieran de mí.
+
+    Tú, Señor, me levantaste del Abismo
+    y me hiciste revivir,
+    cuando estaba entre los que bajan al sepulcro.
+
+    Canten al Señor, sus fieles;
+    den gracias a su santo Nombre,
+    porque su enojo dura un instante,
+    y su bondad, toda la vida:
+    si por la noche se derraman lágrimas,
+    por la mañana renace la alegría.
+
+    Escucha, Señor, ten piedad de mí;
+    ven a ayudarme, Señor.
+    Tú convertiste mi lamento en júbilo,
+    me quitaste el luto y me vestiste de fiesta,
+    para que mi corazón te cante sin cesar.
+    ¡Señor, Dios mío, te daré gracias eternamente!
+- tipo: Evangelio
+  cita: Lucas 7, 24-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando los enviados de Juan partieron, Jesús comenzó a hablar de él a la multitud, diciendo: «¿Qué salieron a ver en el desierto? ¿Una caña agitada por el viento? ¿Qué salieron a ver? ¿Un hombre vestido con refinamiento? Los que llevan suntuosas vestiduras y viven en la opulencia, están en los palacios de los reyes. ¿Qué salieron a ver entonces? ¿Un profeta? Les aseguro que sí, y más que un profeta.
+
+    Él es aquel de quien está escrito: “Yo envío a mi mensajero delante de ti para prepararte el camino”. Les aseguro que no hay ningún hombre más grande que Juan, y sin embargo, el más pequeño en el Reino de Dios es más grande que él». Todo el pueblo que lo escuchaba, incluso los publicanos, reconocieron la justicia de Dios, recibiendo el bautismo de Juan. Pero los fariseos y los doctores de la Ley, al no hacerse bautizar por él, frustraron el designio de Dios para con ellos.
+  cierre: Palabra del Señor.
