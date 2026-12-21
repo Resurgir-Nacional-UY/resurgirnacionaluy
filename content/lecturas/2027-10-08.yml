@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-08'
+celebracion: Viernes de la XXVII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Joel 1, 13-15; 2, 1-2
+  presentacion: Lectura de la profecía de Joel.
+  texto: |-
+    ¡Vístanse de duelo y laméntense, sacerdotes! ¡Giman, servidores del altar! ¡Vengan, pasen la noche vestidos de penitencia, ministros de mi Dios! Porque se ha privado a la Casa de su Dios de ofrenda y libación. Prescriban un ayuno, convoquen a una reunión solemne, congreguen a los ancianos y a todos los habitantes del país, en la Casa del Señor, su Dios, y clamen al Señor. ¡Ah, qué Día! Porque está cerca el Día del Señor, y viene del Devastador como una devastación.
+
+    ¡Toquen la trompeta en Sión, hagan sonar la alarma en mi Montaña santa! ¡Tiemblen todos los habitantes del país, porque llega el Día del Señor, porque está cerca! ¡Día de tinieblas y oscuridad, día nublado y de sombríos nubarrones! Como la aurora que se extiende sobre las montañas, avanza un pueblo numeroso y fuerte como no los hubo jamás, ni lo habrá después de él, hasta en las generaciones más lejanas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 9
+  estrofas: |-
+    Te doy gracias, Señor, de todo corazón
+    y proclamaré todas tus maravillas.
+    Quiero alegrarme y regocijarme en ti,
+    y cantar himnos a tu Nombre, Altísimo.
+
+    Escarmentaste a las naciones,
+    destruiste a los impíos y borraste sus nombres para siempre.
+
+    Los pueblos se han hundido en la fosa que abrieron,
+    su pie quedó atrapado en la red que ocultaron.
+
+    Pero el Señor reina eternamente
+    y establece su trono para el juicio:
+    él gobierna al mundo con justicia
+    y juzga con rectitud a las naciones.
+- tipo: Evangelio
+  cita: Lucas 11, 15-26
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Pero algunos de ellos decían: «Este expulsa a los demonios por el poder de Belzebul, el Príncipe de los demonios». Otros, para ponerlo a prueba, exigían de él un signo que viniera del cielo. Jesús, que conocía sus pensamientos, les dijo: «Un reino donde hay luchas internas va a la ruina y sus casas caen una sobre otra. Si Satanás lucha contra sí mismo, ¿cómo podrá subsistir su reino? Porque –como ustedes dicen– yo expulso a los demonios con el poder de Belzebul.
+
+    Si yo expulso a los demonios con el poder de Belzebul, ¿con qué poder los expulsan los discípulos de ustedes? Por eso, ustedes los tendrán a ellos como jueces. Pero si yo expulso a los demonios con la fuerza del dedo de Dios, quiere decir que el Reino de Dios ha llegado a ustedes. Cuando un hombre fuerte y bien armado hace guardia en su palacio, todas sus posesiones están seguras, pero si viene otro más fuerte que él y lo domina, le quita el arma en la que confiaba y reparte sus bienes.
+
+    El que no está conmigo, está contra mí; y el que no recoge conmigo, desparrama. Cuando el espíritu impuro sale de un hombre, vaga por lugares desiertos en busca de reposo, y al no encontrarlo, piensa: “Volveré a mi casa, de donde salí”. Cuando llega, la encuentra barrida y ordenada. Entonces va a buscar a otros siete espíritus peores que él; entran y se instalan allí. Y al final, ese hombre se encuentra peor que al principio».
+  cierre: Palabra del Señor.

@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-11'
+celebracion: Lunes de la XXVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Juan XXIII, papa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 1, 1-7
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Carta de Pablo, servidor de Jesucristo, llamado el Apóstol, y elegido para anunciar la Buena Noticia de Dios, que él había prometido por medio de sus Profetas en las Sagradas Escrituras, acerca de su Hijo, Jesucristo, nuestro Señor, nacido de la estirpe de David según la carne, y constituido Hijo de Dios con poder según el Espíritu santificador por su resurrección de entre los muertos.
+
+    Por él hemos recibido la gracia y la misión apostólica, a fin de conducir a la obediencia de la fe, para la gloria de su Nombre, a todos los pueblos paganos, entre los cuales se encuentran también ustedes, que han sido llamados por Jesucristo. A todos los que están en Roma, amados de Dios, llamados a ser santos, llegue la gracia y la paz, que proceden de Dios, nuestro Padre, y el Señor Jesucristo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    El Señor manifestó su victoria,
+    reveló su justicia a los ojos de las naciones:
+    se acordó de su amor y su fidelidad
+    en favor del pueblo de Israel.
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+- tipo: Evangelio
+  cita: Lucas 11, 29-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Al ver Jesús que la multitud se apretujaba, comenzó a decir: «Esta es una generación malvada. Pide un signo y no le será dado otro que el de Jonás. Así como Jonás fue un signo para los ninivitas, también el Hijo del hombre lo será para esta generación. El día del Juicio, la Reina del Sur se levantará contra los hombres de esta generación y los condenará, porque ella vino de los confines de la tierra para escuchar la sabiduría de Salomón y aquí hay alguien que es más que Salomón.
+
+    El día del Juicio, los hombres de Nínive se levantarán contra esta generación y la condenarán, porque ellos se convirtieron por la predicación de Jonás y aquí hay alguien que es más que Jonás».
+  cierre: Palabra del Señor.

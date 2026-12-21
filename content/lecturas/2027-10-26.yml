@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-26'
+celebracion: Martes de la XXX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 8, 18-25
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Yo considero que los sufrimientos del tiempo presente no pueden compararse con la gloria futura que se revelará en nosotros. En efecto, toda la creación espera ansiosamente esta revelación de los hijos de Dios. Ella quedó sujeta a la vanidad, no voluntariamente, sino por causa de quien la sometió, pero conservando una esperanza. Porque también la creación será liberada de la esclavitud de la corrupción para participar de la gloriosa libertad de los hijos de Dios.
+
+    Sabemos que la creación entera, hasta el presente, gime y sufre dolores de parto. Y no sólo ella: también nosotros, que poseemos las primicias del Espíritu, gemimos interiormente anhelando que se realice la redención de nuestro cuerpo. Porque solamente en esperanza estamos salvados. Ahora bien, cuando se ve lo que se espera, ya no se espera más: ¿acaso se puede esperar lo que se ve?
+
+    En cambio, si esperamos lo que no vemos, lo esperamos con constancia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 126
+  estrofas: |-
+    Cuando el Señor cambió la suerte de Sión,
+    nos parecía que soñábamos:
+    nuestra boca se llenó de risas
+    y nuestros labios, de canciones.
+
+    Hasta los mismos paganos decían:
+    «¡El Señor hizo por ellos grandes cosas!».
+    ¡Grandes cosas hizo el Señor por nosotros
+    y estamos rebosantes de alegría!
+
+    ¡Cambia, Señor, nuestra suerte
+    como los torrentes del Négueb!
+    Los que siembran entre lágrimas
+    cosecharán entre canciones.
+
+    El sembrador va llorando
+    cuando esparce la semilla,
+    pero vuelve cantando
+    cuando trae las gavillas.
+- tipo: Evangelio
+  cita: Lucas 13, 18-21
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús dijo entonces: «¿A qué se parece el Reino de Dios? ¿Con qué podré compararlo? Se parece a un grano de mostaza que un hombre sembró en su huerta; creció, se convirtió en un arbusto y los pájaros del cielo se cobijaron en sus ramas». Dijo también: «¿Con qué podré comparar el Reino de Dios? Se parece a un poco de levadura que una mujer mezcló con gran cantidad de harina, hasta que fermentó toda la masa».
+  cierre: Palabra del Señor.

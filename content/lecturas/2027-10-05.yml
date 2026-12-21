@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-05'
+celebracion: Martes de la XXVII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Faustina Kowalska, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jonás 3, 1-10
+  presentacion: Lectura de la profecía de Jonás.
+  texto: |-
+    La palabra del Señor fue dirigida por segunda vez a Jonás, en estos términos: «Parte ahora mismo para Nínive, la gran ciudad, y anúnciale el mensaje que yo te indicaré». Jonás partió para Nínive, conforme a la palabra del Señor. Nínive era una ciudad enormemente grande: se necesitaban tres días para recorrerla. Jonás comenzó a internarse en la ciudad y caminó durante todo un día, proclamando: «Dentro de cuarenta días, Nínive será destruida».
+
+    Los ninivitas creyeron en Dios, decretaron un ayuno y se vistieron con ropa de penitencia, desde el más grande hasta el más pequeño. Cuando la noticia llegó al rey de Nínive, este se levantó de su trono, se quitó su vestidura real, se vistió con ropa de penitencia y se sentó sobre ceniza. Además, mandó proclamar en Nínive el siguiente anuncio: «Por decreto del rey y de sus funcionarios, ningún hombre ni animal, ni el ganado mayor ni el menor, deberán probar bocado: no pasten ni beban agua; vístanse con ropa de penitencia hombres y animales; clamen a Dios con todas sus fuerzas y conviértase cada uno de su mala conducta y de la violencia que hay en sus manos.
+
+    Tal vez Dios se vuelva atrás y se arrepienta, y aplaque el ardor de su ira, de manera que no perezcamos». Al ver todo lo que los ninivitas hacían para convertirse de su mala conducta, Dios se arrepintió de las amenazas que les había hecho y no las cumplió.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 130
+  estrofas: |-
+    Desde lo más profundo te invoco, Señor;
+    ¡Señor, oye mi voz!
+    Estén tus oídos atentos
+    al clamor de mi plegaria.
+
+    Si tienes en cuenta las culpas, Señor,
+    ¿quién podrá subsistir?
+    Pero en ti se encuentra el perdón,
+    para que seas temido.
+
+    Espere Israel al Señor,
+    porque en él se encuentra la misericordia
+    y la redención en abundancia:
+    él redimirá a Israel
+    de todos sus pecados.
+- tipo: Evangelio
+  cita: Lucas 10, 38-42
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras iban caminando, Jesús entró en un pueblo, y una mujer que se llamaba Marta lo recibió en su casa. Tenía una hermana llamada María, que, sentada a los pies del Señor, escuchaba su Palabra. Marta, que estaba muy ocupada con los quehaceres de la casa, dijo a Jesús: «Señor, ¿no te importa que mi hermana me deje sola con todo el trabajo? Dile que me ayude». Pero el Señor le respondió: «Marta, Marta, te inquietas y te agitas por muchas cosas, y sin embargo, pocas cosas, o más bien, una sola es necesaria. María eligió la mejor parte, que no le será quitada».
+  cierre: Palabra del Señor.

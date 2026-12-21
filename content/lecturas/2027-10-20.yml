@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-20'
+celebracion: Miércoles de la XXIX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 6, 12-18
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    No permitan que el pecado reine en sus cuerpos mortales, obedeciendo a sus bajos deseos. Ni hagan de sus miembros instrumentos de injusticia al servicio del pecado, sino ofrézcanse ustedes mismos a Dios, como quienes han pasado de la muerte a la Vida, y hagan de sus miembros instrumentos de justicia al servicio de Dios. Que el pecado no tenga más dominio sobre ustedes, ya que no están sometidos a la Ley, sino a la gracia.
+
+    ¿Entonces qué? ¿Vamos a pecar porque no estamos sometidos a la Ley sino a la gracia? ¡De ninguna manera! ¿No saben que al someterse a alguien como esclavos para obedecerle, se hacen esclavos de aquel a quien obedecen, sea del pecado, que conduce a la muerte, sea de la obediencia que conduce a la justicia? Pero gracias a Dios, ustedes, después de haber sido esclavos del pecado, han obedecido de corazón a la regla de doctrina, a la cual fueron confiados, y ahora, liberados del pecado, han llegado a ser servidores de la justicia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 124
+  estrofas: |-
+    Si el Señor no hubiera estado de nuestra parte
+    –que lo diga Israel–,
+    si el Señor no hubiera estado de nuestra parte,
+    cuando los hombres se alzaron contra nosotros,
+    nos habrían devorado vivos
+    cuando ardió su furor contra nosotros.
+
+    Las aguas nos habrían inundado,
+    un torrente nos habría sumergido,
+    nos habrían sumergido las aguas turbulentas.
+    ¡Bendito sea el Señor,
+    que no nos entregó como presa de sus dientes!
+
+    Nuestra vida se salvó como un pájaro
+    de la trampa del cazador:
+    la trampa se rompió y nosotros escapamos.
+    Nuestra ayuda está en el nombre del Señor,
+    que hizo el cielo y la tierra.
+- tipo: Evangelio
+  cita: Lucas 12, 39-48
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Entiéndalo bien: si el dueño de casa supiera a qué hora va a llegar el ladrón, no dejaría perforar las paredes de su casa. Ustedes también estén preparados, porque el Hijo del hombre llegará a la hora menos pensada». Pedro preguntó entonces: «Señor, ¿esta parábola la dices para nosotros o para todos?». El Señor le dijo: «¿Cuál es el administrador fiel y previsor, a quien el Señor pondrá al frente de su personal para distribuirle la ración de trigo en el momento oportuno?
+
+    ¡Feliz aquel a quien su señor, al llegar, encuentra ocupado en este trabajo! Les aseguro que lo hará administrador de todos sus bienes. Pero si este servidor piensa: “Mi señor tardará en llegar”, y se dedica a golpear a los servidores y a las sirvientas, y se pone a comer, a beber y a emborracharse, su señor llegará el día y la hora menos pensada, lo castigará y le hará correr la misma suerte que los infieles.
+
+    El servidor que, conociendo la voluntad de su señor, no tuvo las cosas preparadas y no obró conforme a lo que él había dispuesto, recibirá un castigo severo. Pero aquel que sin saberlo, se hizo también culpable, será castigado menos severamente. Al que se le dio mucho, se le pedirá mucho; y al que se le confió mucho, se le reclamará mucho más».
+  cierre: Palabra del Señor.

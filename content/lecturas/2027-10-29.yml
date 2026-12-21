@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-29'
+celebracion: Viernes de la XXX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 9, 1-5
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Digo la verdad en Cristo, no miento, y mi conciencia me lo atestigua en el Espíritu Santo. Siento una gran tristeza y un dolor constante en mi corazón. Yo mismo desearía ser maldito, separado de Cristo, en favor de mis hermanos, los de mi propia raza. Ellos son israelitas: a ellos pertenecen la adopción filial, la gloria, las alianzas, la legislación, el culto y las promesas. A ellos pertenecen también los patriarcas, y de ellos desciende Cristo según su condición humana, el cual está por encima de todo, Dios bendito eternamente. Amén.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 147
+  estrofas: |-
+    ¡Glorifica al Señor, Jerusalén,
+    alaba a tu Dios, Sión!
+    Él reforzó los cerrojos de tus puertas
+    y bendijo a tus hijos dentro de ti.
+
+    Él asegura la paz en tus fronteras
+    y te sacia con lo mejor del trigo.
+    Envía su mensaje a la tierra,
+    su palabra corre velozmente.
+
+    Revela su palabra a Jacob,
+    sus preceptos y mandatos a Israel:
+    a ningún otro pueblo trató así
+    ni le dio a conocer sus mandamientos.
+- tipo: Evangelio
+  cita: Lucas 14, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un sábado, Jesús entró a comer en casa de uno de los principales fariseos. Ellos lo observaban atentamente. Delante de él había un hombre enfermo de hidropesía. Jesús preguntó a los doctores de la Ley y a los fariseos: «¿Está permitido curar en sábado o no?». Pero ellos guardaron silencio. Entonces Jesús tomó de la mano al enfermo, lo curó y lo despidió. Y volviéndose hacia ellos, les dijo: «Si a alguno de ustedes se le cae en un pozo su hijo o su buey, ¿acaso no lo saca en seguida, aunque sea sábado?».
+
+    A esto no pudieron responder nada.
+  cierre: Palabra del Señor.

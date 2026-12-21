@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-10-22'
+celebracion: Viernes de la XXIX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Juan Pablo II, papa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 7, 18-25a
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Porque sé que nada bueno hay en mí, es decir, en mi carne. En efecto, el deseo de hacer el bien está a mi alcance, pero no el realizarlo. Y así, no hago el bien que quiero, sino el mal que no quiero. Pero cuando hago lo que no quiero, no soy yo quien lo hace, sino el pecado que reside en mí. De esa manera, vengo a descubrir esta ley: queriendo hacer el bien, se me presenta el mal.
+
+    Porque de acuerdo con el hombre interior, me complazco en la Ley de Dios, pero observo que hay en mis miembros otra ley que lucha contra la ley de mi razón y me ata a la ley del pecado que está en mis miembros. ¡Ay de mí! ¿Quién podrá librarme de este cuerpo que me lleva a la muerte? ¡Gracias a Dios, por Jesucristo, nuestro Señor!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Enséñame la discreción y la sabiduría,
+    porque confío en tus mandamientos.
+
+    Tú eres bueno y haces el bien:
+    enséñame tus mandamientos.
+
+    Que tu misericordia me consuele,
+    de acuerdo con la promesa que me hiciste.
+
+    Que llegue hasta mí tu compasión,
+    y viviré porque tu ley es toda mi alegría.
+
+    Nunca me olvidaré de tus preceptos:
+    por medio de ellos, me has dado la vida.
+
+    Sálvame, porque yo te pertenezco
+    y busco tus preceptos.
+- tipo: Evangelio
+  cita: Lucas 12, 54-59
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Dijo también a la multitud: «Cuando ven que una nube se levanta en occidente, ustedes dicen en seguida que va a llover, y así sucede. Y cuando sopla viento del sur, dicen que hará calor, y así sucede. ¡Hipócritas! Ustedes saben discernir el aspecto de la tierra y del cielo; ¿cómo entonces no saben discernir el tiempo presente? ¿Por qué no juzgan ustedes mismos lo que es justo? Cuando vas con tu adversario a presentarte ante el magistrado, trata de llegar a un acuerdo con él en el camino, no sea que el adversario te lleve ante el juez, y el juez te entregue al guardia, y este te ponga en la cárcel.
+
+    Te aseguro que no saldrás de allí hasta que hayas pagado el último centavo».
+  cierre: Palabra del Señor.
