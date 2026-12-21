@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-12'
+celebracion: Sábado de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Juana Francisca de Chantal, religiosa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Habacuc 1, 12 – 2, 4
+  presentacion: Lectura de la profecía de Habacuc.
+  texto: |-
+    ¿No eres tú, Señor, desde los tiempos antiguos, mi Dios, mi Santo, que no muere jamás? Tú, Señor, pusiste a ese pueblo para hacer justicia, tú, mi Roca, lo estableciste para castigar. Tus ojos son demasiado puros para mirar el mal y no puedes contemplar la opresión. ¿Por qué, entonces, contemplas a los traidores y callas cuando el impío devora a uno más que él? ¡Tú tratas a los hombres como a los peces del mar, como a reptiles, que no tienen jefe!
+
+    ¡El los pesca a todos con el anzuelo, los barre y los recoge con sus redes! Por eso se alegra y se regocija, y ofrece sacrificios e incienso a sus redes, porque gracias a ellas su porción es abundantes y sus manjares, suculentos. ¿Vaciará sus redes sin cesar, masacrando a los pueblos sin compasión? Me pondré en mi puesto de guardia y me apostaré sobre el muro; vigilaré para ver qué me dice el Señor, y qué responde a mi reproche.
+
+    El Señor me respondió y dijo: Escribe la visión, grábala sobre unas tablas para que se la pueda leer de corrido. Porque la visión aguarda el momento fijado, ansía llegar a término y no fallará; si parece que se demora, espérala, porque vendrá seguramente, y no tardará. El que no tiene el alma recta, sucumbirá, pero el justo vivirá por su fidelidad.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 9
+  estrofas: |-
+    Pero el Señor reina eternamente
+    y establece su trono para el juicio:
+    él gobierna al mundo con justicia
+    y juzga con rectitud a las naciones.
+
+    El Señor es un baluarte para el oprimido,
+    un baluarte en los momentos de peligro.
+    ¡Confíen en ti los que veneran tu Nombre,
+    porque tú no abandonas a los que te buscan!
+
+    Canten al Señor, que reina en Sión,
+    proclamen entre los pueblos sus proezas.
+    Porque él pide cuenta de la sangre,
+    se acuerda de los pobres y no olvida su clamor.
+- tipo: Evangelio
+  cita: Mateo 17, 14-20
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando se reunieron con la multitud se le acercó un hombre y, cayendo de rodillas, le dijo: «Señor, ten piedad de mi hijo, que es epiléptico y está muy mal: frecuentemente cae en el fuego y también en el agua. Yo lo llevé a tus discípulos, pero no lo pudieron curar». Jesús respondió: «¡Generación incrédula y perversa! ¿Hasta cuándo estaré con ustedes? ¿Hasta cuándo tendré que soportarlos? Tráiganmelo aquí».
+
+    Jesús increpó al demonio, y este salió del niño, que desde aquel momento, quedó curado. Los discípulos se acercaron entonces a Jesús y le preguntaron en privado: «¿Por qué nosotros no pudimos expulsarlo?». «Porque ustedes tienen poca fe –les dijo–. Les aseguro que si tuvieran fe del tamaño de un grano de mostaza, dirían a esta montaña: “Trasládate de aquí a allá”, y la montaña se trasladaría; y nada sería imposible para ustedes».
+  cierre: Palabra del Señor.

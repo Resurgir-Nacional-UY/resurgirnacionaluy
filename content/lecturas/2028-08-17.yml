@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-17'
+celebracion: Jueves de la XIX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 12, 1-12
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    La palabra del Señor me llegó en estos términos: Hijo de hombre, tú habitas en medio de un pueblo rebelde: ellos tienen ojos para ver, pro no ven, tienen oídos para oír, pero no oyen, porque son un pueblo rebelde. En cuanto a ti, hijo de hombre, prepara tu equipaje como si tu vieras que ir al exilio, y parte en pleno día, a la vista de ellos. Emigrarás del lugar donde te encuentras hacia otro lugar, a la vista de ellos: tal vez así comprendan que son un pueblo rebelde.
+
+    Sacarás tu equipaje en pleno día, a la vista de ellos, y saldrás por la tarde, también a la vista de ellos, como salen los deportados. Abrirás un boquete en el muro y saldrás por él, a la vista de ellos. Cargarás el equipaje sobre tus espaldas y saldrás cuando sea de noche, cubriéndote el rostro para no ver el país, porque yo te he convertido en un presagio para el pueblo de Israel.
+
+    Yo hice exactamente lo que se me había ordenado: saqué mi equipaje en pleno día como quien parte para el exilio, y por la tarde abrí un boquete en el muro con la mano. Salí cuando estaba oscuro y cargué el equipaje sobre mis espaldas, a la vista de ellos. A la mañana, la palabra del Señor me llegó en estos términos: Hijo de hombre, ¿no te ha preguntado la casa de Israel, ese pueblo rebelde, qué es lo que estás haciendo?
+
+    Diles: Así habla el Señor: Este oráculo se refiere al príncipe que está en Jerusalén y a todo el pueblo de Israel que vive en medio de ella. Diles también: Yo soy un presagio para ustedes. Lo mismo que yo hice se hará con ellos: serán deportados e irán al exilio. El príncipe que está en medio de ellos cargará el equipaje sobre sus espaldas durante la noche, y saldrá por el boquete que abrirán en el muro para hacerlo salir; y él se cubrirá el rostro, para no ver el país.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 78
+  estrofas: |-
+    Pero ellos tentaron e irritaron a Dios,
+    no observaron los preceptos del Altísimo;
+    desertaron y fueron traidores como sus padres,
+    se desviaron como un arco fallido.
+
+    Lo afligieron con sus lugares de culto,
+    le provocaron celos con sus ídolos:
+    Dios lo advirtió y se llenó de indignación,
+    y rechazó duramente a Israel.
+
+    Entregó su Fortaleza al cautiverio,
+    su Arca gloriosa en manos del enemigo
+    Entregó su pueblo a la espada,
+    se enfureció contra su herencia.
+- tipo: Evangelio
+  cita: Mateo 18, 21 – 19, 1
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces se adelantó Pedro y le dijo: «Señor, ¿cuántas veces tendré que perdonar a mi hermano las ofensas que me haga? ¿Hasta siete veces?». Jesús le respondió: «No te digo hasta siete veces, sino hasta setenta veces siete. Por eso, el Reino de los Cielos se parece a un rey que quiso arreglar las cuentas con sus servidores. Comenzada la tarea, le presentaron a uno que debía diez mil talentos.
+
+    Como no podía pagar, el rey mandó que fuera vendido junto con su mujer, sus hijos y todo lo que tenía, para saldar la deuda. El servidor se arrojó a sus pies, diciéndole: “Señor, dame un plazo y te pagaré todo”. El rey se compadeció, lo dejó ir y, además, le perdonó la deuda. Al salir, este servidor encontró a uno de sus compañeros que le debía cien denarios y, tomándolo del cuello hasta ahogarlo, le dijo: “Págame lo que me debes”.
+
+    El otro se arrojó a sus pies y le suplicó: “Dame un plazo y te pagaré la deuda”. Pero él no quiso, sino que lo hizo poner en la cárcel hasta que pagara lo que debía. Los demás servidores, al ver lo que había sucedido, se apenaron mucho y fueron a contarlo a su señor. Este lo mandó llamar y le dijo: “¡Miserable! Me suplicaste, y te perdoné la deuda. ¿No debías también tú tener compasión de tu compañero, como yo me compadecí de ti?”.
+
+    E indignado, el rey lo entregó en manos de los verdugos hasta que pagara todo lo que debía. Lo mismo hará también mi Padre celestial con ustedes, si no perdonan de corazón a sus hermanos». Cuando Jesús terminó de decir estas palabras, dejó la Galilea y fue al territorio de Judea, más allá del Jordán.
+  cierre: Palabra del Señor.

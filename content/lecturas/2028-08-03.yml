@@ -1,0 +1,42 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-03'
+celebracion: Jueves de la XVII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 18, 1-6
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Palabra que llegó a Jeremías de parte del Señor, en estos términos: «Baja ahora mismo al taller del alfarero, y allí te haré oír mis palabras». Yo bajé al taller del alfarero, mientras el trabajaba en el torno. Y cuando la vasija que estaba haciendo le salía mal, como suele pasar con la arcilla en manos del alfarero, él volvía a hacer otra, según le parecía mejor. Entonces la palabra del Señor me llego en estos términos: ¿No puedo yo tratarlos a ustedes, casa de Israel, como ese alfarero? –oráculo del Señor–. Sí, como la arcilla en la mano del alfarero, así están ustedes en mi mano, casa de Israel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 146
+  estrofas: |-
+    Alabaré al Señor toda mi vida;
+    mientras yo exista, cantaré a mi Dios.
+
+    No confíen en los poderosos,
+    en simples mortales, que no pueden salvar:
+    cuando expiran, vuelven al polvo,
+    y entonces se esfuman sus proyectos.
+
+    Feliz el que se apoya en el Dios de Jacob
+    y pone su esperanza en el Señor, su Dios:
+    él hizo el cielo y la tierra,
+    el mar y todo lo que hay en ellos.
+    El mantiene su fidelidad para siempre.
+- tipo: Evangelio
+  cita: Mateo 13, 47-53
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo a sus discípulos: «El Reino de los Cielos se parece también a una red que se echa al mar y recoge toda clase de peces. Cuando está llena, los pescadores la sacan a la orilla y, sentándose, recogen lo bueno en canastas y tiran lo que no sirve. Así sucederá al fin del mundo: vendrán los ángeles y separarán a los malos de entre los justos, para arrojarlos en el horno ardiente. Allí habrá llanto y rechinar de dientes.
+
+    ¿Comprendieron todo esto?». «Sí», le respondieron. Entonces agregó: «Todo escriba convertido en discípulo del Reino de los Cielos se parece a un dueño de casa que saca de sus reservas lo nuevo y lo viejo». Cuando Jesús terminó estas parábolas se alejó de allí.
+  cierre: Palabra del Señor.

@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-25'
+celebracion: Viernes de la XX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Luis de Francia y San José de Calasanz, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 37, 1-14
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    La mano del Señor se posó sobre mí, y el Señor me sacó afuera por medio de su espíritu y me puso en el valle, que estaba lleno de huesos. Luego me hizo pasar a través de ellos en todas las direcciones, y vi que los huesos tendidos en el valle eran muy numerosos y estaban resecos. El Señor me dijo: «Hijo de hombre, ¿podrán revivir estos huesos?». Yo respondí: «Tú lo sabes, Señor».
+
+    Él me dijo: «Profetiza sobre estos huesos, diciéndoles: Huesos secos, escuchen la palabra del Señor. Así habla el Señor a estos huesos: Yo voy a hacer que un espíritu penetre en ustedes, y vivirán. Pondré nervios en ustedes, haré crecer carne sobre ustedes, los recubriré de piel, les infundiré un espíritu, y vivirán. Así sabrán que yo soy el Señor». Yo profeticé como se me había ordenado, y mientras profetizaba, se produjo un temblor, y los huesos se juntaron unos con otros.
+
+    Al mirar, vi que los huesos se cubrían de nervios, que brotaba la carne y se recubrían de piel, pero no había espíritu en ellos. Entonces el Señor me dijo: «Convoca proféticamente al espíritu, profetiza, hijo de hombre, tú dirás al espíritu: Así habla el Señor: Ven, espíritu, ven de los cuatro vientos, y sopla sobre estos muertos para que revivan». Yo profeticé como él me lo había ordenado, y el espíritu penetró en ellos. Así revivieron y se incorporaron sobre sus pies. Era un ejército inmenso.
+
+    Luego el Señor me dijo: «Hijo de hombre, estos huesos son toda la casa de Israel. Ellos dicen: “Se han secado nuestros huesos y se ha desvanecido nuestra esperanza. ¡Estamos perdidos!”. Por eso, profetiza diciéndoles: Así habla el Señor: Yo voy a abrir las tumbas de ustedes, los haré salir de ellas, y los haré volver, pueblo mío, a la tierra de Israel. Y cuando abra sus tumbas y los haga salir de ellas, ustedes, mi pueblo, sabrán que yo soy el Señor.
+
+    Yo pondré mi espíritu en ustedes, y vivirán; los estableceré de nuevo en su propio suelo, y así sabrán que yo, el Señor, lo he dicho y lo haré –oráculo del Señor–».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 107
+  estrofas: |-
+    Que lo digan los redimidos por el Señor,
+    los que él rescató del poder del enemigo
+    y congregó de todas las regiones:
+    del norte y del sur, del oriente y el occidente;
+
+    Los que iban errantes por el desierto solitario,
+    sin hallar el camino hacia un lugar habitable.
+    Estaban hambrientos, tenían sed
+    y ya les faltaba el aliento;
+
+    Pero en la angustia invocaron al Señor,
+    y él los libró de sus tribulaciones:
+    los llevó por el camino recto,
+    y así llegaron a un lugar habitable.
+
+    Den gracias al Señor por su misericordia
+    y por sus maravillas en favor de los hombres,
+    porque él sació a los que sufrían sed
+    y colmó de bienes a los hambrientos.
+- tipo: Evangelio
+  cita: Mateo 22, 34-40
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando los fariseos se enteraron de que Jesús había hecho callar a los saduceos, se reunieron en ese lugar, y uno de ellos, que era doctor de la Ley, le preguntó para ponerlo a prueba: «Maestro, ¿cuál es el mandamiento más grande de la Ley?». Jesús le respondió: «Amarás al Señor, tu Dios, con todo tu corazón, con toda tu alma y con todo tu espíritu. Este es el más grande y el primer mandamiento.
+
+    El segundo es semejante al primero: “Amarás a tu prójimo como a ti mismo”. De estos dos mandamientos dependen toda la Ley y los Profetas».
+  cierre: Palabra del Señor.

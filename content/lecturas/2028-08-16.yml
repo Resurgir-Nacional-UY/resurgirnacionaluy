@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-16'
+celebracion: Miércoles de la XIX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Esteban de Hungría'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 9, 1-7; 10, 18-22
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Él gritó fuertemente a mis oídos: «Acérquense, Castigos de la ciudad, cada uno con su instrumento de exterminio en la mano». Entonces llegaron seis hombres del lado de la puerta superior que mira hacia el norte, cada uno con su instrumento de destrucción en la mano. En medio de ellos había un hombre vestido de lino, con la cartera de escriba en la cintura. Todos entraron y se detuvieron delante del altar de bronce.
+
+    La gloria del Dios de Israel se levantó de encima de los querubines sobre los cuales estaba, se dirigió hacia el umbral de la Casa, y llamó al hombre vestido de lino que tenía la cartera de escriba en la cintura. El Señor le dijo: «Recorre toda la ciudad de Jerusalén y marca con una T la frente de los hombres que gimen y se lamentan por todas las abominaciones que se cometen en medio de ella».
+
+    Luego oí que les decía a los otros: «Recorran la ciudad detrás de él, hieran sin una mirada de piedad y sin tener compasión. Maten y exterminen a todos, ancianos, jóvenes, niños y mujeres, pero no se acerquen a ninguno que este marcado con la T. Comiencen por mi Santuario». Y comenzaron por los ancianos que estaban delante de la Casa. Después dijo: «Contaminen la Casa y llenen de víctimas los atrios, luego salgan y golpeen en la ciudad».
+
+    La gloria del Señor salió de encima del umbral de la Casa y se detuvo sobre los querubines. Al salir, los querubines desplegaron sus alas y se elevaron del suelo, ante mis propios ojos, y las ruedas lo hicieron al mismo tiempo. Ellos se detuvieron a la entrada de la puerta oriental de la Casa de Señor, y la gloria del Dios de Israel estaba sobre ellos, en lo alto. Eran los seres vivientes que yo había visto debajo del Dios de Israel a orillas del río Quebar, y reconocí que eran querubines.
+
+    Cada uno tenía cuatro rostros y cuatro alas, y una especie de manos de hombre debajo de sus alas. En cuanto a la forma de sus rostros, era la misma que yo había visto en una visión a orillas del río Quebar. Cada uno avanzaba derecho hacia adelante.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 113
+  estrofas: |-
+    Alaben, servidores del Señor,
+    alaben el nombre del Señor.
+    Bendito sea el nombre del Señor,
+    desde ahora y para siempre.
+
+    Desde la salida del sol hasta su ocaso,
+    sea alabado el nombre del Señor.
+    El Señor está sobre todas las naciones,
+    su gloria se eleva sobre el cielo.
+
+    ¿Quién es como el Señor, nuestro Dios,
+    que tiene su morada en las alturas,
+    y se inclina para contemplar
+    el cielo y la tierra?
+- tipo: Evangelio
+  cita: Mateo 18, 15-20
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Si tu hermano peca, ve y corrígelo en privado. Si te escucha, habrás ganado a tu hermano. Si no te escucha, busca una o dos personas más, para que el asunto se decida por la declaración de dos o tres testigos. Si se niega a hacerles caso, dilo a la comunidad. Y si tampoco quiere escuchar a la comunidad, considéralo como pagano o publicano. Les aseguro que todo lo que ustedes aten en la tierra, quedará atado en el cielo, y lo que desaten en la tierra, quedará desatado en el cielo.
+
+    También les aseguro que si dos de ustedes se unen en la tierra para pedir algo, mi Padre que está en el cielo se lo concederá. Porque donde hay dos o tres reunidos en mi Nombre, yo estoy presente en medio de ellos.
+  cierre: Palabra del Señor.

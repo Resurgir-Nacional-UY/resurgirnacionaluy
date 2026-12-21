@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-01'
+celebracion: Martes de la XVII semana del Tiempo Ordinario
+santo: 'Memoria: San Alfonso María de Ligorio, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 14, 17-22
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Tú les dirás esta palabra: Que mis ojos se deshagan en lágrimas, día y noche, sin cesar, porque la virgen hija de mi pueblo ha sufrido un gran quebranto, una llaga incurable. Si salgo al campo abierto, veo las víctimas de la espada; si entro en la ciudad, veo los sufrimientos del hambre. Sí, hasta el profeta y el sacerdote recorren el país y no logran comprender. ¿Has rechazado del todo a Judá? ¿Estás disgustado con Sión? ¿Por qué nos has herido sin remedio? Se esperaba la paz, ¡y no hay nada bueno!, el tiempo de la curación, ¡y sobrevino el espanto!
+
+    Reconocemos, Señor, nuestra maldad, la iniquidad de nuestros padres, porque hemos pecado contra ti. A causa de tu Nombre, no desprecie, no envilezcas el trono de tu Gloria: ¡acuérdate, no rompas tu Alianza con nosotros! Entre los ídolos de las naciones, ¿hay alguien que haga llover? ¿Es el cielo el que envía los chaparrones? ¿No eres tú, Señor, nuestro Dios? Nosotros esperamos en ti, porque eres tú el que has hecho todo esto.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 79
+  estrofas: |-
+    No recuerdes para nuestro mal
+    las culpas de otros tiempos;
+    compadécete pronto de nosotros,
+    porque estamos totalmente abatidos.
+
+    Ayúdanos, Dios salvador nuestro,
+    por el honor de tu Nombre;
+    líbranos y perdona nuestros pecados,
+    a causa de tu Nombre.
+
+    Llegue hasta tu presencia el lamento de los cautivos,
+    preserva con tu brazo poderoso
+    a los que están condenados a muerte.
+    Y nosotros, que somos tu pueblo
+    y las ovejas de tu rebaño,
+    te daremos gracias para siempre,
+    y cantaremos tus alabanzas
+    por todas las generaciones.
+- tipo: Evangelio
+  cita: Mateo 13, 36-43
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces, dejando a la multitud, Jesús regresó a la casa; sus discípulos se acercaron y le dijeron: «Explícanos la parábola de la cizaña en el campo». Él les respondió: «El que siembra la buena semilla es el Hijo del hombre; el campo es el mundo; la buena semilla son los que pertenecen al Reino; la cizaña son los que pertenecen al Maligno, y el enemigo que la siembra es el demonio; la cosecha es el fin del mundo y los cosechadores son los ángeles.
+
+    Así como se arranca la cizaña y se la quema en el fuego, de la misma manera sucederá al fin del mundo. El Hijo del hombre enviará a sus ángeles, y estos quitarán de su Reino todos los escándalos y a los que hicieron el mal, y los arrojarán en el horno ardiente: allí habrá llanto y rechinar de dientes. Entonces los justos resplandecerán como el sol en el Reino de su Padre. ¡El que tenga oídos, que oiga!»
+  cierre: Palabra del Señor.

@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-19'
+celebracion: Sábado de la XIX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Juan Eudes, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 18, 1-10. 13b. 30-32
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    La palabra del Señor me llegó en estos términos: ¿Por qué andan repitiendo este refrán en la tierra de Israel: «Los padres comieron uva verde, y los hijos sufren la dentera»? Juro por mi vida –oráculo del Señor– que ustedes nunca más dirán este refrán en Israel. Porque todas las vidas me pertenecen, tanto la del padre como la del hijo: la persona que peca, esa morirá. Si un hombre es justo y practica el derecho y la justicia; si no participa de las comidas sagradas en las montañas y no levanta sus ojos hacia los ídolos de la casa de Israel; si no deshonra a la mujer de su prójimo y no se acerca a una mujer en los días de su menstruación; si no oprime a nadie, si devuelve la prenda al deudor y no quita nada por la fuerza; si da su pan al hambriento y viste al desnudo; si no presta con usura ni cobra intereses; si aparta su mano de la injusticia y juzga imparcialmente en los litigios; si camina según mis preceptos y observa mis leyes, obrando con fidelidad, ese hombre es justo y seguramente vivirá –oráculo del Señor–.
+
+    Pero si engendra un hijo ladrón y sanguinario, que hace alguna de esas cosas, Este hijo no vivirá. A causa de todas las abominaciones que cometió, morirá irremediablemente, y su sangre recaerá sobre él. Por eso, casa de Israel, yo los juzgaré a cada uno de ustedes según su conducta –oráculo del Señor–. Conviértanse y apártense de todas sus rebeldías, de manera que nada los haga caer en el pecado.
+
+    Arrojen lejos de ustedes todas las rebeldías que han cometido contra mí y háganse un corazón nuevo y un espíritu nuevo. ¿Por qué quieres morir, casa de Israel? Yo no deseo la muerte de nadie –oráculo del Señor–. Conviértanse, entonces, y vivirán.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    yo enseñaré tu camino a los impíos
+    y los pecadores volverán a ti.
+
+    Los sacrificios no te satisfacen;
+    si ofrezco un holocausto, no lo aceptas:
+    mi sacrificio es un espíritu contrito,
+    tú no desprecias el corazón contrito y humillado.
+- tipo: Evangelio
+  cita: Mateo 19, 13-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Le trajeron entonces a unos niños para que les impusiera las manos y orara sobre ellos. Los discípulos los reprendieron, pero Jesús les dijo: «Dejen a los niños, y no les impidan que vengan a mí, porque el Reino de los Cielos pertenece a los que son como ellos». Y después de haberles impuesto las manos, se fue de allí.
+  cierre: Palabra del Señor.

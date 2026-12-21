@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-08-22'
+celebracion: Martes de la XX semana del Tiempo Ordinario
+santo: 'Memoria: Nuestra Señora María Reina'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 28, 1-10
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    La palabra del Señor me llegó en estos términos: Hijo de hombre, di al príncipe de Tiro: Así habla el Señor: Tu corazón se llenó de arrogancia y dijiste: «Yo soy un dios; estoy sentado en un trono divino, en el corazón de los mares». ¡Tú, que eres un hombre y no un dios, te has considerado igual a un dios! Sí, eres más sabio que Daniel: ningún secreto te supera. Con tu sabiduría y tu inteligencia, te has hecho una fortuna, acumulaste oro y plata en tus tesoros.
+
+    Por tu gran habilidad para el comercio fuiste acrecentando tu fortuna, y tu corazón se llenó de arrogancia a causa de tantas riquezas. Por eso, así habla el Señor: Porque te has considerado igual a un dios, yo traigo contra ti gente extranjera, las más feroces de las naciones: ellos desenvainarán la espada contra tu bella sabiduría, y profanarán tu esplendor. Te precipitarán en la Fosa y morirás de muerte violenta en el corazón de los mares.
+
+    ¿Te atreverás a decir: «Yo soy un dios», delante de tus verdugos? Serás un hombre, no un dios, en manos de los que te traspasen. Tendrás la muerte de los incircuncisos, en manos de extranjeros, porque yo he hablado –oráculo del Señor–.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Deuteronomio 32
+  estrofas: |-
+    Yo me propuse reducirlos a polvo y borrar su recuerdo de entre los hombres,
+    pero temí que sus enemigos se jactaran, que cayeran en el error y dijeran: «Nuestra mano ha prevalecido, no es el Señor el que hizo todo esto».
+
+    Porque esa gente ha perdido el juicio y carece de inteligencia.
+
+    ¿Cómo podría uno solo desbandar a mil y dos, poner en fuga a diez mil, si su Roca no los hubiera vendido y el Señor no los hubiera entregado?
+
+    Sí, el Señor hará justicia con su pueblo y tendrá compasión de sus servidores. Cuando vea que sus manos flaquean y ya no quedan esclavos ni hombres libres.
+- tipo: Evangelio
+  cita: Mateo 19, 23-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo entonces a sus discípulos: «Les aseguro que difícilmente un rico entrará en el Reino de los Cielos. Sí, les repito, es más fácil que un camello pase por el ojo de una aguja, que un rico entre en el Reino de los Cielos». Los discípulos quedaron muy sorprendidos al oír esto y dijeron: «Entonces, ¿quién podrá salvarse?». Jesús, fijando en ellos su mirada, les dijo: «Para los hombres esto es imposible, pero para Dios todo es posible».
+
+    Pedro, tomando la palabra, dijo: «Tú sabes que nosotros lo hemos dejado todo y te hemos seguido. ¿Qué nos tocará a nosotros?». Jesús les respondió: «Les aseguro que en la regeneración del mundo, cuando el Hijo del hombre se siente en su trono de gloria, ustedes, que me han seguido, también se sentarán en doce tronos, para juzgar a las doce tribus de Israel. Y el que a causa de mi Nombre deje casa, hermanos o hermanas, padre, madre, hijos o campos, recibirá cien veces más y obtendrá como herencia la Vida eterna.
+
+    Muchos de los primeros serán los últimos, y muchos de los últimos serán los primeros».
+  cierre: Palabra del Señor.
