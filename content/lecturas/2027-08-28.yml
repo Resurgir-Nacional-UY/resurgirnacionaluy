@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-28'
+celebracion: Sábado de la XXI semana del Tiempo Ordinario
+santo: 'Memoria: San Agustín, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Tesalonicenses 4, 9-11
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Acerca del amor fraterno, no es necesario que les escriba, porque Dios mismo les ha enseñado a amarse los unos a los otros, y así lo están haciendo con todos los hermanos de Macedonia. Pero yo los exhorto, hermanos, a hacer mayores progresos todavía. Que sea cuestión de honor para ustedes vivir en paz, cumpliendo cada uno sus obligaciones y trabajando con sus manos, de acuerdo con mis directivas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    Resuene el mar y todo lo que hay en él,
+    el mundo y todos sus habitantes;
+    aplaudan las corrientes del océano,
+    griten de gozo las montañas al unísono.
+
+    Griten de gozo delante del Señor,
+    porque él viene a gobernar la tierra;
+    él gobernará al mundo con justicia,
+    y a los pueblos con rectitud.
+- tipo: Evangelio
+  cita: Mateo 25, 14-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    El Reino de los Cielos es también como un hombre que, al salir de viaje, llamó a sus servidores y les confió sus bienes. A uno le dio cinco talentos, a otro dos, y uno solo a un tercero, a cada uno según su capacidad; y después partió. En seguida, el que había recibido cinco talentos, fue a negociar con ellos y ganó otros cinco. De la misma manera, el que recibió dos, ganó otros dos, pero el que recibió uno solo, hizo un pozo y enterró el dinero de su señor.
+
+    Después de un largo tiempo, llegó el señor y arregló las cuentas con sus servidores. El que había recibido los cinco talentos se adelantó y le presentó otros cinco. «Señor –le dijo–, me has confiado cinco talentos: aquí están los otros cinco que he ganado». «Está bien, servidor bueno y fiel –le dijo su señor–, ya que respondiste fielmente en lo poco, te encargaré de mucho más: entra a participar del gozo de tu señor».
+
+    Llegó luego el que había recibido dos talentos y le dijo: «Señor, me has confiado dos talentos: aquí están los otros dos que he ganado». «Está bien, servidor bueno y fiel, ya que respondiste fielmente en lo poco, te encargaré de mucho más: entra a participar del gozo de tu señor». Llegó luego el que había recibido un solo talento. «Señor –le dijo–, sé que eres un hombre exigente: cosechas donde no has sembrado y recoges donde no has esparcido.
+
+    Por eso tuve miedo y fui a enterrar tu talento: ¡aquí tienes lo tuyo!». Pero el señor le respondió: «Servidor malo y perezoso, si sabías que cosecho donde no he sembrado y recojo donde no he esparcido, tendrías que haber colocado el dinero en el banco, y así, a mi regreso, lo hubiera recuperado con intereses. Quítenle el talento para dárselo al que tiene diez, porque a quien tiene, se le dará y tendrá de más, pero al que no tiene, se le quitará aun lo que tiene.
+
+    Echen afuera, a las tinieblas, a este servidor inútil; allí habrá llanto y rechinar de dientes».
+  cierre: Palabra del Señor.

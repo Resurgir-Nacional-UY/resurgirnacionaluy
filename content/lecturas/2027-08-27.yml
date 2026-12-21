@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-27'
+celebracion: Viernes de la XXI semana del Tiempo Ordinario
+santo: 'Memoria: Santa Mónica'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Tesalonicenses 4, 1-8
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Por lo demás, hermanos, los rogamos y les exhortamos en el Señor Jesús, que vivan conforme a lo que han aprendido de nosotros sobre la manera de comportarse para agradar a Dios. De hecho, ustedes ya viven así: hagan mayores progresos todavía. Ya conocen las instrucciones que les he dado en nombre del Señor Jesús. La voluntad de Dios es que sean santos, que se abstengan del pecado carnal, que cada uno sepa usar de su cuerpo con santidad y respeto, sin dejarse llevar de la pasión desenfrenada, como hacen los paganos que no conocen a Dios.
+
+    Que nadie se atreva a perjudicar ni a dañar en esto a su hermano, porque el Señor hará justicia por todas estas cosas, como ya se lo hemos dicho y atestiguado. Dios, en efecto, no nos llamó a la impureza, sino a la santidad. Por eso, el que desprecia estas normas, no desprecia a un hombre, sino a Dios, a ese Dios que les ha dado su Espíritu Santo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 97
+  estrofas: |-
+    ¡El Señor reina! Alégrese la tierra,
+    regocíjense las islas incontables.
+    La Justicia y el Derecho son la base de su trono.
+
+    Las montañas se derriten como cera
+    delante del Señor, que es el dueño de toda la tierra.
+    Los cielos proclaman su justicia
+    y todos los pueblos contemplan su gloria.
+
+    Tú amas, Señor, a los que odian el mal,
+    proteges la vida de tus fieles
+    y los libras del poder de los malvados.
+
+    Nace la luz para el justo,
+    y la alegría para los rectos de corazón.
+    Alégrense, justos, en el Señor
+    y alaben su santo Nombre.
+- tipo: Evangelio
+  cita: Mateo 25, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Por eso, el Reino de los Cielos será semejante a diez jóvenes que fueron con sus lámparas al encuentro del esposo. Cinco de ellas eran necias y cinco, prudentes. Las necias tomaron sus lámparas, pero sin proveerse de aceite, mientras que las prudentes tomaron sus lámparas y también llenaron de aceite sus frascos. Como el esposo se hacía esperar, les entró sueño a todas y se quedaron dormidas.
+
+    Pero a medianoche se oyó un grito: «¡Ya viene el esposo, salgan a su encuentro!». Entonces las jóvenes se despertaron y prepararon sus lámparas. Las necias dijeron a las prudentes: «¿Podrían darnos un poco de aceite, porque nuestras lámparas se apagan?». Pero estas les respondieron: «No va a alcanzar para todas. Es mejor que vayan a comprarlo al mercado». Mientras tanto, llegó el esposo: las que estaban preparadas entraron con él en la sala nupcial y se cerró la puerta.
+
+    Después llegaron las otras jóvenes y dijeron: «Señor, señor, ábrenos», pero él respondió: «Les aseguro que no las conozco». Estén prevenidos, porque no saben el día ni la hora.
+  cierre: Palabra del Señor.

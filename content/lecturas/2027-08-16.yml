@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-16'
+celebracion: Lunes de la XX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Esteban de Hungría'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jueces 2, 11-19
+  presentacion: Lectura del libro de los Jueces.
+  texto: |-
+    Los israelitas hicieron lo que es malo a los ojos del Señor y sirvieron a los Baales. Abandonaron al Señor, el Dios de sus padres, que los había hecho salir de Egipto; fueron detrás de otros dioses –los dioses de los pueblos vecinos– y se postraron delante de ellos, provocando así la indignación del Señor. Abandonaron al Señor para servir a Baal y a Astarté. Por eso, la ira del Señor se encendió contra Israel: él los puso en manos de salteadores, que los despojaron; los entregó a los enemigos que tenían a su alrededor, y no pudieron oponerles resistencia.
+
+    En todas las campañas, la mano del Señor se ponía en contra de ellos para hacerles mal, como el mismo Señor lo había dicho y jurado. Así se encontraron en una situación muy angustiosa. Entonces el Señor suscitaba jueces, que salvaban a los israelitas del poder de los salteadores. Pero los israelitas no escuchaban a sus jueces, sino que se prostituían, yendo detrás de otros dioses y postrándose delante de ellos. Se desviaban muy pronto del camino seguido por sus padres, que habían obedecido los mandamientos del Señor. Ellos, en cambio, no hacían lo mismo.
+
+    Cuando el Señor les suscitaba jueces, estaba con el juez y los salvaba de las manos de sus enemigos mientras vivía el juez, porque se compadecía de los gemidos que les provocaban sus opresores y perseguidores. Pero cuando moría el juez, volvían a pervertirse más aún que sus antepasados: iban detrás de otros dioses para servirlos y postrarse delante de ellos, sin renunciar en nada a sus malas acciones y a su conducta obstinada.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 106
+  estrofas: |-
+    No exterminaron a los pueblos
+    como el Señor les había mandado:
+    se mezclaron con los paganos
+    e imitaron sus costumbres.
+
+    Rindieron culto a sus ídolos,
+    que fueron para ellos una trampa.
+    Sacrificaron en honor de los demonios
+    a sus hijos y a sus hijas.
+
+    Se mancharon con sus acciones
+    y se prostituyeron con su mala conducta;
+    por eso el Señor se indignó contra su pueblo
+    y abominó de su herencia.
+
+    El Señor los libró muchas veces,
+    pero ellos se obstinaron en su actitud.
+
+    Sin embargo, él miró su aflicción
+    y escuchó sus lamentos.
+- tipo: Evangelio
+  cita: Mateo 19, 16-22
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Luego se le acercó un hombre y le preguntó: «Maestro, ¿qué obras buenas debo hacer para conseguir la Vida eterna?». Jesús le dijo: «¿Cómo me preguntas acerca de lo que es bueno? Uno solo es el Bueno. Si quieres entrar en la Vida eterna, cumple los Mandamientos». «¿Cuáles?», preguntó el hombre. Jesús le respondió: «No matarás, no cometerás adulterio, no robarás, no darás falso testimonio, honrarás a tu padre y a tu madre, y amarás a tu prójimo como a ti mismo».
+
+    El joven dijo: «Todo esto lo he cumplido: ¿qué me queda por hacer?». «Si quieres ser perfecto –le dijo Jesús– ve, vende todo lo que tienes y dalo a los pobres: así tendrás un tesoro en el cielo. Después, ven y sígueme». Al oír estas palabras, el joven se retiró entristecido, porque poseía muchos bienes.
+  cierre: Palabra del Señor.

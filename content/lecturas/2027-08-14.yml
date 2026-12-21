@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-08-14'
+celebracion: Sábado de la XIX semana del Tiempo Ordinario
+santo: 'Memoria: San Maximiliano María Kolbe, presbítero y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Josué 24, 14-29
+  presentacion: Lectura del libro de Josué.
+  texto: |-
+    Josué dijo al pueblo: «Teman al Señor y sírvanlo con integridad y lealtad; dejen de lado a los dioses que sirvieron sus antepasados al otro lado del Río y en Egipto, y sirvan al Señor. Y si no están dispuestos a servir al Señor, elijan hoy a quién quieren servir: si a los dioses a quienes sirvieron sus antepasados al otro lado del Río, o a los dioses de los amorreos, en cuyo país ustedes ahora habitan. Yo y mi familia serviremos al Señor».
+
+    El pueblo respondió: «Lejos de nosotros abandonar al Señor para servir a otros dioses. Porque el Señor, nuestro Dios, es el que nos hizo salir de Egipto, de ese lugar de esclavitud, a nosotros y a nuestros padres, y el que realizó ante nuestros ojos aquellos grandes prodigios. Él nos protegió en todo el camino que recorrimos y en todos los pueblos por donde pasamos. Además, el Señor expulsó delante de nosotros a todos esos pueblos y a los amorreos que habitaban en el país. Por eso, también nosotros serviremos al Señor, ya que él es nuestro Dios».
+
+    Entonces Josué dijo al pueblo: «Ustedes no podrán servir al Señor, porque él es un Dios santo, un Dios celoso, que no soportará ni las rebeldías ni los pecados de ustedes. Si abandonan al Señor para servir a dioses extraños, él, a su vez, los maltratará y los aniquilará, después de haberles hecho tanto bien». Pero el pueblo respondió a Josué: «No; nosotros serviremos al Señor». Josué dijo al pueblo: «Son testigos contra ustedes mismos, de que han elegido al Señor para servirlo». «Somos testigos», respondieron ellos.
+
+    «Entonces dejen de lado los dioses extraños que hay en medio de ustedes, e inclinen sus corazones al Señor, el Dios de Israel». El pueblo respondió a Josué: «Nosotros serviremos al Señor, nuestro Dios y escucharemos su voz». Aquel día Josué estableció una alianza para el pueblo, y les impuso una legislación y un derecho, en Siquem. Después puso por escrito estas palabras en el libro de la Ley de Dios. Además tomó una gran piedra y la erigió allí, al pie de la encina que está en el Santuario del Señor.
+
+    Josué dijo a todo el pueblo: «Miren esta piedra: ella será un testigo contra nosotros, porque ha escuchado todas las palabras que nos ha dirigido el Señor; y será un testigo contra ustedes, para que no renieguen de su Dios». Finalmente, Josué despidió a todo el pueblo, y cada uno volvió a su herencia. Después de un tiempo, Josué, hijo de Nun, el servidor del Señor, murió a la edad de ciento diez años.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    Protégeme, Dios mío,
+    porque me refugio en ti.
+    Yo digo al Señor:
+    «Señor, tú eres mi bien,
+    no hay nada superior a ti».
+
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+
+    Bendeciré al Señor que me aconseja,
+    ¡hasta de noche me instruye mi conciencia!
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Me harás conocer el camino de la vida,
+    saciándome de gozo en tu presencia,
+    de felicidad eterna a tu derecha.
+- tipo: Evangelio
+  cita: Mateo 19, 13-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Le trajeron entonces a unos niños para que les impusiera las manos y orara sobre ellos. Los discípulos los reprendieron, pero Jesús les dijo: «Dejen a los niños, y no les impidan que vengan a mí, porque el Reino de los Cielos pertenece a los que son como ellos». Y después de haberles impuesto las manos, se fue de allí.
+  cierre: Palabra del Señor.
