@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-27'
+celebracion: Fiesta de San Juan, apóstol y evangelista
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 1, 1-4
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Lo que existía desde el principio, lo que hemos oído, lo que hemos visto con nuestros ojos, lo que hemos contemplado y lo que hemos tocado con nuestras manos acerca de la Palabra de Vida, es lo que les anunciamos. Porque la Vida se hizo visible, y nosotros la vimos y somos testigos, y les anunciamos la Vida eterna, que existía junto al Padre y que se nos ha manifestado. Lo que hemos visto y oído, se lo anunciamos también a ustedes, para que vivan en comunión con nosotros. Y nuestra comunión es con el Padre y con su Hijo Jesucristo.
+
+    Les escribimos esto para que nuestra alegría sea completa.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 97
+  estrofas: |-
+    ¡El Señor reina! Alégrese la tierra,
+    regocíjense las islas incontables.
+    Nubes y Tinieblas lo rodean,
+    la Justicia y el Derecho son la base de su trono.
+
+    Las montañas se derriten como cera
+    delante del Señor, que es el dueño de toda la tierra.
+    Los cielos proclaman su justicia
+    y todos los pueblos contemplan su gloria.
+
+    Nace la luz para el justo,
+    y la alegría para los rectos de corazón.
+    Alégrense, justos, en el Señor
+    y alaben su santo Nombre.
+- tipo: Evangelio
+  cita: Juan 20, 2-8
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    El primer día de la semana, María Magdalena corrió al encuentro de Simón Pedro y del otro discípulo al que Jesús amaba, y les dijo: «Se han llevado del sepulcro al Señor y no sabemos dónde lo han puesto». Pedro y el otro discípulo salieron y fueron al sepulcro. Corrían los dos juntos, pero el otro discípulo corrió más rápidamente que Pedro y llegó antes. Asomándose al sepulcro, vio las vendas en el suelo, aunque no entró.
+
+    Después llegó Simón Pedro, que lo seguía, y entró en el sepulcro; vio las vendas en el suelo, y también el sudario que había cubierto su cabeza; este no estaba con las vendas, sino enrollado en un lugar aparte. Luego entró el otro discípulo, que había llegado antes al sepulcro: él también vio y creyó.
+  cierre: Palabra del Señor.

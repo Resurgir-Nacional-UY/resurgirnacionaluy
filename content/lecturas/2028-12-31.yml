@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-31'
+celebracion: Fiesta de la Sagrada Familia de Jesús, María y José
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 3, 2-6. 12-14
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Porque el Señor quiere que el padre sea respetado por sus hijos y confirmó el derecho de la madre sobre ellos. El que honra a su padre expía sus pecados y el que respeta a su madre es como quien acumula un tesoro. El que honra a su padre encontrará alegría en sus hijos y cuando ore, será escuchado. El que respeta a su padre tendrá larga vida y el que obedece al Señor da tranquilidad a su madre.
+
+    Hijo mío, socorre a tu padre en su vejez y no le causes tristeza mientras viva. Aunque pierda su lucidez, sé indulgente con él; no lo desprecies, tú que estás en pleno vigor. La ayuda prestada a un padre no caerá en el olvido y te servirá de reparación por tus pecados.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 128
+  estrofas: |-
+    ¡Feliz el que teme al Señor
+    y sigue sus caminos!
+    Comerás del fruto de tu trabajo,
+    serás feliz y todo te irá bien.
+
+    Tu esposa será como una vid fecunda
+    en el seno de tu hogar;
+    tus hijos, como retoños de olivo
+    alrededor de tu mesa.
+
+    ¡Así será bendecido
+    el hombre que teme al Señor!
+    ¡Que el Señor te bendiga desde Sión
+    todos los días de tu vida:
+    que contemples la paz de Jerusalén.
+- tipo: Segunda lectura
+  cita: Colosenses 3, 12-21
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Como elegidos de Dios, sus santos y amados, revístanse de sentimientos de profunda compasión. Practiquen la benevolencia, la humildad, la dulzura, la paciencia. Sopórtense los unos a los otros, y perdónense mutuamente siempre que alguien tenga motivo de queja contra otro. El Señor los ha perdonado: hagan ustedes lo mismo. Sobre todo, revístanse del amor, que es el vínculo de la perfección.
+
+    Que la paz de Cristo reine en sus corazones: esa paz a la que han sido llamados, porque formamos un solo Cuerpo. Y vivan en la acción de gracias. Que la Palabra de Cristo resida en ustedes con toda su riqueza. Instrúyanse en la verdadera sabiduría, corrigiéndose los unos a los otros. Canten a Dios con gratitud y de todo corazón salmos, himnos y cantos inspirados. Todo lo que puedan decir o realizar, háganlo siempre en nombre del Señor Jesús, dando gracias por él a Dios Padre.
+
+    Mujeres, respeten a su marido, como corresponde a los discípulos del Señor. Maridos, amen a su mujer, y no le amarguen la vida. Hijos, obedezcan siempre a sus padres, porque esto es agradable al Señor. Padres, no exasperen a sus hijos, para que ellos no se desanimen.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 2, 13-15. 19-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Después de la partida de los magos, el Ángel del Señor se apareció en sueños a José y le dijo: «Levántate, toma al niño y a su madre, huye a Egipto y permanece allí hasta que yo te avise, porque Herodes va a buscar al niño para matarlo». José se levantó, tomó de noche al niño y a su madre, y se fue a Egipto. Allí permaneció hasta la muerte de Herodes, para que se cumpliera lo que el Señor había anunciado por medio del Profeta: «Desde Egipto llamé a mi hijo».
+
+    Cuando murió Herodes, el Ángel del Señor se apareció en sueños a José, que estaba en Egipto, y le dijo: «Levántate, toma al niño y a su madre, y regresa a la tierra de Israel, porque han muerto los que atentaban contra la vida del niño». José se levantó, tomó al niño y a su madre, y entró en la tierra de Israel. Pero al saber que Arquelao reinaba en Judea, en lugar de su padre Herodes, tuvo miedo de ir allí y, advertido en sueños, se retiró a la región de Galilea, donde se estableció en una ciudad llamada Nazaret. Así se cumplió lo que había sido anunciado por los profetas: «Será llamado Nazareno».
+  cierre: Palabra del Señor.
