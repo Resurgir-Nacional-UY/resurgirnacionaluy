@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-20'
+celebracion: Miércoles de la III semana de Adviento (20 de diciembre)
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 7, 10-14
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Una vez más, el Señor habló a Ajaz en estos términos: «Pide para ti un signo de parte del Señor, en lo profundo del Abismo, o arriba, en las alturas». Pero Ajaz respondió: «No lo pediré ni tentaré al Señor». Isaías dijo: «Escuchen, entonces, casa de David: ¿Acaso no les basta cansar a los hombres, que cansan también a mi Dios? Por eso el Señor mismo les dará un signo. Miren, la joven está embarazada y dará a luz un hijo, y lo llamará con el nombre de Emanuel».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 24
+  estrofas: |-
+    Del Señor es la tierra y todo lo que hay en ella,
+    el mundo y todos sus habitantes,
+    porque él la fundó sobre los mares,
+    él la afirmó sobre las corrientes del océano.
+
+    ¿Quién podrá subir a la Montaña del Señor
+    y permanecer en su recinto sagrado?
+    El que tiene las manos limpias
+    y puro el corazón;
+    el que no rinde culto a los ídolos
+    ni jura falsamente.
+
+    Él recibirá la bendición del Señor,
+    la recompensa de Dios, su Salvador.
+    Así son los que buscan al Señor,
+    los que buscan tu rostro, Dios de Jacob.
+- tipo: Evangelio
+  cita: Lucas 1, 26-38
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En el sexto mes, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea, llamada Nazaret, a una virgen que estaba comprometida con un hombre perteneciente a la familia de David, llamado José. El nombre de la virgen era María. El Ángel entró en su casa y la saludó, diciendo: «¡Alégrate!, llena de gracia, el Señor está contigo». Al oír estas palabras, ella quedó desconcertada y se preguntaba qué podía significar ese saludo.
+
+    Pero el Ángel le dijo: «No temas, María, porque Dios te ha favorecido. Concebirás y darás a luz un hijo, y le pondrás por nombre Jesús; él será grande y será llamado Hijo del Altísimo. El Señor Dios le dará el trono de David, su padre, reinará sobre la casa de Jacob para siempre y su reino no tendrá fin». María dijo al Ángel: «¿Cómo puede ser eso, si yo no tengo relaciones con ningún hombre?».
+
+    El Ángel le respondió: «El Espíritu Santo descenderá sobre ti y el poder del Altísimo te cubrirá con su sombra. Por eso el niño será Santo y será llamado Hijo de Dios. También tu parienta Isabel concibió un hijo a pesar de su vejez, y la que era considerada estéril, ya se encuentra en su sexto mes, porque no hay nada imposible para Dios». María dijo entonces: «Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho». Y el Ángel se alejó.
+  cierre: Palabra del Señor.

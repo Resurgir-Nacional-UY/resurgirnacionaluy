@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-17'
+celebracion: III Domingo de Adviento (Gaudete)
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 35, 1-6a. 10
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Regocíjese el desierto y la tierra reseca, alégrese y florezca la estepa! ¡Sí, florezca como el narciso, que se alegre y prorrumpa en cantos de júbilo! Le ha sido dada la gloria del Líbano, el esplendor del Carmelo y del Sarón. Ellos verán la gloria del Señor, el esplendor de nuestro Dios. Fortalezcan los brazos débiles, robustezcan las rodillas vacilantes; digan a los que están desalentados: «¡Sean fuertes, no teman: ahí está su Dios! Llega la venganza, la represalia de Dios: ¡él mismo viene a salvarlos!».
+
+    Entonces se abrirán los ojos de los ciegos y se destaparán los oídos de los sordos; entonces el tullido saltará como un ciervo y la lengua de los mudos gritará de júbilo. Volverán los rescatados por el Señor; y entrarán en Sión con gritos de júbilo, coronados de una alegría perpetua: los acompañarán el gozo y la alegría, la tristeza y los gemidos se alejarán.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 146
+  estrofas: |-
+    Él mantiene su fidelidad para siempre,
+    hace justicia a los oprimidos
+    y da pan a los hambrientos.
+    El Señor libera a los cautivos.
+
+    Abre los ojos de los ciegos
+    y endereza a los que están encorvados;
+    el Señor ama a los justos.
+    El Señor protege a los extranjeros.
+
+    Sustenta al huérfano y a la viuda
+    y entorpece el camino de los malvados.
+    El Señor reina eternamente,
+    reina tu Dios, Sión,
+    a lo largo de las generaciones.
+- tipo: Segunda lectura
+  cita: Santiago 5, 7-10
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Tengan paciencia, hermanos, hasta que llegue el Señor. Miren cómo el sembrador espera el fruto precioso de la tierra, aguardando pacientemente hasta que caigan las lluvias del otoño y de la primavera. Tengan paciencia y anímense, porque la Venida del Señor está próxima. Hermanos, no se quejen los unos de los otros, para no ser condenados. Miren que el Juez ya está a la puerta. Tomen como ejemplo de fortaleza y de paciencia a los profetas que hablaron en nombre del Señor.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 11, 2-11
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Juan el Bautista oyó hablar en la cárcel de las obras de Cristo, y mandó a dos de sus discípulos para preguntarle: «¿Eres tú el que ha de venir o debemos esperar a otro?». Jesús les respondió: «Vayan a contar a Juan lo que ustedes oyen y ven: los ciegos ven y los paralíticos caminan; los leprosos son purificados y los sordos oyen; los muertos resucitan y la Buena Noticia es anunciada a los pobres.
+
+    ¡Y feliz aquel para quien yo no sea motivo de escándalo!». Mientras los enviados de Juan se retiraban, Jesús empezó a hablar de él a la multitud, diciendo: «¿Qué fueron a ver al desierto? ¿Una caña agitada por el viento? ¿Qué fueron a ver? ¿Un hombre vestido con refinamiento? Los que se visten de esa manera viven en los palacios de los reyes. ¿Qué fueron a ver entonces? ¿Un profeta? Les aseguro que sí, y más que un profeta.
+
+    Él es aquel de quien está escrito: “Yo envío a mi mensajero delante de ti, para prepararte el camino”. Les aseguro que no ha nacido ningún hombre más grande que Juan el Bautista; y sin embargo, el más pequeño en el Reino de los Cielos es más grande que él».
+  cierre: Palabra del Señor.

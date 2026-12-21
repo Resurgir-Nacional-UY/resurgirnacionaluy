@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-24'
+celebracion: IV Domingo de Adviento
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 7, 10-14
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Una vez más, el Señor habló a Ajaz en estos términos: «Pide para ti un signo de parte del Señor, en lo profundo del Abismo, o arriba, en las alturas». Pero Ajaz respondió: «No lo pediré ni tentaré al Señor». Isaías dijo: «Escuchen, entonces, casa de David: ¿Acaso no les basta cansar a los hombres, que cansan también a mi Dios? Por eso el Señor mismo les dará un signo. Miren, la joven está embarazada y dará a luz un hijo, y lo llamará con el nombre de Emanuel».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 24
+  estrofas: |-
+    Del Señor es la tierra y todo lo que hay en ella,
+    el mundo y todos sus habitantes,
+    porque él la fundó sobre los mares,
+    él la afirmó sobre las corrientes del océano.
+
+    ¿Quién podrá subir a la Montaña del Señor
+    y permanecer en su recinto sagrado?
+    El que tiene las manos limpias
+    y puro el corazón;
+
+    Él recibirá la bendición del Señor,
+    la recompensa de Dios, su Salvador.
+    Así son los que buscan al Señor,
+    los que buscan tu rostro, Dios de Jacob.
+- tipo: Segunda lectura
+  cita: Romanos 1, 1-7
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Carta de Pablo, servidor de Jesucristo, llamado el Apóstol, y elegido para anunciar la Buena Noticia de Dios, que él había prometido por medio de sus Profetas en las Sagradas Escrituras, acerca de su Hijo, Jesucristo, nuestro Señor, nacido de la estirpe de David según la carne, y constituido Hijo de Dios con poder según el Espíritu santificador por su resurrección de entre los muertos.
+
+    Por él hemos recibido la gracia y la misión apostólica, a fin de conducir a la obediencia de la fe, para la gloria de su Nombre, a todos los pueblos paganos, entre los cuales se encuentran también ustedes, que han sido llamados por Jesucristo. A todos los que están en Roma, amados de Dios, llamados a ser santos, llegue la gracia y la paz, que proceden de Dios, nuestro Padre, y el Señor Jesucristo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 1, 18-24
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Este fue el origen de Jesucristo: María, su madre, estaba comprometida con José y, cuando todavía no habían vivido juntos, concibió un hijo por obra del Espíritu Santo. José, su esposo, que era un hombre justo y no quería denunciarla públicamente, resolvió abandonarla en secreto. Mientras pensaba en esto, el Ángel del Señor se le apareció en sueños y le dijo: «José, hijo de David, no temas recibir a María, tu esposa, porque lo que ha sido engendrado en ella proviene del Espíritu Santo.
+
+    Ella dará a luz un hijo, a quien pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados». Todo esto sucedió para que se cumpliera lo que el Señor había anunciado por el Profeta: «La Virgen concebirá y dará a luz un hijo a quien pondrán el nombre de Emanuel», que traducido significa: «Dios con nosotros». Al despertar, José hizo lo que el Ángel del Señor le había ordenado: llevó a María a su casa.
+  cierre: Palabra del Señor.

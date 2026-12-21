@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-12'
+celebracion: Martes de la II semana de Adviento
+santo: 'Memoria libre: Nuestra Señora de Guadalupe'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 40, 1-11
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Consuelen, consuelen a mi pueblo, dice su Dios! Hablen al corazón de Jerusalén y anúncienle que su tiempo de servicio se ha cumplido, que su culpa está paga, que ha recibido de la mano del Señor doble castigo por todos sus pecados. Una voz proclama: ¡Preparen en el desierto el camino del Señor, tracen en la estepa un sendero para nuestro Dios! ¡Que se rellenen todos los valles y se aplanen todas las montañas y colinas; que las quebradas se conviertan en llanuras y los terrenos escarpados, en planicies!
+
+    Entonces se revelará la gloria del Señor y todos los hombres la verán juntamente, porque ha hablado la boca del Señor. Una voz dice: «¡Proclama!». Y yo respondo: «¿Qué proclamaré?». «Toda carne es hierba y toda su consistencia, como la flor de los campos: la hierba se seca, la flor se marchita cuando sopla sobre ella el aliento del Señor. Sí, el pueblo es la hierba. La hierba se seca, la flor se marchita, pero la palabra de nuestro Dios permanece para siempre».
+
+    Súbete a una montaña elevada, tú que llevas la buena noticia a Sión; levanta con fuerza tu voz, tú que llevas la buena noticia a Jerusalén. Levántala sin temor, di a las ciudades de Judá: «¡Aquí está tu Dios!». Ya llega el Señor con poder y su brazo le asegura el dominio: el premio de su victoria lo acompaña y su recompensa lo precede. Como un pastor, él apacienta su rebaño, lo reúne con su brazo; lleva sobre su pecho a los corderos y guía con cuidado a las que han dado a luz.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 96
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    cante al Señor toda la tierra;
+    canten al Señor, bendigan su Nombre,
+    día tras día, proclamen su victoria.
+
+    Anuncien su gloria entre las naciones,
+    y sus maravillas entre los pueblos.
+    Digan entre las naciones: «¡El Señor reina!
+    El Señor juzgará a los pueblos con rectitud».
+
+    Alégrese el cielo y exulte la tierra,
+    resuene el mar y todo lo que hay en él;
+    regocíjese el campo con todos sus frutos,
+    griten de gozo los árboles del bosque.
+
+    Griten de gozo delante del Señor,
+    porque él viene a gobernar la tierra:
+    él gobernará al mundo con justicia,
+    y a los pueblos con su verdad.
+- tipo: Evangelio
+  cita: Mateo 18, 12-14
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    ¿Qué les parece? Si un hombre tiene cien ovejas, y una de ellas se pierde, ¿no deja las noventa y nueve restantes en la montaña, para ir a buscar la que se extravió? Y si llega a encontrarla, les aseguro que se alegrará más por ella que por las noventa y nueve que no se extraviaron. De la misma manera, el Padre que está en el cielo no quiere que se pierda ni uno solo de estos pequeños.
+  cierre: Palabra del Señor.

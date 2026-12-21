@@ -1,0 +1,62 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-12-10'
+celebracion: II Domingo de Adviento
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 11, 1-10
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Saldrá una rama del tronco de Jesé y un retoño brotará de sus raíces. Sobre él reposará el espíritu del Señor: espíritu de sabiduría y de inteligencia, espíritu de consejo y de fortaleza, espíritu de ciencia y de temor del Señor –y lo inspirará el temor del Señor–. Él no juzgará según las apariencias ni decidirá por lo que oiga decir: juzgará con justicia a los débiles y decidirá con rectitud para los pobres de país; herirá al violento con la vara de su boca y con el soplo de sus labios hará morir al malvado.
+
+    La justicia ceñirá su cintura y la fidelidad ceñirá sus caderas. El lobo habitará con el cordero y el leopardo se recostará junto al cabrito; el ternero y el cachorro de león pacerán juntos, y un niño pequeño los conducirá, la vaca y la osa vivirán en compañía, sus crías se recostarán juntas, y el león comerá paja lo mismo que el buey. El niño de pecho jugará sobre el agujero de la cobra, y en la cueva de la víbora, meterá la mano el niño apenas destetado.
+
+    No se hará daño ni estragos en toda mi Montaña santa, porque el conocimiento del Señor llenará la tierra como las aguas cubren el mar. Aquel día, la raíz de Jesé se erigirá como emblema para los pueblos: las naciones la buscarán y la gloria será su morada.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 72
+  estrofas: |-
+    Oh Dios, concede tu justicia al rey
+    y tu rectitud al descendiente de reyes,
+    para que gobierne a tu pueblo con justicia
+    y a tus pobres con rectitud.
+
+    Que en sus días florezca la justicia
+    y abunde la paz, mientras dure la luna;
+    que domine de un mar hasta el otro,
+    y desde el Río hasta los confines de la tierra.
+
+    Porque él librará al pobre que suplica
+    y al humilde que está desamparado.
+    Tendrá compasión del débil y del pobre,
+    y salvará la vida de los indigentes.
+
+    Que perdure su nombre para siempre
+    y su linaje permanezca como el sol;
+    que él sea la bendición de todos los pueblos
+    y todas las naciones lo proclamen feliz.
+- tipo: Segunda lectura
+  cita: Romanos 15, 4-9
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Ahora bien, todo lo que ha sido escrito en el pasado, ha sido escrito para nuestra instrucción, a fin de que por la constancia y el consuelo que dan las Escrituras, mantengamos la esperanza. Que el Dios de la constancia y del consuelo les conceda tener los mismos sentimientos unos hacia otros, a ejemplo de Cristo Jesús, para que con un solo corazón y una sola voz, glorifiquen a Dios, el Padre de nuestro Señor Jesucristo.
+
+    Sean mutuamente acogedores, como Cristo los acogió a ustedes para la gloria de Dios. Porque les aseguro que Cristo se hizo servidor de los judíos para confirmar la fidelidad de Dios, cumpliendo las promesas que él había hecho a nuestros padres, y para que los paganos glorifiquen a Dios por su misericordia. Así lo enseña la Escritura cuando dice: «Yo te alabaré en medio de las naciones, Señor, y cantaré en honor de tu Nombre».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 3, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel tiempo se presentó Juan el Bautista, proclamando en el desierto de Judea: «Conviértanse, porque el Reino de los Cielos está cerca». A él se refería el profeta Isaías cuando dijo: «Una voz grita en el desierto: Preparen el camino del Señor, allanen sus senderos». Juan tenía una túnica de pelos de camello y un cinturón de cuero, y se alimentaba con langostas y miel silvestre.
+
+    La gente de Jerusalén, de toda la Judea y de toda la región del Jordán iba a su encuentro, y se hacía bautizar por él en las aguas del Jordán, confesando sus pecados. Al ver que muchos fariseos y saduceos se acercaban a recibir su bautismo, Juan les dijo: «Raza de víboras, ¿quién les enseñó a escapar de la ira de Dios que se acerca? Produzcan el fruto de una sincera conversión, y no se contenten con decir: «Tenemos por padre a Abraham». Porque yo les digo que de estas piedras Dios puede hacer surgir hijos de Abraham.
+
+    El hacha ya está puesta a la raíz de los árboles: el árbol que no produce buen fruto será cortado y arrojado al fuego. Yo los bautizo con agua para que se conviertan; pero aquel que viene detrás de mí es más poderoso que yo, y yo ni siquiera soy digno de quitarle las sandalias. El los bautizará en el Espíritu Santo y en el fuego. Tiene en su mano la horquilla y limpiará su era: recogerá su trigo en el granero y quemará la paja en un fuego inextinguible».
+  cierre: Palabra del Señor.
