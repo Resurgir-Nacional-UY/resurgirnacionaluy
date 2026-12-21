@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-11-06'
+celebracion: Lunes de la XXXI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Filipenses 2, 1-4
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Si la exhortación en nombre de Cristo tiene algún valor, si algo vale el consuelo que brota del amor o la comunión en el Espíritu, o la ternura y la compasión, les ruego que hagan perfecta mi alegría, permaneciendo buen unidos. Tengan un mismo amor, un mismo corazón, un mismo pensamiento. No hagan nada por espíritu de discordia o de vanidad, y que la humildad los lleve a estimar a los otros como superiores a ustedes mismos.
+
+    Que cada uno busque no solamente su propio interés, sino también el de los demás.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 131
+  estrofas: |-
+    Mi corazón no se ha ensoberbecido, Señor,
+    ni mis ojos se han vuelto altaneros.
+    No he pretendido grandes cosas
+    ni he tenido aspiraciones desmedidas.
+
+    No, yo aplaco y modero mis deseos:
+    como un niño tranquilo en brazos de su madre,
+    así está mi alma dentro de mí.
+
+    Espere Israel en el Señor,
+    desde ahora y para siempre.
+- tipo: Evangelio
+  cita: Lucas 14, 12-14
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después dijo al que lo había invitado: «Cuando des un almuerzo o una cena, no invites a tus amigos, ni a tus hermanos, ni a tus parientes, ni a los vecinos ricos, no sea que ellos te inviten a su vez, y así tengas tu recompensa. Al contrario, cuando des un banquete, invita a los pobres, a los lisiados, a los paralíticos, a los ciegos. ¡Feliz de ti, porque ellos no tienen cómo retribuirte, y así tendrás tu recompensa en la resurrección de los justos!».
+  cierre: Palabra del Señor.
