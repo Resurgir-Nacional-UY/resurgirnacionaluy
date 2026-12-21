@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-27'
+celebracion: Sábado de la VI semana de Pascua
+santo: 'Memoria libre: San Agustín de Canterbury, obispo'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 18, 23-28
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Después de haber permanecido un tiempo allí, partió de nuevo y recorrió sucesivamente la región de Galacia y la Frigia, animando a todos los discípulos. Un judío llamado Apolo, originario de Alejandría, había llegado a Éfeso. Era un hombre elocuente y versado en las Escrituras. Había sido iniciado en el Camino del Señor y, lleno de fervor, exponía y enseñaba con precisión lo que se refiere a Jesús, aunque no conocía otro bautismo más que el de Juan.
+
+    Comenzó a hablar con decisión en la sinagoga. Después de oírlo, Priscila y Aquila lo llevaron con ellos y le explicaron más exactamente el Camino de Dios. Como él pensaba ir a Acaya, los hermanos lo alentaron, y escribieron a los discípulos para que lo recibieran de la mejor manera posible. Desde que llegó a Corinto fue de gran ayuda, por la gracia de Dios, para aquellos que habían abrazado la fe, porque refutaba vigorosamente a los judíos en público, demostrando por medio de las Escrituras que Jesús es el Mesías.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 47
+  estrofas: |-
+    Aplaudan, todos los pueblos,
+    aclamen a Dios con gritos de alegría;
+    porque el Señor, el Altísimo, es temible,
+    es el soberano de toda la tierra.
+
+    Dios es el Rey de toda la tierra,
+    cántenle un hermoso himno.
+    Dios reina sobre las naciones,
+    Dios se sienta en su trono sagrado.
+
+    Los nobles de los pueblos se reúnen
+    con el pueblo del Dios de Abraham:
+    de Dios son los poderosos de la tierra,
+    y él se ha elevado inmensamente.
+- tipo: Evangelio
+  cita: Juan 16, 23b-28
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a sus discípulos: «Les aseguro que todo lo que pidan al Padre, él se lo concederá en mi Nombre. Hasta ahora, no han pedido nada en mi Nombre. Pidan y recibirán, y tendrán una alegría que será perfecta. Les he dicho todo esto por medio de parábolas. Llega la hora en que ya no les hablaré por medio de parábolas, sino que les hablaré claramente del Padre. Aquel día ustedes pedirán en mi Nombre; y no será necesario que yo ruegue al Padre por ustedes, ya que él mismo los ama, porque ustedes me aman y han creído que yo vengo de Dios.
+
+    Salí del Padre y vine al mundo. Ahora dejo el mundo y voy al Padre».
+  cierre: Palabra del Señor.

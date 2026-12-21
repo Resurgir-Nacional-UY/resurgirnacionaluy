@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-01'
+celebracion: Lunes de la III semana de Pascua
+santo: 'Memoria libre: San José Obrero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 6, 8-15
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Esteban, lleno de gracia y de poder, hacía grandes prodigios y signos en el pueblo. Algunos miembros de la sinagoga llamada «de los Libertos», como también otros, originarios de Cirene, de Alejandría, de Cilicia y de la provincia de Asia, se presentaron para discutir con él. Pero como no encontraban argumentos, frente a la sabiduría y al espíritu que se manifestaba en su palabra, sobornaron a unos hombres para que dijeran que le habían oído blasfemar contra Moisés y contra Dios.
+
+    Así consiguieron excitar al pueblo, a los ancianos y a los escribas, y llegando de improviso, lo arrestaron y lo llevaron ante el Sanedrín. Entonces presentaron falsos testigos, que declararon: «Este hombre no hace otra cosa que hablar contra el Lugar santo y contra la Ley. Nosotros le hemos oído decir que Jesús de Nazaret destruirá este Lugar y cambiará las costumbres que nos ha transmitido Moisés».
+
+    En ese momento, los que estaban sentados en el Sanedrín tenían los ojos clavados en él y vieron que el rostro de Esteban parecía el de un ángel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Aunque los poderosos se confabulen contra mí,
+    yo meditaré tus preceptos.
+    Porque tus prescripciones son todo mi deleite,
+    y tus preceptos, mis consejeros.
+
+    Te expuse mi conducta y tú me escuchaste:
+    enséñame tus preceptos.
+    Instrúyeme en el camino de tus leyes,
+    y yo meditaré tus maravillas.
+
+    Apártame del camino de la mentira,
+    y dame la gracia de conocer tu ley.
+    Elegí el camino de la verdad,
+    puse tus decretos delante de mí.
+- tipo: Evangelio
+  cita: Juan 6, 22-29
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al día siguiente, la multitud que se había quedado en la otra orilla vio que Jesús no había subido con sus discípulos en la única barca que había allí, sino que ellos habían partido solos. Mientras tanto, unas barcas de Tiberíades atracaron cerca del lugar donde habían comido el pan, después que el Señor pronunció la acción de gracias. Cuando la multitud se dio cuenta de que Jesús y sus discípulos no estaban allí, subieron a las barcas y fueron a Cafarnaúm en busca de Jesús.
+
+    Al encontrarlo en la otra orilla, le preguntaron: «Maestro, ¿cuándo llegaste?». Jesús les respondió: «Les aseguro que ustedes me buscan, no porque vieron signos, sino porque han comido pan hasta saciarse. Trabajen, no por el alimento perecedero, sino por el que permanece hasta la Vida eterna, el que les dará el Hijo del hombre; porque es él a quien Dios, el Padre, marcó con su sello».
+
+    Ellos le preguntaron: «¿Qué debemos hacer para realizar las obras de Dios?». Jesús les respondió: «La obra de Dios es que ustedes crean en aquel que él ha enviado».
+  cierre: Palabra del Señor.

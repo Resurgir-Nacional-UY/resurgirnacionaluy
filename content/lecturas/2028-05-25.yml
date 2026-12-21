@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-25'
+celebracion: Jueves de la VI semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 18, 1-8
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Después de esto, Pablo dejó Atenas y fue a Corinto. Allí encontró a un judío llamado Aquila, originario del Ponto, que acababa de llegar de Italia con su mujer Priscila, a raíz de un edicto de Claudio que obligaba a todos los judíos a salir de Roma. Pablo fue a verlos, y como ejercía el mismo oficio, se alojó en su casa y trabajaba con ellos haciendo tiendas de campaña. Todos los sábados, Pablo discutía en la sinagoga y trataba de persuadir tanto a los judíos como a los paganos.
+
+    Cuando Silas y Timoteo llegaron a Macedonia, Pablo se dedicó por entero a la predicación de la Palabra, dando testimonio a los judíos de que Jesús es el Mesías. Pero como ellos lo contradecían y lo injuriaban, sacudió su manto en señal de protesta, diciendo: «Que la sangre de ustedes caiga sobre sus cabezas. Yo soy inocente de eso; en adelante me dedicaré a los paganos». Entonces, alejándose de allí, fue a lo de un tal Ticio Justo, uno de los que adoraban a Dios y cuya casa lindaba con la sinagoga.
+
+    Crispo, el jefe de la sinagoga, creyó en el Señor, junto con toda su familia. También muchos habitantes de Corinto, que habían escuchado a Pablo, abrazaron la fe y se hicieron bautizar.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    El Señor manifestó su victoria,
+    reveló su justicia a los ojos de las naciones:
+    se acordó de su amor y su fidelidad
+    en favor del pueblo de Israel.
+
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+- tipo: Evangelio
+  cita: Juan 16, 16-20
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a sus discípulos: «Dentro de poco ya no me verán, y poco después, me volverán a ver». Entonces algunos de sus discípulos comentaban entre sí: «¿Qué significa esto que nos dice: “Dentro de poco ya no me verán, y poco después, me volverán a ver”?». Decían: «¿Qué es este poco de tiempo? No entendemos lo que quiere decir». Jesús se dio cuenta de que deseaban interrogarlo y les dijo: «Ustedes se preguntan entre sí qué significan mis palabras: “Dentro de poco, ya no me verán, y poco después, me volverán a ver”.
+
+    Les aseguro que ustedes van a llorar y se van a lamentar; el mundo, en cambio, se alegrará. Ustedes estarán tristes, pero esa tristeza se convertirá en gozo».
+  cierre: Palabra del Señor.

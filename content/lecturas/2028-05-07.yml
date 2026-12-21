@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-07'
+celebracion: IV Domingo de Pascua
+santo: Domingo del Buen Pastor
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 13, 14. 43-52
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Pero ellos continuaron su viaje, y de Perge fueron a Antioquía de Pisidia. El sábado entraron en la sinagoga y se sentaron. Cuando se disolvió la asamblea, muchos judíos y prosélitos que adoraban a Dios siguieron a Pablo y a Bernabé. Estos conversaban con ellos, exhortándolos a permanecer fieles a la gracia de Dios. Casi toda la ciudad se reunió el sábado siguiente para escuchar la Palabra de Dios.
+
+    Al ver esa multitud, los judíos se llenaron de envidia y con injurias contradecían las palabras de Pablo. Entonces Pablo y Bernabé, con gran firmeza, dijeron: «A ustedes debíamos anunciar en primer lugar la Palabra de Dios, pero ya que la rechazan y no se consideran dignos de la Vida eterna, nos dirigimos ahora a los paganos. Así nos ha ordenado el Señor: “Yo te he establecido para ser la luz de las naciones, para llevar la salvación hasta los confines de la tierra”».
+
+    Al oír esto, los paganos, llenos de alegría, alabaron la Palabra de Dios, y todos los que estaban destinados a la vida eterna abrazaron la fe. Así la Palabra del Señor se iba extendiendo por toda la región. Pero los judíos instigaron a unas mujeres piadosas que pertenecían a la aristocracia y a los principales de la ciudad, provocando una persecución contra Pablo y Bernabé, y los echaron de su territorio.
+
+    Estos, sacudiendo el polvo de sus pies en señal de protesta contra ellos, se dirigieron a Iconio. Los discípulos, por su parte, quedaron llenos de alegría y del Espíritu Santo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 100
+  estrofas: |-
+    Sirvan al Señor con alegría,
+    lleguen hasta él con cantos jubilosos.
+
+    Reconozcan que el Señor es Dios:
+    él nos hizo y a él pertenecemos;
+    somos su pueblo y ovejas de su rebaño.
+
+    ¡Qué bueno es el Señor!
+    Su misericordia permanece para siempre,
+    y su fidelidad por todas las generaciones.
+- tipo: Segunda lectura
+  cita: Apocalipsis 7, 9. 14b-17
+  presentacion: Lectura del libro del Apocalipsis.
+  texto: |-
+    Después de esto, vi una enorme muchedumbre, imposible de contar, formada por gente de todas las naciones, familias, pueblos y lenguas. Estaban de pie ante el trono y delante del Cordero, vestidos con túnicas blancas; llevaban palmas en la mano. Uno de los ancianos me dijo: «Estos son los que vienen de la gran tribulación; ellos han lavado sus vestiduras y las han blanqueado en la sangre del Cordero.
+
+    Por eso están delante del trono de Dios y le rinden culto día y noche en su Templo. El que está sentado en el trono habitará con ellos: nunca más padecerán hambre ni sed, ni serán agobiados por el sol o el calor. Porque el Cordero que está en medio del trono será su Pastor y los conducirá hacia los manantiales de agua viva. Y Dios secará toda lágrima de sus ojos».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 10, 27-30
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo: «Mis ovejas escuchan mi voz, yo las conozco y ellas me siguen. Yo les doy Vida eterna: ellas no perecerán jamás y nadie las arrebatará de mis manos. Mi Padre, que me las ha dado, es superior a todos y nadie puede arrebatar nada de las manos de mi Padre. El Padre y yo somos una sola cosa».
+  cierre: Palabra del Señor.

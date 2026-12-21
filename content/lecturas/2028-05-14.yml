@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-05-14'
+celebracion: V Domingo de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 14, 21b-27
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Volvieron a Listra, a Iconio y a Antioquía de Pisidia. Confortaron a sus discípulos y los exhortaron a perseverar en la fe, recordándoles que es necesario pasar por muchas tribulaciones para entrar en el Reino de Dios. En cada comunidad establecieron presbíteros, y con oración y ayuno, los encomendaron al Señor en el que habían creído. Atravesaron Pisidia y llegaron a Panfilia. Luego anunciaron la Palabra en Perge y descendieron a Atalía.
+
+    Allí se embarcaron para Antioquía, donde habían sido encomendados a la gracia de Dios para realizar la misión que acababa de cumplir. A su llegada, convocaron a los miembros de la Iglesia y les contaron todo lo que Dios había hecho con ellos y cómo había abierto la puerta de la fe a los paganos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    el Señor es bueno con todos
+    y tiene compasión de todas sus criaturas.
+
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Así manifestarán a los hombres tu fuerza
+    y el glorioso esplendor de tu reino.
+    Tu reino es un reino eterno,
+    y tu dominio permanece para siempre.
+- tipo: Segunda lectura
+  cita: Apocalipsis 21, 1-5a
+  presentacion: Lectura del libro del Apocalipsis.
+  texto: |-
+    Después vi un cielo nuevo y una tierra nueva, porque el primer cielo y la primera tierra desaparecieron, y el mar ya no existe más. Vi la Ciudad santa, la nueva Jerusalén, que descendía del cielo y venía de Dios, embellecida como una novia preparada para recibir a su esposo. Y oí una voz potente que decía desde el trono: «Esta es la morada de Dios entre los hombres: él habitará con ellos, ellos serán su pueblo, y el mismo Dios estará con ellos.
+
+    El secará todas sus lágrimas, y no habrá más muerte, ni pena, ni queja, ni dolor, porque todo lo de antes pasó». Y el que estaba sentado en el trono dijo: «Yo hago nuevas todas las cosas».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 13, 31-33a. 34-35
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Después que Judas salió, Jesús dijo: «Ahora el Hijo del hombre ha sido glorificado y Dios ha sido glorificado en él. Si Dios ha sido glorificado en él, también lo glorificará en sí mismo, y lo hará muy pronto. Hijos míos, ya no estaré mucho tiempo con ustedes. Les doy un mandamiento nuevo: ámense los unos a los otros. Así como yo los he amado, ámense también ustedes los unos a los otros.
+
+    En esto todos reconocerán que ustedes son mis discípulos: en el amor que se tengan los unos a los otros».
+  cierre: Palabra del Señor.
