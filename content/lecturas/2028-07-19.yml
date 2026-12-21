@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-19'
+celebracion: Miércoles de la XV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 10, 5-7. 13b-16
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Ay de Asiria! Él es el bastón de mi ira y la vara de mi furor está en su mano. Yo lo envío contra una nación impía, lo mando contra un pueblo que provocó mi furor, para saquear los despojos y arrebatar el botín y pisotearlo como al barro de las calles. Pero él no lo entiende así, no es eso lo que se propone: él no piensa más que en destruir y en barrer una nación tras otra. El rey de Asiria ha dicho: «He desplazado las fronteras de los pueblos y he saqueado sus reservas: como un héroe, he derribado a los que se sientan en tronos.
+
+    Mi mano tomó como un nido las riquezas de los pueblos: como se juntan huevos abandonados, así he depredado toda la tierra, y no hubo nadie que batiera las alas o abriera el pico para piar». ¿Se gloria el hacha contra el leñador? ¿Se envanece la sierra contra el que la maneja? Como si el bastón manejara al que lo empuña y el palo levantar al que no es un leño! Por eso el Señor de los ejércitos hará que la enfermedad consuma su vigor y dentro de su carne hará arder una fiebre, como el ardor del fuego.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 94
+  estrofas: |-
+    Ellos pisotean a tu pueblo, Señor,
+    y oprimen a tu herencia;
+    matan a la viuda y al extranjero,
+    asesinan a los huérfanos;
+
+    Y exclaman: «El Señor no lo ve,
+    no se da cuenta el Dios de Jacob».
+    ¡Entiendan, los más necios del pueblo!
+    y ustedes, insensatos, ¿cuándo recapacitarán?
+
+    El que hizo el oído, ¿no va a escuchar?
+    El que formó los ojos, ¿no va a ver?
+    ¿Dejará de castigar el que educa a las naciones
+    y da a los hombres el conocimiento?
+
+    Porque el Señor no abandona a su pueblo
+    ni deja desamparada a su herencia:
+    la justicia volverá a los tribunales
+    y los rectos de corazón la seguirán.
+- tipo: Evangelio
+  cita: Mateo 11, 25-27
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En esa oportunidad, Jesús dijo: «Te alabo, Padre, Señor del cielo y de la tierra, por haber ocultado estas cosas a los sabios y a los prudentes y haberlas revelado a los pequeños. Sí, Padre, porque así lo has querido. Todo me ha sido dado por mi Padre, y nadie conoce al Hijo sino el Padre, así como nadie conoce al Padre sino el Hijo y aquel a quien el Hijo se lo quiera revelar».
+  cierre: Palabra del Señor.

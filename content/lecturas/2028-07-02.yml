@@ -1,0 +1,63 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-02'
+celebracion: XIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 19, 16b. 19-21
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    El Señor dijo a Elías: «A Eliseo, hijo de Safat, de Abel Mejolá, lo ungirás profeta en lugar de ti». Elías partió de allí y encontró a Eliseo, hijo de Safat, que estaba arando. Delante de él había doce yuntas de bueyes, y él iba con la última. Elías pasó cerca de él y le echó encima su manto. Eliseo dejó sus bueyes, corrió detrás de Elías y dijo: «Déjame besar a mi padre y a mi madre; luego te seguiré». Elías le respondió: «Sí, puedes ir. ¿Qué hice yo para impedírtelo?»
+
+    Eliseo dio media vuelta, tomó la yunta de bueyes y los inmoló. Luego, con los arneses de los bueyes, asó la carne y se la dio a su gente para que comieran. Después partió, fue detrás de Elías y se puso a su servicio.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    Protégeme, Dios mío,
+    porque me refugio en ti.
+    Yo digo al Señor:
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+
+    Bendeciré al Señor que me aconseja,
+    ¡hasta de noche me instruye mi conciencia!
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Por eso mi corazón se alegra,
+    se regocijan mis entrañas
+    y todo mi ser descansa seguro:
+    porque no me entregarás la Muerte
+    ni dejarás que tu amigo vea el sepulcro.
+
+    Me harás conocer el camino de la vida,
+    saciándome de gozo en tu presencia,
+    de felicidad eterna a tu derecha.
+- tipo: Segunda lectura
+  cita: Gálatas 5, 1. 13-18
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Esta es la libertad que nos ha dado Cristo. Manténganse firmes para no caer de nuevo bajo el yugo de la esclavitud. Ustedes, hermanos, han sido llamados para vivir en libertad, pero procuren que esta libertad no sea un pretexto para satisfacer los deseos carnales; háganse más bien servidores los unos de los otros, por medio del amor. Porque toda la Ley está resumida plenamente en este precepto: Amarás a tu prójimo como a ti mismo.
+
+    Pero si ustedes se están mordiendo y devorando mutuamente, tengan cuidado porque terminarán destruyéndose los unos a los otros. Yo los exhorto a que se dejen conducir por el Espíritu de Dios, y así no serán arrastrados por los deseos de la carne. Porque la carne desea contra el espíritu y el espíritu contra la carne. Ambos luchan entre sí, y por eso, ustedes no pueden hacer todo el bien que quieren.
+
+    Pero si están animados por el Espíritu, ya no están sometidos a la Ley.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 9, 51-62
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando estaba por cumplirse el tiempo de su elevación al cielo, Jesús se encaminó decididamente hacia Jerusalén y envió mensajeros delante de él. Ellos partieron y entraron en un pueblo de Samaría para prepararle alojamiento. Pero no lo recibieron porque se dirigía a Jerusalén. Cuando sus discípulos Santiago y Juan vieron esto, le dijeron: «Señor, ¿quieres que mandemos caer fuego del cielo para consumirlos?».
+
+    Pero él se dio vuelta y los reprendió. Y se fueron a otro pueblo. Mientras iban caminando, alguien le dijo a Jesús: «¡Te seguiré adonde vayas!». Jesús le respondió: «Los zorros tienen sus cuevas y las aves del cielo sus nidos, pero el Hijo del hombre no tiene dónde reclinar la cabeza». Y dijo a otro: «Sígueme». Él respondió: «Permíteme que vaya primero a enterrar a mi padre». Pero Jesús le respondió: «Deja que los muertos entierren a sus muertos; tú ve a anunciar el Reino de Dios».
+
+    Otro le dijo: «Te seguiré, Señor, pero permíteme antes despedirme de los míos». Jesús le respondió: «El que ha puesto la mano en el arado y mira hacia atrás, no sirve para el Reino de Dios».
+  cierre: Palabra del Señor.

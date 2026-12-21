@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-20'
+celebracion: Jueves de la XV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Apolinar, obispo y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 26, 7-9. 12. 16-19
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    La senda del justo es recta, tú allanas el sendero del justo. Sí, en la senda trazada por tus juicios, esperamos en ti, Señor: tu Nombre y tu recuerdo son el deseo de nuestra alma. Mi alma te desea por la noche, y mi espíritu te busca de madrugada, porque cuando tus juicios se ejercen sobre la tierra, los habitantes del mundo aprenden la justicia. Señor, tú nos aseguras la paz, porque eres tú el que realiza por nosotros todo lo que nosotros hacemos.
+
+    En medio de la angustia, Señor, acudimos a ti, clamamos en la opresión, cuando nos golpeaba tu castigo. Como la mujer embarazada, que está por dar a luz, se refuerce y da gritos de dolor, así éramos nosotros delante de ti, Señor. Hemos concebido, nos hemos retorcido, y no dimos a luz más que viento. ¡No Hemos traído la salvación a la tierra, no le nacieron habitantes al mundo! Pero tus muertos revivirán, se levantarás sus cadáveres. ¡Despierten y griten de alegría los que yacen en el polvo! Porque tu rocío es un rocío de luz, y la tierra dará vida a las Sombras.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 102
+  estrofas: |-
+    Pero tú, Señor, reinas para siempre,
+    y tu Nombre permanece eternamente.
+    Tú te levantarás, te compadecerás de Sión,
+    porque ya es hora de tenerle piedad,
+    tus servidores sienten amor por esas piedras
+    y se compadecen de esas ruinas.
+
+    Las naciones temerán tu Nombre, Señor,
+    y los reyes de la tierra se rendirán ante tu gloria:
+    cuando el Señor reedifique a Sión
+    y aparezca glorioso en medio de ella;
+    cuando acepte la oración del desvalido
+    y no desprecie su plegaria.
+
+    Quede esto escrito para el tiempo futuro
+    y un pueblo renovado alabe al Señor:
+    porque él se inclinó desde su alto Santuario
+    y miró a la tierra desde el cielo,
+    para escuchar el lamento de los cautivos
+    y librar a los condenados a muerte.
+- tipo: Evangelio
+  cita: Mateo 11, 28-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré. Carguen sobre ustedes mi yugo y aprendan de mí, porque soy paciente y humilde de corazón, y así encontrarán alivio. Porque mi yugo es suave y mi carga liviana.
+  cierre: Palabra del Señor.

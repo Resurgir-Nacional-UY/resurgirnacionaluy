@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-11'
+celebracion: Martes de la XIV semana del Tiempo Ordinario
+santo: 'Memoria: San Benito, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 8, 4-7. 11-13
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    Entronizaron reyes pero sin contar conmigo; designaron príncipes, pero sin mi aprobación. Se hicieron ídolos con su plata y su oro, para su propio exterminio. Yo rechazo tu ternero, Samaría; mi ira se ha encendido contra ellos. ¿Hasta cuándo no podrán recobrar la inocencia? Porque ese ternero proviene de Israel: lo hizo un artesano, y no es Dios. Sí, el ternero de Samaría quedará hecho pedazos.
+
+    Porque siembran vientos, recogerán tempestades. Tallos sin espiga no produce harina, y si la produce, se la tragarán los extranjeros. Efraím multiplicó los altares para expiar el pecado, pero esos altares le han servido sólo para pecar. Por más que escriba para él mis prescripciones de mi Ley, se las tendría por una cosa extraña. En cuanto a los sacrificios que me ofrecen, ¡que los inmolen, que se coman la carne! ¡El Señor no los aceptará! Ahora, él se acordará de sus culpas y pedirá cuanta de sus pecados: entonces ellos regresarán a Egipto.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 115
+  estrofas: |-
+    Nuestro Dios está en el cielo y en la tierra,
+    él hace todo lo que quiere.
+    Los ídolos, en cambio, son plata y oro,
+    obra de las manos de los hombres.
+
+    Tienen boca, pero no hablan,
+    tienen ojos, pero no ven;
+    tienen orejas, pero no oyen,
+    tienen nariz, pero no huelen.
+
+    Tienen manos, pero no palpan,
+    tienen pies, pero no caminan;
+    ni un solo sonido sale de su garganta.
+    Como ellos serán los que los fabrican,
+    los que ponen en ellos su confianza.
+
+    Pueblo de Israel, confía en el Señor:
+    él es tu ayuda y tu escudo;
+    familia de Aarón, confía en el Señor;
+    él es tu ayuda y tu escudo.
+- tipo: Evangelio
+  cita: Mateo 9, 32-38
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En cuanto se fueron los ciegos, le presentaron a un mudo que estaba endemoniado. El demonio fue expulsado y el mudo comenzó a hablar. La multitud, admirada, comentaba: «Jamás se vio nada igual en Israel». Pero los fariseos decían: «Él expulsa a los demonios por obra del Príncipe de los demonios». Jesús recorría todas las ciudades y los pueblos, enseñando en las sinagogas, proclamando la Buena Noticia del Reino y curando todas las enfermedades y dolencias.
+
+    Al ver a la multitud, tuvo compasión, porque estaban fatigados y abatidos, como ovejas que no tienen pastor. Entonces dijo a sus discípulos: «La cosecha es abundante, pero los trabajadores son pocos. Rueguen al dueño de los sembrados que envíe trabajadores para la cosecha».
+  cierre: Palabra del Señor.

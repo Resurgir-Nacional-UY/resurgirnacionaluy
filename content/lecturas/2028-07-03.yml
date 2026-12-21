@@ -1,0 +1,33 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-03'
+celebracion: Fiesta de Santo Tomás, apóstol
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Efesios 2, 19-22
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Por lo tanto, ustedes ya no son extranjeros ni huéspedes, sino conciudadanos de los santos y miembros de la familia de Dios. Ustedes están edificados sobre los apóstoles y los profetas, que son los cimientos, mientras que la piedra angular es el mismo Jesucristo. En él, todo el edificio, bien trabado, va creciendo para constituir un templo santo en el Señor. En él, también ustedes son incorporados al edificio, para llegar a ser una morada de Dios en el Espíritu.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 117
+  estrofas: |-
+    ¡Alaben al Señor, todas las naciones,
+    glorifíquenlo, todos los pueblos!
+    Porque es inquebrantable su amor por nosotros,
+    y su fidelidad permanece para siempre.
+- tipo: Evangelio
+  cita: Juan 20, 24-29
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Tomás, uno de los Doce, de sobrenombre el Mellizo, no estaba con ellos cuando llegó Jesús. Los otros discípulos le dijeron: «¡Hemos visto al Señor!». Él les respondió: «Si no veo la marca de los clavos en sus manos, si no pongo el dedo en el lugar de los clavos y la mano en su costado, no lo creeré». Ocho días más tarde, estaban de nuevo los discípulos reunidos en la casa, y estaba con ellos Tomás. Entonces apareció Jesús, estando cerradas las puertas, se puso en medio de ellos y les dijo: «¡La paz esté con ustedes!».
+
+    Luego dijo a Tomás: «Trae aquí tu dedo: aquí están mis manos. Acerca tu mano: métela en mi costado. En adelante no seas incrédulo, sino hombre de fe». Tomás respondió: «¡Señor mío y Dios mío!». Jesús le dijo: «Ahora crees, porque me has visto. ¡Felices los que creen sin haber visto!».
+  cierre: Palabra del Señor.

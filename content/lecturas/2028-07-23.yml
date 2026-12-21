@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-23'
+celebracion: XVI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 18, 1-10a
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    El Señor se apareció a Abraham junto al encinar de Mamré, mientras él estaba sentado a la entrada de su carpa, a la hora de más calor. Alzando los ojos, divisó a tres hombres que estaban parados cerca de él. Apenas los vio, corrió a su encuentro desde la entrada de la carpa y se inclinó hasta el suelo, diciendo: «Señor mío, si quieres hacerme un favor, te ruego que no pases de largo delante de tu servidor.
+
+    Yo haré que les traigan un poco de agua. Lávense los pies y descansen a la sombra del árbol. Mientras tanto, iré a buscar un trozo de pan, para que ustedes reparen sus fuerzas antes de seguir adelante. ¡Por algo han pasado junto a su servidor!». Ellos respondieron: «Está bien. Puedes hacer lo que dijiste». Abraham fue rápidamente a la carpa donde estaba Sara y le dijo: «¡Pronto! Toma tres medidas de la mejor harina, amásalas y prepara unas tortas».
+
+    Después fue corriendo hasta el corral, eligió un ternero tierno y bien cebado, y lo entregó a su sirviente, que de inmediato se puso a prepararlo. Luego tomó cuajada, leche y el ternero ya preparado, y se los sirvió. Mientras comían, él se quedó de pie al lado de ellos, debajo del árbol. Ellos le preguntaron: «¿Dónde está Sara, tu mujer?». «Ahí en la carpa», les respondió. Entonces uno de ellos le dijo: «Volveré a verte sin falta en el año entrante, y para ese entonces Sara habrá tenido un hijo».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 15
+  estrofas: |-
+    El que procede rectamente y practica la justicia;
+    el que dice la verdad de corazón
+    y no calumnia con su lengua. El que no hace mal a su prójimo
+    ni agravia a su vecino,
+
+    El que no estima a quien Dios reprueba
+    y honra a los que temen al Señor.
+
+    El que no presta su dinero a usura
+    ni acepta soborno contra el inocente.
+    El que procede así, nunca vacilará.
+- tipo: Segunda lectura
+  cita: Colosenses 1, 24-28
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Ahora me alegro de poder sufrir por ustedes, y completo en mi carne lo que falta a los padecimientos de Cristo, para bien de su Cuerpo, que es la Iglesia. En efecto, yo fui constituido ministro de la Iglesia, porque de acuerdo con el plan divino, he sido encargado de llevar a su plenitud entre ustedes la Palabra de Dios, el misterio que estuvo oculto desde toda la eternidad y que ahora Dios quiso manifestar a sus santos.
+
+    A ellos les ha revelado cuánta riqueza y gloria contiene para los paganos este misterio, que es Cristo entre ustedes, la esperanza de la gloria. Nosotros anunciamos a Cristo, exhortando a todos los hombres e instruyéndolos en la verdadera sabiduría, a fin de que todos alcancen su madurez en Cristo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 10, 38-42
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras iban caminando, Jesús entró en un pueblo, y una mujer que se llamaba Marta lo recibió en su casa. Tenía una hermana llamada María, que, sentada a los pies del Señor, escuchaba su Palabra. Marta, que estaba muy ocupada con los quehaceres de la casa, dijo a Jesús: «Señor, ¿no te importa que mi hermana me deje sola con todo el trabajo? Dile que me ayude». Pero el Señor le respondió: «Marta, Marta, te inquietas y te agitas por muchas cosas, y sin embargo, pocas cosas, o más bien, una sola es necesaria. María eligió la mejor parte, que no le será quitada».
+  cierre: Palabra del Señor.

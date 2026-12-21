@@ -1,0 +1,39 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-31'
+celebracion: Lunes de la XVII semana del Tiempo Ordinario
+santo: 'Memoria: San Ignacio de Loyola, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 13, 1-11
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Así me habló el Señor: «Ve a comprarte una faja de lino; te la ajustarás a la cintura, pero no la meterás en el agua». Yo compré la faja, conforme a la palabra del Señor, y me la ajusté a la cintura. La palabra del Señor me llegó por segunda vez, en estos términos: «Toma la faja que habías comprado y que llevas puesta a la cintura. Ve en seguida a Perat y escóndela allí en la hendidura de una roca».
+
+    Yo fui a esconderla en Perat, como el Señor me lo había ordenado. Al cabo de muchos días, el Señor me dijo: «Ve enseguida a Perat y recoge la faja que yo te mandé esconder allí». Yo fui a Perat, cavé y recogí la faja del lugar donde la había escondido: la faja estaba estropeada, no servía para nada. Entonces la palabra del Señor me llegó en estos términos: Así habla el Señor: De esa misma manera destruiré el orgullo de Judá y el gran orgullo de Jerusalén.
+
+    Este pueblo malvado, que se niega a escuchar mis palabras, que sigue los impulsos de su corazón obstinado, que va detrás de otros dioses para servirlos y postrarse delante de ellos, será como esta faja que ya no sirve para nada. Porque así como la faja se adhiere a la cintura del hombre, así yo me había adherido a toda la casa de Israel y a toda la casa de Judá –oráculo del Señor– para que ellos fueran mi pueblo, ni renombre, mi honor y mi gloria. ¡Pero no han escuchado!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Deuteronomio 32
+  estrofas: |-
+    Así despreciaste a la Roca que te engendró, olvidaste al Dios que te hizo nacer.
+    Al ver esto, el Señor se indignó y desechó a sus hijos y a sus hijas.
+
+    Entonces dijo: Les ocultaré mi rostro, para ver en qué terminan. Porque son una generación perversa, hijos faltos de lealtad.
+
+    Provocaron mis celos con algo que no es Dios, me irritaron con sus ídolos vanos; yo provocaré sus celos con algo que no es un pueblo, los irritaré con una nación insensata
+- tipo: Evangelio
+  cita: Mateo 13, 31-35
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    También les propuso otra parábola: «El Reino de los Cielos se parece a un grano de mostaza que un hombre sembró en su campo. En realidad, esta es la más pequeña de las semillas, pero cuando crece es la más grande de las hortalizas y se convierte en un arbusto, de tal manera que los pájaros del cielo van a cobijarse en sus ramas». Después les dijo esta otra parábola: «El Reino de los Cielos se parece a un poco de levadura que una mujer mezcla con gran cantidad de harina, hasta que fermenta toda la masa».
+
+    Todo esto lo decía Jesús a la muchedumbre por medio de parábolas, y no les hablaba sin parábolas, para que se cumpliera lo anunciado por el Profeta: «Hablaré en parábolas anunciaré cosas que estaban ocultas desde la creación del mundo».
+  cierre: Palabra del Señor.

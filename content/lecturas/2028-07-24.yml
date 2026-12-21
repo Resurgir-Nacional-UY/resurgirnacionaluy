@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-07-24'
+celebracion: Lunes de la XVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Miqueas 6, 1-4. 6-8
+  presentacion: Lectura de la profecía de Miqueas.
+  texto: |-
+    Escuchen lo que dice el Señor: ¡Levántate, convoca a juicio a las montañas y que las colinas escuchen tu voz! ¡Escuchen, montañas, el pleito del Señor, atiendan, fundamentos de la tierra! Porque el Señor tiene un pleito con su pueblo, entabla un proceso contra Israel; «¿Qué te hice, pueblo mío, o en qué te molesté? Respóndeme. ¿Será porque te hice subir de Egipto, porque te rescaté de un lugar de esclavitud y envié delante de ti a Moisés, Aarón y Miriam?»
+
+    ¿Con qué me presentaré al Señor y me postraré ante el Dios de las alturas? ¿Me presentaré a él con holocaustos, con terneros de un año? ¿Aceptará el Señor miles de carneros, millares de torrentes de aceite? ¿Ofreceré a mi primogénito por mi rebeldía, al fruto de mis entrañas por mi propio pecado? Se te ha indicado, hombre, qué es lo bueno y qué exige de ti el Señor: nada más que practicar la justicia, amar la fidelidad y caminar humildemente con tu Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    «Reúnanme a mis amigos,
+    a los que sellaron mi alianza con un sacrificio».
+    ¡Que el cielo proclame su justicia,
+    porque Dios es el único Juez!
+
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+    Pero yo no necesito los novillos de tu casa
+    ni los cabritos de tus corrales.
+
+    ¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+
+    Haces esto, ¿y yo me voy a callar?
+    ¿Piensas acaso que soy como tú?
+    Te acusaré y te argüiré cara a cara.
+    El que ofrece sacrificios de alabanza
+    me honra de verdad;
+    y al que va por el buen camino
+    le haré gustar la salvación de Dios.
+- tipo: Evangelio
+  cita: Mateo 12, 38-42
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces algunos escribas y fariseos le dijeron: «Maestro, queremos que nos hagas ver un signo». Él les respondió: «Esta generación malvada y adúltera reclama un signo, pero no se le dará otro que el del profeta Jonás. Porque así como Jonás estuvo tres días y tres noches en el vientre del pez, así estará el Hijo del hombre en el seno de la tierra tres días y tres noches. El día de Juicio, los hombres de Nínive se levantarán contra esta generación y la condenarán, porque ellos se convirtieron por la predicación de Jonás, y aquí hay alguien que es más que Jonás.
+
+    El día del Juicio, la Reina del Sur se levantará contra esta generación y la condenará, porque ella vino de los confines de la tierra para escuchar la sabiduría de Salomón, y aquí hay alguien que es más que Salomón».
+  cierre: Palabra del Señor.
