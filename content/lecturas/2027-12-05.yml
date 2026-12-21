@@ -1,0 +1,58 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-12-05'
+celebracion: II Domingo de Adviento
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Baruc 5, 1-9
+  presentacion: Lectura del libro de Baruc.
+  texto: |-
+    Quítate tu ropa de duelo y de aflicción, Jerusalén, vístete para siempre con el esplendor de la gloria de Dios, cúbrete con el manto de la justicia de Dios, coloca sobre tu cabeza la diadema de gloria del Eterno. Porque Dios mostrará tu resplandor a todo lo que existe bajo el cielo. Porque recibirás de Dios para siempre este nombre: «Paz en la justicia» y «Gloria en la piedad». Levántate, Jerusalén, sube a lo alto y dirige tu mirada hacia el Oriente: mira a tus hijos reunidos desde el oriente al occidente por la palabra del Santo, llenos de gozo, porque Dios se acordó de ellos.
+
+    Ellos salieron de ti a pie, llevados por enemigos, pero Dios te los devuelve, traídos gloriosamente como en un trono real. Porque Dios dispuso que sean aplanadas las altas montañas y las colinas seculares, y que se rellenen los valles hasta nivelar la tierra, para que Israel camine seguro bajo la gloria de Dios. También los bosques y todas las plantas aromáticas darán sombra a Israel por orden de Dios, porque Dios conducirá a Israel en la alegría, a la luz de su gloria, acompañándolo con su misericordia y su justicia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 126
+  estrofas: |-
+    Cuando el Señor cambió la suerte de Sión,
+    nos parecía que soñábamos:
+    nuestra boca se llenó de risas
+    y nuestros labios, de canciones.
+
+    Hasta los mismos paganos decían:
+    «¡El Señor hizo por ellos grandes cosas!».
+    ¡Grandes cosas hizo el Señor por nosotros
+    y estamos rebosantes de alegría!
+
+    ¡Cambia, Señor, nuestra suerte
+    como los torrentes del Négueb!
+    Los que siembran entre lágrimas
+    cosecharán entre canciones.
+
+    El sembrador va llorando
+    cuando esparce la semilla,
+    pero vuelve cantando
+    cuando trae las gavillas.
+- tipo: Segunda lectura
+  cita: Filipenses 1, 4-6. 8-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Siempre y en todas mis oraciones pido con alegría por todos ustedes, pensando en la colaboración que prestaron a la difusión del Evangelio, desde el comienzo hasta ahora. Estoy firmemente convencido de que aquel que comenzó en ustedes la buena obra la irá completando hasta el Día de Cristo Jesús. Dios es testigo de que los quiero tiernamente a todos en el corazón de Cristo Jesús.
+
+    Y en mi oración pido que el amor de ustedes crezca cada vez más en el conocimiento y en la plena comprensión, a fin de que puedan discernir lo que es mejor. Así serán encontrados puros e irreprochables en el Día de Cristo, llenos del fruto de justicia que proviene de Jesucristo, para la gloria y alabanza de Dios.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 3, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    El año decimoquinto del reinado del emperador Tiberio, cuando Poncio Pilato gobernaba la Judea, siendo Herodes tetrarca de Galilea, su hermano Felipe tetrarca de Iturea y Traconítide, y Lisanias tetrarca de Abilene, bajo el pontificado de Anás y Caifás, Dios dirigió su palabra a Juan, hijo de Zacarías, que estaba en el desierto. Este comenzó entonces a recorrer toda la región del río Jordán, anunciando un bautismo de conversión para el perdón de los pecados, como está escrito en el libro del profeta Isaías: «Una voz grita en el desierto: Preparen el camino del Señor, allanen sus senderos.
+
+    Los valles serán rellenados, las montañas y las colinas serán aplanadas. Serán enderezados los senderos sinuosos y nivelados los caminos desparejos. Entonces, todos los hombres verán la Salvación de Dios».
+  cierre: Palabra del Señor.

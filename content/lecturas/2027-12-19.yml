@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-12-19'
+celebracion: IV Domingo de Adviento
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Miqueas 5, 1-4a
+  presentacion: Lectura de la profecía de Miqueas.
+  texto: |-
+    Y tú, Belén Efratá, tan pequeña entre los clanes de Judá, de ti me nacerá el que debe gobernar a Israel: sus orígenes se remontan al pasado, a un tiempo inmemorial. Por eso, el Señor los abandonará hasta el momento en que dé a luz la que debe ser madre; entonces el resto de sus hermanos volverá junto a los israelitas. Él se mantendrá de pie y los apacentará con la fuerza del Señor, con la majestad del nombre del Señor, su Dios. Ellos habitarán tranquilos, porque él será grande hasta los confines de la tierra.
+
+    ¡Y él mismo será la paz!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 80
+  estrofas: |-
+    Escucha, Pastor de Israel,
+    tú que guías a José como a un rebaño;
+    tú que tienes el trono sobre los querubines,
+    resplandece entre Efraím, Benjamín y Manasés;
+    reafirma tu poder y ven a salvarnos.
+
+    Vuélvete, Dios de los ejércitos,
+    observa desde el cielo y mira:
+    ven a visitar tu vid,
+    la cepa que plantó tu mano,
+    el retoño que tú hiciste vigoroso.
+
+    Que tu mano sostenga al que está a tu derecha,
+    al hombre que tú fortaleciste,
+    y nunca nos apartaremos de ti:
+    devuélvenos la vida e invocaremos tu Nombre.
+- tipo: Segunda lectura
+  cita: Hebreos 10, 5-10
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Por eso, Cristo, al entrar en el mundo, dijo: «Tú no has querido sacrificio ni oblación; en cambio, me has dado un cuerpo. No has mirado con agrado los holocaustos ni los sacrificios expiatorios. Entonces dije: Aquí estoy, yo vengo –como está escrito de mí en el libro de la Ley– para hacer, Dios, tu voluntad». Él comienza diciendo: «Tú no has querido ni has mirado con agrado los sacrificios, los holocaustos, ni los sacrificios expiatorios», a pesar de que están prescritos por la Ley.
+
+    Y luego añade: «Aquí estoy, yo vengo para hacer tu voluntad». Así declara abolido el primer régimen para establecer el segundo. Y en virtud de esta voluntad quedamos santificados por la oblación del cuerpo de Jesucristo, hecha de una vez para siempre.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 1, 39-45
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En aquellos días, María partió y fue sin demora a un pueblo de la montaña de Judá. Entró en la casa de Zacarías y saludó a Isabel. Apenas esta oyó el saludo de María, el niño saltó de alegría en su seno, e Isabel, llena del Espíritu Santo, exclamó: «¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre! ¿Quién soy yo, para que la madre de mi Señor venga a visitarme?
+
+    Apenas oí tu saludo, el niño saltó de alegría en mi seno. Feliz de ti por haber creído que se cumplirá lo que te fue anunciado de parte del Señor».
+  cierre: Palabra del Señor.
