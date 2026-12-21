@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-16'
+celebracion: Miércoles de la VI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 1, 19-27
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Tengan bien presente, hermanos muy queridos, que debemos estar dispuestos a escuchar y ser lentos para hablar y para enojarnos. La ira del hombre nunca realiza la justicia de Dios. Dejen de lado, entonces, toda impureza y todo resto de maldad, y reciban con docilidad la Palabra sembrada en ustedes, que es capaz de salvarlos. Pongan en práctica la Palabra y no se contenten sólo con oírla, de manera que se engañen a ustedes mismos.
+
+    El que oye la Palabra y no la practica, se parece a un hombre que se mira en el espejo, pero en seguida se va y se olvida de cómo es. En cambio, el que considera atentamente la Ley perfecta, que nos hace libres, y se aficiona a ella, no como un oyente distraído, sino como un verdadero cumplidor de la Ley, será feliz al practicarla. Si alguien cree que es un hombre religioso, pero no domina su lengua, se engaña a sí mismo y su religiosidad es vacía.
+
+    La religiosidad pura y sin mancha delante de Dios, nuestro Padre, consiste en ocuparse de los huérfanos y de las viudas cuando están necesitados, y en no contaminarse con el mundo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 15
+  estrofas: |-
+    El que procede rectamente y practica la justicia;
+    el que dice la verdad de corazón
+    y no calumnia con su lengua. El que no hace mal a su prójimo
+    ni agravia a su vecino,
+
+    El que no estima a quien Dios reprueba
+    y honra a los que temen al Señor.
+
+    El que no presta su dinero a usura
+    ni acepta soborno contra el inocente.
+    El que procede así, nunca vacilará.
+- tipo: Evangelio
+  cita: Marcos 8, 22-26
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando llegaron a Betsaida, le trajeron a un ciego y le rogaban que lo tocara. Él tomó al ciego de la mano y lo condujo a las afueras del pueblo. Después de ponerla saliva en los ojos e imponerle las manos, Jesús le preguntó: «¿Ves algo?». El ciego, que comenzaba a ver, le respondió: «Veo hombres, como si fueran árboles que caminan». Jesús le puso nuevamente las manos sobre los ojos, y el hombre recuperó la vista. Así quedó curado y veía todo con claridad.
+
+    Jesús lo mandó a su casa, diciéndole: «Ni siquiera entres en el pueblo».
+  cierre: Palabra del Señor.

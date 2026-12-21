@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-29'
+celebracion: Martes de la VIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Pedro 1, 10-16
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Esta salvación ha sido objeto de la búsqueda y la investigación de los profetas que vaticinan sobre la gracia destinada a ustedes. Ellos trataban de descubrir el tiempo y las circunstancias señaladas por el Espíritu de Cristo, que estaba presente en ellos y anunciaba anticipadamente los sufrimientos reservados a Cristo y la gloria que les seguiría. A ellos les fue revelado que estaban al servicio de un mensaje destinado no a sí mismos, sino a ustedes. Y ahora ustedes han recibido el anuncio de ese mensaje por obra de quienes, bajo la acción del Espíritu Santo enviado desde el cielo, les transmitieron la Buena Noticia que los ángeles ansían contemplar.
+
+    Por lo tanto, manténganse con el espíritu alerta, vivan sobriamente y pongan toda su esperanza en la gracia que recibirán cuando se manifieste Jesucristo. Como hijos obedientes, no procedan de acuerdo con los malos deseos que tenían antes, mientras vivían en la ignorancia. Así como aquel que los llamó es santo, también ustedes sean santos en toda su conducta, de acuerdo con lo que está escrito: Sean santos, porque yo soy santo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    El Señor manifestó su victoria,
+    reveló su justicia a los ojos de las naciones:
+    se acordó de su amor y su fidelidad
+    en favor del pueblo de Israel.
+
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+- tipo: Evangelio
+  cita: Marcos 10, 28-31
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Pedro le dijo: «Tú sabes que nosotros lo hemos dejado todo y te hemos seguido». Jesús respondió: «Les aseguro que el que haya dejado casa, hermanos y hermanas, madre y padre, hijos o campos por mí y por la Buena Noticia, desde ahora, en este mundo, recibirá el ciento por uno en casas, hermanos y hermanas, madres, hijos, campos, en medio de las persecuciones; y en el mundo futuro recibirá la Vida eterna.
+
+    Muchos de los primeros serán los últimos y los últimos serán los primeros».
+  cierre: Palabra del Señor.

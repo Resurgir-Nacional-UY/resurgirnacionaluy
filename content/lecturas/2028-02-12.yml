@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-12'
+celebracion: Sábado de la V semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 12, 26-32; 13, 33-34
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Pero Jeroboam pensó: «Tal como se presentan las cosas, el reino podría volver a la casa de David. Si este pueblo sube a ofrecer sacrificios a la Casa de Dios en Jerusalén, terminarán por ponerse de parte de Roboam, rey de Judá, su señor; entonces me matarán a mí y se volverán a Roboam, rey de Judá». Y después de haber reflexionado, el rey fabricó dos terneros de oro y dijo al pueblo: «¡Basta ya de subir a Jerusalén! Aquí está tu Dios, Israel, el que te hizo subir del país de Egipto».
+
+    Luego puso un ternero en Betel y el otro en Dan. Aquello fue una ocasión de pecado, y el pueblo iba delante de uno de ellos hasta Dan. Jeroboam erigió templetes en los lugares altos, e instituyó sacerdotes de entre el común de la gente, que no eran hijos de Leví. Además, celebró una fiesta el día quince del octavo mes, como la fiesta que se celebraba en Judá, y subió al altar. Esto lo hizo en Betel, donde ofreció sacrificios a los terneros que había fabricado. En Betel estableció a los sacerdotes de los lugares altos que había erigido.
+
+    Después que sucedió esto, Jeroboam no se convirtió de su mala conducta. Volvió a instituir como sacerdotes de los lugares altos a personas tomadas del común de la gente; todo el que lo deseaba era investido por él y se convertía en sacerdote de los lugares altos. Esto fue una ocasión de pecado para la casa de Jeroboam, y provocó su destrucción y su exterminio de la faz de la tierra.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 106
+  estrofas: |-
+    Hemos pecado, igual que nuestros padres;
+    somos culpables, hicimos el mal:
+    nuestros padres, cuando estaban en Egipto,
+
+    En Horeb se fabricaron un ternero,
+    adoraron una estatua de metal fundido:
+    así cambiaron su Gloria
+    por la imagen de un toro que come pasto.
+
+    Olvidaron a Dios, que los había salvado
+    y había hecho prodigios en Egipto,
+    maravillas en la tierra de Cam
+    y portentos junto al Mar Rojo.
+- tipo: Evangelio
+  cita: Marcos 8, 1-10
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    En esos días, volvió a reunirse una gran multitud, y como no tenían qué comer, Jesús llamó a sus discípulos y les dijo: «Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer. Si los mando en ayunas a sus casas, van a desfallecer en el camino, y algunos han venido de lejos». Los discípulos le preguntaron: «¿Cómo se podría conseguir pan en este lugar desierto para darles de comer?».
+
+    Él les dijo: «¿Cuántos panes tienen ustedes?». Ellos respondieron: «Siete». Entonces él ordenó a la multitud que se sentara en el suelo, después tomó los siete panes, dio gracias, los partió y los fue entregando a sus discípulos para que los distribuyeran. Ellos los repartieron entre la multitud. Tenían, además, unos cuantos pescados pequeños, y después de pronunciar la bendición sobre ellos, mandó que también los repartieran.
+
+    Comieron hasta saciarse y todavía se recogieron siete canastas con lo que había sobrado. Eran unas cuatro mil personas. Luego Jesús los despidió. En seguida subió a la barca con sus discípulos y fue a la región de Dalmanuta.
+  cierre: Palabra del Señor.

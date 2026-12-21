@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-27'
+celebracion: VIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 27, 5-8
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    El horno pone a prueba los vasos del alfarero, y la prueba del hombre está en su conversación. El árbol bien cultivado se manifiesta en sus frutos; así la palabra expresa la índole de cada uno. No elogies a nadie antes de oírlo razonar, porque allí es donde se prueban los hombres. Si buscas la justicia, la alcanzarás, y te revestirás de ella como de una túnica gloriosa.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 92
+  estrofas: |-
+    Es bueno dar gracias al Señor,
+    y cantar, Dios Altísimo, a tu Nombre;
+    proclamar tu amor de madrugada,
+    y tu fidelidad en las vigilias de la noche.
+
+    El justo florecerá como la palmera,
+    crecerá como los cedros del Líbano:
+    trasplantado en la Casa del Señor,
+    florecerá en los atrios de nuestro Dios.
+
+    En la vejez seguirá dando frutos,
+    se mantendrá fresco y frondoso,
+    para proclamar qué justo es el Señor,
+    mi Roca, en quien no existe la maldad.
+- tipo: Segunda lectura
+  cita: 1 Corintios 15, 54-58
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Cuando lo que es corruptible se revista de la incorruptibilidad y lo que es mortal se revista de la inmortalidad, entonces se cumplirá la palabra de la Escritura: La muerte ha sido vencida. ¿Dónde está, muerte, tu victoria? ¿Dónde está tu aguijón? Porque lo que provoca la muerte es el pecado y lo que da fuerza al pecado es la ley. ¡Demos gracias a Dios, que nos ha dado la victoria por nuestro Señor Jesucristo!
+
+    Por eso, queridos hermanos, permanezcan firmes e inconmovibles, progresando constantemente en la obra del Señor, con la certidumbre de que los esfuerzos que realizan por él no serán vanos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 6, 39-45
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Les hizo también esta comparación: «¿Puede un ciego guiar a otro ciego? ¿No caerán los dos en un pozo? El discípulo no es superior al maestro; cuando el discípulo llegue a ser perfecto, será como su maestro. ¿Por qué miras la paja que hay en el ojo de tu hermano y no ves la viga que está en el tuyo? ¿Cómo puedes decir a tu hermano: “Hermano, deja que te saque la paja de tu ojo”, tú, que no ves la viga que tienes en el tuyo? ¡Hipócrita, saca primero la viga de tu ojo, y entonces verás claro para sacar la paja del ojo de tu hermano.
+
+    No hay árbol bueno que dé frutos malos, ni árbol malo que dé frutos buenos: cada árbol se reconoce por su fruto. No se recogen higos de los espinos ni se cosechan uvas de las zarzas. El hombre bueno saca el bien del tesoro de bondad que tiene en su corazón. El malo saca el mal de su maldad, porque de la abundancia del corazón habla la boca».
+  cierre: Palabra del Señor.

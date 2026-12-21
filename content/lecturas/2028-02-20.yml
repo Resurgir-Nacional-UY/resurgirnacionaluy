@@ -1,0 +1,62 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-20'
+celebracion: VII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Samuel 26, 2. 7-9. 12-13. 22-23
+  presentacion: Lectura del primer libro de Samuel.
+  texto: |-
+    Entonces Saúl bajó al desierto de Zif con tres mil hombres, lo más selecto de Israel, para buscar a David en el desierto. David y Abisai llegaron de noche, mientras Saúl estaba acostado, durmiendo en el centro del campamento. Su lanza estaba clavada en tierra, a su cabecera, y Abner y la tropa estaban acostados alrededor de él. Abisai dijo a David: «Dios ha puesto a tu enemigo en tus manos. Déjame clavarlo en tierra con la lanza, de una sola vez; no tendré que repetir el golpe».
+
+    Pero David replicó a Abisai: «¡No, no lo mates! ¿Quién podría atentar impunemente contra el ungido del Señor?». David tomó la lanza y el jarro de agua que estaban a la cabecera de Saúl, y se fueron. Nadie vio ni se dio cuenta de nada, ni se despertó nadie, porque estaban todos dormidos: un profundo sueño, enviado por el Señor, había caído sobre ellos. Luego David cruzó al otro lado y se puso en la cima del monte, a lo lejos, de manera que había un gran espacio entre ellos.
+
+    David respondió, diciendo: «¡Aquí está la lanza del rey! Que cruce uno de los muchachos y la recoja. El Señor le pagará a cada uno según su justicia y su lealtad. Porque hoy el Señor te entregó en mis manos, pero yo no quise atentar contra el ungido del Señor».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Bendice al Señor, alma mía,
+    que todo mi ser bendiga a su santo Nombre;
+    bendice al Señor, alma mía,
+    y nunca olvides sus beneficios.
+
+    Él perdona todas tus culpas
+    y cura todas tus dolencias;
+    rescata tu vida del sepulcro,
+    te corona de amor y de ternura.
+
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    no nos trata según nuestros pecados
+    ni nos paga conforme a nuestras culpas.
+
+    Cuanto dista el oriente del occidente,
+    así aparta de nosotros nuestros pecados.
+    Como un padre cariñoso con sus hijos,
+    así es cariñoso el Señor con sus fieles.
+- tipo: Segunda lectura
+  cita: 1 Corintios 15, 45-49
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Esto es lo que dice la Escritura: El primer hombre, Adán, fue creado como un ser viviente; el último Adán, en cambio, es un ser espiritual que da la Vida. Pero no existió primero lo espiritual sino lo puramente natural; lo espiritual viene después. El primer hombre procede de la tierra y es terrenal; pero el segundo hombre procede del cielo. Los hombres terrenales serán como el hombre terrenal, y los celestiales como el celestial.
+
+    De la misma manera que hemos sido revestidos de la imagen del hombre terrenal, también lo seremos de la imagen del hombre celestial.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 6, 27-38
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Pero yo les digo a ustedes que me escuchan: Amen a sus enemigos, hagan el bien a los que los odian. Bendigan a los que los maldicen, rueguen por los que los difaman. Al que te pegue en una mejilla, preséntale también la otra; al que te quite el manto, no le niegues la túnica. Dale a todo el que te pida, y al que tome lo tuyo no se lo reclames. Hagan por los demás lo que quieren que los hombres hagan por ustedes.
+
+    Si aman a aquellos que los aman, ¿qué mérito tienen? Porque hasta los pecadores aman a aquellos que los aman. Si hacen el bien a aquellos que se lo hacen a ustedes, ¿qué mérito tienen? Eso lo hacen también los pecadores. Y si prestan a aquellos de quienes esperan recibir, ¿qué mérito tienen? También los pecadores prestan a los pecadores, para recibir de ellos lo mismo. Amen a sus enemigos, hagan el bien y presten sin esperar nada en cambio. Entonces la recompensa de ustedes será grande y serán hijos del Altísimo, porque él es bueno con los desagradecidos y los malos.
+
+    Sean misericordiosos, como el Padre de ustedes es misericordioso. No juzguen y no serán juzgados; no condenen y no serán condenados; perdonen y serán perdonados. Den, y se les dará. Les volcarán sobre el regazo una buena medida, apretada, sacudida y desbordante. Porque la medida con que ustedes midan también se usará para ustedes».
+  cierre: Palabra del Señor.

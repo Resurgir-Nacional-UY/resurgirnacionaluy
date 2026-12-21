@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2028-02-28'
+celebracion: Lunes de la VIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Pedro 1, 3-9
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Bendito sea Dios, el Padre de nuestro Señor Jesucristo, que en su gran misericordia, nos hizo renacer, por la resurrección de Jesucristo, a una esperanza viva, a una herencia incorruptible, incontaminada e imperecedera, que ustedes tienen reservada en el cielo. Porque gracias a la fe, el poder de Dios los conserva para la salvación dispuesta a ser revelada en el momento final. Por eso, ustedes se regocijan a pesar de las diversas pruebas que deben sufrir momentáneamente: así, la fe de ustedes, una vez puesta a prueba, será mucho más valiosa que el oro perecedero purificado por el fuego, y se convertirá en motivo de alabanza, de gloria y de honor el día de la Revelación de Jesucristo.
+
+    Porque ustedes lo aman sin haberlo visto, y creyendo en él sin verlo todavía, se alegran con un gozo indecible y lleno de gloria, seguros de alcanzar el término de esa fe, que es la salvación.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 111
+  estrofas: |-
+    Doy gracias al Señor de todo corazón,
+    en la reunión y en la asamblea de los justos.
+
+    Grandes son las obras del Señor:
+    los que las aman desean comprenderlas.
+
+    Él hizo portentos memorables,
+    el Señor es bondadoso y compasivo.
+    Proveyó de alimento a sus fieles
+    y se acuerda eternamente de su alianza.
+
+    Él envió la redención a su pueblo,
+    promulgó su alianza para siempre.
+    Su Nombre es santo y temible.
+    Su alabanza por siempre permanece.
+- tipo: Evangelio
+  cita: Marcos 10, 17-27
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando se puso en camino, un hombre corrió hacia él y, arrodillándose, le preguntó: «Maestro bueno, ¿qué debo hacer para heredar la Vida eterna?». Jesús le dijo: «¿Por qué me llamas bueno? Sólo Dios es bueno. Tú conoces los mandamientos: No matarás, no cometerás adulterio, no robarás, no darás falso testimonio, no perjudicarás a nadie, honra a tu padre y a tu madre». El hombre le respondió: «Maestro, todo eso lo he cumplido desde mi juventud».
+
+    Jesús lo miró con amor y le dijo: «Sólo te falta una cosa: ve, vende lo que tienes y dalo a los pobres; así tendrás un tesoro en el cielo. Después, ven y sígueme». Él, al oír estas palabras, se entristeció y se fue apenado, porque poseía muchos bienes. Entonces Jesús, mirando alrededor, dijo a sus discípulos: «¡Qué difícil será para los ricos entrar en el Reino de Dios!». Los discípulos se sorprendieron por estas palabras, pero Jesús continuó diciendo: «Hijos míos, ¡qué difícil es entrar en el Reino de Dios!
+
+    Es más fácil que un camello pase por el ojo de una aguja, que un rico entre en el Reino de Dios». Los discípulos se asombraron aún más y se preguntaban unos a otros: «Entonces, ¿quién podrá salvarse?». Jesús, fijando en ellos su mirada, les dijo: «Para los hombres es imposible, pero no para Dios, porque para él todo es posible».
+  cierre: Palabra del Señor.
