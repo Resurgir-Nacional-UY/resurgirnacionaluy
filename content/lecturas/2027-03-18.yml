@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-03-18'
+celebracion: Jueves de la V semana de Cuaresma
+santo: 'Memoria libre: San Cirilo de Jerusalén, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 17, 3-9
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Abram cayó con el rostro en tierra, mientras Dios le seguía diciendo: «Esta será mi alianza contigo: tú serás el padre de una multitud de naciones. Y ya no te llamarás más Abram: en adelante tu nombre será Abraham, para indicar que yo te he constituido padre de una multitud de naciones. Te haré extraordinariamente fecundo: de ti suscitaré naciones, y de ti nacerán reyes. Estableceré mi alianza contigo y con tu descendencia a través de las generaciones. Mi alianza será una alianza eterna, y así yo seré tu Dios y el de tus descendientes.
+
+    Yo te daré en posesión perpetua, a ti y a tus descendientes, toda la tierra de Canaán, esa tierra donde ahora resides como extranjero, y yo seré su Dios». Después, Dios dijo a Abraham: «Tú, por tu parte, serás fiel a mi alianza; tú, y también tus descendientes, a lo largo de las generaciones».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    ¡Recurran al Señor y a su poder,
+    busquen constantemente su rostro;
+    recuerden las maravillas que él obró,
+    sus portentos y los juicios de su boca!
+
+    Descendientes de Abraham, su servidor,
+    hijos de Jacob, su elegido:
+    el Señor es nuestro Dios,
+    en toda la tierra rigen sus decretos.
+
+    Él se acuerda eternamente de su alianza,
+    de la palabra que dio por mil generaciones,
+    del pacto que selló con Abraham,
+    del juramento que hizo a Isaac.
+- tipo: Evangelio
+  cita: Juan 8, 51-59
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Les aseguro que el que es fiel a mi palabra, no morirá jamás». Los judíos le dijeron: «Ahora sí estamos seguros de que estás endemoniado. Abraham murió, los profetas también, y tú dices: “El que es fiel a mi palabra, no morirá jamás”. ¿Acaso eres más grande que nuestro padre Abraham, el cual murió? Los profetas también murieron. ¿Quién pretendes ser tú?». Jesús respondió: «Si yo me glorificara a mí mismo, mi gloria no valdría nada. Es mi Padre el que me glorifica, el mismo al que ustedes llaman “nuestro Dios”, y al que, sin embargo, no conocen. Yo lo conozco y si dijera: “No lo conozco”, sería, como ustedes, un mentiroso. Pero yo lo conozco y soy fiel a su palabra. Abraham, el padre de ustedes, se estremeció de gozo, esperando ver mi Día: lo vio y se llenó de alegría». Los judíos le dijeron: «Todavía no tienes cincuenta años, ¿y has visto a Abraham?». Jesús respondió: «Les aseguro que desde antes que naciera Abraham, Yo Soy».
+
+    Entonces tomaron piedras para apedrearlo, pero Jesús se escondió y salió del Templo.
+  cierre: Palabra del Señor.

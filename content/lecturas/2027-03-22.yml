@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-03-22'
+celebracion: Lunes de Semana Santa
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 42, 1-7
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Este es mi Servidor, a quien yo sostengo, mi elegido, en quien se complace mi alma. Yo he puesto mi espíritu sobre él para que lleve el derecho a las naciones. Él no gritará, no levantará la voz ni la hará resonar por las calles. No romperá la caña quebrada ni apagará la mecha que arde débilmente. Expondrá el derecho con fidelidad; no desfallecerá ni se desalentará hasta implantar el derecho en la tierra, y las costas lejanas esperarán su Ley.
+
+    Así habla Dios, el Señor, el que creó el cielo y lo desplegó, el que extendió la tierra y lo que ella produce, el que da el aliento al pueblo que la habita y el espíritu a los que caminan por ella. Yo, el Señor, te llamé en la justicia, te sostuve de la mano, te formé y te destiné a ser la alianza del pueblo, la luz de las naciones, para abrir los ojos de los ciegos, para hacer salir de la prisión a los cautivos y de la cárcel a los que habitan en las tinieblas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 27
+  estrofas: |-
+    El Señor es mi luz y mi salvación,
+    ¿a quién temeré?
+    El Señor es el baluarte de mi vida,
+    ¿ante quién temblaré?
+
+    Cuando se alzaron contra mí los malvados
+    para devorar mi carne,
+    fueron ellos, mis adversarios y enemigos,
+    los que tropezaron y cayeron.
+
+    Aunque acampe contra mí un ejército,
+    mi corazón no temerá;
+    aunque estalle una guerra contra mí,
+    no perderé la confianza.
+
+    Yo creo que contemplaré la bondad del Señor
+    en la tierra de los vivientes.
+    Espera en el Señor y sé fuerte;
+    ten valor y espera en el Señor.
+- tipo: Evangelio
+  cita: Juan 12, 1-11
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Seis días antes de la Pascua, Jesús volvió a Betania, donde estaba Lázaro, al que había resucitado. Allí le prepararon una cena: Marta servía y Lázaro era uno de los comensales. María, tomando una libra de perfume de nardo puro, de mucho precio, ungió con él los pies de Jesús y los secó con sus cabellos. La casa se impregnó con la fragancia del perfume. Judas Iscariote, uno de sus discípulos, el que lo iba a entregar, dijo: «¿Por qué no se vendió este perfume en trescientos denarios para dárselos a los pobres?».
+
+    Dijo esto, no porque se interesaba por los pobres, sino porque era ladrón y, como estaba encargado de la bolsa común, robaba lo que se ponía en ella. Jesús le respondió: «Déjala. Ella tenía reservado este perfume para el día de mi sepultura. A los pobres los tienen siempre con ustedes, pero a mí no me tendrán siempre». Entre tanto, una gran multitud de judíos se enteró de que Jesús estaba allí, y fueron, no sólo por Jesús, sino también para ver a Lázaro, al que había resucitado.
+
+    Entonces los sumos sacerdotes resolvieron matar también a Lázaro, porque muchos judíos se apartaban de ellos y creían en Jesús a causa de él.
+  cierre: Palabra del Señor.

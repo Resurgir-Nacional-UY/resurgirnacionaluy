@@ -1,0 +1,79 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-03-15'
+celebracion: Lunes de la V semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 13, 1-9. 15-17. 19-30. 33-62
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    Había en Babilonia un hombre llamado Joaquín. Él se había casado con una mujer llamada Susana, hija de Jilquías, que era muy hermosa y temía a Dios, porque sus padres eran justos y habían instruido a su hija según la Ley de Moisés. Joaquín era muy rico y tenía un jardín contiguo a su casa. Muchos judíos iban a visitarlo, porque era el más estimado de todos. Aquel año, se había elegido como jueces a dos ancianos del pueblo. A ellos se refiere la palabra del Señor: «La iniquidad salió en Babilonia de los ancianos y de los jueces que se tenían por guías del pueblo».
+
+    Esos ancianos frecuentaban la casa de Joaquín y todos los que tenían algún pleito acudían a ellos. Hacia el mediodía, cuando todos ya se habían retirado, Susana iba a pasearse por el jardín con su esposo. Los dos ancianos, que la veían todos los días entrar para dar un paseo, comenzaron a desearla. Ellos perdieron la cabeza y apartaron sus ojos para no mirar al Cielo y no acordarse de sus justos juicios.
+
+    Una vez, mientras ellos aguardaban una ocasión favorable, Susana entró como en los días anteriores, acompañada solamente por dos jóvenes servidoras, y como hacía calor, quiso bañarse en el jardín. Allí no había nadie, fuera de los ancianos, escondidos y al acecho. Ella dijo a las servidoras: «Tráiganme la crema y los perfumes, y cierren la puerta del jardín para que pueda bañarme».
+
+    En cuanto las servidoras salieron, ellos se levantaron y arrojándose sobre ella le dijeron: «La puerta del jardín está cerrada y nadie nos ve. Nosotros ardemos de pasión por ti; consiente y acuéstate con nosotros. Si te niegas, daremos testimonio contra ti, diciendo que un joven estaba contigo y que por eso habías hecho salir a tus servidoras». Susana gimió profundamente y dijo: «No tengo salida: si consiento me espera la muerte, si me resisto no escaparé de las manos de ustedes.
+
+    Pero prefiero caer entre sus manos sin haber hecho nada, que pecar delante del Señor». Susana gritó con todas sus fuerzas; los dos ancianos también se pusieron a gritar contra ella, y uno de ellos corrió a abrir la puerta del jardín. Al oír esos gritos en el jardín, la gente de la casa se precipitó por la puerta lateral para ver lo que ocurría, y cuando los ancianos contaron su historia, los servidores quedaron desconcertados, porque jamás se había dicho nada semejante de Susana.
+
+    Al día siguiente, cuando el pueblo se reunió en casa de Joaquín, su marido, también llegaron los ancianos con la intención criminal de hacer morir a Susana. Ellos dijeron en presencia del pueblo: «Manden a buscar a Susana, hija de Jilquías, la mujer de Joaquín». Fueron a buscarla, y ella se presentó acompañada de sus padres, sus hijos y todos sus parientes. Todos sus familiares lloraban, lo mismo que todos los que la veían.
+
+    Los dos ancianos se levantaron en medio de la asamblea y le pusieron las manos sobre la cabeza. Ella, bañada en lágrimas, levantó sus ojos al cielo, porque su corazón estaba lleno de confianza en el Señor. Los ancianos dijeron: «Mientras nos paseábamos solos por el jardín, esta mujer entró allí con dos servidoras; cerró la puerta y después hizo salir a las servidoras. Entonces llegó un joven que estaba escondido y se acostó con ella.
+
+    Nosotros, que estábamos en un rincón del jardín, al ver la infamia, nos precipitamos hacia ellos. Los vimos abrazados, pero no pudimos atrapar al joven, porque él era más fuerte que nosotros, y abriendo la puerta, se escapó. En cuanto a ella, la apresamos y le preguntamos quién era ese joven, pero ella no quiso decirlo. De todo esto somos testigos». La asamblea les creyó porque eran ancianos y jueces del pueblo, y Susana fue condenada a muerte.
+
+    Pero ella clamó en alta voz: «Dios eterno, tú que conoces los secretos, tú que conoces todas las cosas antes que sucedan, tú sabes que ellos han levantado contra mí un falso testimonio. Yo voy a morir sin haber hecho nada de todo lo que su malicia ha tramado contra mí». El Señor escuchó su voz: cuando la llevaban a la muerte, suscitó el santo espíritu de un joven llamado Daniel, que se puso a gritar: «¡Yo soy inocente de la sangre de esta mujer!».
+
+    Todos se volvieron hacia él y le preguntaron: «¿Qué has querido decir con esto?». De pie, en medio de la asamblea, él respondió: «¿Son ustedes tan necios, israelitas? ¡Sin averiguar y sin tener evidencia ustedes han condenado a una hija de Israel! Vuelvan al lugar del juicio, porque estos hombres han levantado un falso testimonio contra ella». Todo el pueblo se apresuró a volver, y los ancianos dijeron a Daniel: «Ven a sentarte en medio de nosotros y dinos qué piensas, ya que Dios te ha dado la madurez de un anciano».
+
+    Daniel les dijo: «Sepárenlos bien a uno del otro y yo los interrogaré». Cuando estuvieron separados, Daniel llamó a uno de ellos y le dijo: «¡Hombre envejecido en el mal! Ahora han llegado al colmo los pecados que cometías anteriormente cuando dictabas sentencias injustas, condenabas a los inocentes y absolvías a los culpables, a pesar de que el Señor ha dicho: “No harás morir al inocente y al justo”.
+
+    Si es verdad que tú la viste, dinos bajo qué árbol los has visto juntos». Él respondió: «Bajo una acacia». Daniel le dijo entonces: «Has mentido a costa de tu cabeza: el Ángel de Dios ya ha recibido de él tu sentencia y viene a partirte por el medio». Después que lo hizo salir, mandó venir al otro y le dijo: «¡Raza de Canaán y no de Judá, la belleza te ha descarriado, el deseo ha pervertido tu corazón!
+
+    Así obraban ustedes con las hijas de Israel, y el miedo hacía que ellas se les entregaran. ¡Pero una hija de Judá no ha podido soportar la iniquidad de ustedes! Dime ahora, ¿bajo qué árbol los sorprendiste juntos?». Él respondió: «Bajo un ciprés». Daniel le dijo entonces: «Tú también has mentido a costa de tu cabeza: el Ángel de Dios te espera con la espada en la mano, para partirte por el medio. Así acabará con ustedes».
+
+    Entonces toda la asamblea clamó en alta voz, bendiciendo a Dios que salva a los que esperan en él. Luego, todos se levantaron contra los dos ancianos, a los que Daniel por su propia boca había convencido de falso testimonio, y se les aplicó la misma pena que ellos habían querido infligir a su prójimo: Para cumplir la Ley de Moisés, se los condenó a muerte, y ese día se salvó la vida de una inocente.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 23
+  estrofas: |-
+    El Señor es mi pastor,
+    nada me puede faltar.
+    Él me hace descansar en verdes praderas,
+    me conduce a las aguas tranquilas
+    y repara mis fuerzas;
+
+    Me guía por el recto sendero,
+    por amor de su Nombre.
+    Aunque cruce por oscuras quebradas,
+    no temeré ningún mal,
+    porque tú estás conmigo:
+    tu vara y tu bastón me infunden confianza.
+
+    Tú preparas ante mí una mesa,
+    frente a mis enemigos;
+    unges con óleo mi cabeza
+    y mi copa rebosa.
+
+    Tu bondad y tu gracia me acompañan
+    a lo largo de mi vida;
+    y habitaré en la Casa del Señor,
+    por muy largo tiempo.
+- tipo: Evangelio
+  cita: Juan 8, 1-11
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús fue al monte de los Olivos. Al amanecer volvió al Templo, y todo el pueblo acudía a él. Entonces se sentó y comenzó a enseñarles. Los escribas y los fariseos le trajeron a una mujer que había sido sorprendida en adulterio y, poniéndola en medio de todos, dijeron a Jesús: «Maestro, esta mujer ha sido sorprendida en flagrante adulterio. Moisés, en la Ley, nos ordenó apedrear a esta clase de mujeres. Y tú, ¿qué dices?».
+
+    Decían esto para ponerlo a prueba, a fin de poder acusarlo. Pero Jesús, inclinándose, comenzó a escribir en el suelo con el dedo. Como insistían, se enderezó y les dijo: «El que no tenga pecado, que arroje la primera piedra». E inclinándose nuevamente, siguió escribiendo en el suelo. Al oír estas palabras, todos se retiraron, uno tras otro, comenzando por los más ancianos. Jesús quedó solo con la mujer, que permanecía allí, e incorporándose, le preguntó: «Mujer, ¿dónde están tus acusadores? ¿Alguien te ha condenado?».
+
+    Ella le respondió: «Nadie, Señor». «Yo tampoco te condeno –le dijo Jesús–. Vete, no peques más en adelante».
+  cierre: Palabra del Señor.
