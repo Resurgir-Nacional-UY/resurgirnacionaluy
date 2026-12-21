@@ -1,0 +1,58 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-30'
+celebracion: Solemnidad del Santísimo Cuerpo y Sangre de Cristo
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 24, 3-8
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Moisés fue a comunicar al pueblo todas las palabras y prescripciones del Señor, y el pueblo respondió a una sola voz: «Estamos decididos a poner en práctica todas las palabras que ha dicho el Señor». Moisés consignó por escrito las palabras del Señor, y a la mañana siguiente, bien temprano, levantó un altar al pie de la montaña y erigió doce piedras en representación a las doce tribus de Israel.
+
+    Después designó a un grupo de jóvenes israelitas, y ellos ofrecieron holocaustos e inmolaron terneros al Señor, en sacrificio de comunión. Moisés tomó la mitad de la sangre, la puso en unos recipientes, y derramó la otra mitad sobre el altar. Luego tomó el documento de la alianza y lo leyó delante del pueblo, el cual exclamó: «Estamos resueltos a poner en práctica y a obedecer todo lo que el Señor ha dicho».
+
+    Entonces Moisés tomó la sangre y roció con ella al pueblo, diciendo: «Esta es la sangre de la alianza que ahora el Señor hace con ustedes, según lo establecido en estas cláusulas».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    ¿Con qué pagaré al Señor
+    todo el bien que me hizo?
+    Alzaré la copa de la salvación
+    e invocaré el nombre del Señor.
+
+    ¡Qué penosa es para el Señor
+    la muerte de sus amigos!
+    Yo, Señor, soy tu servidor,
+    tu servidor, lo mismo que mi madre:
+    por eso rompiste mis cadenas.
+
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+- tipo: Segunda lectura
+  cita: Hebreos 9, 11-15
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Cristo, en cambio, ha venido como Sumo Sacerdote de los bienes futuros. Él, a través de una Morada más excelente y perfecta que la antigua –no construida por manos humanas, es decir, no de este mundo creado– entró de una vez por todas en el Santuario, no por la sangre de chivos y terneros, sino por su propia sangre, obteniéndonos así una redención eterna. Porque si la sangre de chivos y toros y la ceniza de ternera, con que se rocía a los que están contaminados por el pecado, los santifica, obteniéndoles la pureza externa, ¡cuánto más la sangre de Cristo, que por obra del Espíritu eterno se ofreció sin mancha a Dios, purificará nuestra conciencia de las obras que llevan a la muerte, para permitirnos tributar culto al Dios viviente!
+
+    Por eso, Cristo es mediador de una Nueva Alianza entre Dios y los hombres, a fin de que, habiendo muerto para redención de los pecados cometidos en la primera Alianza, los que son llamados reciban la herencia eterna que ha sido prometida.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 14, 12-16. 22-26
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    El primer día de la fiesta de los panes Acimos, cuando se inmolaba la víctima pascual, los discípulos dijeron a Jesús: «¿Dónde quieres que vayamos a prepararte la comida pascual?». Él envió a dos de sus discípulos, diciéndoles: «Vayan a la ciudad; allí se encontrarán con un hombre que lleva un cántaro de agua. Síganlo, y díganle al dueño de la casa donde entre: “El Maestro dice: ¿Dónde está mi sala, en la que voy a comer el cordero pascual con mis discípulos?”
+
+    Él les mostrará en el piso alto una pieza grande, arreglada con almohadones y ya dispuesta; prepárennos allí lo necesario». Los discípulos partieron y, al llegar a la ciudad, encontraron todo como Jesús les había dicho y prepararon la Pascua. Mientras comían, Jesús tomó el pan, pronunció la bendición, lo partió y lo dio a sus discípulos, diciendo: «Tomen, esto es mi Cuerpo». Después tomó una copa, dio gracias y se la entregó, y todos bebieron de ella.
+
+    Y les dijo: «Esta es mi Sangre, la Sangre de la Alianza, que se derrama por muchos. Les aseguro que no beberá más del fruto de la vid hasta el día en que beba el vino nuevo en el Reino de Dios». Después del canto de los Salmos, salieron hacia el monte de los Olivos.
+  cierre: Palabra del Señor.

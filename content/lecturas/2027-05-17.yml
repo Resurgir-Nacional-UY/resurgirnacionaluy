@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-17'
+celebracion: Lunes de la VII semana del Tiempo Ordinario
+santo: 'Memoria: Santa María, Madre de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 3, 9-15. 20
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Pero el Señor Dios llamó al hombre y le dijo: «¿Dónde estás?». «Oí tus pasos por el jardín, respondió él, y tuve miedo porque estaba desnudo. Por eso me escondí». Él replicó: «¿Y quién te dijo que estabas desnudo? ¿Acaso has comido del árbol que yo te prohibí?». El hombre respondió: «La mujer que pusiste a mi lado me dio el fruto y yo comí de él». El Señor Dios dijo a la mujer: «¿Cómo hiciste semejante cosa?». La mujer respondió: «La serpiente me sedujo y comí».
+
+    Y el Señor Dios dijo a la serpiente: «Por haber hecho esto, maldita seas entre todos los animales domésticos y entre todos los animales del campo. Te arrastrarás sobre tu vientre, y comerás polvo todos los días de tu vida. Pondré enemistad entre ti y la mujer, entre tu linaje y el suyo. Él te aplastará la cabeza y tú le acecharás el talón». El hombre dio a su mujer el nombre de Eva, por ser ella la madre de todos los vivientes.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 87
+  estrofas: |-
+    ¡Esta es la ciudad que fundó el Señor
+    sobre las santas Montañas!
+    Él ama las puertas de Sión
+    más que a todas las moradas de Jacob.
+
+    Cosas admirables se dicen de ti, Ciudad de Dios:
+    Así se hablará de Sión:
+    «Este, y también aquél, han nacido en ella,
+    y el Altísimo en persona la ha fundado».
+
+    Al registrar a los pueblos, el Señor escribirá:
+    «Este ha nacido en ella».
+    Y todos cantarán, mientras danzan:
+    «Todas mis fuentes de vida están en ti».
+- tipo: Evangelio
+  cita: Juan 19, 25-34
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Junto a la cruz de Jesús, estaba su madre y la hermana de su madre, María, mujer de Cleofás, y María Magdalena. Al ver a la madre y cerca de ella al discípulo a quien él amaba, Jesús le dijo: «Mujer, aquí tienes a tu hijo». Luego dijo al discípulo: «Aquí tienes a tu madre». Y desde aquel momento, el discípulo la recibió en su casa. Después, sabiendo que ya todo estaba cumplido, y para que la Escritura se cumpliera hasta el final, Jesús dijo: «Tengo sed».
+
+    Había allí un recipiente lleno de vinagre; empaparon en él una esponja, la ataron a una rama de hisopo y se la acercaron a la boca. Después de beber el vinagre, dijo Jesús: «Todo se ha cumplido». E inclinando la cabeza, entregó su espíritu. Era el día de la Preparación de la Pascua. Los judíos pidieron a Pilato que hiciera quebrar las piernas de los crucificados y mandara retirar sus cuerpos, para que no quedaran en la cruz durante el sábado, porque ese sábado era muy solemne.
+
+    Los soldados fueron y quebraron las piernas a los dos que habían sido crucificados con Jesús. Cuando llegaron a él, al ver que ya estaba muerto, no le quebraron las piernas, sino que uno de los soldados le atravesó el costado con la lanza, y en seguida brotó sangre y agua.
+  cierre: Palabra del Señor.

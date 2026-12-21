@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-05-23'
+celebracion: Solemnidad de la Santísima Trinidad
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 4, 32-34. 39-40
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Pregúntale al tiempo pasado, a los días que se han precedido desde que el Señor creó al hombre sobre la tierra, si de un extremo al otro del cielo sucedió alguna vez algo tan admirable o se oyó una cosa semejante. ¿Qué pueblo oyó la voz de Dios que hablaba desde el fuego, como la oíste tú, y pudo sobrevivir? ¿O qué dios intentó venir a tomar para sí una nación de en medio de otra, con milagros, signos y prodigios, combatiendo con mano poderosa y brazo fuerte, y realizando tremendas hazañas, como el Señor, tu Dios, lo hizo por ustedes en Egipto, delante de tus mismos ojos?
+
+    Reconoce hoy y medita en tu corazón que el Señor es Dios –allá arriba, en el cielo y aquí abajo, en la tierra– y no hay otro. Observa los preceptos y los mandamientos que hoy te prescribo. Así serás feliz, tú y tus hijos después de ti, y vivirás mucho tiempo en la tierra que el Señor, tu Dios, te da para siempre.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    Porque la palabra del Señor es recta
+    y él obra siempre con lealtad;
+    él ama la justicia y el derecho,
+    y la tierra está llena de su amor.
+
+    La palabra del Señor hizo el cielo,
+    y el aliento de su boca, los ejércitos celestiales;
+    porque él lo dijo, y el mundo existió,
+    él dio una orden, y todo subsiste.
+
+    Los ojos del Señor están fijos sobre sus fieles,
+    sobre los que esperan en su misericordia,
+    para librar sus vidas de la muerte
+    y sustentarlos en el tiempo de indigencia.
+
+    Nuestra alma espera en el Señor;
+    él es nuestra ayuda y nuestro escudo.
+    Señor, que tu amor descienda sobre nosotros,
+    conforme a la esperanza que tenemos en ti.
+- tipo: Segunda lectura
+  cita: Romanos 8, 14-17
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Todos los que son conducidos por el Espíritu de Dios son hijos de Dios. Y ustedes no han recibido un espíritu de esclavos para volver a caer en el temor, sino el espíritu de hijos adoptivos, que nos hace llamar a Dios: «¡Abbá!, es decir, Padre!». El mismo Espíritu se une a nuestro espíritu para dar testimonio de que somos hijos de Dios. Si somos hijos, también somos herederos, herederos de Dios y coherederos de Cristo, porque sufrimos con él para ser glorificados con él.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 28, 16-20
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Los once discípulos fueron a Galilea, a la montaña donde Jesús los había citado. Al verlo, se postraron delante de él; sin embargo, algunos todavía dudaron. Acercándose, Jesús les dijo: «Yo he recibido todo poder en el cielo y en la tierra. Vayan, y hagan que todos los pueblos sean mis discípulos, bautizándolos en el nombre del Padre y del Hijo y del Espíritu Santo, y enseñándoles a cumplir todo lo que yo les he mandado. Y yo estaré siempre con ustedes hasta el fin del mundo».
+  cierre: Palabra del Señor.
