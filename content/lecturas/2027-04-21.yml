@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-21'
+celebracion: Miércoles de la IV semana de Pascua
+santo: 'Memoria libre: San Anselmo, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 12, 24 – 13, 5a
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Mientras tanto, la Palabra de Dios se difundía incesantemente. Bernabé y Saulo, una vez cumplida su misión, volvieron de Jerusalén a Antioquía, llevando consigo a Juan, llamado Marcos. En la Iglesia de Antioquía había profetas y doctores, entre los cuales estaban Bernabé y Simeón, llamado el Negro, Lucio de Cirene, Manahén, amigo de infancia del tetrarca Herodes, y Saulo. Un día, mientras celebraban el culto del Señor y ayunaban, el Espíritu Santo les dijo: «Resérvenme a Saulo y a Bernabé para la obra a la cual los he llamado».
+
+    Ellos, después de haber ayunado y orado, les impusieron las manos y los despidieron. Saulo y Bernabé, enviados por el Espíritu Santo, fueron a Seleucia y de allí se embarcaron para Chipre. Al llegar a Salamina anunciaron la Palabra de Dios en las sinagogas de los judíos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 67
+  estrofas: |-
+    Que Dios tenga piedad y nos bendiga,
+    haga brillar su rostro sobre nosotros,
+    para que en la tierra se reconozca su dominio,
+    y su victoria entre las naciones.
+
+    Que canten de alegría las naciones,
+    porque gobiernas a los pueblos con justicia
+    y guías a las naciones de la tierra.
+
+    ¡Que los pueblos te den gracias, oh Dios,
+    que todos los pueblos te den gracias!
+    Que Dios nos bendiga,
+    y lo teman todos los confines de la tierra.
+- tipo: Evangelio
+  cita: Juan 12, 44-50
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús exclamó: «El que cree en mí, en realidad no cree en mí, sino en aquel que me envió. Y el que me ve, ve al que me envió. Yo soy la luz, y he venido al mundo para que todo el que crea en mí no permanezca en las tinieblas. Al que escucha mis palabras y no las cumple, yo no lo juzgo, porque no vine a juzgar al mundo, sino a salvarlo. El que me rechaza y no recibe mis palabras, ya tiene quien lo juzgue: la palabra que yo he anunciado es la que lo juzgará en el último día.
+
+    Porque yo no hablé por mí mismo: el Padre que me ha enviado me ordenó lo que debía decir y anunciar; y yo sé que su mandato es Vida eterna. Las palabras que digo, las digo como el Padre me lo ordenó».
+  cierre: Palabra del Señor.

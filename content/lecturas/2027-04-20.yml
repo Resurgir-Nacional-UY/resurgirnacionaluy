@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-20'
+celebracion: Martes de la IV semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 11, 19-26
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Mientras tanto, los que se habían dispersado durante la persecución que se desató a causa de Esteban, llegaron hasta Fenicia, Chipre y Antioquía, y anunciaban la Palabra únicamente a los judíos. Sin embargo, había entre ellos algunos hombres originarios de Chipre y de Cirene que, al llegar a Antioquía, también anunciaron a los paganos la Buena Noticia del Señor Jesús. La mano del Señor los acompañaba y muchos creyeron y se convirtieron.
+
+    Al enterarse de esto, la Iglesia de Jerusalén envió a Bernabé a Antioquía. Cuando llegó y vio la gracia que Dios les había concedido, él se alegró mucho y exhortaba a todos a permanecer fieles al Señor con un corazón firme. Bernabé era un hombre bondadoso, lleno de Espíritu Santo y de mucha fe. Y una multitud adhirió al Señor. Entonces partió hacia Tarso en busca de Saulo, y cuando lo encontró, lo llevó a Antioquía. Ambos vivieron todo un año en esa Iglesia y enseñaron a mucha gente. Y fue en Antioquía, donde por primera vez los discípulos recibieron el nombre de «cristianos».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 87
+  estrofas: |-
+    ¡Esta es la ciudad que fundó el Señor
+    sobre las santas Montañas!
+    Él ama las puertas de Sión
+    más que a todas las moradas de Jacob.
+    Cosas admirables se dicen de ti, Ciudad de Dios:
+
+    «Contaré a Egipto y a Babilonia
+    entre aquellos que me conocen;
+    filisteos, tirios y etíopes han nacido en ella».
+    Así se hablará de Sión:
+    «Este, y también aquél, han nacido en ella,
+    y el Altísimo en persona la ha fundado».
+
+    Al registrar a los pueblos, el Señor escribirá:
+    «Este ha nacido en ella».
+    Y todos cantarán, mientras danzan:
+    «Todas mis fuentes de vida están en ti».
+- tipo: Evangelio
+  cita: Juan 10, 22-30
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Se celebraba entonces en Jerusalén la fiesta de la Dedicación. Era invierno, y Jesús se paseaba por el Templo, en el Pórtico de Salomón. Los judíos lo rodearon y le preguntaron: «¿Hasta cuándo nos tendrás en suspenso? Si eres el Mesías, dilo abiertamente». Jesús les respondió: «Ya se lo dije, pero ustedes no lo creen. Las obras que hago en nombre de mi Padre dan testimonio de mí, pero ustedes no creen, porque no son de mis ovejas.
+
+    Mis ovejas escuchan mi voz, yo las conozco y ellas me siguen. Yo les doy Vida eterna: ellas no perecerán jamás y nadie las arrebatará de mis manos. Mi Padre, que me las ha dado, es superior a todos y nadie puede arrebatar nada de las manos de mi Padre. El Padre y yo somos una sola cosa».
+  cierre: Palabra del Señor.

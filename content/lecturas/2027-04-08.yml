@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-08'
+celebracion: Jueves de la II semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 5, 27-33
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Los hicieron comparecer ante el Sanedrín, y el Sumo Sacerdote les dijo: «Nosotros les habíamos prohibido expresamente predicar en ese Nombre, y ustedes han llenado Jerusalén con su doctrina. ¡Así quieren hacer recaer sobre nosotros la sangre de ese hombre!». Pedro, junto con los Apóstoles, respondió: «Hay que obedecer a Dios antes que a los hombres. El Dios de nuestros padres ha resucitado a Jesús, al que ustedes hicieron morir suspendiéndolo del patíbulo.
+
+    A él, Dios lo exaltó con su poder, haciéndolo Jefe y Salvador, a fin de conceder a Israel la conversión y el perdón de los pecados. Nosotros somos testigos de estas cosas, nosotros y el Espíritu Santo que Dios ha enviado a los que le obedecen». Al oír estas palabras, ellos se enfurecieron y querían matarlos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 34
+  estrofas: |-
+    Bendeciré al Señor en todo tiempo,
+    su alabanza estará siempre en mis labios.
+    ¡Gusten y vean qué bueno es el Señor!
+    ¡Felices los que en él se refugian!
+
+    El Señor rechaza a los que hacen el mal
+    para borrar su recuerdo de la tierra.
+    Cuando ellos claman, el Señor los escucha
+    y los libra de todas sus angustias.
+
+    El Señor está cerca del que sufre
+    y salva a los que están abatidos.
+    El justo padece muchos males,
+    pero el Señor lo libra de ellos.
+- tipo: Evangelio
+  cita: Juan 3, 31-36
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    El que viene de lo alto está por encima de todos. El que es de la tierra pertenece a la tierra y habla de la tierra. El que vino del cielo da testimonio de lo que ha visto y oído, pero nadie recibe su testimonio. El que recibe su testimonio certifica que Dios es veraz. El que Dios envió dice las palabras de Dios, porque Dios le da el Espíritu sin medida. El Padre ama al Hijo y ha puesto todo en sus manos.
+
+    El que cree en el Hijo tiene Vida eterna. El que se niega a creer en el Hijo no verá la Vida, sino que la ira de Dios pesa sobre él.
+  cierre: Palabra del Señor.

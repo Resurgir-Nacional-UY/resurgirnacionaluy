@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-04-14'
+celebracion: Miércoles de la III semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 8, 1b-8
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Ese mismo día, se desencadenó una violenta persecución contra la Iglesia de Jerusalén. Todos, excepto los Apóstoles, se dispersaron por las regiones de Judea y Samaría. Unos hombres piadosos enterraron a Esteban y lo lloraron con gran pesar. Saulo, por su parte, perseguía a la Iglesia; iba de casa en casa y arrastraba a hombres y mujeres, llevándolos a la cárcel. Los que se habían dispersado iban por todas partes anunciando la Palabra.
+
+    Felipe descendió a una ciudad de Samaría y allí predicaba a Cristo. Al oírlo y al ver los milagros que hacía, todos recibían unánimemente las palabras de Felipe. Porque los espíritus impuros, dando grandes gritos, salían de muchos que estaban poseídos, y buen número de paralíticos y lisiados quedaron curados. Y fue grande la alegría de aquella ciudad.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 66
+  estrofas: |-
+    ¡Aclame a Dios toda la tierra!
+    ¡Canten la gloria de su Nombre!
+    Tribútenle una alabanza gloriosa,
+    digan a Dios: «¡Qué admirables son tus obras!».
+
+    Toda la tierra se postra ante ti,
+    y canta en tu honor, en honor de tu Nombre.
+    Vengan a ver las obras de Dios,
+    las cosas admirables que hizo por los hombres.
+
+    Él convirtió el Mar en tierra firme,
+    a pie atravesaron el Río.
+    Por eso, alegrémonos en él,
+    que gobierna eternamente con su fuerza.
+- tipo: Evangelio
+  cita: Juan 6, 35-40
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús les respondió: «Yo soy el pan de Vida. El que viene a mí jamás tendrá hambre; el que cree en mí jamás tendrá sed. Pero ya les he dicho: ustedes me han visto y sin embargo no creen. Todo lo que me da el Padre viene a mí, y al que venga a mí yo no lo rechazaré, porque he bajado del cielo, no para hacer mi voluntad, sino la del que me envió. La voluntad del que me ha enviado es que yo no pierda nada de lo que él me dio, sino que lo resucite en el último día.
+
+    Esta es la voluntad de mi Padre: que el que ve al Hijo y cree en él, tenga Vida eterna y que yo lo resucite en el último día».
+  cierre: Palabra del Señor.
