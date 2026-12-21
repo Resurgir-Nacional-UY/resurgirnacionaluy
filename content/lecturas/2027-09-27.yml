@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-27'
+celebracion: Lunes de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria: San Vicente de Paúl, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Zacarías 8, 1-8
+  presentacion: Lectura de la profecía de Zacarías.
+  texto: |-
+    La palabra del Señor llegó en estos términos: Así habla el Señor de los ejércitos: Siento un gran celo por Sión y ardo de pasión por ella. Así habla el Señor: Yo he vuelto a Sión, y habitaré en medio de Jerusalén. Jerusalén será llamada «Ciudad de la Fidelidad», y la montaña del Señor de los ejércitos, «Montaña Santa». Así habla el Señor de los ejércitos: Los ancianos y las ancianas se sentarán de nuevo en las plazas de Jerusalén, cada uno con su bastón en la mano, a causa de sus muchos años.
+
+    Las plazas de la ciudad se llenarán de niños y niñas, que jugarán en ellas. Si esto parece imposible a los ojos del resto de este pueblo, ¿será también imposible para mí? –oráculo del Señor de los ejércitos–. Así habla el Señor de los ejércitos: Yo salvo a mi pueblo de los países del oriente y de los países donde se pone el sol. Los haré volver y habitarán en medio de Jerusalén. Ellos serán mi Pueblo, y yo seré su Dios, en la fidelidad y en la justicia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 102
+  estrofas: |-
+    Las naciones temerán tu Nombre, Señor,
+    y los reyes de la tierra se rendirán ante tu gloria:
+    cuando el Señor reedifique a Sión
+    y aparezca glorioso en medio de ella;
+    cuando acepte la oración del desvalido
+    y no desprecie su plegaria.
+
+    Quede esto escrito para el tiempo futuro
+    y un pueblo renovado alabe al Señor:
+    porque él se inclinó desde su alto Santuario
+    y miró a la tierra desde el cielo,
+    para escuchar el lamento de los cautivos
+    y librar a los condenados a muerte.
+
+    Los hijos de tus servidores tendrán una morada
+    y su descendencia estará segura ante ti,
+    para proclamar en Sión el nombre del Señor
+    y su alabanza en Jerusalén,
+    cuando se reúnan los pueblos y los reinos,
+    y sirvan todos juntos al Señor.
+- tipo: Evangelio
+  cita: Lucas 9, 46-50
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Entonces se les ocurrió preguntarse quién sería el más grande. Pero Jesús, conociendo sus pensamientos, tomó a un niño y acercándolo, les dijo: «El que recibe a este niño en mi Nombre, me recibe a mí, y el que me recibe a mí, recibe a aquel que me envió; porque el más pequeño de ustedes, ese es el más grande». Juan, dirigiéndose a Jesús, le dijo: «Maestro, hemos visto a uno que expulsaba demonios en tu Nombre y tratamos de impedírselo, porque no es de los nuestros».
+
+    Pero Jesús le dijo: «No se lo impidan, porque el que no está contra ustedes, está con ustedes».
+  cierre: Palabra del Señor.

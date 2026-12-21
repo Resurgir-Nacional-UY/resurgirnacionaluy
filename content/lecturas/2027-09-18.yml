@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-18'
+celebracion: Sábado de la XXIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Timoteo 6, 13-16
+  presentacion: Lectura de la primera carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Yo te ordeno delante de Dios, que da vida a todas las cosas, y delante de Cristo Jesús, que dio buen testimonio ante Poncio Pilato: observa lo que está prescrito, manteniéndote sin mancha e irreprensible hasta la Manifestación de nuestro Señor Jesucristo, Manifestación que hará aparecer a su debido tiempo el bienaventurado y único Soberano, el Rey de los reyes y Señor de los señores, el único que posee la inmortalidad y habita en una luz inaccesible, a quien ningún hombre vio ni puede ver. ¡A él sea el honor y el poder para siempre! Amén.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 100
+  estrofas: |-
+    Sirvan al Señor con alegría,
+    lleguen hasta él con cantos jubilosos.
+
+    Reconozcan que el Señor es Dios:
+    él nos hizo y a él pertenecemos;
+    somos su pueblo y ovejas de su rebaño.
+
+    Entren por sus puertas dando gracias,
+    entren en sus atrios con himnos de alabanza,
+    alaben al Señor y bendigan su Nombre.
+
+    ¡Qué bueno es el Señor!
+    Su misericordia permanece para siempre,
+    y su fidelidad por todas las generaciones.
+- tipo: Evangelio
+  cita: Lucas 8, 4-15
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Como se reunía una gran multitud y acudía a Jesús gente de todas las ciudades, él les dijo, valiéndose de una parábola: «El sembrador salió a sembrar su semilla. Al sembrar, una parte de la semilla cayó al borde del camino, donde fue pisoteada y se la comieron los pájaros del cielo. Otra parte cayó sobre las piedras y, al brotar, se secó por falta de humedad. Otra cayó entre las espinas, y estas, brotando al mismo tiempo, la ahogaron.
+
+    Otra parte cayó en tierra fértil, brotó y produjo fruto al ciento por uno». Y una vez que dijo esto, exclamó: «¡El que tenga oídos para oír, que oiga!». Sus discípulos le preguntaron qué significaba esta parábola, y Jesús les dijo: «A ustedes se les ha concedido conocer los misterios del Reino de Dios; a los demás, en cambio, se les habla en parábolas, para que miren sin ver y oigan sin comprender.
+
+    La parábola quiere decir esto: La semilla es la Palabra de Dios. Los que están al borde del camino son los que escuchan, pero luego viene el demonio y arrebata la Palabra de sus corazones, para que no crean y se salven. Los que están sobre las piedras son los que reciben la Palabra con alegría, apenas la oyen; pero no tienen raíces: creen por un tiempo, y en el momento de la tentación se vuelven atrás.
+
+    Lo que cayó entre espinas son los que escuchan, pero con las preocupaciones, las riquezas y los placeres de la vida, se van dejando ahogar poco a poco, y no llegan a madurar. Lo que cayó en tierra fértil son los que escuchan la Palabra con un corazón bien dispuesto, la retienen, y dan fruto gracias a su constancia».
+  cierre: Palabra del Señor.

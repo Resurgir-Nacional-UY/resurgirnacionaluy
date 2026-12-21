@@ -1,0 +1,38 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-04'
+celebracion: Sábado de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Colosenses 1, 21-23
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Antes, a causa de sus pensamientos y sus malas obras, ustedes eran extraños y enemigos de Dios. Pero ahora, él los ha reconciliado en el cuerpo carnal de su Hijo, entregándolo a la muerte, a fin de que ustedes pudieran presentarse delante de él como una ofrenda santa, inmaculada e irreprochable. Para esto es necesario que ustedes permanezcan firmes y bien fundados en la fe, sin apartarse de la esperanza transmitida por la Buena Noticia que han oído y que fue predicada a todas las criaturas que están bajo el cielo y de la cual yo mismo, Pablo, fui constituido ministro.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 54
+  estrofas: |-
+    Dios mío, sálvame por tu Nombre,
+    defiéndeme con tu poder,
+    Dios mío, escucha mi súplica,
+    presta atención a las palabras de mi boca.
+
+    Pero Dios es mi ayuda,
+    el Señor es mi verdadero sostén.
+    Te ofreceré un sacrificio voluntario,
+    daré gracias a tu Nombre, porque es bueno.
+- tipo: Evangelio
+  cita: Lucas 6, 1-5
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un sábado, en que Jesús atravesaba unos sembrados, sus discípulos arrancaban espigas y, frotándolas entre las manos, las comían. Algunos fariseos les dijeron: «¿Por qué ustedes hacen lo que no está permitido en sábado?». Jesús les respondió: «¿Ni siquiera han leído lo que hizo David cuando él y sus compañeros tuvieron hambre, cómo entró en la Casa de Dios y, tomando los panes de la ofrenda, que sólo pueden comer los sacerdotes, comió él y dio de comer a sus compañeros?».
+
+    Después les dijo: «El Hijo del hombre es dueño del sábado».
+  cierre: Palabra del Señor.

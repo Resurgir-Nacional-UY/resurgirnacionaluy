@@ -1,0 +1,35 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-08'
+celebracion: Fiesta de la Natividad de la Santísima Virgen María
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Miqueas 5, 1-4a
+  presentacion: Lectura de la profecía de Miqueas.
+  texto: |-
+    Y tú, Belén Efratá, tan pequeña entre los clanes de Judá, de ti me nacerá el que debe gobernar a Israel: sus orígenes se remontan al pasado, a un tiempo inmemorial. Por eso, el Señor los abandonará hasta el momento en que dé a luz la que debe ser madre; entonces el resto de sus hermanos volverá junto a los israelitas. Él se mantendrá de pie y los apacentará con la fuerza del Señor, con la majestad del nombre del Señor, su Dios. Ellos habitarán tranquilos, porque él será grande hasta los confines de la tierra.
+
+    ¡Y él mismo será la paz!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 13
+  estrofas: |-
+    Yo confío en tu misericordia:
+    que mi corazón se alegre porque me salvaste.
+
+    ¡Cantaré al Señor porque me ha favorecido!
+- tipo: Evangelio
+  cita: Mateo 1, 18-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Este fue el origen de Jesucristo: María, su madre, estaba comprometida con José y, cuando todavía no habían vivido juntos, concibió un hijo por obra del Espíritu Santo. José, su esposo, que era un hombre justo y no quería denunciarla públicamente, resolvió abandonarla en secreto. Mientras pensaba en esto, el Ángel del Señor se le apareció en sueños y le dijo: «José, hijo de David, no temas recibir a María, tu esposa, porque lo que ha sido engendrado en ella proviene del Espíritu Santo.
+
+    Ella dará a luz un hijo, a quien pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados». Todo esto sucedió para que se cumpliera lo que el Señor había anunciado por el Profeta: «La Virgen concebirá y dará a luz un hijo a quien pondrán el nombre de Emanuel», que traducido significa: «Dios con nosotros».
+  cierre: Palabra del Señor.

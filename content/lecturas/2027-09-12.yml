@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-09-12'
+celebracion: XXIV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 50, 5-9a
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    El Señor abrió mi oído y yo no me resistí ni me volví atrás. Ofrecí mi espalda a los que golpeaban y mis mejillas, a los que me arrancaban la barba; no retiré mi rostro cuando me ultrajaban y escupían. Pero el Señor viene en mi ayuda: por eso, no quedé confundido; por eso, endurecí mi rostro como el pedernal, y sé muy bien que no seré defraudado. Está cerca el que me hace justicia: ¿quién me va a procesar? ¡Comparezcamos todos juntos! ¿Quién será mi adversario en el juicio? ¡Que se acerque hasta mí!
+
+    Sí, el Señor viene en mi ayuda: ¿quién me va a condenar?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    Amo al Señor, porque él escucha
+    el clamor de mi súplica,
+    porque inclina su oído hacia mí,
+    cuando yo lo invoco.
+
+    Los lazos de la muerte me envolvieron,
+    me alcanzaron las redes del Abismo,
+    caí en la angustia y la tristeza;
+    entonces invoqué al Señor:
+    «¡Por favor, sálvame la vida!».
+
+    El Señor es justo y bondadoso,
+    nuestro Dios es compasivo;
+    el Señor protege a los sencillos:
+    yo estaba en la miseria y me salvó.
+
+    Él libró mi vida de la muerte,
+    mis ojos de las lágrimas
+    y mis pies de la caída.
+    Yo caminaré en la presencia del Señor,
+    en la tierra de los vivientes.
+- tipo: Segunda lectura
+  cita: Santiago 2, 14-18
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    ¿De qué le sirve a uno, hermanos míos, decir que tiene fe, si no tiene obras? ¿Acaso esa fe puede salvarlo? ¿De qué sirve si uno de ustedes, al ver a un hermano o una hermana desnudos o sin el alimento necesario, les dice: «Vayan en paz, caliéntense y coman», y no les da lo que necesitan para su cuerpo? Lo mismo pasa con la fe: si no va acompañada de las obras, está completamente muerta.
+
+    Sin embargo, alguien puede objetar: «Uno tiene la fe y otro, las obras». A ese habría que responderle: «Muéstrame, si puedes, tu fe sin las obras. Yo, en cambio, por medio de las obras, te demostraré mi fe».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 8, 27-35
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús salió con sus discípulos hacia los poblados de Cesarea de Filipo, y en el camino les preguntó: «¿Quién dice la gente que soy yo?». Ellos le respondieron: «Algunos dicen que eres Juan el Bautista; otros, Elías; y otros, alguno de los profetas». «Y ustedes –les preguntó–, ¿quién dicen que soy yo?». Pedro respondió: «Tú eres el Mesías». Jesús les ordenó terminantemente que no dijeran nada acerca de él. Y comenzó a enseñarles que el Hijo del hombre debía sufrir mucho y ser rechazado por los ancianos, los sumos sacerdotes y los escribas; que debía ser condenado a muerte y resucitar después de tres días; y les hablaba de esto con toda claridad. Pedro, llevándolo aparte, comenzó a reprenderlo.
+
+    Pero Jesús, dándose vuelta y mirando a sus discípulos, lo reprendió, diciendo: «¡Retírate, ve detrás de mí, Satanás! Porque tus pensamientos no son los de Dios, sino los de los hombres». Entonces Jesús, llamando a la multitud, junto con sus discípulos, les dijo: «El que quiera venir detrás de mí, que renuncie a sí mismo, que cargue con su cruz y me siga. Porque el que quiera salvar su vida, la perderá; y el que pierda su vida por mí y por la Buena Noticia, la salvará».
+  cierre: Palabra del Señor.
