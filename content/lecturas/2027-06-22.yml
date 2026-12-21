@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-22'
+celebracion: Martes de la XII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Paulino de Nola, obispo; Santos Juan Fisher, obispo, y Tomás Moro, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 13, 2. 5-18
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Abram tenía muchas riquezas en ganado, plata y oro. Lot, que acompañaba a Abram, también tenía ovejas, vacas y carpas. Y como los dos tenían demasiadas riquezas, no había espacio suficiente para que pudieran habitar juntos. Por eso, se produjo un altercado entre los pastores de Abram y los de Lot. En ese tiempo, los cananeos y los perizitas ocupaban el país. Abram dijo a Lot: «No quiero que haya altercados entre nosotros dos, ni tampoco entre sus pastores y los míos, porque somos hermanos.
+
+    ¿No tienes todo el país por delante? Sepárate de mí: si tú vas hacia la izquierda, yo iré hacia la derecha, y si tú vas hacia la derecha, yo iré hacia la izquierda». Lot dirigió una mirada a su alrededor, y vio que toda la región baja del Jordán, hasta llegar a Soar, estaba tan bien regada como el Jardín del Señor o como la tierra de Egipto. Esto era antes que el Señor destruyera a Sodoma y Gomorra.
+
+    Entonces Lot eligió para sí toda la región baja del Jordán y se dirigió hacia el este. Así se separaron el uno del otro: Abram permaneció en Canaán, mientras que Lot se estableció entre las ciudades de la región baja, poniendo su campamento cerca de Sodoma. Pero los habitantes de Sodoma eran perversos y pecaban gravemente contra el Señor. El Señor dijo a Abram, después que Lot se separó de él: «Levanta los ojos, y desde el lugar donde estás, mira hacia el norte y el sur, hacia el este y el oeste, porque toda la tierra que alcances a ver, te la daré a ti y a tu descendencia para siempre.
+
+    Yo haré que tu descendencia sea numerosa como el polvo de la tierra. Si alguien puede contar los granos de polvo, también podrá contar tu descendencia. Ahora recorre el país a lo largo y a lo ancho, porque yo te lo daré». Entonces Abram trasladó su campamento y fue a establecerse junto al encinar de Mamré, que está en Hebrón. Allí erigió un altar al Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 15
+  estrofas: |-
+    El que procede rectamente y practica la justicia;
+    el que dice la verdad de corazón
+    y no calumnia con su lengua.
+
+    El que no hace mal a su prójimo,
+    ni agravia a su vecino,
+    el que no estima a quien Dios reprueba
+    y honra a los que temen al Señor.
+
+    El que no presta su dinero a usura
+    ni acepta soborno contra el inocente.
+    El que procede así, nunca vacilará.
+- tipo: Evangelio
+  cita: Mateo 7, 6. 12-14
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No den las cosas sagradas a los perros, ni arrojen sus perlas a los cerdos, no sea que las pisoteen y después se vuelvan contra ustedes para destrozarlos. Todos los que deseen que los demás hagan por ustedes, háganlo por ellos: en esto consiste la Ley y los Profetas. Entren por la puerta estrecha, porque es ancha la puerta y espacioso el camino que lleva a la perdición, y son muchos los que van por allí.
+
+    Pero es angosta la puerta y estrecho el camino que lleva a la Vida, y son pocos los que lo encuentran.
+  cierre: Palabra del Señor.

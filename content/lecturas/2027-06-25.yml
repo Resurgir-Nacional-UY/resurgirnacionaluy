@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-25'
+celebracion: Viernes de la XII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 17, 1. 9-10. 15-22
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Cuando Abram tenía noventa y nueve años, el Señor se le apareció y le dijo: «Yo soy el Dios Todopoderoso. Camina en mi presencia y sé irreprochable». Después, Dios dijo a Abraham: «Tú, por tu parte, serás fiel a mi alianza; tú, y también tus descendientes, a lo largo de las generaciones. Y esta es mi alianza con ustedes, a la que permanecerán fieles tú y tus descendientes; todos los varones deberán ser circuncidados».
+
+    También dijo Dios a Abraham: «A Sarai, tu esposa, no la llamarás más Sarai, sino que su nombre será Sara. Yo la bendeciré y te daré un hijo nacido de ella, al que también bendeciré. De ella suscitaré naciones, y de ella nacerán reyes de pueblos». Abraham cayó con el rostro en tierra, y se sonrió, pensando: «¿Se puede tener un hijo a los cien años? Y Sara, a los noventa, ¿podrá dar a luz?».
+
+    Entonces Abraham dijo a Dios: «Basta con que Ismael viva feliz bajo tu protección». Pero Dios le respondió: «No, tu esposa Sara te dará un hijo, a quien pondrás el nombre de Isaac. Yo estableceré mi alianza con él y con su descendencia como una alianza eterna. Sin embargo, también te escucharé en lo que respecta a Ismael: lo bendeciré, lo haré fecundo y le daré una descendencia muy numerosa; será padre de doce príncipes y haré de él una gran nación.
+
+    Pero mi alianza la estableceré con Isaac, el hijo que Sara te dará el año próximo, para esta misma época». Y cuando terminó de hablar, Dios se alejó de Abraham.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 128
+  estrofas: |-
+    ¡Feliz el que teme al Señor
+    y sigue sus caminos!
+    Comerás del fruto de tu trabajo,
+    serás feliz y todo te irá bien.
+
+    Tu esposa será como una vid fecunda
+    en el seno de tu hogar;
+    tus hijos, como retoños de olivo
+    alrededor de tu mesa.
+
+    ¡Así será bendecido
+    el hombre que teme al Señor!
+    ¡Que el Señor te bendiga desde Sión
+    todos los días de tu vida:
+    que contemples la paz de Jerusalén.
+- tipo: Evangelio
+  cita: Mateo 8, 1-4
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando Jesús bajó de la montaña, lo siguió una gran multitud. Entonces un leproso fue a postrarse ante él y le dijo: «Señor, si quieres, puedes purificarme». Jesús extendió la mano y lo tocó, diciendo: «Lo quiero, queda purificado». Y al instante quedó purificado de su lepra. Jesús le dijo: «No se lo digas a nadie, pero ve a presentarse al sacerdote y entrega la ofrenda que ordenó Moisés para que les sirva de testimonio».
+  cierre: Palabra del Señor.

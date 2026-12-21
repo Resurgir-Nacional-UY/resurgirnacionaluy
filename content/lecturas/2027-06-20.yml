@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-20'
+celebracion: XII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Job 38, 1. 8-11
+  presentacion: Lectura del libro de Job.
+  texto: |-
+    El Señor respondió a Job desde la tempestad, diciendo: «¿Quién encerró con dos puertas al mar, cuando él salía a borbotones del seno materno, cuando le puse una nube por vestido y por pañales, densos nubarrones? Yo tracé un límite alrededor de él, le puse cerrojos y puertas, y le dije: “Llegarás hasta aquí y no pasarás; aquí se quebrará la soberbia de tus olas”».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 107
+  estrofas: |-
+    Los que viajaron en barco por el mar,
+    para traficar por las aguas inmensas,
+    contemplaron las obras del Señor,
+    sus maravillas en el océano profundo.
+
+    Con su palabra desató un vendaval,
+    que encrespaba las olas del océano:
+    ellos subían hasta el cielo, bajaban al abismo,
+    se sentían desfallecer por el mareo.
+
+    Pero en la angustia invocaron al Señor,
+    y él los libró de sus tribulaciones:
+    cambió el huracán en una brisa suave
+    y se aplacaron las olas del mar.
+
+    Entonces se alegraron de aquella calma,
+    y el Señor los condujo al puerto deseado.
+    Den gracias al Señor por su misericordia
+    y por sus maravillas en favor de los hombres.
+- tipo: Segunda lectura
+  cita: 2 Corintios 5, 14-17
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Porque el amor de Cristo nos apremia, al considerar que si uno solo murió por todos, entonces todos han muerto. Y él murió por todos, a fin de que los que viven no vivan más para sí mismos, sino para aquel que murió y resucitó por ellos. Por eso nosotros, de ahora en adelante, ya no conocemos a nadie con criterios puramente humanos; y si conocimos a Cristo de esa manera, ya no lo conocemos más así.
+
+    El que vive en Cristo es una nueva criatura: lo antiguo ha desaparecido, un ser nuevo se ha hecho presente.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 4, 35-41
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Al atardecer de ese mismo día, les dijo: «Crucemos a la otra orilla». Ellos, dejando a la multitud, lo llevaron a la barca, así como estaba. Había otras barcas junto a la suya. Entonces se desató un fuerte vendaval, y las olas entraban en la barca, que se iba llenando de agua. Jesús estaba en la popa, durmiendo sobre el cabezal. Lo despertaron y le dijeron: «¡Maestro! ¿No te importa que nos ahoguemos?». Despertándose, él increpó al viento y dijo al mar: «¡Silencio! ¡Cállate!». El viento se aplacó y sobrevino una gran calma.
+
+    Después les dijo: «¿Por qué tienen miedo? ¿Cómo no tienen fe?». Entonces quedaron atemorizados y se decían unos a otros: «¿Quién es este, que hasta el viento y el mar le obedecen?».
+  cierre: Palabra del Señor.

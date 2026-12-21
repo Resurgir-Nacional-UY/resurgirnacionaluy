@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-01'
+celebracion: Martes de la IX semana del Tiempo Ordinario
+santo: 'Memoria: San Justino, mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Tobías 2, 9-14
+  presentacion: Lectura del libro de Tobías.
+  texto: |-
+    Aquella misma noche, después de bañarme, salí al patio y me acosté a dormir junto a la pared, con la cara descubierta a causa del calor. Yo no sabía que arriba, en la pared, había unos gorriones; de pronto, su estiércol caliente cayó sobre mis ojos, produciéndome unas manchas blancas. Me hice atender por los médicos, pero cuantos más remedios me aplicaban, menos veía a causa de las manchas, hasta que me quedé completamente ciego. Así estuve cuatro años privado de la vista, y todos mis parientes estaban afligidos. Ajicar me proveyó de lo necesario durante dos años, hasta que partió para Elimaida.
+
+    Desde ese momento, mi esposa Ana empezó a trabajar en labores femeninas: hilaba lana, enviaba el tejido a sus clientes y recibía el pago correspondiente. Una vez, el siete del mes de Distros, terminó un tejido y lo entregó a sus clientes. Estos le pagaron lo que correspondía y, además, le regalaron un cabrito para comer. Cuando entró en mi casa, el cabrito comenzó a balar. Yo llamé a mi mujer y le pregunté: «¿De dónde salió este cabrito? ¿No habría sido robado? Devuélvelo a sus dueños, porque no podemos comer nada robado».
+
+    Ella me respondió: «¡Pero si es un regalo que me han hecho, además del pago!». Yo no le creí e insistía en que lo devolviera a sus dueños, llegando a enojarme con ella por este asunto. Entonces ella me replicó: «¿Para qué te sirvieron tus limosnas y tus obras de justicia? ¡Ahora se ve bien claro!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 112
+  estrofas: |-
+    Feliz el hombre que teme al Señor
+    y se complace en sus mandamientos.
+    Su descendencia será fuerte en la tierra:
+    la posteridad de los justos es bendecida.
+
+    No tendrá que temer malas noticias:
+    su corazón está firme, confiado en el Señor.
+    Su ánimo está seguro, y no temerá,
+    hasta que vea la derrota de sus enemigos.
+
+    Él da abundantemente a los pobres:
+    su generosidad permanecerá para siempre,
+    y alzará su frente con dignidad.
+- tipo: Evangelio
+  cita: Marcos 12, 13-17
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Le enviaron después a unos fariseos y herodianos para sorprenderlo en alguna de sus afirmaciones. Ellos fueron y le dijeron: «Maestro, sabemos que eres sincero y no tienes en cuenta la condición de las personas, porque no te fijas en la categoría de nadie, sino que enseñas con toda fidelidad el camino de Dios. ¿Está permitido pagar el impuesto al César o no? ¿Debemos pagarla o no?».
+
+    Pero él, conociendo su hipocresía, les dijo: «¿Por qué me tienden una trampa? Muéstrenme un denario». Cuando se lo mostraron, preguntó: «¿De quién es esta figura y esta inscripción?». Respondieron: «Del César». Entonces Jesús les dijo: «Den al César lo que es del César, y a Dios, lo que es de Dios». Y ellos quedaron sorprendidos por la respuesta.
+  cierre: Palabra del Señor.

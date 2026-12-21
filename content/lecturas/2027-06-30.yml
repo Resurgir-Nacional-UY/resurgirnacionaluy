@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-30'
+celebracion: Miércoles de la XIII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santos Protomártires de la Iglesia de Roma'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 21, 5. 8-20a
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Abraham tenía entonces cien años de edad. El niño creció y fue destetado, y el día en que lo destetaron, Abraham ofreció un gran banquete. Sara vio que el hijo de Agar, la egipcia, jugaba con su hijo Isaac. Entonces dijo a Abraham: «Echa a esa esclava y a su hijo, porque el hijo de esa esclava no va a compartir la herencia con mi hijo Isaac». Esto afligió profundamente a Abraham, ya que el otro también era hijo suyo.
+
+    Pero Dios le dijo: «No te aflijas por el niño y por tu esclava. Concédele a Sara lo que ella te pide, porque de Isaac nacerá la descendencia que llevará tu nombre. Y en cuanto al hijo de la esclava, yo haré de él una gran nación, porque también es descendiente tuyo». A la madrugada del día siguiente, Abraham tomó un poco de pan y un odre con agua y se los dio a Agar; se los puso sobre las espaldas, y la despidió junto con el niño. Ella partió y anduvo errante por el desierto de Berseba.
+
+    Cuando se acabó el agua que llevaba en el odre, puso al niño debajo de unos arbustos, y fue a sentarse aparte, a la distancia de un tiro de flecha, pensando: «Al menos no veré morir al niño». Y cuando estuvo sentada aparte, prorrumpió en sollozos. Dios escuchó la voz del niño, y el Ángel de Dios llamó a Agar desde el cielo: «¿Qué te pasa, Agar?», le dijo. «No temas, porque Dios ha oído la voz del niño que está ahí.
+
+    Levántate, alza al niño y estréchalo bien en tus brazos, porque yo haré de él una gran nación». En seguida Dios le abrió los ojos, y ella divisó un pozo de agua. Fue entonces a llenar el odre con agua y dio de beber al niño. Dios acompañaba al niño y este fue creciendo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 34
+  estrofas: |-
+    Este pobre hombre invocó al Señor:
+    él lo escuchó y lo salvó de sus angustias.
+    El Ángel del Señor acampa
+    en torno de sus fieles, y los libra.
+
+    Teman al Señor, todos sus santos,
+    porque nada faltará a los que lo temen.
+    Los ricos se empobrecen y sufren hambre,
+    pero los que buscan al Señor no carecen de nada.
+
+    Vengan, hijos, escuchen:
+    voy a enseñarles el temor del Señor.
+    ¿Quién es el hombre que ama la vida
+    y desea gozar de días felices?
+- tipo: Evangelio
+  cita: Mateo 8, 28-34
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando Jesús llegó a la otra orilla, a la región de los gadarenos, fueron a su encuentro dos endemoniados que salían de los sepulcros. Eran tan feroces, que nadie podía pasar por ese camino. Y comenzaron a gritar: «¿Qué quieres de nosotros, Hijo de Dios? ¿Has venido aquí para atormentarnos antes de tiempo?» A cierta distancia había una gran piara de cerdos paciendo. Los demonios suplicaron a Jesús: «Si vas a expulsarnos, envíanos a esa piara».
+
+    Él les dijo: «Vayan». Ellos salieron y entraron en los cerdos: estos se precipitaron al mar desde lo alto del acantilado, y se ahogaron. Los cuidadores huyeron y fueron a la ciudad para llevar la noticia de todo lo que había sucedido con los endemoniados. Toda la ciudad salió al encuentro de Jesús y, al verlo, le rogaron que se fuera de su territorio.
+  cierre: Palabra del Señor.

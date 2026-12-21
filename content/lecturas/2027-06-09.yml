@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-09'
+celebracion: Miércoles de la X semana del Tiempo Ordinario
+santo: 'Memoria libre: San Efrén, diácono y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Corintios 3, 4-11
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Es Cristo el que nos da esta seguridad delante de Dios, no porque podamos atribuirnos algo que venga de nosotros mismos, ya que toda nuestra capacidad viene de Dios. El nos ha capacitado para que seamos los ministros de una Nueva Alianza, que no reside en la letra, sino en el Espíritu; porque la letra mata, pero el Espíritu da vida. Ahora bien, si el ministerio que lleva a la muerte –grabado sobre piedras– fue inaugurado con tanta gloria que los israelitas no podían fijar sus ojos en el rostro de Moisés, por el resplandor –aunque pasajero– de ese rostro, ¡cuánto más glorioso será el ministerio del Espíritu!
+
+    Y si el ministerio que llevaba a la condenación fue tan glorioso, ¡cuál no será la gloria del ministerio que conduce a la justicia! En realidad, aquello que fue glorioso bajo cierto aspecto ya no lo es más en comparación con esta gloria extraordinaria. Porque si lo que era transitorio se ha manifestado con tanta gloria, ¡cuánto más glorioso será lo que es permanente!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 99
+  estrofas: |-
+    Glorifiquen al Señor, nuestro Dios,
+    adórenlo ante el estrado de sus pies.
+    ¡Santo es el Señor!
+
+    Moisés y Aarón, entre sus sacerdotes,
+    y Samuel, entre los que invocaban su Nombre,
+    clamaban al Señor y él les respondía.
+
+    Dios les hablaba desde la columna de nube;
+    ellos observaban sus mandamientos
+    y los preceptos que les había dado.
+
+    Señor, nuestro Dios, tú les respondías;
+    tú eras para ellos un Dios indulgente,
+    pero te vengabas de sus malas acciones.
+
+    Glorifiquen al Señor, nuestro Dios,
+    y adórenlo en su santa Montaña:
+    el Señor, nuestro Dios, es santo.
+- tipo: Evangelio
+  cita: Mateo 5, 17-19
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No piensen que vine para abolir la Ley o los Profetas: yo no he venido a abolir, sino a dar cumplimiento. Les aseguro que no desaparecerá ni una i ni una coma de la Ley, antes que desaparezcan el cielo y la tierra, hasta que todo se realice. El que no cumpla el más pequeño de estos mandamientos, y enseñe a los otros a hacer lo mismo, será considerado el menor en el Reino de los Cielos. En cambio, el que los cumpla y enseñe, será considerado grande en el Reino de los Cielos.
+  cierre: Palabra del Señor.

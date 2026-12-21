@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2027-06-17'
+celebracion: Jueves de la XI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Corintios 11, 1-11
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    ¡Ojalá quisieran tolerar un poco de locura de mi parte! De hecho, ya me toleran. Yo estoy celoso de ustedes con el celo de Dios, porque los he unido al único Esposo, Cristo, para presentarlos a él como una virgen pura. Pero temo que, así como la serpiente, con su astucia, sedujo a Eva, también ustedes se dejen corromper interiormente, apartándose de la sinceridad debida a Cristo.
+
+    Si alguien viniera a predicarles otro Jesucristo, diferente del que nosotros hemos predicado, o si recibieran un Espíritu distinto del que han recibido, u otro Evangelio diverso del que han aceptado, ¡ciertamente lo tolerarían! Yo pienso, sin embargo, que no soy inferior a esos que se consideran «apóstoles por excelencia». Porque, aunque no soy más que un profano en cuanto a la elocuencia, no lo soy en cuanto al conocimiento; y esto lo he demostrado en todo y delante de todos.
+
+    ¿Acaso procedí mal al anunciarles gratuitamente la Buena Noticia de Dios, humillándome a mí mismo para elevarlos a ustedes? Yo he despojado a otras Iglesias, aceptando su ayuda, para poder servirlos a ustedes. Y cuando estaba entre ustedes, aunque me encontré necesitado, no fui gravoso para nadie, porque los hermanos que habían venido de Macedonia me proveyeron de lo que necesitaba. Siempre evité serles una carga, y así lo haré siempre.
+
+    Les aseguro por la verdad de Cristo que reside en mí, que yo no quiero perder este motivo de orgullo en la región de Acaya. ¿Será acaso porque no los amo? Dios lo sabe.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 111
+  estrofas: |-
+    Doy gracias al Señor de todo corazón,
+    en la reunión y en la asamblea de los justos.
+    Grandes son las obras del Señor:
+    los que las aman desean comprenderlas.
+
+    Su obra es esplendor y majestad,
+    su justicia permanece para siempre.
+    Él hizo portentos memorables,
+    el Señor es bondadoso y compasivo.
+
+    Las obras de sus manos son verdad y justicia;
+    todos sus preceptos son indefectibles:
+    están afianzados para siempre
+    y establecidos con lealtad y rectitud.
+- tipo: Evangelio
+  cita: Mateo 6, 7-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando oren, no hablen mucho, como hacen los paganos: ellos creen que por mucho hablar serán escuchados. No hagan como ellos, porque el Padre que está en el cielo sabe bien qué es lo que les hace falta, antes de que se lo pidan. Ustedes oren de esta manera: Padre nuestro, que estás en el cielo, santificado sea tu Nombre, que venga tu Reino, que se haga tu voluntad en la tierra como en el cielo.
+
+    Danos hoy nuestro pan de cada día. Perdona nuestras ofensas, como nosotros perdonamos a los que nos han ofendido. No nos dejes caer en la tentación, sino líbranos del mal. Si perdonan sus faltas a los demás, el Padre que está en el cielo también los perdonará a ustedes. Pero si no perdonan a los demás, tampoco el Padre los perdonará a ustedes.
+  cierre: Palabra del Señor.
