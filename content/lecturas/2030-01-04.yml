@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-04'
+celebracion: Viernes antes de la Epifanía
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 3, 7-10
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Hijos míos, que nadie los engañe: el que practica la justicia es justo, como él mismo es justo. Pero el que peca procede del demonio, porque el demonio es pecador desde el principio. Y el Hijo de Dios se manifestó para destruir las obras del demonio. El que ha nacido de Dios no peca, porque el germen de Dios permanece en él; y no puede pecar, porque ha nacido de Dios. Los hijos de Dios y los hijos del demonio se manifiestan en esto: el que no practica la justicia no es de Dios, ni tampoco el que no ama a su hermano.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    Resuene el mar y todo lo que hay en él,
+    el mundo y todos sus habitantes;
+    aplaudan las corrientes del océano,
+    griten de gozo las montañas al unísono.
+
+    Griten de gozo delante del Señor,
+    porque él viene a gobernar la tierra;
+    él gobernará al mundo con justicia,
+    y a los pueblos con rectitud.
+- tipo: Evangelio
+  cita: Juan 1, 35-42
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al día siguiente, estaba Juan otra vez allí con dos de sus discípulos y, mirando a Jesús que pasaba, dijo: «Este es el Cordero de Dios». Los dos discípulos, al oírlo hablar así, siguieron a Jesús. Él se dio vuelta y, viendo que lo seguían, les preguntó: «¿Qué quieren?». Ellos le respondieron: «Rabbí –que traducido significa Maestro– ¿dónde vives?». «Vengan y lo verán», les dijo. Fueron, vieron dónde vivía y se quedaron con él ese día. Era alrededor de las cuatro de la tarde.
+
+    Uno de los dos que oyeron las palabras de Juan y siguieron a Jesús era Andrés, el hermano de Simón Pedro. Al primero que encontró fue a su propio hermano Simón, y le dijo: «Hemos encontrado al Mesías», que traducido significa Cristo. Entonces lo llevó a donde estaba Jesús. Jesús lo miró y le dijo: «Tú eres Simón, el hijo de Juan: tú te llamarás Cefas», que traducido significa Pedro.
+  cierre: Palabra del Señor.

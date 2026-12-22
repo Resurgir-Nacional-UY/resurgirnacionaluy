@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-29'
+celebracion: Martes de la III semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 6, 12b-15. 17-19
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    David partió e hizo subir el Arca de Dios desde la casa de Obededom a la Ciudad de David, con gran alegría. Los que transportaban el Arca del Señor avanzaron seis pasos, y él sacrificó un buey y un ternero cebado. David, que sólo llevaba ceñido un efod de lino, iba danzando con todas sus fuerzas delante del Señor. Así, David y toda la casa de Israel subieron el Arca del Señor en medio de aclamaciones y al sonido de trompetas.
+
+    Luego introdujeron el Arca del Señor y la instalaron en su sitio, en medio de la carpa que David había levantado para ella, y David ofreció holocaustos y sacrificios de comunión delante del Señor. Cuando David terminó de ofrecer el holocausto y los sacrificios de comunión, bendijo al pueblo en nombre del Señor de los ejércitos. Después repartió a todo el pueblo, a toda la multitud de Israel, hombres y mujeres, una hogaza de pan, un pastel de dátiles y uno de pasas de uva por persona. Luego todo el pueblo se fue, cada uno a su casa.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 24
+  estrofas: |-
+    ¡Puertas, levanten sus dinteles,
+    levántense, puertas eternas,
+    para que entre el Rey de la gloria!
+
+    ¿Y quién es ese Rey de la gloria?
+    Es el Señor, el fuerte, el poderoso,
+    el Señor poderoso en los combates.
+
+    ¡Puertas, levanten sus dinteles,
+    levántense, puertas eternas,
+    para que entre el Rey de la gloria!
+
+    ¿Y quién es ese Rey de la gloria?
+    El Rey de la gloria
+    es el Señor de los ejércitos.
+- tipo: Evangelio
+  cita: Marcos 3, 31-35
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces llegaron su madre y sus hermanos y, quedándose afuera, lo mandaron llamar. La multitud estaba sentada alrededor de Jesús, y le dijeron: «Tu madre y tus hermanos te buscan ahí fuera». Él les respondió: «¿Quién es mi madre y quiénes son mis hermanos?». Y dirigiendo su mirada sobre los que estaban sentados alrededor de él, dijo: «Estos son mi madre y mis hermanos. Porque el que hace la voluntad de Dios, ese es mi hermano, mi hermana y mi madre».
+  cierre: Palabra del Señor.

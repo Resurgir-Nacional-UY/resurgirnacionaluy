@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-27'
+celebracion: III Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jonás 3, 1-5. 10
+  presentacion: Lectura de la profecía de Jonás.
+  texto: |-
+    La palabra del Señor fue dirigida por segunda vez a Jonás, en estos términos: «Parte ahora mismo para Nínive, la gran ciudad, y anúnciale el mensaje que yo te indicaré». Jonás partió para Nínive, conforme a la palabra del Señor. Nínive era una ciudad enormemente grande: se necesitaban tres días para recorrerla. Jonás comenzó a internarse en la ciudad y caminó durante todo un día, proclamando: «Dentro de cuarenta días, Nínive será destruida».
+
+    Los ninivitas creyeron en Dios, decretaron un ayuno y se vistieron con ropa de penitencia, desde el más grande hasta el más pequeño. Al ver todo lo que los ninivitas hacían para convertirse de su mala conducta, Dios se arrepintió de las amenazas que les había hecho y no las cumplió.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 25
+  estrofas: |-
+    Muéstrame, Señor, tus caminos,
+    enséñame tus senderos.
+    Guíame por el camino de tu fidelidad;
+    enséñame, porque tú eres mi Dios y mi salvador,
+    y yo espero en ti todo el día.
+
+    Acuérdate, Señor, de tu compasión y de tu amor,
+    porque son eternos.
+    No recuerdes los pecados ni las rebeldías de mi juventud:
+    por tu bondad, Señor, acuérdate de mí según tu fidelidad.
+
+    El Señor es bondadoso y recto:
+    por eso muestra el camino a los extraviados;
+    él guía a los humildes para que obren rectamente
+    y enseña su camino a los pobres.
+- tipo: Segunda lectura
+  cita: 1 Corintios 7, 29-31
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Lo que quiero decir, hermanos, es esto: queda poco tiempo. Mientras tanto, los que tienen mujer vivan como si no la tuvieran; los que lloran, como si no lloraran; los que se alegran, como si no se alegraran; los que compran, como si no poseyeran nada; los que disfrutan del mundo, como si no disfrutaran. Porque la apariencia de este mundo es pasajera.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 1, 14-20
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después que Juan fue arrestado, Jesús se dirigió a Galilea. Allí proclamaba la Buena Noticia de Dios, diciendo: «El tiempo se ha cumplido: el Reino de Dios está cerca. Conviértanse y crean en la Buena Noticia». Los primeros discípulos Mientras iba por la orilla del mar de Galilea, vio a Simón y a su hermano Andrés, que echaban las redes en el agua, porque eran pescadores. Jesús les dijo: «Síganme, y yo los haré pescadores de hombres».
+
+    Inmediatamente, ellos dejaron sus redes y lo siguieron. Y avanzando un poco, vio a Santiago, hijo de Zebedeo, y a su hermano Juan, que estaban también en su barca arreglando las redes. En seguida los llamó, y con ellos, dejando en la barca a su padre Zebedeo con los jornaleros, lo siguieron.
+  cierre: Palabra del Señor.

@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-26'
+celebracion: Sábado de la II semana del Tiempo Ordinario
+santo: 'Memoria: Santos Timoteo y Tito, obispos'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Timoteo 1, 1-8
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Pablo, Apóstol de Jesucristo, por la voluntad de Dios, para anunciar la promesa de Vida que está en Cristo Jesús, saluda a Timoteo, su hijo muy querido. Te deseo la gracia, la misericordia y la paz que proceden de Dios Padre y de nuestro Señor Jesucristo. Doy gracias a Dios, a quien sirvo con una conciencia pura al igual que mis antepasados, recordándote constantemente, de día y de noche, en mis oraciones.
+
+    Al acordarme de tus lágrimas, siento un gran deseo de verte, para que mi felicidad sea completa. Porque tengo presente la sinceridad de tu fe, esa fe que tuvieron tu abuela Loide y tu madre Eunice, y estoy convencido de que tú también tienes. Por eso te recomiendo que reavives el don de Dios que has recibido por la imposición de mis manos. Porque el Espíritu que Dios nos ha dado no es un espíritu de temor, sino de fortaleza, de amor y de sobriedad.
+
+    No te avergüences del testimonio de nuestro Señor, ni tampoco de mí, que soy su prisionero. Al contrario, comparte conmigo los sufrimientos que es necesario padecer por Evangelio, animado con la fortaleza de Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 96
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    cante al Señor toda la tierra;
+    canten al Señor, bendigan su Nombre.
+
+    Día tras día, proclamen su victoria.
+    Anuncien su gloria entre las naciones,
+    y sus maravillas entre los pueblos.
+
+    Aclamen al Señor, familias de los pueblos,
+    aclamen la gloria y el poder del Señor;
+    aclamen la gloria del nombre del Señor.
+
+    Digan entre las naciones: «¡El Señor reina!
+    El mundo está firme y no vacilará.
+    El Señor juzgará a los pueblos con rectitud».
+- tipo: Evangelio
+  cita: Lucas 10, 1-9
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después de esto, el Señor designó a otros setenta y dos, y los envió de dos en dos para que lo precedieran en todas las ciudades y sitios adonde él debía ir. Y les dijo: «La cosecha es abundante, pero los trabajadores son pocos. Rueguen al dueño de los sembrados que envíe trabajadores para la cosecha. ¡Vayan! Yo los envío como a ovejas en medio de lobos. No lleven dinero, ni alforja, ni calzado, y no se detengan a saludar a nadie por el camino.
+
+    Al entrar en una casa, digan primero: “¡Que descienda la paz sobre esta casa!”. Y si hay allí alguien digno de recibirla, esa paz reposará sobre él; de lo contrario, volverá a ustedes. Permanezcan en esa misma casa, comiendo y bebiendo de lo que haya, porque el que trabaja merece su salario. No vayan de casa en casa. En las ciudades donde entren y sean recibidos, coman lo que les sirvan; curen a sus enfermos y digan a la gente: “El Reino de Dios está cerca de ustedes”».
+  cierre: Palabra del Señor.
