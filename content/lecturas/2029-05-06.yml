@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-06'
+celebracion: VI Domingo de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 8, 5-8. 14-17
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Felipe descendió a una ciudad de Samaría y allí predicaba a Cristo. Al oírlo y al ver los milagros que hacía, todos recibían unánimemente las palabras de Felipe. Porque los espíritus impuros, dando grandes gritos, salían de muchos que estaban poseídos, y buen número de paralíticos y lisiados quedaron curados. Y fue grande la alegría de aquella ciudad. Cuando los Apóstoles que estaban en Jerusalén oyeron que los samaritanos habían recibido la Palabra de Dios, les enviaron a Pedro y a Juan.
+
+    Estos, al llegar, oraron por ellos para que recibieran el Espíritu Santo. Porque todavía no había descendido sobre ninguno de ellos, sino que solamente estaban bautizados en el nombre del Señor Jesús. Entonces les impusieron las manos y recibieron el Espíritu Santo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 66
+  estrofas: |-
+    ¡Aclame a Dios toda la tierra!
+    ¡Canten la gloria de su Nombre!
+    Tribútenle una alabanza gloriosa,
+    digan a Dios: «¡Qué admirables son tus obras!».
+
+    Toda la tierra se postra ante ti,
+    y canta en tu honor, en honor de tu Nombre.
+    Vengan a ver las obras de Dios,
+    las cosas admirables que hizo por los hombres.
+
+    Él convirtió el Mar en tierra firme,
+    a pie atravesaron el Río.
+    Por eso, alegrémonos en él,
+    que gobierna eternamente con su fuerza;
+
+    Los que temen a Dios, vengan a escuchar,
+    yo les contaré lo que hizo por mí:
+    Bendito sea Dios,
+    que no rechazó mi oración
+    ni apartó de mí su misericordia.
+- tipo: Segunda lectura
+  cita: 1 Pedro 3, 15-18
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Por el contrario, glorifiquen en sus corazones a Cristo, el Señor. Estén siempre dispuestos a defenderse delante de cualquiera que les pida razón de la esperanza que ustedes tienen. Pero háganlo con suavidad y respeto, y con tranquilidad de conciencia. Así se avergonzarán de sus calumnias todos aquellos que los difaman, porque ustedes se comportan como servidores de Cristo. Es preferible sufrir haciendo el bien, si esta es la voluntad de Dios, que haciendo el mal.
+
+    Cristo murió una vez por nuestros pecados –siendo justo, padeció por la injusticia– para llevarnos a Dios. Entregado a la muerte en su carne, fue vivificado en el Espíritu.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 14, 15-21
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a sus discípulos: «Si ustedes me aman, cumplirán mis mandamientos. Y yo rogaré al Padre, y él les dará otro Paráclito para que esté siempre con ustedes: el Espíritu de la Verdad, a quien el mundo no puede recibir, porque no lo ve ni lo conoce. Ustedes, en cambio, lo conocen, porque él permanece con ustedes y estará en ustedes. No los dejaré huérfanos, volveré a ustedes. Dentro de poco el mundo ya no me verá, pero ustedes sí me verán, porque yo vivo y también ustedes vivirán.
+
+    Aquel día comprenderán que yo estoy en mi Padre, y que ustedes están en mí y yo en ustedes. El que recibe mis mandamientos y los cumple, ese es el que me ama; y el que me ama será amado por mi Padre, y yo lo amaré y me manifestaré a él».
+  cierre: Palabra del Señor.

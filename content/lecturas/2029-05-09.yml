@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-09'
+celebracion: Miércoles de la VI semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 17, 15-16. 22 – 18, 1
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Los que acompañaban a Pablo lo condujeron hasta Atenas, y luego volvieron con la orden de que Silas y Timoteo se reunieran con él lo más pronto posible. Mientras los esperaba en Atenas, Pablo sentía que la indignación se apoderaba de él, al contemplar la ciudad llena de ídolos. Pablo, de pie, en medio del Aréopago, dijo: «Atenienses, veo que ustedes son, desde todo punto de vista, los más religiosos de todos los hombres.
+
+    En efecto, mientras me paseaba mirando los monumentos sagrados que ustedes tienen, encontré entre otras cosas un altar con esta inscripción: “Al dios desconocido”. Ahora, yo vengo a anunciarles eso que ustedes adoran sin conocer. El Dios que ha hecho el mundo y todo lo que hay en él no habita en templos hechos por manos de hombre, porque es el Señor del cielo y de la tierra. Tampoco puede ser servido por manos humanas como si tuviera necesidad de algo, ya que él da a todos la vida, el aliento y todas las cosas.
+
+    Él hizo salir de un solo principio a todo el género humano para que habite sobre toda la tierra, y señaló de antemano a cada pueblo sus épocas y sus fronteras, para que ellos busquen a Dios, aunque sea a tientas, y puedan encontrarlo. Porque en realidad, él no está lejos de cada uno de nosotros. En efecto, en él vivimos, nos movemos y existimos, como muy bien lo dijeron algunos poetas de ustedes: “Nosotros somos también de su raza”.
+
+    Y si nosotros somos de la raza de Dios, no debemos creer que la divinidad es semejante al oro, la plata o la piedra, trabajados por el arte y el genio del hombre. Pero ha llegado el momento en que Dios, pasando por alto el tiempo de la ignorancia, manda a todos los hombres, en todas partes, que se arrepientan. Porque él ha establecido un día para juzgar al universo con justicia, por medio de un Hombre que él ha destinado y acreditado delante de todos, haciéndolo resucitar de entre los muertos».
+
+    Al oír las palabras «resurrección de los muertos», unos se burlaban y otros decían: «Otro día te oiremos hablar sobre esto». Así fue cómo Pablo se alejó de ellos. Sin embargo, algunos lo siguieron y abrazaron la fe. Entre ellos, estaban Dionisio el Areopagita, una mujer llamada Dámaris y algunos otros. Después de esto, Pablo dejó Atenas y fue a Corinto.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 148
+  estrofas: |-
+    Alaben al Señor desde el cielo,
+    alábenlo en las alturas;
+    alábenlo, todos sus ángeles,
+    alábenlo, todos sus ejércitos.
+
+    Los reyes de la tierra y todas las naciones,
+    los príncipes y los gobernantes de la tierra;
+    los ancianos, los jóvenes y los niños,
+
+    alaben el nombre del Señor.
+    Porque sólo su Nombre es sublime;
+    su majestad está sobre el cielo y la tierra,
+    y él exalta la fuerza de su pueblo.
+
+    ¡A él, la alabanza de todos sus fieles,
+    y de Israel, el pueblo de sus amigos!
+- tipo: Evangelio
+  cita: Juan 16, 12-15
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Todavía tengo muchas cosas que decirles, pero ustedes no las pueden comprender ahora. Cuando venga el Espíritu de la Verdad, él los introducirá en toda la verdad, porque no hablará por sí mismo, sino que dirá lo que ha oído y les anunciará lo que irá sucediendo. Él me glorificará, porque recibirá de lo mío y se lo anunciará a ustedes. Todo lo que es del Padre es mío. Por eso les digo: «Recibirá de lo mío y se lo anunciará a ustedes».
+  cierre: Palabra del Señor.

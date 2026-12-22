@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-23'
+celebracion: Miércoles de la VII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 4, 11-19
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    La sabiduría encumbra a sus hijos y cuida de aquellos que la buscan. El que la ama, ama la vida, y los que la buscan ardientemente serán colmados de gozo. El que la posee heredará la gloria, y dondequiera que vaya, el Señor lo bendecirá. Los que la sirven rinden culto al Santo y los que la aman son amados por el Señor. El que la escucha juzgará a las naciones y el que le presta atención habitará seguro.
+
+    El que confía en ella la recibirá en herencia y sus descendientes también la poseerán. Al comienzo, ella lo conducirá por un camino sinuoso, le infundirá temor y estremecimiento y lo hará sufrir con su disciplina, hasta que tenga confianza en él y lo haya probado con sus exigencias. Después, volverá a él por el camino recto, lo alegrará y le revelará sus secretos. Si él se desvía, ella lo abandonará y lo dejará librado a su propia caída.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Los que aman tu ley gozan de una gran paz,
+    nada los hace tropezar.
+
+    Yo observo tus mandamientos y tus prescripciones,
+    porque tú conoces todos mis caminos.
+
+    Que mis labios expresen tu alabanza,
+    porque me has enseñado tus preceptos.
+
+    Que mi lengua se haga eco de tu promesa,
+    porque todos tus mandamientos son justos.
+
+    Yo ansío tu salvación, Señor,
+    y tu ley es toda mi alegría.
+
+    Que yo viva y pueda alabarte,
+    y que tu justicia venga en mi ayuda.
+- tipo: Evangelio
+  cita: Marcos 9, 38-40
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Juan le dijo: «Maestro, hemos visto a uno que expulsaba demonios en tu Nombre, y tratamos de impedírselo porque no es de los nuestros». Pero Jesús les dijo: «No se lo impidan, porque nadie puede hacer un milagro en mi Nombre y luego hablar mal de mí. Y el que no está contra nosotros, está con nosotros».
+  cierre: Palabra del Señor.

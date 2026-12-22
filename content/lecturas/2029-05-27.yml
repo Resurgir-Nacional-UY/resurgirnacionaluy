@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-27'
+celebracion: Solemnidad de la Santísima Trinidad
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 34, 4b-6. 8-9
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Moisés subió a la montaña del Sinaí, como el Señor se lo había ordenado, llevando las dos tablas en sus manos. El Señor descendió en la nube, y permaneció allí, junto a él. Moisés invocó el nombre del Señor. El Señor pasó delante de él y exclamó: «El Señor es un Dios compasivo y bondadoso, lento para enojarse, y pródigo en amor y fidelidad». Moisés cayó de rodillas y se postró, diciendo: «Si realmente me has brindado tu amistad, dígnate, Señor, ir en medio de nosotros. Es verdad que este es un pueblo obstinado, pero perdona nuestra culpa y nuestro pecado, y conviértenos en tu herencia».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Daniel 3
+  estrofas: |-
+    Bendito seas, Señor, Dios de nuestros padres,
+    alabado y exaltado eternamente.
+    Bendito sea tu santo y glorioso Nombre,
+    alabado y exaltado eternamente.
+
+    Bendito seas en el Templo de tu santa gloria,
+    aclamado y glorificado eternamente por encima de todo.
+
+    Bendito seas en el trono de tu reino,
+    aclamado por encima de todo y exaltado eternamente.
+
+    Bendito seas tú, que sondeas los abismos y te sientas sobre los querubines,
+    alabado y exaltado eternamente por encima de todo.
+
+    Bendito seas en el firmamento del cielo,
+    aclamado y glorificado eternamente.
+- tipo: Segunda lectura
+  cita: 2 Corintios 13, 11-13
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Por último, hermanos, alégrense, trabajen para alcanzar la perfección, anímense unos a otros, vivan en armonía y en paz. Y entonces, el Dios del amor y de la paz permanecerá con ustedes. Salúdense mutuamente con el beso santo. Todos los hermanos les envían saludos. La gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo permanezcan con todos ustedes.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 3, 16-18
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a Nicodemo: «Sí, Dios amó tanto al mundo, que entregó a su Hijo único para que todo el que cree en él no muera, sino que tenga Vida eterna. Porque Dios no envió a su Hijo para juzgar al mundo, sino para que el mundo se salve por él. El que cree en él, no es condenado; el que no cree, ya está condenado, porque no ha creído en el nombre del Hijo único de Dios».
+  cierre: Palabra del Señor.
