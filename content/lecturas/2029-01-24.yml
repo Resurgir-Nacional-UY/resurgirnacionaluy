@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-24'
+celebracion: Miércoles de la III semana del Tiempo Ordinario
+santo: 'Memoria: San Francisco de Sales, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 10, 11-18
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Cada sacerdote se presenta diariamente para cumplir su ministerio y ofrecer muchas veces los mismos sacrificios, que son totalmente ineficaces para quitar el pecado. Cristo, en cambio, después de haber ofrecido por los pecados un único Sacrificio, se sentó para siempre a la derecha de Dios, donde espera que sus enemigos sean puestos debajo de sus pies. Y así, mediante una sola oblación, él ha perfeccionado para siempre a los que santifica.
+
+    El Espíritu Santo atestigua todo esto, porque después de haber anunciado: «Esta es la Alianza que haré con ellos después de aquellos días, dice el Señor: Yo pondré mis leyes en su corazón y las grabaré en su conciencia, y no me acordaré más de sus pecados ni de sus iniquidades». Y si los pecados están perdonados, ya no hay necesidad de ofrecer por ellos ninguna oblación.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 110
+  estrofas: |-
+    Dijo el Señor a mi Señor:
+    «Siéntate a mi derecha,
+    mientras yo pongo a tus enemigos
+    como estrado de tus pies».
+
+    El Señor extenderá el poder de tu cetro:
+    «¡Domina desde Sión, en medio de tus enemigos!».
+
+    «Tú eres príncipe desde tu nacimiento,
+    con esplendor de santidad;
+    yo mismo te engendré como rocío,
+    desde el seno de la aurora».
+
+    El Señor lo ha jurado y no se retractará:
+    «Tú eres sacerdote para siempre,
+    a la manera de Melquisedec».
+- tipo: Evangelio
+  cita: Marcos 4, 1-20
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús comenzó a enseñar de nuevo a orillas del mar. Una gran multitud se reunió junto a él, de manera que debió subir a una barca dentro del mar, y sentarse en ella. Mientras tanto, la multitud estaba en la orilla. Él les enseñaba muchas cosas por medio de parábolas, y esto era lo que les enseñaba: «¡Escuchen! El sembrador salió a sembrar. Mientras sembraba, parte de la semilla cayó al borde del camino, y vinieron los pájaros y se la comieron.
+
+    Otra parte cayó en terreno rocoso, donde no tenía mucha tierra, y brotó en seguida porque la tierra era poco profunda; pero cuando salió el sol, se quemó y, por falta de raíz, se secó. Otra cayó entre las espinas; estas crecieron, la sofocaron, y no dio fruto. Otros granos cayeron en buena tierra y dieron fruto: fueron creciendo y desarrollándose, y rindieron ya el treinta, ya el sesenta, ya el ciento por uno».
+
+    Y decía: «¡El que tenga oídos para oír, que oiga!». Cuando se quedó solo, los que estaban alrededor de él junto con los Doce, le preguntaban por el sentido de las parábolas. Y Jesús les decía: «A ustedes se les ha confiado el misterio del Reino de Dios; en cambio, para los de afuera, todo es parábola, a fin de que miren y no vean, oigan y no entiendan, no sea que se conviertan y alcancen el perdón».
+
+    Jesús les dijo: «¿No entienden esta parábola? ¿Cómo comprenderán entonces todas las demás? El sembrador siembra la Palabra. Los que están al borde del camino, son aquellos en quienes se siembra la Palabra; pero, apenas la escuchan, viene Satanás y se lleva la semilla sembrada en ellos. Igualmente, los que reciben la semilla en terreno rocoso son los que, al escuchar la Palabra, la acogen en seguida con alegría; pero no tienen raíces, sino que son inconstantes y, en cuanto sobreviene la tribulación o la persecución a causa de la Palabra, inmediatamente sucumben.
+
+    Hay otros que reciben la semilla entre espinas: son los que han escuchado la Palabra, pero las preocupaciones del mundo, la seducción de las riquezas y las demás concupiscencias penetran en ellos y ahogan la Palabra, y esta resulta infructuosa. Y los que reciben la semilla en tierra buena, son los que escuchan la Palabra, la aceptan y dan fruto al treinta, al sesenta y al ciento por uno».
+  cierre: Palabra del Señor.

@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-10'
+celebracion: Miércoles de la I semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 2, 14-18
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Y ya que los hijos tienen una misma sangre y una misma carne, él también debía participar de esa condición, para reducir a la impotencia, mediante su muerte, a aquel que tenía el dominio de la muerte, es decir, al demonio, y liberar de este modo a todos los que vivían completamente esclavizados por el temor de la muerte. Porque él no vino para socorrer a los ángeles, sino a los descendientes de Abraham.
+
+    En consecuencia, debió hacerse semejante en todo a sus hermanos, para llegar a ser un Sumo Sacerdote misericordioso y fiel en el servicio de Dios, a fin de expiar los pecados del pueblo. Y por haber experimentado personalmente la prueba y el sufrimiento, él puede ayudar a aquellos que están sometidos a la prueba.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    ¡Den gracias al Señor, invoquen su Nombre,
+    hagan conocer entre los pueblos sus proezas;
+    canten al Señor con instrumentos musicales,
+    ¡pregonen todas sus maravillas!
+
+    ¡Gloríense en su santo Nombre,
+    alégrense los que buscan al Señor!
+    ¡Recurran al Señor y a su poder,
+    busquen constantemente su rostro!
+
+    Descendientes de Abraham, su servidor,
+    hijos de Jacob, su elegido:
+    el Señor es nuestro Dios,
+    en toda la tierra rigen sus decretos.
+
+    Él se acuerda eternamente de su alianza,
+    de la palabra que dio por mil generaciones,
+    del pacto que selló con Abraham,
+    del juramento que hizo a Isaac.
+- tipo: Evangelio
+  cita: Marcos 1, 29-39
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando salió de la sinagoga, fue con Santiago y Juan a casa de Simón y Andrés. La suegra de Simón estaba en cama con fiebre, y se lo dijeron de inmediato. Él se acercó, la tomó de la mano y la hizo levantar. Entonces ella no tuvo más fiebre y se puso a servirlos. Al atardecer, después de ponerse el sol, le llevaron a todos los enfermos y endemoniados, y la ciudad entera se reunió delante de la puerta.
+
+    Jesús curó a muchos enfermos, que sufrían de diversos males, y expulsó a muchos demonios; pero a estos no los dejaba hablar, porque sabían quién era él. Por la mañana, antes que amaneciera, Jesús se levantó, salió y fue a un lugar desierto; allí estuvo orando. Simón salió a buscarlo con sus compañeros, y cuando lo encontraron, le dijeron: «Todos te andan buscando». Él les respondió: «Vayamos a otra parte, a predicar también en las poblaciones vecinas, porque para eso he salido».
+
+    Y fue predicando en las sinagogas de toda la Galilea y expulsando demonios.
+  cierre: Palabra del Señor.

@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-28'
+celebracion: IV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sofonías 2, 3; 3, 12-13
+  presentacion: Lectura de la profecía de Sofonías.
+  texto: |-
+    Busquen al Señor, ustedes, todos los humildes de la tierra, los que ponen en práctica sus decretos. Busquen la justicia, busquen la humildad, tal vez así estarán protegidos en el Día de la ira del Señor. Yo dejaré en medio de ti a un pueblo pobre y humilde, que se refugiará en el nombre del Señor. El resto de Israel no cometerá injusticias ni hablará falsamente; y no se encontrarán en su boca palabras engañosas. Ellos pacerán y descansarán sin que nadie los perturbe.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 146
+  estrofas: |-
+    Él mantiene su fidelidad para siempre,
+    hace justicia a los oprimidos
+    y da pan a los hambrientos.
+    El Señor libera a los cautivos.
+
+    Abre los ojos de los ciegos
+    y endereza a los que están encorvados;
+    el Señor ama a los justos.
+    El Señor protege a los extranjeros.
+
+    Sustenta al huérfano y a la viuda
+    y entorpece el camino de los malvados.
+    El Señor reina eternamente,
+    reina tu Dios, Sión,
+    a lo largo de las generaciones.
+- tipo: Segunda lectura
+  cita: 1 Corintios 1, 26-31
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Hermanos, tengan en cuenta quiénes son los que han sido llamados: no hay entre ustedes muchos sabios, hablando humanamente, ni son muchos los poderosos ni los nobles. Al contrario, Dios eligió lo que el mundo tiene por necio, para confundir a los sabios; lo que el mundo tiene por débil, para confundir a los fuertes; lo que es vil y despreciable y lo que no vale nada, para aniquilar a lo que vale.
+
+    Así, nadie podrá gloriarse delante de Dios. Por él, ustedes están unidos a Cristo Jesús, que por disposición de Dios, se convirtió para nosotros en sabiduría y justicia, en santificación y redención, a fin de que, como está escrito: «El que se gloría, que se gloríe en el Señor».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 5, 1-12a
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al ver a la multitud, Jesús subió a la montaña, se sentó, y sus discípulos se acercaron a él. Entonces tomó la palabra y comenzó a enseñarles, diciendo: «Felices los que tienen alma de pobres, porque a ellos les pertenece el Reino de los Cielos. Felices los pacientes, porque recibirán la tierra en herencia. Felices los afligidos, porque serán consolados. Felices los que tienen hambre y sed de justicia, porque serán saciados.
+
+    Felices los misericordiosos, porque obtendrán misericordia. Felices los que tienen el corazón puro, porque verán a Dios. Felices los que trabajan por la paz, porque serán llamados hijos de Dios. Felices los que son perseguidos por practicar la justicia, porque a ellos les pertenece el Reino de los Cielos. Felices ustedes, cuando sean insultados y perseguidos, y cuando se los calumnie en toda forma a causa de mí.
+
+    Alégrense y regocíjense entonces, porque ustedes tendrán una gran recompensa en el cielo».
+  cierre: Palabra del Señor.

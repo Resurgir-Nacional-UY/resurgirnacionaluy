@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-02'
+celebracion: Martes antes de la Epifanía
+santo: 'Memoria: Santos Basilio Magno y Gregorio Nacianceno, obispos y doctores de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 2, 22-28
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    ¿Quién es el mentiroso, sino el que niega que Jesús es el Cristo? Ese es el Anticristo: el que niega al Padre y al Hijo. El que niega al Hijo no está unido al Padre; el que reconoce al Hijo también está unido al Padre. En cuanto a ustedes, permanezcan fieles a lo que oyeron desde el principio: de esa manera, permanecerán también en el Hijo y en el Padre. La promesa que él nos hizo es esta: la Vida eterna.
+
+    Esto es lo que quería escribirles acerca de los que intentan engañarlos. Pero la unción que recibieron de él permanece en ustedes, y no necesitan que nadie les enseñe. Y ya que esa unción los instruye en todo y ella es verdadera y no miente, permanezcan en él, como ella les ha enseñado. Sí, permanezcan en él, hijos míos, para que cuando él se manifieste, tengamos plena confianza, y no sintamos vergüenza ante él en el Día de su Venida.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    El Señor manifestó su victoria,
+    reveló su justicia a los ojos de las naciones:
+    se acordó de su amor y su fidelidad
+    en favor del pueblo de Israel.
+
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+- tipo: Evangelio
+  cita: Juan 1, 19-28
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Este es el testimonio que dio Juan, cuando los judíos enviaron sacerdotes y levitas desde Jerusalén, para preguntarle: «¿Quién eres tú?». Él confesó y no lo ocultó, sino que dijo claramente: «Yo no soy el Mesías». «¿Quién eres, entonces?», le preguntaron: «¿Eres Elías?». Juan dijo: «No». «¿Eres el Profeta?». «Tampoco», respondió. Ellos insistieron: «¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?»
+
+    Y él les dijo: «Yo soy una voz que grita en el desierto: Allanen el camino del Señor, como dijo el profeta Isaías». Algunos de los enviados eran fariseos, y volvieron a preguntarle: «¿Por qué bautizas, entonces, si tú no eres el Mesías, ni Elías, ni el Profeta?». Juan respondió: «Yo bautizo con agua, pero en medio de ustedes hay alguien al que ustedes no conocen: él viene después de mí, y yo no soy digno de desatar la correa de su sandalia».
+
+    Todo esto sucedió en Betania, al otro lado del Jordán donde Juan bautizaba.
+  cierre: Palabra del Señor.

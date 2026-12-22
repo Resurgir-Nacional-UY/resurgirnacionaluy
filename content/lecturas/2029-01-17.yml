@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-17'
+celebracion: Miércoles de la II semana del Tiempo Ordinario
+santo: 'Memoria: San Antonio, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 7, 1-3. 15-17
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Este Melquisedec, que era rey de Salem, sacerdote de Dios, el Altísimo, salió al encuentro de Abraham cuando este volvía de derrotar a los reyes y lo bendijo; y Abraham le entregó la décima parte de todo el botín. El nombre de Melquisedec significa, en primer término, «rey de justicia» y él era, además, rey de Salem, es decir, «rey de paz». De él no se menciona ni padre ni madre ni antecesores, ni comienzo ni fin de su vida: así, a semejanza del Hijo de Dios, él es sacerdote para siempre.
+
+    Y esto se hace más evidente aún, si se tiene en cuenta que este nuevo sacerdote, a semejanza de Melquisedec, se constituye, no según la disposición de una ley meramente humana, sino según el poder de una vida indestructible. De él se ha atestiguado: «Tú eres sacerdote para siempre, según el orden de Melquisedec».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 110
+  estrofas: |-
+    Dijo el Señor a mi Señor:
+    «Siéntate a mi derecha,
+    mientras yo pongo a tus enemigos
+    como estrado de tus pies».
+
+    El Señor extenderá el poder de tu cetro:
+    «¡Domina desde Sión, en medio de tus enemigos!».
+
+    «Tú eres príncipe desde tu nacimiento,
+    con esplendor de santidad;
+    yo mismo te engendré como rocío,
+    desde el seno de la aurora».
+
+    El Señor lo ha jurado y no se retractará:
+    «Tú eres sacerdote para siempre,
+    a la manera de Melquisedec».
+- tipo: Evangelio
+  cita: Marcos 3, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús entró nuevamente en una sinagoga, y había allí un hombre que tenía una mano paralizada. Los fariseos observaban atentamente a Jesús para ver si lo curaba en sábado, con el fin de acusarlo. Jesús dijo al hombre de la mano paralizada: «Ven y colócate aquí delante». Y les dijo: «¿Está permitido en sábado hacer el bien o el mal, salvar una vida o perderla?». Pero ellos callaron.
+
+    Entonces, dirigiendo sobre ellos una mirada llena de indignación y apenado por la dureza de sus corazones, dijo al hombre: «Extiende tu mano». Él la extendió y su mano quedó curada. Los fariseos salieron y se confabularon con los herodianos para buscar la forma de acabar con él.
+  cierre: Palabra del Señor.

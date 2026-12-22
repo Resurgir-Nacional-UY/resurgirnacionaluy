@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-08'
+celebracion: Fiesta del Bautismo del Señor
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 42, 1-4. 6-7
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Este es mi Servidor, a quien yo sostengo, mi elegido, en quien se complace mi alma. Yo he puesto mi espíritu sobre él para que lleve el derecho a las naciones. Él no gritará, no levantará la voz ni la hará resonar por las calles. No romperá la caña quebrada ni apagará la mecha que arde débilmente. Expondrá el derecho con fidelidad; no desfallecerá ni se desalentará hasta implantar el derecho en la tierra, y las costas lejanas esperarán su Ley.
+
+    Yo, el Señor, te llamé en la justicia, te sostuve de la mano, te formé y te destiné a ser la alianza del pueblo, la luz de las naciones, para abrir los ojos de los ciegos, para hacer salir de la prisión a los cautivos y de la cárcel a los que habitan en las tinieblas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 29
+  estrofas: |-
+    ¡Aclamen la gloria del hombre del Señor,
+    adórenlo al manifestarse su santidad!
+
+    ¡La voz del Señor sobre las aguas!
+    El Dios de la gloria hace oír su trueno:
+    el Señor está sobre las aguas torrenciales.
+    ¡La voz del Señor es potente,
+    la voz del Señor es majestuosa!
+
+    El Dios de la gloria hace oír su trueno:
+    el Señor arrasa las selvas.
+    En su Templo, todos dicen: «¡Gloria!».
+    El Señor tiene su trono sobre las aguas celestiales,
+    el Señor se sienta en su trono de Rey eterno.
+- tipo: Segunda lectura
+  cita: Hechos de los Apóstoles 10, 34-38
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Entonces Pedro, tomando la palabra, dijo: «Verdaderamente, comprendo que Dios no hace acepción de personas, y que en cualquier nación, todo el que lo teme y practica la justicia es agradable a él. Él envió su Palabra al pueblo de Israel, anunciándoles la Buena Noticia de la paz por medio de Jesucristo, que es el Señor de todos. Ustedes ya saben qué ha ocurrido en toda Judea, comenzando por Galilea, después del bautismo que predicaba Juan: cómo Dios ungió a Jesús de Nazaret con el Espíritu Santo, llenándolo de poder. Él pasó haciendo el bien y curando a todos los que habían caído en poder del demonio, porque Dios estaba con él».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 3, 13-17
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces Jesús fue desde Galilea hasta el Jordán y se presentó a Juan para ser bautizado por él. Juan se resistía, diciéndole: «Soy yo el que tiene necesidad de ser bautizado por ti, ¡y eres tú el que viene a mi encuentro!». Pero Jesús le respondió: «Ahora déjame hacer esto, porque conviene que así cumplamos todo lo que es justo». Y Juan se lo permitió. Apenas fue bautizado, Jesús salió del agua. En ese momento se abrieron los cielos, y vio al Espíritu de Dios descender como una paloma y dirigirse hacia él.
+
+    Y se oyó una voz del cielo que decía: «Este es mi Hijo muy querido, en quien tengo puesta toda mi predilección».
+  cierre: Palabra del Señor.

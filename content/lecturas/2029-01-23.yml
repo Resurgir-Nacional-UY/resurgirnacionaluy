@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-23'
+celebracion: Martes de la III semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 10, 1-10
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    La Ley, en efecto –al no tener más que la sombra de los bienes futuros y no la misma realidad de las cosas– con los sacrificios repetidos año tras año en forma ininterrumpida, es incapaz de perfeccionar a aquellos que se acercan a Dios. De lo contrario, no se hubieran ofrecido más esos sacrificios, porque los que participan de ellos, al quedar purificados una vez para siempre, ya no tendrían conciencia de ningún pecado.
+
+    En cambio, estos sacrificios renuevan cada año el recuerdo del pecado, porque es imposible que la sangre de toros y chivos quite los pecados. Por eso, Cristo, al entrar en el mundo, dijo: «Tú no has querido sacrificio ni oblación; en cambio, me has dado un cuerpo. No has mirado con agrado los holocaustos ni los sacrificios expiatorios. Entonces dije: Aquí estoy, yo vengo –como está escrito de mí en el libro de la Ley– para hacer, Dios, tu voluntad».
+
+    Él comienza diciendo: «Tú no has querido ni has mirado con agrado los sacrificios, los holocaustos, ni los sacrificios expiatorios», a pesar de que están prescritos por la Ley. Y luego añade: «Aquí estoy, yo vengo para hacer tu voluntad». Así declara abolido el primer régimen para establecer el segundo. Y en virtud de esta voluntad quedamos santificados por la oblación del cuerpo de Jesucristo, hecha de una vez para siempre.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 40
+  estrofas: |-
+    Esperé confiadamente en el Señor:
+    él se inclinó hacia mí
+    y escuchó mi clamor.
+    Puso en mi boca un canto nuevo,
+    un himno a nuestro Dios.
+
+    Tú no quisiste víctima ni oblación;
+    pero me diste un oído atento;
+    no pediste holocaustos ni sacrificios,
+    entonces dije: «Aquí estoy».
+
+    Proclamé gozosamente tu justicia
+    en la gran asamblea;
+    no, no mantuve cerrados mis labios,
+    tú lo sabes, Señor.
+
+    No escondí tu justicia dentro de mí,
+    proclamé tu fidelidad y tu salvación,
+    y no oculté a la gran asamblea
+    tu amor y tu fidelidad.
+- tipo: Evangelio
+  cita: Marcos 3, 31-35
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces llegaron su madre y sus hermanos y, quedándose afuera, lo mandaron llamar. La multitud estaba sentada alrededor de Jesús, y le dijeron: «Tu madre y tus hermanos te buscan ahí fuera». Él les respondió: «¿Quién es mi madre y quiénes son mis hermanos?». Y dirigiendo su mirada sobre los que estaban sentados alrededor de él, dijo: «Estos son mi madre y mis hermanos. Porque el que hace la voluntad de Dios, ese es mi hermano, mi hermana y mi madre».
+  cierre: Palabra del Señor.
