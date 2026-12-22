@@ -1,0 +1,42 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-30'
+celebracion: Martes de la II semana de Pascua
+santo: 'Memoria libre: San Pío V, papa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 4, 32-37
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    La multitud de los creyentes tenía un solo corazón y una sola alma. Nadie consideraba sus bienes como propios, sino que todo era común entre ellos. Los Apóstoles daban testimonio con mucho poder de la resurrección del Señor Jesús y gozaban de gran estima. Ninguno padecía necesidad, porque todos los que poseían tierras o casas las vendían y ponían el dinero a disposición de los Apóstoles, para que se distribuyera a cada uno según sus necesidades.
+
+    Y así José, llamado por los Apóstoles Bernabé –que quiere decir hijo del consuelo–, un levita nacido en Chipre que poseía un campo, lo vendió, y puso el dinero a disposición de los Apóstoles.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 93
+  estrofas: |-
+    ¡Reina el Señor, revestido de majestad!
+    El Señor se ha revestido,
+    se ha ceñido de poder.
+    El mundo está firmemente establecido:
+    ¡no se moverá jamás!
+    Tu trono está firme desde siempre,
+    tú existes desde la eternidad.
+
+    Tus testimonios, Señor, son dignos de fe,
+    la santidad embellece tu Casa
+    a lo largo de los tiempos.
+- tipo: Evangelio
+  cita: Juan 3, 7b-15
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a Nicodemo: «Ustedes tienen que renacer de lo alto. El viento sopla donde quiere: tú oyes su voz, pero no sabes de dónde viene ni a dónde va. Lo mismo sucede con todo el que ha nacido del Espíritu». «¿Cómo es posible todo esto?», le volvió a preguntar Nicodemo. Jesús le respondió: «¿Tú, que eres maestro en Israel, no sabes estas cosas? Te aseguro que nosotros hablamos de lo que sabemos y damos testimonio de lo que hemos visto, pero ustedes no aceptan nuestro testimonio.
+
+    Si no creen cuando les hablo de las cosas de la tierra, ¿cómo creerán cuando les hable de las cosas del cielo? Nadie ha subido al cielo, sino el que descendió del cielo, el Hijo del hombre que está en el cielo. De la misma manera que Moisés levantó en alto la serpiente en el desierto, también es necesario que el Hijo del hombre sea levantado en alto, para que todos los que creen en él tengan Vida eterna».
+  cierre: Palabra del Señor.

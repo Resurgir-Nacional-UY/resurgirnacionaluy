@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-29'
+celebracion: Lunes de la II semana de Pascua
+santo: 'Memoria: Santa Catalina de Siena, virgen y doctora de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 4, 23-31
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Una vez en libertad, los Apóstoles regresaron adonde estaban sus hermanos, y les contaron todo lo que les habían dicho los sumos sacerdotes y los ancianos. Al oírlos, todos levantaron la voz y oraron a Dios unánimemente: «Señor, tú hiciste el cielo y la tierra, el mar y todo lo que hay en ellos; tú, por medio del Espíritu Santo, pusiste estas palabras en labios de nuestro padre David, tu servidor: “¿Por qué se amotinan las naciones y los pueblos hacen vanos proyectos?
+
+    Los reyes de la tierra se rebelaron y los príncipes se aliaron contra el Señor y contra su Ungido”. Porque realmente se aliaron en esta ciudad Herodes y Poncio Pilato con las naciones paganas y los pueblos de Israel, contra tu santo servidor Jesús, a quien tú has ungido. Así ellos cumplieron todo lo que tu poder y tu sabiduría habían determinado de antemano. Ahora, Señor, mira sus amenazas, y permite a tus servidores anunciar tu Palabra con toda libertad: extiende tu mano para que se realicen curaciones, signos y prodigios en el nombre de tu santo servidor Jesús».
+
+    Cuando terminaron de orar, tembló el lugar donde estaban reunidos; todos quedaron llenos del Espíritu Santo y anunciaban decididamente la Palabra de Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 2
+  estrofas: |-
+    ¿Por qué se amotinan las naciones
+    y los pueblos hacen vanos proyectos?
+    Los reyes de la tierra se sublevan,
+    y los príncipes conspiran
+    contra el Señor y contra su Ungido:
+    «Rompamos sus ataduras,
+    librémonos de su yugo».
+
+    El que reina en el cielo se sonríe;
+    el Señor se burla de ellos.
+    Luego los increpa airadamente
+    y los aterra con su furor:
+    «Yo mismo establecí a mi Rey
+    en Sión, mi santa Montaña».
+
+    Voy a proclamar el decreto del Señor:
+    Él me ha dicho: «Tú eres mi hijo,
+    yo te he engendrado hoy
+    Pídeme, y te daré las naciones como herencia,
+    y como propiedad, los confines de la tierra.
+    Los quebrarás con un cetro de hierro,
+    los destrozarás como a un vaso de arcilla»
+- tipo: Evangelio
+  cita: Juan 3, 1-8
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Había entre los fariseos un hombre llamado Nicodemo, que era uno de los notables entre los judíos. Fue de noche a ver a Jesús y le dijo: «Maestro, sabemos que tú has venido de parte de Dios para enseñar, porque nadie puede realizar los signos que tú haces, si Dios no está con él». Jesús le respondió: «Te aseguro que el que no renace de lo alto no puede ver el Reino de Dios.» Nicodemo le preguntó: «¿Cómo un hombre puede nacer cuando ya es viejo? ¿Acaso puede entrar por segunda vez en el seno de su madre y volver a nacer?».
+
+    Jesús le respondió: «Te aseguro que el que no nace del agua y del Espíritu no puede entrar en el Reino de Dios. Lo que nace de la carne es carne, lo que nace del Espíritu es espíritu. No te extrañes de que te haya dicho: «Ustedes tienen que renacer de lo alto». El viento sopla donde quiere: tú oyes su voz, pero no sabes de dónde viene ni a dónde va. Lo mismo sucede con todo el que ha nacido del Espíritu».
+  cierre: Palabra del Señor.

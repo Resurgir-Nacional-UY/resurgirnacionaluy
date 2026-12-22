@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-09'
+celebracion: Martes de la V semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Números 21, 4-9
+  presentacion: Lectura del libro de los Números.
+  texto: |-
+    Los israelitas partieron del monte Hor por el camino del Mar Rojo, para bordear el territorio de Edom. Pero en el camino, el pueblo perdió la paciencia y comenzó a hablar contra Dios y contra Moisés: «¿Por qué nos hicieron salir de Egipto para hacernos morir en el desierto? ¡Aquí no hay pan ni agua, y ya estamos hartos de esta comida miserable!». Entonces el Señor envió contra el pueblo unas serpientes abrasadoras, que mordieron a la gente, y así murieron muchos israelitas.
+
+    El pueblo acudió a Moisés y le dijo: «Hemos pecado hablando contra el Señor y contra ti. Intercede delante del Señor, para que aleje de nosotros esas serpientes». Moisés intercedió por el pueblo, y el Señor le dijo: «Fabrica una serpiente abrasadora y colócala sobre un asta. Y todo el que haya sido mordido, al mirarla, quedará curado». Moisés hizo una serpiente de bronce y la puso sobre un asta. Y cuando alguien era mordido por una serpiente, miraba hacia la serpiente de bronce y quedaba curado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 102
+  estrofas: |-
+    Señor, escucha mi oración
+    y llegue a ti mi clamor;
+    no me ocultes tu rostro
+    en el momento del peligro;
+    inclina hacia mí tu oído,
+    respóndeme pronto, cuando te invoco.
+
+    Las naciones temerán tu Nombre, Señor,
+    y los reyes de la tierra se rendirán ante tu gloria:
+    cuando el Señor reedifique a Sión
+    y aparezca glorioso en medio de ella;
+    cuando acepte la oración del desvalido
+    y no desprecie su plegaria.
+
+    Quede esto escrito para el tiempo futuro
+    y un pueblo renovado alabe al Señor:
+    porque él se inclinó desde su alto Santuario
+    y miró a la tierra desde el cielo,
+    para escuchar el lamento de los cautivos
+    y librar a los condenados a muerte.
+- tipo: Evangelio
+  cita: Juan 8, 21-30
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús les dijo también: «Yo me voy, y ustedes me buscarán y morirán en su pecado. Adonde yo voy, ustedes no pueden ir». Los judíos se preguntaban: «¿Pensará matarse para decir: “Adonde yo voy, ustedes no pueden ir”?». Jesús continuó: «Ustedes son de aquí abajo, yo soy de lo alto. Ustedes son de este mundo, yo no soy de este mundo. Por eso les he dicho: “Ustedes morirán en sus pecados”. Porque si no creen que Yo Soy, morirán en sus pecados».
+
+    Los judíos le preguntaron: «¿Quién eres tú?». Jesús les respondió: «Esto es precisamente lo que les estoy diciendo desde el comienzo. De ustedes, tengo mucho que decir, mucho que juzgar. Pero aquel que me envió es veraz, y lo que aprendí de él es lo que digo al mundo». Ellos no comprendieron que Jesús se refería al Padre. Después les dijo: «Cuando ustedes hayan levantado en alto al Hijo del hombre, entonces sabrán que Yo Soy y que no hago nada por mí mismo, sino que digo lo que el Padre me enseñó.
+
+    El que me envió está conmigo y no me ha dejado solo, porque yo hago siempre lo que le agrada». Mientras hablaba así, muchos creyeron en él.
+  cierre: Palabra del Señor.
