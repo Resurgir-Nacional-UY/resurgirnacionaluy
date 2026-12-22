@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-03'
+celebracion: Miércoles antes de la Epifanía
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 2, 29 – 3, 6
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Si ustedes saben que él es justo, sepan también que todo el que practica la justicia ha nacido de él. ¡Miren cómo nos amó el Padre! Quiso que nos llamáramos hijos de Dios, y nosotros lo somos realmente. Si el mundo no nos reconoce, es porque no lo ha reconocido a él. Queridos míos, desde ahora somos hijos de Dios, y lo que seremos no se ha manifestado todavía. Sabemos que cuando se manifieste, seremos semejantes a él, porque lo veremos tal cual es.
+
+    El que tiene esta esperanza en él, se purifica, así como él es puro. El que comete el pecado comete también la iniquidad, porque el pecado es la iniquidad. Pero ustedes saben que él se manifestó para quitar el pecado, y que él no tiene pecado. El que permanece en él, no peca, y el que peca no lo ha visto ni lo ha conocido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+
+    Canten al Señor con el arpa
+    y al son de instrumentos musicales;
+    con clarines y sonidos de trompeta
+    aclamen al Señor, que es Rey.
+- tipo: Evangelio
+  cita: Juan 1, 29-34
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al día siguiente, Juan vio acercarse a Jesús y dijo: «Este es el Cordero de Dios, que quita el pecado del mundo. A él me refería, cuando dije: Después de mí viene un hombre que me precede, porque existía antes que yo. Yo no lo conocía, pero he venido a bautizar con agua para que él fuera manifestado a Israel». Y Juan dio este testimonio: «He visto al Espíritu descender del cielo en forma de paloma y permanecer sobre él.
+
+    Yo no lo conocía, pero el que me envió a bautizar con agua me dijo: “Aquel sobre el que veas descender el Espíritu y permanecer sobre él, ese es el que bautiza en el Espíritu Santo”. Yo lo he visto y doy testimonio de que él es el Hijo de Dios».
+  cierre: Palabra del Señor.

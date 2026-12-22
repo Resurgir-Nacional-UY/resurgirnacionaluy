@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-01-06'
+celebracion: Sábado antes de la Epifanía
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Juan 5, 5-13
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    ¿Quién es el que vence al mundo, sino el que cree que Jesús es el Hijo de Dios? Jesucristo vino por el agua y por la sangre; no solamente con el agua, sino con el agua y con la sangre. Y el Espíritu es la verdad. Son tres los que dan testimonio: el Espíritu, el agua y la sangre; y los tres están de acuerdo. Si damos fe al testimonio de los hombres, con mayor razón tenemos que aceptar el testimonio de Dios. Y Dios ha dado testimonio de su Hijo.
+
+    El que cree en el Hijo de Dios tiene en su corazón el testimonio de Dios. El que no cree a Dios lo hace pasar por mentiroso, porque no cree en el testimonio que Dios ha dado acerca de su Hijo. Y el testimonio es este: Dios nos dio la Vida eterna, y esa Vida está en su Hijo. El que está unido al Hijo, tiene la Vida; el que no lo está, no tiene la Vida. Les he escrito estas cosas, a ustedes que creen en el nombre del Hijo de Dios, para que sepan que tienen la Vida eterna.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 147
+  estrofas: |-
+    ¡Glorifica al Señor, Jerusalén,
+    alaba a tu Dios, Sión!
+    Él reforzó los cerrojos de tus puertas
+    y bendijo a tus hijos dentro de ti.
+
+    Él asegura la paz en tus fronteras
+    y te sacia con lo mejor del trigo.
+    Envía su mensaje a la tierra,
+    su palabra corre velozmente.
+
+    Revela su palabra a Jacob,
+    sus preceptos y mandatos a Israel:
+    a ningún otro pueblo trató así
+    ni le dio a conocer sus mandamientos.
+- tipo: Evangelio
+  cita: Marcos 1, 7-11
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    «Detrás de mí vendrá el que es más poderoso que yo, y yo ni siquiera soy digno de ponerme a sus pies para desatar la correa de sus sandalias. Yo los he bautizado a ustedes con agua, pero él los bautizará con el Espíritu Santo». En aquellos días, Jesús llegó desde Nazaret de Galilea y fue bautizado por Juan en el Jordán. Y al salir del agua, vio que los cielos se abrían y que el Espíritu Santo descendía sobre él como una paloma; y una voz desde el cielo dijo: «Tú eres mi Hijo muy querido, en ti tengo puesta toda mi predilección».
+  cierre: Palabra del Señor.
