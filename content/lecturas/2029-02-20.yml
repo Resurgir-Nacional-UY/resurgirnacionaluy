@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-20'
+celebracion: Martes de la I semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 55, 10-11
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Así como la lluvia y la nieve descienden del cielo y no vuelven a él sin haber empapado la tierra, sin haberla fecundado y hecho germinar, para que dé la semilla al sembrador y el pan al que come, así sucede con la palabra que sale de mi boca: ella no vuelve a mí estéril, sino que realiza todo lo que yo quiero y cumple la misión que yo le encomendé.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 34
+  estrofas: |-
+    Glorifiquen conmigo al Señor,
+    alabemos su Nombre todos juntos.
+    Busqué al Señor: él me respondió
+    y me libró de todos mis temores.
+
+    Miren hacia él y quedarán resplandecientes,
+    y sus rostros no se avergonzarán.
+    Este pobre hombre invocó al Señor:
+    él lo escuchó y lo salvó de sus angustias.
+
+    Los ojos del Señor miran al justo
+    y sus oídos escuchan su clamor;
+    pero el Señor rechaza a los que hacen el mal
+    para borrar su recuerdo de la tierra.
+
+    Cuando ellos claman, el Señor los escucha
+    y los libra de todas sus angustias.
+    El Señor está cerca del que sufre
+    y salva a los que están abatidos.
+- tipo: Evangelio
+  cita: Mateo 6, 7-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando oren, no hablen mucho, como hacen los paganos: ellos creen que por mucho hablar serán escuchados. No hagan como ellos, porque el Padre que está en el cielo sabe bien qué es lo que les hace falta, antes de que se lo pidan. Ustedes oren de esta manera: Padre nuestro, que estás en el cielo, santificado sea tu Nombre, que venga tu Reino, que se haga tu voluntad en la tierra como en el cielo.
+
+    Danos hoy nuestro pan de cada día. Perdona nuestras ofensas, como nosotros perdonamos a los que nos han ofendido. No nos dejes caer en la tentación, sino líbranos del mal. Si perdonan sus faltas a los demás, el Padre que está en el cielo también los perdonará a ustedes. Pero si no perdonan a los demás, tampoco el Padre los perdonará a ustedes.
+  cierre: Palabra del Señor.

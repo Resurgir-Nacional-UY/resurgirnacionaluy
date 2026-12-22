@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-09'
+celebracion: Viernes de la V semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 3, 1-8
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    La serpiente era el más astuto de todos los animales del campo que el Señor Dios había hecho, y dijo a la mujer: «¿Así que Dios les ordenó que no comieran de ningún árbol del jardín?». La mujer le respondió: «Podemos comer los frutos de todos los árboles del jardín. Pero respecto del árbol que está en medio del jardín, Dios nos ha dicho: “No coman de él ni lo toquen, porque de lo contrario quedarán sujetos a la muerte”».
+
+    La serpiente dijo a la mujer: «No, no morirán. Dios sabe muy bien que cuando ustedes coman de ese árbol, se les abrirán los ojos y serán como dioses, conocedores del bien y del mal». Cuando la mujer vio que el árbol era apetitoso para comer, agradable a la vista y deseable para adquirir discernimiento, tomó de su fruto y comió; luego se lo dio a su marido, que estaba con ella, y él también comió.
+
+    Entonces se abrieron los ojos de los dos y descubrieron que estaban desnudos. Por eso se hicieron unos taparrabos, entretejiendo hojas de higuera. Al oír la voz del Señor Dios que se paseaba por el jardín, a la hora en que sopla la brisa, se ocultaron de él, entre los árboles del jardín.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 32
+  estrofas: |-
+    ¡Feliz el que ha sido absuelto de su pecado
+    y liberado de su falta!
+    ¡Feliz el hombre a quien el Señor
+    no le tiene en cuenta las culpas,
+    y en cuyo espíritu no hay doblez!
+
+    Pero yo reconocí mi pecado,
+    no te escondí mi culpa,
+    pensando: «Confesaré mis faltas al Señor».
+    ¡Y tú perdonaste mi culpa y mi pecado!
+
+    Por eso, que todos tus fieles te supliquen
+    en el momento de la angustia;
+    y cuando irrumpan las aguas caudalosas
+    no llegarán hasta ellos.
+
+    Tú eres mi refugio,
+    tú me libras de los peligros
+    y me colmas con la alegría de la salvación.
+- tipo: Evangelio
+  cita: Marcos 7, 31-37
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando Jesús volvía de la región de Tiro, pasó por Sidón y fue hacia el mar de Galilea, atravesando el territorio de la Decápolis. Entonces le presentaron a un sordomudo y le pidieron que le impusiera las manos. Jesús lo separó de la multitud y, llevándolo aparte, le puso los dedos en las orejas y con su saliva le tocó la lengua. Después, levantando los ojos al cielo, suspiró y dijo: «Efatá», que significa: «Ábrete».
+
+    Y enseguida se abrieron sus oídos, se le soltó la lengua y comenzó a hablar normalmente. Jesús les mandó insistentemente que no dijeran nada a nadie, pero cuanto más insistía, ellos más lo proclamaban y, en el colmo de la admiración, decían: «Todo lo ha hecho bien: hace oír a los sordos y hablar a los mudos».
+  cierre: Palabra del Señor.

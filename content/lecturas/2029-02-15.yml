@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-15'
+celebracion: Jueves después de Ceniza
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 30, 15-20
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Hoy pongo delante de ti la vida y la felicidad, la muerte y la desdicha. Si escuchas los mandamientos del Señor, tu Dios, que hoy te prescribo, si amas al Señor, tu Dios, y cumples sus mandamientos, sus leyes y sus preceptos, entonces vivirás, te multiplicarás, y el Señor, tu Dios, te bendecirá en la tierra donde ahora vas a entrar para tomar posesión de ella. Pero si tu corazón se desvía y no escuchas, si te dejas arrastrar y vas a postrarte ante otros dioses para servirlos, yo les anuncio hoy que ustedes se perderán irremediablemente, y no vivirán mucho tiempo en la tierra que vas a poseer después de cruzar el Jordán. Hoy tomo por testigos contra ustedes al cielo y a la tierra; yo he puesto delante de ti la vida y la muerte, la bendición y la maldición. Elige la vida, y vivirás, tú y tus descendientes, con tal que ames al Señor, tu Dios, escuches su voz y le seas fiel. Porque de ello depende tu vida y tu larga permanencia en la tierra que el Señor juró dar a tus padres, a Abraham, a Isaac y a Jacob.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 1
+  estrofas: |-
+    ¡Feliz el hombre
+    que no sigue el consejo de los malvados,
+    ni se detiene en el camino de los pecadores,
+    ni se sienta en la reunión de los impíos,
+    sino que se complace en la ley del Señor
+    y la medita de día y de noche!
+
+    Él es como un árbol
+    plantado al borde de las aguas,
+    que produce fruto a su debido tiempo,
+    y cuyas hojas nunca se marchitan:
+    todo lo que haga le saldrá bien.
+
+    No sucede así con los malvados:
+    ellos son como paja que se lleva el viento.
+    Porque el Señor cuida el camino de los justos,
+    pero el camino de los malvados termina mal.
+- tipo: Evangelio
+  cita: Lucas 9, 22-25
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «El Hijo del hombre, les dijo, debe sufrir mucho, ser rechazado por los ancianos, los sumos sacerdotes y los escribas, ser condenado a muerte y resucitar al tercer día». Después dijo a todos: «El que quiera venir detrás de mí, que renuncie a sí mismo, que cargue con su cruz cada día y me siga. Porque el que quiera salvar su vida, la perderá y el que pierda su vida por mí, la salvará.
+
+    ¿De qué le servirá al hombre ganar el mundo entero, si pierde y arruina su vida?»
+  cierre: Palabra del Señor.

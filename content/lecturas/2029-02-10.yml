@@ -1,0 +1,58 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-10'
+celebracion: Sábado de la V semana del Tiempo Ordinario
+santo: 'Memoria: Santa Escolástica, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 3, 9-24
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Pero el Señor Dios llamó al hombre y le dijo: «¿Dónde estás?». «Oí tus pasos por el jardín –respondió él– y tuve miedo porque estaba desnudo. Por eso me escondí». Él replicó: «¿Y quién te dijo que estabas desnudo? ¿Acaso has comido del árbol que yo te prohibí?». El hombre respondió: «La mujer que pusiste a mi lado me dio el fruto y yo comí de él». El Señor Dios dijo a la mujer: «¿Cómo hiciste semejante cosa?». La mujer respondió: «La serpiente me sedujo y comí».
+
+    Y el Señor Dios dijo a la serpiente: «Por haber hecho esto, maldita seas entre todos los animales domésticos y entre todos los animales del campo. Te arrastrarás sobre tu vientre, y comerás polvo todos los días de tu vida. Pondré enemistad entre ti y la mujer, entre tu linaje y el suyo. Él te aplastará la cabeza y tú le acecharás el talón». Y el Señor Dios dijo a la mujer: «Multiplicaré los sufrimientos de tus embarazos; darás a luz a tus hijos con dolor. Sentirás atracción por tu marido, y él te dominará».
+
+    Y dijo al hombre: «Porque hiciste caso a tu mujer y comiste del árbol que yo te prohibí, maldito sea el suelo por tu culpa. Con fatiga sacarás de él tu alimento todos los días de tu vida. Él te producirá cardos y espinas y comerás la hierba del campo. Ganarás el pan con el sudor de tu frente, hasta que vuelvas a la tierra, de donde fuiste sacado. ¡Porque eres polvo y al polvo volverás!».
+
+    El hombre dio a su mujer el nombre de Eva, por ser ella la madre de todos los vivientes. El Señor Dios hizo al hombre y a su mujer unas túnicas de pieles y los vistió. Después el Señor Dios dijo: «El hombre ha llegado a ser como uno de nosotros en el conocimiento del bien y del mal. No vaya a ser que ahora extienda su mano, tome también del árbol de la vida, coma y viva para siempre».
+
+    Entonces expulsó al hombre del jardín de Edén, para que trabajara la tierra de la que había sido sacado. Y después de expulsar al hombre, puso al oriente del jardín de Edén a los querubines y la llama de la espada zigzagueante, para custodiar el acceso al árbol de la vida.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 90
+  estrofas: |-
+    Antes que fueran engendradas las montañas,
+    antes que nacieran la tierra y el mundo,
+    desde siempre y para siempre, tú eres Dios.
+
+    Tú haces que los hombres vuelvan al polvo,
+    con sólo decirles: «Vuelvan, seres humanos».
+    Porque mil años son ante tus ojos
+    como el día de ayer, que ya pasó,
+    como una vigilia de la noche.
+
+    Tú los arrebatas, y son como un sueño,
+    como la hierba que brota de mañana:
+    por la mañana brota y florece,
+    y por la tarde se seca y se marchita.
+
+    Enséñanos a calcular nuestros años,
+    para que nuestro corazón alcance la sabiduría.
+    ¡Vuélvete, Señor! ¿Hasta cuándo...?
+    Ten compasión de tus servidores.
+- tipo: Evangelio
+  cita: Marcos 8, 1-10
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    En esos días, volvió a reunirse una gran multitud, y como no tenían qué comer, Jesús llamó a sus discípulos y les dijo: «Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer. Si los mando en ayunas a sus casas, van a desfallecer en el camino, y algunos han venido de lejos». Los discípulos le preguntaron: «¿Cómo se podría conseguir pan en este lugar desierto para darles de comer?».
+
+    Él les dijo: «¿Cuántos panes tienen ustedes?». Ellos respondieron: «Siete». Entonces él ordenó a la multitud que se sentara en el suelo, después tomó los siete panes, dio gracias, los partió y los fue entregando a sus discípulos para que los distribuyeran. Ellos los repartieron entre la multitud. Tenían, además, unos cuantos pescados pequeños, y después de pronunciar la bendición sobre ellos, mandó que también los repartieran.
+
+    Comieron hasta saciarse y todavía se recogieron siete canastas con lo que había sobrado. Eran unas cuatro mil personas. Luego Jesús los despidió. En seguida subió a la barca con sus discípulos y fue a la región de Dalmanuta.
+  cierre: Palabra del Señor.

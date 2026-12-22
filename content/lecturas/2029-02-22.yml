@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-22'
+celebracion: Fiesta de la Cátedra de San Pedro, apóstol
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Pedro 5, 1-4
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Exhorto a los presbíteros que están entre ustedes, siendo yo presbítero como ellos y testigo de los sufrimientos de Cristo y copartícipe de la gloria que va a ser revelada. Apacienten el Rebaño de Dios, que les ha sido confiado; velen por él, no forzadamente, sino espontáneamente, como lo quiere Dios; no por un interés mezquino, sino con abnegación; no pretendiendo dominar a los que les han sido encomendados, sino siendo de corazón ejemplo para el Rebaño.
+
+    Y cuando llegue el Jefe de los pastores, recibirán la corona imperecedera de gloria.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 23
+  estrofas: |-
+    El Señor es mi pastor,
+    nada me puede faltar.
+    Él me hace descansar en verdes praderas,
+    me conduce a las aguas tranquilas
+    y repara mis fuerzas.
+
+    Me guía por el recto sendero,
+    por amor de su Nombre.
+    Aunque cruce por oscuras quebradas,
+    no temeré ningún mal,
+    porque tú estás conmigo:
+    tu vara y tu bastón me infunden confianza.
+
+    Tú preparas ante mí una mesa,
+    frente a mis enemigos;
+    unges con óleo mi cabeza
+    y mi copa rebosa.
+
+    Tu bondad y tu gracia me acompañan
+    a lo largo de mi vida;
+    y habitaré en la Casa del Señor,
+    por muy largo tiempo.
+- tipo: Evangelio
+  cita: Mateo 16, 13-19
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al llegar a la región de Cesarea de Filipo, Jesús preguntó a sus discípulos: «¿Qué dice la gente sobre el Hijo del hombre? ¿Quién dicen que es?». Ellos le respondieron: «Unos dicen que es Juan el Bautista; otros Elías; y otros, Jeremías o alguno de los profetas». «Y ustedes –les preguntó– ¿quién dicen que soy?». Tomando la palabra, Simón Pedro respondió: «Tú eres el Mesías, el Hijo de Dios vivo».
+
+    Y Jesús le dijo: «Feliz de ti, Simón, hijo de Jonás, porque esto no te lo ha revelado ni la carne ni la sangre, sino mi Padre que está en el cielo. Y yo te digo: Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y el poder de la Muerte no prevalecerá contra ella. Yo te daré las llaves del Reino de los Cielos. Todo lo que ates en la tierra, quedará atado en el cielo, y todo lo que desates en la tierra, quedará desatado en el cielo».
+  cierre: Palabra del Señor.

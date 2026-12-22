@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-01'
+celebracion: Jueves de la IV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 12, 18-19. 21-24
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Ustedes, en efecto, no se han acercado a algo tangible: fuego ardiente, oscuridad, tinieblas, tempestad, sonido de trompeta, y un estruendo tal de palabras, que aquellos que lo escuchaban no quisieron que se les siguiera hablando. Este espectáculo era tan terrible, que Moisés exclamó: Estoy aterrado y tiemblo. Ustedes, en cambio, se han acercado a la montaña de Sión, a la Ciudad del Dios viviente, a la Jerusalén celestial, a una multitud de ángeles, a una fiesta solemne, a la asamblea de los primogénitos cuyos nombres están escritos en el cielo. Se han acercado a Dios, que es el Juez del universo, y a los espíritus de los justos que ya han llegado a la perfección, a Jesús, el mediador de la Nueva Alianza, y a la sangre purificadora que habla más elocuentemente que la de Abel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 48
+  estrofas: |-
+    El Señor es grande y digno de alabanza,
+    en la Ciudad de nuestro Dios.
+    Su Santa Montaña, la altura más hermosa,
+    es la alegría de toda la tierra.
+
+    La Montaña de Sión, la Morada de Dios,
+    es la Ciudad del gran Rey:
+    Dios se manifestó como un baluarte
+    en medio de sus palacios.
+
+    Hemos visto lo que habíamos oído
+    en la Ciudad de nuestro Dios,
+    en la Ciudad del Señor de los ejércitos,
+    que él afianzó para siempre.
+
+    Nosotros evocamos tu misericordia
+    en medio de tu Templo, oh Dios.
+    Tu alabanza, lo mismo que tu nombre,
+    llega hasta los confines de la tierra.
+    Tu derecha está llena de justicia.
+- tipo: Evangelio
+  cita: Marcos 6, 7-13
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces llamó a los Doce y los envió de dos en dos, dándoles poder sobre los espíritus impuros. Y les ordenó que no llevaran para el camino más que un bastón; ni pan, ni alforja, ni dinero; que fueran calzados con sandalias y que no tuvieran dos túnicas. Les dijo: «Permanezcan en la casa donde les den alojamiento hasta el momento de partir. Si no los reciben en un lugar y la gente no los escucha, al salir de allí, sacudan hasta el polvo de sus pies, en testimonio contra ellos».
+
+    Entonces fueron a predicar, exhortando a la conversión; expulsaron a muchos demonios y curaron a numerosos enfermos, ungiéndolos con óleo.
+  cierre: Palabra del Señor.

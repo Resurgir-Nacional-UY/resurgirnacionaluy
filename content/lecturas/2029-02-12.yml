@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-12'
+celebracion: Lunes de la VI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 4, 1-15. 25
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    El hombre se unió a Eva, su mujer, y ella concibió y dio a luz a Caín. Entonces dijo: «He procreado un varón, con la ayuda del Señor». Más tarde dio a luz a Abel, el hermano de Caín, Abel fue pastor de ovejas y Caín agricultor. Al cabo de un tiempo, Caín presentó como ofrenda al Señor algunos frutos del suelo, mientras que Abel le ofreció las primicias y lo mejor de su rebaño. El Señor miró con agrado a Abel y su ofrenda, pero no miró a Caín ni su ofrenda. Caín se mostró muy resentido y agachó la cabeza.
+
+    El Señor le dijo: «¿Por qué estás resentido y tienes la cabeza baja? Si obras bien podrás mantenerla erguida; si obras mal, el pecado está agazapado a la puerta y te acecha, pero tú debes dominarlo». Caín dijo a su hermano Abel: «Vamos afuera». Y cuando estuvieron en el campo, se abalanzó sobre su hermano y lo mató. Entonces el Señor preguntó a Caín: «¿Dónde está tu hermano Abel?». «No lo sé», respondió Caín. «¿Acaso yo soy el guardián de mi hermano?».
+
+    Pero el Señor le replicó: «¿Qué has hecho? ¡Escucha! La sangre de tu hermano grita hacia mí desde el suelo. Por eso maldito seas lejos del suelo que abrió sus fauces para recibir la sangre de tu hermano derramada por ti. Cuando lo cultives, no te dará más su fruto, y andarás por la tierra errante y vagabundo». Caín respondió al Señor: «Mi castigo es demasiado grande para poder sobrellevarlo.
+
+    Hoy me arrojas lejos del suelo fértil; yo tendré que ocultarme de tu presencia y andar por la tierra errante y vagabundo, y el primero que me salga al paso me matará». «Si es así, le dijo el Señor, el que mate a Caín deberá pagarlo siete veces». Y el Señor puso una marca a Caín, para que al encontrarse con él, nadie se atreviera a matarlo. Adán se unió a su mujer, y ella tuvo un hijo, al que puso el nombre de Set, diciendo: «Dios me dio otro descendiente en lugar de Abel, porque Caín lo mató».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    El Dios de los dioses, el Señor,
+    habla para convocar a la tierra
+    desde la salida del sol hasta el ocaso.
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+
+    «¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+
+    Te sientas a conversar contra tu hermano,
+    deshonras al hijo de tu propia madre.
+    Haces esto, ¿y yo me voy a callar?
+    ¿Piensas acaso que soy como tú?
+    Te acusaré y te argüiré cara a cara».
+- tipo: Evangelio
+  cita: Marcos 8, 11-13
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces llegaron los fariseos, que comenzaron a discutir con él; y, para ponerlo a prueba, le pedían un signo del cielo. Jesús, suspirando profundamente, dijo: «¿Por qué esta generación pide un signo? Les aseguro que no se le dará ningún signo». Y dejándolos, volvió a embarcarse hacia la otra orilla.
+  cierre: Palabra del Señor.
