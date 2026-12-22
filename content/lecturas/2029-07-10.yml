@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-10'
+celebracion: Martes de la XIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 32, 23-33
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Aquella noche, Jacob se levantó, tomó a sus dos mujeres, a sus dos sirvientas y a sus once hijos, y cruzó el vado de Iaboc. Después que los hizo cruzar el torrente, pasó también todas sus posesiones. Entonces se quedó solo, y un hombre luchó con él hasta rayar el alba. Al ver que no podía dominar a Jacob, lo golpeó en la articulación del fémur, y el fémur de Jacob se dislocó mientras luchaban.
+
+    Luego dijo: «Déjame partir, porque ya está amaneciendo». Pero Jacob replicó: «No te soltaré si antes no me bendices». El otro le preguntó: «¿Cómo te llamas?», «Jacob», respondió. Él añadió: «En adelante no te llamarás Jacob, sino Israel, porque has luchado con Dios y con los hombres, y has vencido». Jacob le rogó: «Por favor, dime tu nombre». Pero él respondió: «¿Cómo te atreves a preguntar mi nombre?». Y allí mismo lo bendijo.
+
+    Jacob llamó a aquel lugar con el nombre de Peniel, porque dijo: «He visto a Dios cara a cara, y he salido con vida». Mientras atravesaba Peniel, el sol comenzó a brillar, y Jacob iba rengueando del muslo. Por eso los israelitas no comen hasta el presente el nervio ciático que está en la articulación del fémur, porque Jacob fue tocado en la articulación del fémur, en el nervio ciático.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 17
+  estrofas: |-
+    Escucha, Señor, mi justa demanda,
+    atiende a mi clamor;
+    presta oído a mi plegaria,
+    porque en mis labios no hay falsedad.
+
+    Tú me harás justicia,
+    porque tus ojos ven lo que es recto:
+    si examinas mi corazón
+    y me visitas por las noches,
+    si me pruebas al fuego,
+    no encontrarás malicia en mí.
+    Mi boca no se excedió.
+
+    Yo te invoco, Dios mío, porque tú me respondes:
+    inclina tu oído hacia mí y escucha mis palabras.
+    Muestra las maravillas de tu gracia,
+    tú que salvas de los agresores
+    a los que buscan refugio a tu derecha.
+
+    Protégeme como a la pupila de tus ojos;
+    escóndeme a la sombra de tus alas.
+
+    Pero yo, por tu justicia, contemplaré tu rostro,
+    y al despertar, me saciaré de tu presencia.
+- tipo: Evangelio
+  cita: Mateo 9, 32-38
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En cuanto se fueron los ciegos, le presentaron a un mudo que estaba endemoniado. El demonio fue expulsado y el mudo comenzó a hablar. La multitud, admirada, comentaba: «Jamás se vio nada igual en Israel». Pero los fariseos decían: «Él expulsa a los demonios por obra del Príncipe de los demonios». Jesús recorría todas las ciudades y los pueblos, enseñando en las sinagogas, proclamando la Buena Noticia del Reino y curando todas las enfermedades y dolencias.
+
+    Al ver a la multitud, tuvo compasión, porque estaban fatigados y abatidos, como ovejas que no tienen pastor. Entonces dijo a sus discípulos: «La cosecha es abundante, pero los trabajadores son pocos. Rueguen al dueño de los sembrados que envíe trabajadores para la cosecha».
+  cierre: Palabra del Señor.

@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-08'
+celebracion: XIV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Zacarías 9, 9-10
+  presentacion: Lectura de la profecía de Zacarías.
+  texto: |-
+    ¡Alégrate mucho, hija de Sión! ¡Grita de júbilo, hija de Jerusalén! Mira que tu Rey viene hacia ti; él es justo y victorioso, es humilde y está montado sobre un asno, sobre la cría de un asna. Él suprimirá los carros de Efraím y los caballos de Jerusalén; el arco de guerra será suprimido y proclamará la paz a las naciones. Su dominio se extenderá de un mar hasta el otro, y desde el Río hasta los confines de la tierra.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Te alabaré, Dios mío, a ti, el único Rey,
+    y bendeciré tu Nombre eternamente.
+    Día tras día te bendeciré,
+    y alabaré tu Nombre sin cesar.
+
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    el Señor es bueno con todos
+    y tiene compasión de todas sus criaturas.
+
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    El Señor es fiel en todas sus palabras
+    y bondadoso en todas sus acciones.
+    El Señor sostiene a los que caen
+    y endereza a los que están encorvados.
+- tipo: Segunda lectura
+  cita: Romanos 8, 9. 11-13
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Pero ustedes no están animados por la carne sino por el espíritu, dado que el Espíritu de Dios habita en ustedes. El que no tiene el Espíritu de Cristo no puede ser de Cristo. Y si el Espíritu de aquel que resucitó a Jesús habita en ustedes, el que resucitó a Cristo Jesús también dará vida a sus cuerpos mortales, por medio del mismo Espíritu que habita en ustedes. Hermanos, nosotros no somos deudores de la carne, para vivir de una manera carnal.
+
+    Si ustedes viven según la carne, morirán. Al contrario, si hacen morir las obras de la carne por medio del Espíritu, entonces vivirán.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 11, 25-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En esa oportunidad, Jesús dijo: «Te alabo, Padre, Señor del cielo y de la tierra, por haber ocultado estas cosas a los sabios y a los prudentes y haberlas revelado a los pequeños. Sí, Padre, porque así lo has querido. Todo me ha sido dado por mi Padre, y nadie conoce al Hijo sino el Padre, así como nadie conoce al Padre sino el Hijo y aquel a quien el Hijo se lo quiera revelar. Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.
+
+    Carguen sobre ustedes mi yugo y aprendan de mí, porque soy paciente y humilde de corazón, y así encontrarán alivio. Porque mi yugo es suave y mi carga liviana».
+  cierre: Palabra del Señor.

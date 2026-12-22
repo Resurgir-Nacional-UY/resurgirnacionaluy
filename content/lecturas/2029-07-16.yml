@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-16'
+celebracion: Lunes de la XV semana del Tiempo Ordinario
+santo: 'Memoria libre: Nuestra Señora del Carmen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 1, 8-14. 22
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Mientras tanto, asumió el poder en Egipto un nuevo rey, que no había conocido a José. Él dijo a su pueblo: «El pueblo de los israelitas es más numeroso y fuerte que nosotros. Es preciso tomar precauciones contra él, para impedir que siga multiplicándose. De lo contrario, en caso de guerra se pondrá de parte de nuestros enemigos, combatirá contra nosotros y se irá del país». Entonces los egipcios pusieron a Israel a las órdenes de capataces, para que lo oprimieran con trabajos forzados. Así Israel construyó para el Faraón las ciudades de almacenamiento de Pitom y Ramsés.
+
+    Pero a medida que aumentaba la opresión, más se multiplicaba y más se expandía. Esto hizo que la presencia de los israelitas se convirtiera en un motivo de inquietud. Por eso, los egipcios redujeron a los israelitas a la condición de los esclavos, y les hicieron insoportable la vida, forzándolos a realizar trabajos extenuantes: la preparación de la arcilla, la fabricación de ladrillos y toda clase de tareas agrícolas.
+
+    Entonces el Faraón dio esta orden a su pueblo: «Arrojen al Nilo a todos los varones recién nacidos, pero dejen con vida a las niñas».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 124
+  estrofas: |-
+    Si el Señor no hubiera estado de nuestra parte
+    –que lo diga Israel–,
+    si el Señor no hubiera estado de nuestra parte,
+    cuando los hombres se alzaron contra nosotros,
+    nos habrían devorado vivos.
+    Cuando ardió su furor contra nosotros.
+
+    Las aguas nos habrían inundado,
+    un torrente nos habría sumergido,
+    nos habrían sumergido las aguas turbulentas.
+    ¡Bendito sea el Señor,
+    que no nos entregó como presa de sus dientes!
+
+    Nuestra vida se salvó como un pájaro
+    de la trampa del cazador:
+    la trampa se rompió y nosotros escapamos.
+    Nuestra ayuda está en el nombre del Señor,
+    que hizo el cielo y la tierra.
+- tipo: Evangelio
+  cita: Mateo 10, 34 – 11, 1
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No piensen que he venido a traer la paz sobre la tierra. No vine a traer la paz, sino la espada. Porque he venido a enfrentar al hijo con su padre, a la hija con su madre y a la nuera con su suegra; y así, el hombre tendrá como enemigos a los de su propia casa. El que ama a su padre o a su madre más que a mí, no es digno de mí; y el que ama a su hijo o a su hija más que a mí, no es digno de mí.
+
+    El que no toma su cruz y me sigue, no es digno de mí. El que encuentre su vida, la perderá; y el que pierda su vida por mí, la encontrará. El que los recibe a ustedes, me recibe a mí; y el que me recibe, recibe a aquel que me envió. El que recibe a un profeta por ser profeta, tendrá la recompensa de un profeta; y el que recibe a un justo, tendrá la recompensa de un justo. Les aseguro que cualquiera que dé a beber, aunque sólo sea un vaso de agua fresca, a uno de estos pequeños por ser mi discípulo, no quedará sin recompensa.
+
+    Cuando Jesús terminó de dar estas instrucciones a sus doce discípulos, partió de allí, para enseñar y predicar en las ciudades de la región.
+  cierre: Palabra del Señor.

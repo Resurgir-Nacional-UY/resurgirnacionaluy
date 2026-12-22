@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-05'
+celebracion: Jueves de la XIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Antonio María Zaccaria, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 22, 1b-19
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Dios puso a prueba a Abraham: «¡Abraham!», le dijo. Él respondió: «Aquí estoy». Entonces Dios le siguió diciendo: «Toma a tu hijo único, el que tanto amas, a Isaac; ve a la región de Moria, y ofrécelo en holocausto sobre la montaña que yo te indicaré». A la madrugada del día siguiente, Abraham ensilló su asno, tomó consigo a dos de sus servidores y a su hijo Isaac, y después de cortar la leña para el holocausto, se dirigió hacia el lugar que Dios le había indicado.
+
+    Al tercer día, alzando los ojos, divisó el lugar desde lejos, y dijo a sus servidores: «Quédense aquí con el asno, mientras yo y el muchacho seguimos adelante. Daremos culto a Dios, y después volveremos a reunirnos con ustedes». Abraham recogió la leña para el holocausto y la cargó sobre su hijo Isaac; él, por su parte, tomó en sus manos el fuego y el cuchillo, y siguieron caminando los dos juntos.
+
+    Isaac rompió el silencio y dijo a su padre Abraham: «¡Padre!». Él respondió: «Sí, hijo mío». «Tenemos el fuego y la leña –continuó Isaac– pero ¿dónde está el cordero para el holocausto?». «Dios proveerá el cordero para el holocausto», respondió Abraham. Y siguieron caminando los dos juntos. Cuando llegaron al lugar que Dios le había indicado, Abraham erigió un altar, dispuso la leña, ató a su hijo Isaac, y lo puso sobre el altar encima de la leña.
+
+    Luego extendió su mano y tomó el cuchillo para inmolar a su hijo. Pero el Ángel del Señor lo llamó desde el cielo: «¡Abraham, Abraham!». «Aquí estoy», respondió él. Y el Ángel le dijo: «No pongas tu mano sobre el muchacho ni le hagas ningún daño. Ahora sé que temes a Dios, porque no me has negado ni siquiera a tu hijo único». Al levantar la vista, Abraham vio un carnero que tenía los cuernos enredados en una zarza. Entonces fue a tomar el carnero, y lo ofreció en holocausto en lugar de su hijo.
+
+    Abraham llamó a ese lugar: «El Señor proveerá», y de allí se origina el siguiente dicho: «En la montaña del Señor se proveerá». Luego el Ángel del Señor llamó por segunda vez a Abraham desde el cielo, y le dijo: «Juro por mí mismo –oráculo del Señor–: porque has obrado de esa manera y no me has negado a tu hijo único, yo te colmaré de bendiciones y multiplicaré tu descendencia como las estrellas del cielo y como la arena que está a la orilla del mar. Tus descendientes conquistarán las ciudades de sus enemigos, y por tu descendencia se bendecirán todas las naciones de la tierra, ya que has obedecido mi voz».
+
+    Abraham regresó a donde estaban sus servidores. Todos juntos se fueron a Berseba, y Abraham residió allí.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    Tenía confianza, incluso cuando dije:
+    «¡Qué grande es mi desgracia!».
+    Yo, que en mi turbación llegué a decir:
+    «¡Los hombres son todos mentirosos!».
+
+    ¿Con qué pagaré al Señor
+    todo el bien que me hizo?
+    Alzaré la copa de la salvación
+    e invocaré el nombre del Señor.
+
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+    ¡Qué penosa es para el Señor
+    la muerte de sus amigos!
+
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo,
+    en los atrios de la Casa del Señor,
+    en medio de ti, Jerusalén.
+- tipo: Evangelio
+  cita: Mateo 9, 1-8
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús subió a la barca, atravesó el lago y regresó a su ciudad. Entonces le presentaron a un paralítico tendido en una camilla. Al ver la fe de esos hombres, Jesús dijo al paralítico: «Ten confianza, hijo, tus pecados te son perdonados». Algunos escribas pensaron: «Este hombre blasfema». Jesús, leyendo sus pensamientos, les dijo: «¿Por qué piensan mal? ¿Qué es más fácil decir: “Tus pecados te son perdonados”, o “Levántate y camina”?
+
+    Para que ustedes sepan que el Hijo del hombre tiene sobre la tierra el poder de perdonar los pecados –dijo al paralítico– levántate, toma tu camilla y vete a tu casa». Él se levantó y se fue a su casa. Al ver esto, la multitud quedó atemorizada y glorificaba a Dios por haber dado semejante poder a los hombres.
+  cierre: Palabra del Señor.

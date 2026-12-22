@@ -1,0 +1,63 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-15'
+celebracion: XV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 55, 10-11
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Así como la lluvia y la nieve descienden del cielo y no vuelven a él sin haber empapado la tierra, sin haberla fecundado y hecho germinar, para que dé la semilla al sembrador y el pan al que come, así sucede con la palabra que sale de mi boca: ella no vuelve a mí estéril, sino que realiza todo lo que yo quiero y cumple la misión que yo le encomendé.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 65
+  estrofas: |-
+    Visitas la tierra, la haces fértil
+    y la colmas de riquezas;
+    los canales de Dios desbordan de agua,
+    y así preparas sus trigales:
+
+    Riegas los surcos de la tierra,
+    emparejas sus terrones;
+    la ablandas con aguaceros
+    y bendices sus brotes.
+
+    Tú coronas el año con tus bienes,
+    y a tu paso rebosa la abundancia;
+    rebosan los pastos del desierto
+    y las colinas se ciñen de alegría.
+
+    Las praderas se cubren de rebaños
+    y los valles se revisten de trigo:
+    todos ellos aclaman y cantan.
+- tipo: Segunda lectura
+  cita: Romanos 8, 18-23
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Yo considero que los sufrimientos del tiempo presente no pueden compararse con la gloria futura que se revelará en nosotros. En efecto, toda la creación espera ansiosamente esta revelación de los hijos de Dios. Ella quedó sujeta a la vanidad, no voluntariamente, sino por causa de quien la sometió, pero conservando una esperanza. Porque también la creación será liberada de la esclavitud de la corrupción para participar de la gloriosa libertad de los hijos de Dios.
+
+    Sabemos que la creación entera, hasta el presente, gime y sufre dolores de parto. Y no sólo ella: también nosotros, que poseemos las primicias del Espíritu, gemimos interiormente anhelando que se realice la redención de nuestro cuerpo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 13, 1-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Aquel día, Jesús salió de la casa y se sentó a orillas del mar. Una gran multitud se reunió junto a él, de manera que debió subir a una barca y sentarse en ella, mientras la multitud permanecía en la costa. Entonces él les habló extensamente por medio de parábolas. Les decía: «El sembrador salió a sembrar. Al esparcir las semillas, algunas cayeron al borde del camino y los pájaros las comieron.
+
+    Otras cayeron en terreno pedregoso, donde no había mucha tierra, y brotaron en seguida, porque la tierra era poco profunda; pero cuando salió el sol, se quemaron y, por falta de raíz, se secaron. Otras cayeron entre espinas, y estas, al crecer, las ahogaron. Otras cayeron en tierra buena y dieron fruto: unas cien, otras sesenta, otras treinta. ¡El que tenga oídos, que oiga!». Los discípulos se acercaron y le dijeron: «¿Por qué les hablas por medio de parábolas?».
+
+    Él les respondió: «A ustedes se les ha concedido conocer los misterios del Reino de los Cielos, pero a ellos no. Porque a quien tiene, se le dará más todavía y tendrá en abundancia, pero al que no tiene, se le quitará aun lo que tiene. Por eso les hablo por medio de parábolas: porque miran y no ven, oyen y no escuchan ni entienden. Y así se cumple en ellos la profecía de Isaías, que dice: “Por más que oigan, no comprenderán, por más que vean, no conocerán, porque el corazón de este pueblo se ha endurecido, tienen tapados sus oídos y han cerrado sus ojos, para que sus ojos no vean, y sus oídos no oigan, y su corazón no comprenda, y no se conviertan, y yo no los cure”.
+
+    Felices, en cambio, los ojos de ustedes, porque ven; felices sus oídos, porque oyen. Les aseguro que muchos profetas y justos desearon ver lo que ustedes ven y no lo vieron, oír lo que ustedes oyen, y no lo oyeron. Escuchen, entonces, lo que significa la parábola del sembrador. Cuando alguien oye la Palabra del Reino y no la comprende, viene el Maligno y arrebata lo que había sido sembrado en su corazón: este es el que recibió la semilla al borde del camino.
+
+    El que la recibe en terreno pedregoso es el hombre que, al escuchar la Palabra, la acepta en seguida con alegría, pero no la deja echar raíces, porque es inconstante: en cuanto sobreviene una tribulación o una persecución a causa de la Palabra, inmediatamente sucumbe. El que recibe la semilla entre espinas es el hombre que escucha la Palabra, pero las preocupaciones del mundo y la seducción de las riquezas la ahogan, y no puede dar fruto.
+
+    Y el que la recibe en tierra fértil es el hombre que escucha la Palabra y la comprende. Este produce fruto, ya sea cien, ya sesenta, ya treinta por uno».
+  cierre: Palabra del Señor.
