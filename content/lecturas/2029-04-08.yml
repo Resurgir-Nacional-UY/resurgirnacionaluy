@@ -1,0 +1,61 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-04-08'
+celebracion: II Domingo de Pascua, de la Divina Misericordia
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 2, 42-47
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Todos se reunían asiduamente para escuchar la enseñanza de los Apóstoles y participar en la vida común, en la fracción del pan y en las oraciones. Un santo temor se apoderó de todos ellos, porque los Apóstoles realizaban muchos prodigios y signos. Todos los creyentes se mantenían unidos y ponían lo suyo en común: vendían sus propiedades y sus bienes, y distribuían el dinero entre ellos, según las necesidades de cada uno.
+
+    Intimamente unidos, frecuentaban a diario el Templo, partían el pan en sus casas, y comían juntos con alegría y sencillez de corazón; ellos alababan a Dios y eran queridos por todo el pueblo. Y cada día, el Señor acrecentaba la comunidad con aquellos que debían salvarse.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 118
+  estrofas: |-
+    Que lo diga el pueblo de Israel:
+    ¡es eterno su amor!
+    Que lo diga la familia de Aarón:
+    ¡es eterno su amor!
+    Que lo digan los que temen al Señor:
+    ¡es eterno su amor!
+
+    La piedra que desecharon los constructores
+    es ahora la piedra angular
+    Esto ha sido hecho por el Señor
+    y es admirable a nuestros ojos.
+    Este es el día que hizo el Señor:
+    alegrémonos y regocijémonos en él.
+
+    Sálvanos, Señor, asegúranos la prosperidad.
+    ¡Bendito el que viene en nombre del Señor!
+    Nosotros los bendecimos desde la Casa del Señor:
+    el Señor es Dios, y él nos ilumina.
+- tipo: Segunda lectura
+  cita: 1 Pedro 1, 3-9
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Bendito sea Dios, el Padre de nuestro Señor Jesucristo, que en su gran misericordia, nos hizo renacer, por la resurrección de Jesucristo, a una esperanza viva, a una herencia incorruptible, incontaminada e imperecedera, que ustedes tienen reservada en el cielo. Porque gracias a la fe, el poder de Dios los conserva para la salvación dispuesta a ser revelada en el momento final. Por eso, ustedes se regocijan a pesar de las diversas pruebas que deben sufrir momentáneamente: así, la fe de ustedes, una vez puesta a prueba, será mucho más valiosa que el oro perecedero purificado por el fuego, y se convertirá en motivo de alabanza, de gloria y de honor el día de la Revelación de Jesucristo.
+
+    Porque ustedes lo aman sin haberlo visto, y creyendo en él sin verlo todavía, se alegran con un gozo indecible y lleno de gloria, seguros de alcanzar el término de esa fe, que es la salvación.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 20, 19-31
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al atardecer de ese mismo día, el primero de la semana, estando cerradas las puertas del lugar donde se encontraban los discípulos, por temor a los judíos, llegó Jesús y poniéndose en medio de ellos, les dijo: «¡La paz esté con ustedes!». Mientras decía esto, les mostró sus manos y su costado. Los discípulos se llenaron de alegría cuando vieron al Señor. Jesús les dijo de nuevo: «¡La paz esté con ustedes! Como el Padre me envió a mí, yo también los envío a ustedes».
+
+    Al decirles esto, sopló sobre ellos y añadió: «Reciban al Espíritu Santo. Los pecados serán perdonados a los que ustedes se los perdonen, y serán retenidos a los que ustedes se los retengan». Tomás, uno de los Doce, de sobrenombre el Mellizo, no estaba con ellos cuando llegó Jesús. Los otros discípulos le dijeron: «¡Hemos visto al Señor!». Él les respondió: «Si no veo la marca de los clavos en sus manos, si no pongo el dedo en el lugar de los clavos y la mano en su costado, no lo creeré».
+
+    Ocho días más tarde, estaban de nuevo los discípulos reunidos en la casa, y estaba con ellos Tomás. Entonces apareció Jesús, estando cerradas las puertas, se puso en medio de ellos y les dijo: «¡La paz esté con ustedes!». Luego dijo a Tomás: «Trae aquí tu dedo: aquí están mis manos. Acerca tu mano: métela en mi costado. En adelante no seas incrédulo, sino hombre de fe». Tomás respondió: «¡Señor mío y Dios mío!».
+
+    Jesús le dijo: «Ahora crees, porque me has visto. ¡Felices los que creen sin haber visto!». Jesús realizó además muchos otros signos en presencia de sus discípulos, que no se encuentran relatados en este Libro. Estos han sido escritos para que ustedes crean que Jesús es el Mesías, el Hijo de Dios, y creyendo, tengan Vida en su Nombre.
+  cierre: Palabra del Señor.
