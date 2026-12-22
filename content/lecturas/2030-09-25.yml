@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-25'
+celebracion: Miércoles de la XXV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Proverbios 30, 5-9
+  presentacion: Lectura del libro de los Proverbios.
+  texto: |-
+    Toda palabra de Dios es acrisolada, Dios es un escudo para el que se refugia en él. No añadas nada a sus palabras, no sea que te reprenda y seas tenido por mentiroso. Hay dos cosas que yo te pido, no me la niegues antes que muera: aleja de mí la falsedad y la mentira; no me des ni pobreza ni riqueza, dame la ración necesaria, no sea que, al sentirme satisfecho, reniegue y diga: «¿Quién es el Señor?», o que, siendo pobre, me ponga a robar y atente contra el nombre de mi Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Apártame del camino de la mentira,
+    y dame la gracia de conocer tu ley.
+
+    No quites de mi boca la palabra verdadera,
+    porque puse mi esperanza en tus juicios.
+
+    Que se vuelvan hacia mí tus fieles;
+    los que tienen en cuenta tus prescripciones.
+
+    Que mi corazón cumpla íntegramente tus preceptos,
+    para que yo no quede confundido.
+
+    Los malvados están al acecho para perderme,
+    pero yo estoy atento a tus prescripciones.
+
+    No me separo de tus juicios,
+    porque eres tú el que me enseñas.
+- tipo: Evangelio
+  cita: Lucas 9, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús convocó a los Doce y les dio poder y autoridad para expulsar a toda clase de demonios y para curar las enfermedades. Y los envió a proclamar el Reino de Dios y a sanar a los enfermos, diciéndoles: «No lleven nada para el camino, ni bastón, ni alforja, ni pan, ni dinero, ni tampoco dos túnicas cada uno. Permanezcan en la casa donde se alojen, hasta el momento de partir. Si no los reciben, al salir de esa ciudad sacudan hasta el polvo de sus pies, en testimonio contra ellos».
+
+    Fueron entonces de pueblo en pueblo, anunciando la Buena Noticia y curando enfermos en todas partes.
+  cierre: Palabra del Señor.

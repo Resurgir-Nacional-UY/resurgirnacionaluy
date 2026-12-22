@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-20'
+celebracion: Viernes de la XXIV semana del Tiempo Ordinario
+santo: 'Memoria: Santos Andrés Kim Taegon, presbítero, Pablo Chong Hasang y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 15, 12-20
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Si se anuncia que Cristo resucitó de entre los muertos, ¿cómo algunos de ustedes afirman que los muertos no resucitan? ¡Si no hay resurrección, Cristo no resucitó! Y si Cristo no resucitó, es vana nuestra predicación y vana también la fe de ustedes. Incluso, seríamos falsos testigos de Dios, porque atestiguamos que él resucitó a Jesucristo, lo que es imposible, si los muertos no resucitan.
+
+    Porque si los muertos no resucitan, tampoco Cristo resucitó. Y si Cristo no resucitó, la fe de ustedes es inútil y sus pecados no han sido perdonados. En consecuencia, los que murieron con la fe en Cristo han perecido para siempre. Si nosotros hemos puesto nuestra esperanza en Cristo solamente para esta vida, seríamos los hombres más dignos de lástima. Cristo resucitó de entre los muertos, el primero de todos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 17
+  estrofas: |-
+    Escucha, Señor, mi justa demanda,
+    atiende a mi clamor;
+    presta oído a mi plegaria,
+    porque en mis labios no hay falsedad.
+
+    Yo te invoco, Dios mío, porque tú me respondes:
+    inclina tu oído hacia mí y escucha mis palabras.
+    Muestra las maravillas de tu gracia,
+    tú que salvas de los agresores
+    a los que buscan refugio a tu derecha.
+
+    Escóndeme a la sombra de tus alas.
+    Pero yo, por tu justicia, contemplaré tu rostro,
+    y al despertar, me saciaré de tu presencia.
+- tipo: Evangelio
+  cita: Lucas 8, 1-3
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después, Jesús recorría las ciudades y los pueblos, predicando y anunciando la Buena Noticia del Reino de Dios. Lo acompañaban los Doce y también algunas mujeres que habían sido curadas de malos espíritus y enfermedades: María, llamada Magdalena, de la que habían salido siete demonios; Juana, esposa de Cusa, intendente de Herodes, Susana y muchas otras, que los ayudaban con sus bienes.
+  cierre: Palabra del Señor.

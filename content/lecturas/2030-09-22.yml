@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-22'
+celebracion: XXV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 2, 12. 17-20
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    «Tendamos trampas al justo, porque nos molesta y se opone a nuestra manera de obrar; nos echa en cara las transgresiones a la Ley y nos reprocha las faltas contra la enseñanza recibida. Veamos si sus palabras son verdaderas y comprobemos lo que le pasará al final. Porque si el justo es hijo de Dios, él lo protegerá y lo librará de las manos de sus enemigos. Pongámoslo a prueba con ultrajes y tormentos, para conocer su temple y probar su paciencia.
+
+    Condenémoslo a una muerte infame, ya que él asegura que Dios lo visitará».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 54
+  estrofas: |-
+    Dios mío, sálvame por tu Nombre,
+    defiéndeme con tu poder,
+    Dios mío, escucha mi súplica,
+    presta atención a las palabras de mi boca.
+
+    Porque gente soberbia se ha alzado contra mí,
+    hombres violentos atentan contra mi vida,
+    sin tener presente a Dios.
+
+    Pero Dios es mi ayuda,
+    el Señor es mi verdadero sostén.
+    Te ofreceré un sacrificio voluntario,
+    daré gracias a tu Nombre, porque es bueno.
+- tipo: Segunda lectura
+  cita: Santiago 3, 16 – 4, 3
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Porque donde hay rivalidad y discordia, hay también desorden y toda clase de maldad. En cambio, la sabiduría que viene de lo alto es, ante todo, pura; y además, pacífica, benévola y conciliadora; está llena de misericordia y dispuesta a hacer el bien; es imparcial y sincera. Un fruto de justicia se siembra pacíficamente para los que trabajan por la paz. ¿De dónde provienen las luchas y las querellas que hay entre ustedes? ¿No es precisamente de las pasiones que combaten en sus mismos miembros?
+
+    Ustedes ambicionan, y si no consiguen lo que desean, matan; envidian, y al no alcanzar lo que pretenden, combaten y se hacen la guerra. Ustedes no tienen, porque no piden. O bien, piden y no reciben, porque piden mal, con el único fin de satisfacer sus pasiones.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 9, 30-37
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Al salir de allí atravesaron la Galilea; Jesús no quería que nadie lo supiera, porque enseñaba y les decía: «El Hijo del hombre va a ser entregado en manos de los hombres; lo matarán y tres días después de su muerte, resucitará». Pero los discípulos no comprendían esto y temían hacerle preguntas. Llegaron a Cafarnaúm y, una vez que estuvieron en la casa, les preguntó: «¿De qué hablaban en el camino?».
+
+    Ellos callaban, porque habían estado discutiendo sobre quién era el más grande. Entonces, sentándose, llamó a los Doce y les dijo: «El que quiere ser el primero, debe hacerse el último de todos y el servidor de todos». Después, tomando a un niño, lo puso en medio de ellos y, abrazándolo, les dijo: «El que recibe a uno de estos pequeños en mi Nombre, me recibe a mí, y el que me recibe, no es a mí al que recibe, sino a aquel que me ha enviado».
+  cierre: Palabra del Señor.

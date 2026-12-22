@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-27'
+celebracion: Viernes de la XXV semana del Tiempo Ordinario
+santo: 'Memoria: San Vicente de Paúl, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiastés 3, 1-11
+  presentacion: Lectura del libro del Eclesiastés.
+  texto: |-
+    Hay un momento para todo y un tiempo para cada cosa bajo el sol: un tiempo para nacer y un tiempo para morir, un tiempo para plantar y un tiempo para arrancar lo plantado; un tiempo para matar y un tiempo para curar, un tiempo para demoler y un tiempo para edificar; un tiempo para llorar y un tiempo para reír, un tiempo para lamentarse y un tiempo para bailar; un tiempo para arrojar piedras y un tiempo para recogerlas, un tiempo para abrazarse y un tiempo para separarse; un tiempo para buscar y un tiempo para perder, un tiempo para guardar y un tiempo para tirar; un tiempo para rasgar y un tiempo para coser, un tiempo para callar y un tiempo para hablar; un tiempo para amar y un tiempo para odiar, un tiempo de guerra y un tiempo de paz.
+
+    ¿Qué provecho obtiene el trabajador con su esfuerzo? Yo vi la tarea que Dios impuso a los hombres para que se ocupen de ella. Él hizo todas las cosas apropiadas a su tiempo, pero también puso en el corazón del hombre el sentido del tiempo pasado y futuro, sin que el hombre pueda descubrir la obra que hace Dios desde el principio hasta el fin.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 144
+  estrofas: |-
+    Bendito sea el Señor, mi Roca.
+    Él es mi bienhechor y mi fortaleza,
+    mi baluarte y mi libertador;
+    él es el escudo con que me resguardo.
+
+    Señor, ¿qué es el hombre para que tú lo cuides,
+    y el ser humano, para que pienses en él?
+    El hombre es semejante a un soplo,
+    y sus días son como una sombra fugaz.
+- tipo: Evangelio
+  cita: Lucas 9, 18-22
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un día en que Jesús oraba a solas y sus discípulos estaban con él, les preguntó: «¿Quién dice la gente que soy yo?». Ellos le respondieron: «Unos dicen que eres Juan el Bautista; otros, Elías; y otros, alguno de los antiguos profetas que ha resucitado». «Pero ustedes –les preguntó–, ¿quién dicen que soy yo?». Pedro, tomando la palabra, respondió: «Tú eres el Mesías de Dios». Y él les ordenó terminantemente que no lo dijeran a nadie.
+
+    «El Hijo del hombre –les dijo– debe sufrir mucho, ser rechazado por los ancianos, los sumos sacerdotes y los escribas, ser condenado a muerte y resucitar al tercer día».
+  cierre: Palabra del Señor.

@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-02'
+celebracion: Lunes de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 2, 1-5
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Por mi parte, hermanos, cuando los visité para anunciarles el misterio de Dios, no llegué con el prestigio de la elocuencia o de la sabiduría. Al contrario, no quise saber nada, fuera de Jesucristo, y Jesucristo crucificado. Por eso, me presenté ante ustedes débil, temeroso y vacilante. Mi palabra y mi predicación no tenían nada de la argumentación persuasiva de la sabiduría humana, sino que eran demostración del poder del Espíritu, para que ustedes no basaran su fe en la sabiduría de los hombres, sino en el poder de Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    ¡Cuánto amo tu ley,
+    todo el día la medito!
+
+    Tus mandamientos me hacen más sabio que mis enemigos,
+    porque siempre me acompañan.
+
+    Soy más prudente que todos mis maestros,
+    porque siempre medito tus prescripciones.
+
+    Soy más inteligente que los ancianos,
+    porque observo tus preceptos.
+
+    Yo aparto mis pies del mal camino,
+    para cumplir tu palabra.
+
+    No me separo de tus juicios,
+    porque eres tú el que me enseñas.
+- tipo: Evangelio
+  cita: Lucas 4, 16-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús fue a Nazaret, donde se había criado; el sábado entró como de costumbre en la sinagoga y se levantó para hacer la lectura. Le presentaron el libro del profeta Isaías y, abriéndolo, encontró el pasaje donde estaba escrito: «El Espíritu del Señor está sobre mí, porque me ha consagrado por la unción. Él me envió a llevar la Buena Noticia a los pobres, a anunciar la liberación a los cautivos y la vista a los ciegos, a dar la libertad a los oprimidos y proclamar un año de gracia del Señor».
+
+    Jesús cerró el Libro, lo devolvió al ayudante y se sentó. Todos en la sinagoga tenían los ojos fijos en él. Entonces comenzó a decirles: «Hoy se ha cumplido este pasaje de la Escritura que acaban de oír». Todos daban testimonio a favor de él y estaban llenos de admiración por las palabras de gracia que salían de su boca. Y decían: «¿No es este el hijo de José?». Pero él les respondió: «Sin duda ustedes me citarán el refrán: “Médico, cúrate a ti mismo”. Realiza también aquí, en tu patria, todo lo que hemos oído que sucedió en Cafarnaúm».
+
+    Después agregó: «Les aseguro que ningún profeta es bien recibido en su tierra. Yo les aseguro que había muchas viudas en Israel en el tiempo de Elías, cuando durante tres años y seis meses no hubo lluvia del cielo y el hambre azotó a todo el país. Sin embargo, a ninguna de ellas fue enviado Elías, sino a una viuda de Sarepta, en el país de Sidón. También había muchos leprosos en Israel, en el tiempo del profeta Eliseo, pero ninguno de ellos fue curado, sino Naamán, el sirio».
+
+    Al oír estas palabras, todos los que estaban en la sinagoga se enfurecieron y, levantándose, lo empujaron fuera de la ciudad, hasta un lugar escarpado de la colina sobre la que se levantaba la ciudad, con intención de despeñarlo. Pero Jesús, pasando en medio de ellos, continuó su camino.
+  cierre: Palabra del Señor.

@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-30'
+celebracion: Lunes de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria: San Jerónimo, presbítero y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Job 1, 6-22
+  presentacion: Lectura del libro de Job.
+  texto: |-
+    El día en que los hijos de Dios fueron a presentarse delante del Señor, también el Adversario estaba en medio de ellos. El Señor le dijo: «¿De dónde vienes?». El Adversario respondió al Señor: «De rondar por la tierra, yendo de aquí para allá». Entonces el Señor le dijo: «¿Te has fijado en mi servidor Job? No hay nadie como él sobre la tierra: es un hombre íntegro y recto, temeroso de Dios y alejado del mal».
+
+    Pero el Adversario le respondió: «¡No por nada teme Job al Señor! ¿Acaso tú no has puesto un cerco protector alrededor de él, de su casa y de todo lo que posee? Tú has bendecido la obra de sus manos y su hacienda se ha esparcido por todo el país. Pero extiende tu mano y tócalo en lo que posee: ¡seguro que te maldecirá en la cara!». El Señor dijo al Adversario: «Está bien. Todo lo que le pertenece está en tu poder, pero no pongas tu mano sobre él». Y el Adversario se alejó de la presencia del Señor.
+
+    El día en que sus hijos e hijas estaban comiendo y bebiendo en la casa del hermano mayor, llegó un mensajero y dijo a Job: «Los bueyes estaban arando y las asnas pastaban cerca de ellos, cuando de pronto irrumpieron los sabeos y se los llevaron, pasando a los servidores al filo de la espada. Yo solo pude escapar para traerte la noticia». Todavía estaba hablando, cuando llegó otro y le dijo: «Cayó del cielo fuego de Dios, e hizo arder a las ovejas y a los servidores hasta consumirlos. Yo solo pude escapar para traerte la noticia».
+
+    Todavía estaba hablando, cuando llegó otro y le dijo: «Los caldeos, divididos en tres grupos, se lanzaron sobre los camellos y se los llevaron, pasando a los servidores al filo de la espada. Yo solo pude escapar para traerte la noticia». Todavía estaba hablando, cuando llegó otro y le dijo: «Tus hijos y tus hijas comían y bebían en la casa de su hermano mayor, y de pronto sopló un fuerte viento del lado del desierto, que sacudió los cuatro ángulos de la casa. Esta se desplomó sobre los jóvenes, y ellos murieron. Yo solo pude escapar para traerte la noticia».
+
+    Entonces Job se levantó y rasgó su manto; se rapó la cabeza, se postró con el rostro en tierra y exclamó: «Desnudo salí del vientre de mi madre, y desnudo volveré allí. El Señor me lo dio y el Señor me lo quitó: ¡bendito sea el nombre del Señor!». En todo esto, Job no pecó ni dijo nada indigno contra Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 17
+  estrofas: |-
+    Escucha, Señor, mi justa demanda,
+    atiende a mi clamor;
+    presta oído a mi plegaria,
+    porque en mis labios no hay falsedad.
+
+    Tú me harás justicia,
+    porque tus ojos ven lo que es recto:
+    si examinas mi corazón
+    y me visitas por las noches,
+    si me pruebas al fuego,
+    no encontrarás malicia en mí.
+    Mi boca no se excedió.
+
+    Yo te invoco, Dios mío, porque tú me respondes:
+    inclina tu oído hacia mí y escucha mis palabras.
+    Muestra las maravillas de tu gracia,
+    tú que salvas de los agresores
+    a los que buscan refugio a tu derecha.
+
+    Escóndeme a la sombra de tus alas.
+    Pero yo, por tu justicia, contemplaré tu rostro,
+    y al despertar, me saciaré de tu presencia.
+- tipo: Evangelio
+  cita: Lucas 9, 46-50
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Entonces se les ocurrió preguntarse quién sería el más grande. Pero Jesús, conociendo sus pensamientos, tomó a un niño y acercándolo, les dijo: «El que recibe a este niño en mi Nombre, me recibe a mí, y el que me recibe a mí, recibe a aquel que me envió; porque el más pequeño de ustedes, ese es el más grande». Juan, dirigiéndose a Jesús, le dijo: «Maestro, hemos visto a uno que expulsaba demonios en tu Nombre y tratamos de impedírselo, porque no es de los nuestros».
+
+    Pero Jesús le dijo: «No se lo impidan, porque el que no está contra ustedes, está con ustedes».
+  cierre: Palabra del Señor.
