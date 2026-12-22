@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-01'
+celebracion: 'Octava de la Natividad: Solemnidad de Santa María, Madre de Dios'
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Números 6, 22-27
+  presentacion: Lectura del libro de los Números.
+  texto: |-
+    El Señor dijo a Moisés: Habla en estos términos a Aarón y a sus hijos: Así bendecirán a los israelitas. Ustedes les dirán: Que el Señor te bendiga y te proteja. Que el Señor haga brillar su rostro sobre ti y muestre su gracia. Que el Señor te descubra su rostro y te conceda la paz. Que ellos invoquen mi Nombre sobre los israelitas, y yo los bendeciré.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 67
+  estrofas: |-
+    Que Dios tenga piedad y nos bendiga,
+    haga brillar su rostro sobre nosotros,
+    para que en la tierra se reconozca su dominio,
+    y su victoria entre las naciones.
+
+    Que canten de alegría las naciones,
+    porque gobiernas a los pueblos con justicia
+    y guías a las naciones de la tierra.
+
+    ¡Que los pueblos te den gracias, oh Dios,
+    que todos los pueblos te den gracias!
+    Que Dios nos bendiga,
+    y lo teman todos los confines de la tierra.
+- tipo: Segunda lectura
+  cita: Gálatas 4, 4-7
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Pero cuando se cumplió el tiempo establecido, Dios envió a su Hijo, nacido de una mujer y sujeto a la Ley, para redimir a los que estaban sometidos a la Ley y hacernos hijos adoptivos. Y la prueba de que ustedes son hijos, es que Dios infundió en nuestros corazones el Espíritu de su Hijo, que clama a Dios llamándolo: «¡Abbá!», es decir, «¡Padre!» Así, ya no eres más esclavo, sino hijo, y por lo tanto, heredero por la gracia de Dios.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 2, 16-21
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Fueron rápidamente y encontraron a María, a José, y al recién nacido acostado en el pesebre. Al verlo, contaron lo que habían oído decir sobre este niño, y todos los que los escuchaban quedaron admirados de que decían los pastores. Mientras tanto, María conservaba estas cosas y las meditaba en su corazón. Y los pastores volvieron, alabando y glorificando a Dios por todo lo que habían visto y oído, conforme al anuncio que habían recibido.
+
+    Ocho días después, llegó el tiempo de circuncidar al niño y se le puso el nombre de Jesús, nombre que le había sido dado por el Ángel antes de su concepción.
+  cierre: Palabra del Señor.

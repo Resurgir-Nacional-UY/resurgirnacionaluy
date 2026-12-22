@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-30'
+celebracion: Miércoles de la III semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 7, 4-17
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    Pero aquella misma noche, la palabra del Señor llegó a Natán en estos términos: «Ve a decirle a mi servidor David: Así habla el Señor: ¿Eres tú el que me va a edificar una casa para que yo la habite? Desde el día en que hice subir de Egipto a los israelitas hasta el día de hoy, nunca habité en una casa, sino que iba de un lado a otro, en una carpa que me servía de morada. Y mientras caminaba entre los israelitas, ¿acaso le dije a uno solo de los jefes de Israel, a los que mandé apacentar a mi Pueblo: “¿Por qué no me han edificado una casa de cedro?”.
+
+    Y ahora, esto es lo que le dirás a mi servidor David: Así habla el Señor de los ejércitos: Yo te saqué del campo de pastoreo, de detrás del rebaño, para que fueras el jefe de mi pueblo Israel. Estuve contigo dondequiera que fuiste y exterminé a todos tus enemigos delante de ti. Yo haré que tu nombre sea tan grande como el de los grandes de la tierra. Fijaré un lugar para mi pueblo Israel y lo plantaré para que tenga allí su morada. Ya no será perturbado, ni los malhechores seguirán oprimiéndolo como lo hacían antes, desde el día en que establecí Jueces sobre mi pueblo Israel. Yo te he dado paz, librándote de todos tus enemigos. Y el Señor te ha anunciado que él mismo te hará una casa.
+
+    Sí, cuando hayas llegado al término de tus días y vayas a descansar con tus padres, yo elevaré después de ti a uno de tus descendientes, a uno que saldrá de tus entrañas, y afianzaré su realeza. Él edificará una casa para mi Nombre, y yo afianzaré para siempre su trono real. Seré un padre para él, y él será para mí un hijo. Si comete una falta, lo corregiré con varas y golpes, como lo hacen los hombres.
+
+    Pero mi fidelidad no se retirará de él, como se la retiré a Saúl, al que aparté de tu presencia. Tu casa y tu reino durarán eternamente delante de mí, y su trono será estable para siempre». Natán comunicó a David toda esta visión y todas estas palabras.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 89
+  estrofas: |-
+    Yo sellé una alianza con mi elegido,
+    hice este juramento a David, mi servidor:
+    «Estableceré tu descendencia para siempre,
+    mantendré tu trono por todas las generaciones».
+
+    Él me dirá: «Tú eres mi padre,
+    mi Dios, mi Roca salvadora».
+    Yo lo constituiré mi primogénito,
+    el más alto de los reyes de la tierra.
+
+    Le aseguraré mi amor eternamente,
+    y mi alianza será estable para él;
+    le daré una descendencia eterna
+    y un trono duradero como el cielo.
+- tipo: Evangelio
+  cita: Marcos 4, 1-20
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús comenzó a enseñar de nuevo a orillas del mar. Una gran multitud se reunió junto a él, de manera que debió subir a una barca dentro del mar, y sentarse en ella. Mientras tanto, la multitud estaba en la orilla. Él les enseñaba muchas cosas por medio de parábolas, y esto era lo que les enseñaba: «¡Escuchen! El sembrador salió a sembrar. Mientras sembraba, parte de la semilla cayó al borde del camino, y vinieron los pájaros y se la comieron.
+
+    Otra parte cayó en terreno rocoso, donde no tenía mucha tierra, y brotó en seguida porque la tierra era poco profunda; pero cuando salió el sol, se quemó y, por falta de raíz, se secó. Otra cayó entre las espinas; estas crecieron, la sofocaron, y no dio fruto. Otros granos cayeron en buena tierra y dieron fruto: fueron creciendo y desarrollándose, y rindieron ya el treinta, ya el sesenta, ya el ciento por uno».
+
+    Y decía: «¡El que tenga oídos para oír, que oiga!». Cuando se quedó solo, los que estaban alrededor de él junto con los Doce, le preguntaban por el sentido de las parábolas. Y Jesús les decía: «A ustedes se les ha confiado el misterio del Reino de Dios; en cambio, para los de afuera, todo es parábola, a fin de que miren y no vean, oigan y no entiendan, no sea que se conviertan y alcancen el perdón».
+
+    Jesús les dijo: «¿No entienden esta parábola? ¿Cómo comprenderán entonces todas las demás? El sembrador siembra la Palabra. Los que están al borde del camino, son aquellos en quienes se siembra la Palabra; pero, apenas la escuchan, viene Satanás y se lleva la semilla sembrada en ellos. Igualmente, los que reciben la semilla en terreno rocoso son los que, al escuchar la Palabra, la acogen en seguida con alegría; pero no tienen raíces, sino que son inconstantes y, en cuanto sobreviene la tribulación o la persecución a causa de la Palabra, inmediatamente sucumben.
+
+    Hay otros que reciben la semilla entre espinas: son los que han escuchado la Palabra, pero las preocupaciones del mundo, la seducción de las riquezas y las demás concupiscencias penetran en ellos y ahogan la Palabra, y esta resulta infructuosa. Y los que reciben la semilla en tierra buena, son los que escuchan la Palabra, la aceptan y dan fruto al treinta, al sesenta y al ciento por uno».
+  cierre: Palabra del Señor.

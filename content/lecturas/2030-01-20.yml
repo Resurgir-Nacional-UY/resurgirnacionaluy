@@ -1,0 +1,63 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-01-20'
+celebracion: II Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Samuel 3, 3b-10. 19
+  presentacion: Lectura del primer libro de Samuel.
+  texto: |-
+    Samuel estaba acostado en el Templo del Señor, donde se encontraba el Arca de Dios. El Señor llamó a Samuel, y él respondió: «Aquí estoy». Samuel fue corriendo adonde estaba Elí y le dijo: «Aquí estoy, porque me has llamado». Pero Elí le dijo: «Yo no te llamé; vuelve a acostarte». Y él se fue a acostar. El Señor llamó a Samuel una vez más. Él se levantó, fue adonde estaba Elí y le dijo: «Aquí estoy, porque me has llamado». Elí le respondió: «Yo no te llamé, hijo mío; vuelve a acostarte».
+
+    Samuel aún no conocía al Señor, y la palabra del Señor todavía no le había sido revelada. El Señor llamó a Samuel por tercera vez. Él se levantó, fue adonde estaba Elí y le dijo: «Aquí estoy, porque me has llamado». Entonces Elí comprendió que era el Señor el que llamaba al joven, y dijo a Samuel: «Ve a acostarte, y si alguien te llama, tú dirás: Habla, Señor, porque tu servidor escucha». Y Samuel fue a acostarse en su sitio.
+
+    Entonces vino el Señor, se detuvo, y llamó como las otras veces: «¡Samuel, Samuel!». Él respondió: «Habla, porque tu servidor escucha». Samuel creció; el Señor estaba con él, y no dejó que cayera por tierra ninguna de sus palabras.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 40
+  estrofas: |-
+    Esperé confiadamente en el Señor:
+    él se inclinó hacia mí
+    y escuchó mi clamor.
+
+    Puso en mi boca un canto nuevo,
+    un himno a nuestro Dios.
+    Muchos, al ver esto, temerán
+    y confiarán en el Señor.
+
+    Tú no quisiste víctima ni oblación;
+    pero me diste un oído atento;
+    no pediste holocaustos ni sacrificios,
+    entonces dije: «Aquí estoy.
+
+    En el libro de la Ley está escrito
+    lo que tengo que hacer:
+    yo amo, Dios mío, tu voluntad,
+    y tu ley está en mi corazón».
+    Proclamé gozosamente tu justicia
+    en la gran asamblea;
+    no, no mantuve cerrados mis labios,
+    tú lo sabes, Señor.
+- tipo: Segunda lectura
+  cita: 1 Corintios 6, 13c-15a. 17-20
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    El cuerpo no es para la fornicación, sino para el Señor, y el Señor es para el cuerpo. Y Dios que resucitó al Señor, nos resucitará también a nosotros con su poder. ¿No saben acaso que sus cuerpos son miembros de Cristo? En cambio, el que se une al Señor se hace un solo espíritu con él. Eviten la fornicación. Cualquier otro pecado cometido por el hombre es exterior a su cuerpo, pero el que fornica peca contra su propio cuerpo.
+
+    ¿O no saben que sus cuerpos son templo del Espíritu Santo, que habita en ustedes y que han recibido de Dios? Por lo tanto, ustedes no se pertenecen, sino que han sido comprados, ¡y a qué precio! Glorifiquen entonces a Dios en sus cuerpos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 1, 35-42
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al día siguiente, estaba Juan otra vez allí con dos de sus discípulos y, mirando a Jesús que pasaba, dijo: «Este es el Cordero de Dios». Los dos discípulos, al oírlo hablar así, siguieron a Jesús. Él se dio vuelta y, viendo que lo seguían, les preguntó: «¿Qué quieren?». Ellos le respondieron: «Rabbí –que traducido significa Maestro– ¿dónde vives?». «Vengan y lo verán», les dijo. Fueron, vieron dónde vivía y se quedaron con él ese día. Era alrededor de las cuatro de la tarde.
+
+    Uno de los dos que oyeron las palabras de Juan y siguieron a Jesús era Andrés, el hermano de Simón Pedro. Al primero que encontró fue a su propio hermano Simón, y le dijo: «Hemos encontrado al Mesías», que traducido significa Cristo. Entonces lo llevó a donde estaba Jesús. Jesús lo miró y le dijo: «Tú eres Simón, el hijo de Juan: tú te llamarás Cefas», que traducido significa Pedro.
+  cierre: Palabra del Señor.
