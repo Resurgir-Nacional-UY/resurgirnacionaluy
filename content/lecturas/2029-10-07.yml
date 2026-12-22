@@ -1,0 +1,63 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-10-07'
+celebracion: XXVII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 5, 1-7
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Voy a cantar en nombre de mi amigo el canto de mi amado a su viña. Mi amigo tenía una viña en una loma fértil. La cavó, la limpió de piedras y la plantó con cepas escogidas; edificó una torre en medio de ella y también excavó un lagar. Él esperaba que diera uvas, pero dio frutos agrios. Y ahora, habitantes de Jerusalén y hombres de Judá, sean ustedes los jueces entre mi viña y yo.
+
+    ¿Qué más se podía hacer por mi viña que yo no lo haya hecho? Si esperaba que diera uvas, ¿por qué dio frutos agrios? Y ahora les haré conocer lo que haré con mi viña: quitaré su valla, y será destruida, derribaré su cerco y será pisoteada. La convertiré en una ruina, y no será podada ni escardada. Crecerán los abrojos y los cardos, y mandaré a las nubes que no derramen lluvia sobre ella.
+
+    Porque la viña del Señor de los ejércitos es la casa de Israel, y los hombres de Judá son su plantación predilecta. ¡Él esperó de ellos equidad, y hay efusión de sangre; esperó justicia, y hay gritos de angustia!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 80
+  estrofas: |-
+    Tú sacaste de Egipto una vid,
+    expulsaste a los paganos y la plantaste;
+    extendió sus sarmientos hasta el mar
+    y sus retoños hasta el Río.
+
+    ¿Por qué has derribado sus cercos
+    para que puedan saquearla todos los que pasan?
+    Los jabalíes del bosque la devastan
+    y se la comen los animales del campo.
+
+    Vuélvete, Dios de los ejércitos,
+    observa desde el cielo y mira:
+    ven a visitar tu vid,
+    la cepa que plantó tu mano,
+    el retoño que tú hiciste vigoroso.
+
+    Y nunca nos apartaremos de ti:
+    devuélvenos la vida e invocaremos tu Nombre.
+    ¡Restáuranos, Señor, Dios de los ejércitos,
+    que brille tu rostro y seremos salvados!
+- tipo: Segunda lectura
+  cita: Filipenses 4, 6-9
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    No se angustien por nada, y en cualquier circunstancia, recurran a la oración y a la súplica, acompañadas de acción de gracias, para presentar sus peticiones a Dios. Entonces la paz de Dios, que supera todo lo que podemos pensar, tomará bajo su cuidado los corazones y los pensamientos de ustedes en Cristo Jesús. En fin, mis hermanos, todo lo que es verdadero y noble, todo lo que es justo y puro, todo lo que es amable y digno de honra, todo lo que haya de virtuoso y merecedor de alabanza, debe ser el objeto de sus pensamientos.
+
+    Pongan en práctica lo que han aprendido y recibido, lo que han oído y visto en mí, y el Dios de la paz estará con ustedes.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 21, 33-43
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    «Escuchen otra parábola: Un hombre poseía una tierra y allí plantó una viña, la cercó, cavó un lagar y construyó una torre de vigilancia. Después la arrendó a unos viñadores y se fue al extranjero. Cuando llegó el tiempo de la vendimia, envió a sus servidores para percibir los frutos. Pero los viñadores se apoderaron de ellos, y a uno lo golpearon, a otro lo mataron y al tercero lo apedrearon.
+
+    El propietario volvió a enviar a otros servidores, en mayor número que los primeros, pero los trataron de la misma manera. Finalmente, les envió a su propio hijo, pensando: “Respetarán a mi hijo”. Pero, al verlo, los viñadores se dijeron: “Este es el heredero: vamos a matarlo para quedarnos con su herencia”. Y apoderándose de él, lo arrojaron fuera de la viña y lo mataron. Cuando vuelve el dueño, ¿qué les parece que hará con aquellos viñadores?».
+
+    Le respondieron: «Acabará con esos miserables y arrendará la viña a otros, que le entregarán el fruto a su debido tiempo». Jesús agregó: «¿No han leído nunca en las Escrituras: “La piedra que los constructores rechazaron ha llegado a ser la piedra angular: esta es la obra del Señor, admirable a nuestros ojos”? Por eso les digo que el Reino de Dios les será quitado a ustedes, para ser entregado a un pueblo que le hará producir sus frutos».
+  cierre: Palabra del Señor.

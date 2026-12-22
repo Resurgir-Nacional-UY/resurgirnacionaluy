@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-10-06'
+celebracion: Sábado de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Bruno, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Baruc 4, 5-12. 27-29
+  presentacion: Lectura de la profecía de Baruc.
+  texto: |-
+    ¡Ánimo, pueblo mío, memorial viviente de Israel! Ustedes fueron vendidos a las naciones, pero no para ser aniquilados; es por haber excitado la ira de Dios, que fueron entregados a sus enemigos. Ustedes irritaron a su Creador, ofreciendo sacrificios a los demonios y no a Dios; olvidaron al Dios, eterno, el que los sustenta, y entristecieron a Jerusalén, la que los crió. Porque ella, al ver que la ira del Señor se desencadenaba contra ustedes, exclamó: «Escuchen, ciudades vecinas de Sión: Dios me ha enviado un gran dolor.
+
+    Yo he visto el cautiverio que el Eterno infligió a mis hijos y a mis hijas. Yo los había criado gozosamente y los dejé partir con lágrimas y dolor. Que nadie se alegre al verme viuda y abandonada por muchos. Estoy desolada por los pecados de mis hijos, porque se desviaron de la Ley de Dios: ¡Ánimo, hijos, clamen a Dios, porque aquel que los castigó se acordará de ustedes! Ya que el único pensamiento de ustedes ha sido apartarse de Dios, una vez convertidos, búsquenlo con un empeño diez veces mayor.
+
+    Porque el que atrajo sobre ustedes estos males les traerá, junto con su salvación, la eterna alegría».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Que lo vean los humildes y se alegren,
+    que vivan los que buscan a Dios:
+    porque el Señor escucha a los pobres
+    y no desprecia a sus cautivos.
+    Que lo alaben el cielo, la tierra y el mar,
+    y todos los seres que se mueven en ellos;
+
+    Porque Dios salvará a Sión
+    y volverá a edificar las ciudades de Judá:
+    el linaje de sus servidores la tendrá como herencia,
+    y los que aman su nombre morarán en ella.
+- tipo: Evangelio
+  cita: Lucas 10, 17-24
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Los setenta y dos volvieron y le dijeron llenos de gozo: «Señor, hasta los demonios se nos someten en tu Nombre». Él les dijo: «Yo veía a Satanás caer del cielo como un rayo. Les he dado poder de caminar sobre serpientes y escorpiones y para vencer todas las fuerzas del enemigo; y nada podrá dañarlos. No se alegren, sin embargo, de que los espíritus se les sometan; alégrense más bien de que sus nombres estén escritos en el cielo».
+
+    En aquel momento Jesús se estremeció de gozo, movido por el Espíritu Santo, y dijo: «Te alabo, Padre, Señor del cielo y de la tierra, por haber ocultado estas cosas a los sabios y a los prudentes y haberlas revelado a los pequeños. Sí, Padre, porque así lo has querido. Todo me ha sido dado por mi Padre, y nadie sabe quién es el Hijo, sino el Padre, como nadie sabe quién es el Padre, sino el Hijo y aquel a quien el Hijo se lo quiera revelar».
+
+    Después, volviéndose hacia sus discípulos, Jesús les dijo a ellos solos: «¡Felices los ojos que ven lo que ustedes ven! ¡Les aseguro que muchos profetas y reyes quisieron ver lo que ustedes ven y no lo vieron, oír lo que ustedes oyen y no lo oyeron!».
+  cierre: Palabra del Señor.

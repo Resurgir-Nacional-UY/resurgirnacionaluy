@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-10-27'
+celebracion: Sábado de la XXIX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 8, 1-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Por lo tanto, ya no hay condenación para aquellos que viven unidos a Cristo Jesús. Porque la ley del Espíritu, que da la Vida, me libró, en Cristo Jesús, de la ley del pecado y de la muerte. Lo que no podía hacer la Ley, reducida a la impotencia por la carne, Dios lo hizo, enviando a su propio Hijo, en una carne semejante a la del pecado, y como víctima por el pecado. Así él condenó el pecado en la carne, para que la justicia de la Ley se cumpliera en nosotros, que ya no vivimos conforme a la carne sino al espíritu.
+
+    En efecto, los que viven según la carne desean lo que es carnal; en cambio, los que viven según el espíritu, desean lo que es espiritual. Ahora bien, los deseos de la carne conducen a la muerte, pero los deseos del espíritu conducen a la vida y a la paz, porque los deseos de la carne se oponen a Dios, ya que no se someten a su Ley, ni pueden hacerlo. Por eso, los que viven de acuerdo con la carne no pueden agradar a Dios.
+
+    Pero ustedes no están animados por la carne sino por el espíritu, dado que el Espíritu de Dios habita en ustedes. El que no tiene el Espíritu de Cristo no puede ser de Cristo. Pero si Cristo vive en ustedes, aunque el cuerpo esté sometido a la muerte a causa del pecado, el espíritu vive a causa de la justicia. Y si el Espíritu de aquel que resucitó a Jesús habita en ustedes, el que resucitó a Cristo Jesús también dará vida a sus cuerpos mortales, por medio del mismo Espíritu que habita en ustedes.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 24
+  estrofas: |-
+    Del Señor es la tierra y todo lo que hay en ella,
+    el mundo y todos sus habitantes,
+    porque él la fundó sobre los mares,
+    él la afirmó sobre las corrientes del océano.
+
+    ¿Quién podrá subir a la Montaña del Señor
+    y permanecer en su recinto sagrado?
+    El que tiene las manos limpias
+    y puro el corazón;
+    el que no rinde culto a los ídolos
+    ni jura falsamente.
+
+    Él recibirá la bendición del Señor,
+    la recompensa de Dios, su Salvador.
+    Así son los que buscan al Señor,
+    los que buscan tu rostro, Dios de Jacob.
+- tipo: Evangelio
+  cita: Lucas 13, 1-9
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En ese momento se presentaron unas personas que comentaron a Jesús el caso de aquellos galileos, cuya sangre Pilato mezcló con la de las víctimas de sus sacrificios. Él respondió: «¿Creen ustedes que esos galileos sufrieron todo esto porque eran más pecadores que los demás? Les aseguro que no, y si ustedes no se convierten, todos acabarán de la misma manera. ¿O creen que las dieciocho personas que murieron cuando se desplomó la torre de Siloé, eran más culpables que los demás habitantes de Jerusalén?
+
+    Les aseguro que no, y si ustedes no se convierten, todos acabarán de la misma manera». Les dijo también esta parábola: «Un hombre tenía una higuera plantada en su viña. Fue a buscar frutos y no encontró. Dijo entonces al viñador: “Hace tres años que vengo a buscar frutos en esta higuera y no encuentro. Córtala, ¿para qué malgastar la tierra?”. Pero él respondió: “Señor, déjala todavía este año; yo removeré la tierra alrededor de ella y la abonaré.
+
+    Puede ser que así dé frutos en adelante. Si no, la cortarás”».
+  cierre: Palabra del Señor.

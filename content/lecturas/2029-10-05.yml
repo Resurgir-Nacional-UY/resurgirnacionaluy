@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-10-05'
+celebracion: Viernes de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Faustina Kowalska, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Baruc 1, 15-22
+  presentacion: Lectura del libro de Baruc.
+  texto: |-
+    Ustedes dirán: Al Señor, nuestro Dios, pertenece la justicia; a nosotros, en cambio, la vergüenza reflejada en el rostro, como sucede en el día de hoy; vergüenza para los hombres de Judá y los habitantes de Jerusalén, para nuestros reyes y nuestros jefes, para nuestros sacerdotes, nuestros profetas y nuestros padres. Porque hemos pecado contra el Señor, le hemos sido infieles y no hemos escuchado la voz del Señor, nuestro Dios, que nos mandaba seguir los preceptos que él puso delante de nosotros.
+
+    Desde el día en que el Señor hizo salir a nuestros padres del país de Egipto, hasta el día de hoy, hemos sido infieles al Señor, nuestro Dios, y no nos hemos preocupado por escuchar su voz. Por eso han caído sobre nosotros tantas calamidades, así como también la maldición que el Señor profirió por medio de Moisés, tu servidor, el día en que hizo salir a nuestros padres del país de Egipto, para darnos una tierra que mana leche y miel. Esto es lo que nos sucede en el día de hoy.
+
+    Nosotros no hemos escuchado la voz del Señor, nuestro Dios, conforme a todas las palabras de los profetas que él nos envió. Cada uno se dejó llevar por los caprichos de su corazón perverso, sirviendo a otros dioses y haciendo el mal a los ojos del Señor, nuestro Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 79
+  estrofas: |-
+    Oh Dios, los paganos invadieron tu herencia,
+    profanaron tu santo Templo,
+    hicieron de Jerusalén un montón de ruinas;
+    dieron los cadáveres de tus servidores
+    como pasto a las aves del cielo,
+    y la carne de tus amigos, a las fieras de la tierra.
+
+    Derramaron su sangre como agua
+    alrededor de Jerusalén
+    y nadie les daba sepultura.
+    Fuimos el escarnio de nuestros vecinos,
+    la irrisión y la burla de los que nos rodean.
+    ¿Hasta cuándo, Señor? ¿Estarás enojado para siempre?
+    ¿Arderán tus celos como un fuego?
+
+    No recuerdes para nuestro mal
+    las culpas de otros tiempos;
+    compadécete pronto de nosotros,
+    porque estamos totalmente abatidos.
+
+    Ayúdanos, Dios salvador nuestro,
+    por el honor de tu Nombre;
+    líbranos y perdona nuestros pecados,
+    a causa de tu Nombre.
+- tipo: Evangelio
+  cita: Lucas 10, 13-16
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «¡Ay de ti, Corozaín! ¡Ay de ti, Betsaida! Porque si en Tiro y en Sidón se hubieran hecho los milagros realizados entre ustedes, hace tiempo que se habrían convertido, poniéndose cilicio y sentándose sobre ceniza. Por eso Tiro y Sidón, en el día del Juicio, serán tratadas menos rigurosamente que ustedes. Y tú, Cafarnaúm, ¿acaso crees que serás elevada hasta el cielo? No, serás precipitada hasta el infierno.
+
+    El que los escucha a ustedes, me escucha a mí; el que los rechaza a ustedes, me rechaza a mí; y el que me rechaza, rechaza a aquel que me envió».
+  cierre: Palabra del Señor.
