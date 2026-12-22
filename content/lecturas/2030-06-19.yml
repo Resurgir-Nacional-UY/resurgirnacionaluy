@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-06-19'
+celebracion: Miércoles de la XI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Romualdo, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Reyes 2, 1. 6-14
+  presentacion: Lectura del segundo libro de los Reyes.
+  texto: |-
+    Esto es lo que sucedió cuando el Señor arrebató a Elías y lo hizo subir al cielo en el torbellino. Elías y Eliseo partieron de Guilgal, Elías le dijo: «Quédate aquí, porque el Señor me ha enviado al Jordán». Pero Eliseo respondió: «Juro por la vida del Señor y por tu propia vida que no te dejaré». Y se fueron los dos. Cincuenta hombres de la comunidad de profetas fueron y se pararon enfrente, a una cierta distancia, mientras los dos estaban de pie a la orilla del Jordán.
+
+    Elías se quitó el manto, lo enrolló y golpeó las aguas. Estas se dividieron hacia uno y otro lado, y así pasaron los dos por el suelo seco. Cuando cruzaban, Elías dijo a Eliseo: «Pide lo que quieres que haga por antes de que sea separado de tu lado». Eliseo respondió: «¡Ah, si pudiera recibir las dos terceras partes de tu espíritu!». «¡No es nada fácil lo que pides!, dijo Elías; si me ves cuando yo sea separado de tu lado, lo obtendrás; de lo contrario, no será así».
+
+    Y mientras iban conversando por el camino, un carro de fuego, con caballos también de fuego, los separó a uno del otro, y Elías subió al cielo en el torbellino. Al ver esto, Eliseo gritó: «¡Padre mío! ¡Padre mío! ¡Carro de Israel y su caballería!». Y cuando no lo vio más, tomó sus vestiduras y las rasgó en dos pedazos. Luego recogió el manto que se le había caído a Elías de encima, se volvió y se detuvo al borde del Jordán.
+
+    Después, con el manto que se le había caído a Elías, golpeó las aguas, pero estas no se dividieron. Entonces dijo: «¿Dónde está el Señor, el Dios de Elías?». Él golpeó otra vez las aguas; estas se dividieron hacia uno y otro lado, y Eliseo cruzó.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 31
+  estrofas: |-
+    ¡Qué grande es tu bondad, Señor!
+    Tú la reservas para tus fieles;
+    y la brindas a los que se refugian en ti,
+    en la presencia de todos.
+
+    Tú los ocultas al amparo de tu rostro
+    de las intrigas de los hombres;
+    y los escondes en tu Tienda de campaña,
+    lejos de las lenguas pendencieras.
+
+    ¡Bendito sea el Señor!
+    Él me mostró las maravillas de su amor
+    en el momento del peligro.
+
+    En mi turbación llegué a decir:
+    «He sido arrojado de tu presencia».
+    Pero tú escuchaste la voz de mi súplica,
+    cuando yo te invocaba.
+
+    Amen al Señor, todos sus fieles,
+    porque él protege a los que son leales
+    y castiga con severidad a los soberbios.
+- tipo: Evangelio
+  cita: Mateo 6, 1-6. 16-18
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Tengan cuidado de no practicar su justicia delante de los hombres para ser vistos por ellos: de lo contrario, no recibirán ninguna recompensa del Padre que está en el cielo. Por lo tanto, cuando des limosna, no lo vayas pregonando delante de ti, como hacen los hipócritas en las sinagogas y en las calles, para ser honrados por los hombres. Les aseguro que ellos ya tienen su recompensa.
+
+    Cuando tú des limosna, que tu mano izquierda ignore lo que hace la derecha, para que tu limosna quede en secreto; y tu Padre, que ve en lo secreto, te recompensará. Cuando ustedes oren, no hagan como los hipócritas: a ellos les gusta orar de pie en las sinagogas y en las esquinas de las calles, para ser vistos. Les aseguro que ellos ya tienen su recompensa. Tú, en cambio, cuando ores, retírate a tu habitación, cierra la puerta y ora a tu Padre que está en lo secreto; y tu Padre, que ve en lo secreto, te recompensará.
+
+    Cuando ustedes ayunen, no pongan cara triste, como hacen los hipócritas, que desfiguran su rostro para que se note que ayunan. Les aseguro que con eso, ya han recibido su recompensa. Tú, en cambio, cuando ayunes, perfuma tu cabeza y lava tu rostro, para que tu ayuno no sea conocido por los hombres, sino por tu Padre que está en lo secreto; y tu Padre, que ve en lo secreto, te recompensará.
+  cierre: Palabra del Señor.

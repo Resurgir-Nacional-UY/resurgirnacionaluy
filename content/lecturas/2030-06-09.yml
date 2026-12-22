@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-06-09'
+celebracion: Solemnidad de Pentecostés
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 2, 1-11
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Al llegar el día de Pentecostés, estaban todos reunidos en el mismo lugar. De pronto, vino del cielo un ruido, semejante a una fuerte ráfaga de viento, que resonó en toda la casa donde se encontraban. Entonces vieron aparecer unas lenguas como de fuego, que descendieron por separado sobre cada uno de ellos. Todos quedaron llenos del Espíritu Santo, y comenzaron a hablar en distintas lenguas, según el Espíritu les permitía expresarse.
+
+    Había en Jerusalén judíos piadosos, venidos de todas las naciones del mundo. Al oírse este ruido, se congregó la multitud y se llenó de asombro, porque cada uno los oía hablar en su propia lengua. Con gran admiración y estupor decían: «¿Acaso estos hombres que hablan no son todos galileos? ¿Cómo es que cada uno de nosotros los oye en su propia lengua? Partos, medos y elamitas, los que habitamos en la Mesopotamia o en la misma Judea, en Capadocia, en el Ponto y en Asia Menor, en Frigia y Panfilia, en Egipto, en la Libia Cirenaica, los peregrinos de Roma, judíos y prosélitos, cretenses y árabes, todos los oímos proclamar en nuestras lenguas las maravillas de Dios».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 104
+  estrofas: |-
+    Bendice al Señor, alma mía:
+    ¡Señor, Dios mío, qué grande eres!
+    ¡Qué variadas son tus obras, Señor!
+    ¡La tierra está llena de tus criaturas!
+
+    Si les quitas el aliento, expiran y vuelven al polvo.
+    Si envías tu aliento, son creados,
+    y renuevas la superficie de la tierra.
+
+    ¡Gloria al Señor para siempre,
+    alégrese el Señor por sus obras!
+    Que mi canto le sea agradable,
+    y yo me alegraré en el Señor.
+- tipo: Segunda lectura
+  cita: 1 Corintios 12, 3b-7. 12-13
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Nadie puede decir: «Jesús es el Señor», si no está impulsado por el Espíritu Santo. Ciertamente, hay diversidad de dones, pero todos proceden del mismo Espíritu. Hay diversidad de ministerios, pero un solo Señor. Hay diversidad de actividades, pero es el mismo Dios el que realiza todo en todos. En cada uno, el Espíritu se manifiesta para el bien común. Así como el cuerpo tiene muchos miembros, y sin embargo, es uno, y estos miembros, a pesar de ser muchos, no forman sino un solo cuerpo, así también sucede con Cristo.
+
+    Porque todos hemos sido bautizados en un solo Espíritu para formar un solo Cuerpo –judíos y griegos, esclavos y hombres libres– y todos hemos bebido de un mismo Espíritu.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 20, 19-23
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al atardecer de ese mismo día, el primero de la semana, estando cerradas las puertas del lugar donde se encontraban los discípulos, por temor a los judíos, llegó Jesús y poniéndose en medio de ellos, les dijo: «¡La paz esté con ustedes!». Mientras decía esto, les mostró sus manos y su costado. Los discípulos se llenaron de alegría cuando vieron al Señor. Jesús les dijo de nuevo: «¡La paz esté con ustedes! Como el Padre me envió a mí, yo también los envío a ustedes».
+
+    Al decirles esto, sopló sobre ellos y añadió: «Reciban al Espíritu Santo. Los pecados serán perdonados a los que ustedes se los perdonen, y serán retenidos a los que ustedes se los retengan».
+  cierre: Palabra del Señor.
