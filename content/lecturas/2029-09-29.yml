@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-29'
+celebracion: Fiesta de los Santos Arcángeles Miguel, Gabriel y Rafael
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 7, 9-10. 13-14
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    Yo estuve mirando hasta que fueron colocados unos tronos y un Anciano se sentó. Su vestidura era blanca como la nieve y los cabellos de su cabeza como la lana pura; su trono, llamas de fuego, con ruedas de fuego ardiente. Un río de fuego brotaba y corría delante de él. Miles de millares lo servían, y centenares de miles estaban de pie en su presencia. El tribunal se sentó y fueron abiertos unos libros. Yo estaba mirando, en las visiones nocturnas, y vi que venía sobre las nubes del cielo como un Hijo de hombre; él avanzó hacia el Anciano y lo hicieron acercar hasta él.
+
+    Y le fue dado el dominio, la gloria y el reino, y lo sirvieron todos los pueblos, naciones y lenguas. Su dominio es un dominio eterno que no pasará, y su reino no será destruido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 138
+  estrofas: |-
+    Te doy gracias, Señor, de todo corazón,
+    te cantaré en presencia de los ángeles.
+    Me postraré ante tu santo Templo,
+
+    y daré gracias a tu Nombre
+    por tu amor y tu fidelidad,
+    porque tu promesa ha superado tu renombre.
+    Me respondiste cada vez que te invoqué
+    y aumentaste la fuerza de mi alma.
+
+    Que los reyes de la tierra te bendigan
+    al oír las palabras de tu boca,
+    y canten los designios del Señor,
+    porque la gloria del Señor es grande.
+- tipo: Evangelio
+  cita: Juan 1, 47-51
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al ver llegar a Natanael, Jesús dijo: «Este es un verdadero israelita, un hombre sin doblez». «¿De dónde me conoces?», le preguntó Natanael. Jesús le respondió: «Yo te vi antes que Felipe te llamara, cuando estabas debajo de la higuera». Natanael le respondió: «Maestro, tú eres el Hijo de Dios, tú eres el Rey de Israel». Jesús continuó: «¿Porque te dije: “Te vi debajo de la higuera”, crees? Verás cosas más grandes todavía».
+
+    Y agregó: «Les aseguro que verán el cielo abierto, y a los ángeles de Dios subir y bajar sobre el Hijo del hombre».
+  cierre: Palabra del Señor.

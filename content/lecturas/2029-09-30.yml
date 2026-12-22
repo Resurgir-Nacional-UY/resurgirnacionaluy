@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-30'
+celebracion: XXVI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 18, 25-28
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Ustedes dirán: «El proceder del Señor no es correcto». Escucha, casa de Israel: ¿Acaso no es el proceder de ustedes, y no el mío, el que no es correcto? Cuando el justo se aparta de su justicia, comete el mal y muere, muere por el mal que ha cometido. Y cuando el malvado se aparta del mal que ha cometido, para practicar el derecho y la justicia, él mismo preserva su vida. Él ha abierto los ojos y se ha convertido de todas las ofensas que había cometido: por eso, seguramente vivirá, y no morirá.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 25
+  estrofas: |-
+    Enséñame tus senderos.
+    Guíame por el camino de tu fidelidad;
+    enséñame, porque tú eres mi Dios y mi salvador,
+    y yo espero en ti todo el día.
+
+    Acuérdate, Señor, de tu compasión y de tu amor,
+    porque son eternos.
+    No recuerdes los pecados ni las rebeldías de mi juventud:
+    por tu bondad, Señor, acuérdate de mí según tu fidelidad.
+
+    El Señor es bondadoso y recto:
+    por eso muestra el camino a los extraviados;
+    él guía a los humildes para que obren rectamente
+    y enseña su camino a los pobres.
+- tipo: Segunda lectura
+  cita: Filipenses 2, 1-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Si la exhortación en nombre de Cristo tiene algún valor, si algo vale el consuelo que brota del amor o la comunión en el Espíritu, o la ternura y la compasión, les ruego que hagan perfecta mi alegría, permaneciendo buen unidos. Tengan un mismo amor, un mismo corazón, un mismo pensamiento. No hagan nada por espíritu de discordia o de vanidad, y que la humildad los lleve a estimar a los otros como superiores a ustedes mismos.
+
+    Que cada uno busque no solamente su propio interés, sino también el de los demás. Tengan los mismos sentimientos de Cristo Jesús. Él, que era de condición divina, no consideró esta igualdad con Dios como algo que debía guardar celosamente: al contrario, se anonadó a sí mismo, tomando la condición de servidor y haciéndose semejante a los hombres. Y presentándose con aspecto humano, se humilló hasta aceptar por obediencia la muerte y muerte de cruz.
+
+    Por eso, Dios lo exaltó y le dio el Nombre que está sobre todo nombre, para que al nombre de Jesús se doble toda rodilla en el cielo, en la tierra y en los abismos, y toda lengua proclame para gloria de Dios Padre: «Jesucristo es el Señor».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 21, 28-32
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    «¿Qué les parece? Un hombre tenía dos hijos y, dirigiéndose al primero, le dijo: “Hijo, quiero que hoy vayas a trabajar a mi viña”. Él respondió: “No quiero”. Pero después se arrepintió y fue. Dirigiéndose al segundo, le dijo lo mismo y este le respondió: “Voy, Señor”, pero no fue. ¿Cuál de los dos cumplió la voluntad de su padre?». «El primero», le respondieron. Jesús les dijo: «Les aseguro que los publicanos y las prostitutas llegan antes que ustedes al Reino de Dios.
+
+    En efecto, Juan vino a ustedes por el camino de la justicia y no creyeron en él; en cambio, los publicanos y las prostitutas creyeron en él. Pero ustedes, ni siquiera al ver este ejemplo, se han arrepentido ni han creído en él».
+  cierre: Palabra del Señor.

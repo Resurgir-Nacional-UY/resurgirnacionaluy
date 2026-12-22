@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-12'
+celebracion: Miércoles de la XXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Colosenses 3, 1-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Ya que ustedes han resucitado con Cristo, busquen los bienes del cielo donde Cristo está sentado a la derecha de Dios. Tengan el pensamiento puesto en las cosas celestiales y no en las de la tierra. Porque ustedes están muertos, y su vida está desde ahora oculta con Cristo en Dios. Cuando se manifieste Cristo, que es nuestra vida, entonces ustedes también aparecerán con él, llenos de gloria.
+
+    Por lo tanto, hagan morir en sus miembros todo lo que es terrenal: la lujuria, la impureza, la pasión desordenada, los malos deseos y también la avaricia, que es una forma de idolatría. Estas cosas provocan la ira de Dios. Ustedes mismos se comportaban así en otro tiempo, viviendo desordenadamente. Pero ahora es necesario que acaben con la ira, el rencor, la maldad, las injurias y las conversaciones groseras.
+
+    Tampoco se engañen los unos a los otros. Porque ustedes se despojaron del hombre viejo y de sus obras y se revistieron del hombre nuevo, aquel que avanza hacia el conocimiento perfecto, renovándose constantemente según la imagen de su Creador. Por eso, ya no hay pagano ni judío, circunciso ni incircunciso, bárbaro ni extranjero, esclavo ni hombre libre, sino sólo Cristo, que es todo y está en todos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Día tras día te bendeciré,
+    y alabaré tu Nombre sin cesar.
+    ¡Grande es el Señor y muy digno de alabanza:
+    su grandeza es insondable!
+
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Así manifestarán a los hombres tu fuerza
+    y el glorioso esplendor de tu reino.
+    Tu reino es un reino eterno,
+    y tu dominio permanece para siempre.
+- tipo: Evangelio
+  cita: Lucas 6, 20-26
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Entonces Jesús, fijando la mirada en sus discípulos, dijo: «¡Felices ustedes, los pobres, porque el Reino de Dios les pertenece! ¡Felices ustedes, los que ahora tienen hambre, porque serán saciados! ¡Felices ustedes, los que ahora lloran, porque reirán! ¡Felices ustedes, cuando los hombres los odien, los excluyan, los insulten y los proscriban, considerándolos infames a causa del Hijo del hombre!
+
+    ¡Alégrense y llénense de gozo en ese día, porque la recompensa de ustedes será grande en el cielo: de la misma manera los padres de ellos trataban a los profetas! Pero ¡ay de ustedes los ricos, porque ya tienen su consuelo! ¡Ay de ustedes, los que ahora están satisfechos, porque tendrán hambre! ¡Ay de ustedes, los que ahora ríen, porque conocerán la aflicción y las lágrimas! ¡Ay de ustedes cuando todos los elogien! ¡De la misma manera los padres de ellos trataban a los falsos profetas!»
+  cierre: Palabra del Señor.

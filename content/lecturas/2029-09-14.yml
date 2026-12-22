@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-14'
+celebracion: Fiesta de la Exaltación de la Santa Cruz
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Números 21, 4b-9
+  presentacion: Lectura del libro de los Números.
+  texto: |-
+    En el camino, el pueblo perdió la paciencia y comenzó a hablar contra Dios y contra Moisés: «¿Por qué nos hicieron salir de Egipto para hacernos morir en el desierto? ¡Aquí no hay pan ni agua, y ya estamos hartos de esta comida miserable!». Entonces el Señor envió contra el pueblo unas serpientes abrasadoras, que mordieron a la gente, y así murieron muchos israelitas. El pueblo acudió a Moisés y le dijo: «Hemos pecado hablando contra el Señor y contra ti. Intercede delante del Señor, para que aleje de nosotros esas serpientes». Moisés intercedió por el pueblo, y el Señor le dijo: «Fabrica una serpiente abrasadora y colócala sobre un asta. Y todo el que haya sido mordido, al mirarla, quedará curado».
+
+    Moisés hizo una serpiente de bronce y la puso sobre un asta. Y cuando alguien era mordido por una serpiente, miraba hacia la serpiente de bronce y quedaba curado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 78
+  estrofas: |-
+    Pueblo mío, escucha mi enseñanza,
+    presta atención a las palabras de mi boca:
+    yo voy a recitar un poema,
+    a revelar enigmas del pasado.
+
+    Cuando los hacía morir, lo buscaban
+    y se volvían a él ansiosamente;
+    recordaban que Dios era su Roca,
+    y el Altísimo, su libertador.
+
+    Pero lo elogiaban de labios para afuera
+    y mentían con sus lenguas;
+    su corazón no era sincero con él
+    y no eran fieles a su alianza.
+
+    Pero él, que es compasivo,
+    los perdonaba en lugar de exterminarlos;
+    una y otra vez reprimió su enojo
+    y no dio rienda suelta a su furor.
+- tipo: Segunda lectura
+  cita: Filipenses 2, 6-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Filipenses.
+  texto: |-
+    Él, que era de condición divina, no consideró esta igualdad con Dios como algo que debía guardar celosamente: al contrario, se anonadó a sí mismo, tomando la condición de servidor y haciéndose semejante a los hombres. Y presentándose con aspecto humano, se humilló hasta aceptar por obediencia la muerte y muerte de cruz. Por eso, Dios lo exaltó y le dio el Nombre que está sobre todo nombre, para que al nombre de Jesús se doble toda rodilla en el cielo, en la tierra y en los abismos, y toda lengua proclame para gloria de Dios Padre: «Jesucristo es el Señor».
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 3, 13-17
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a Nicodemo: «Nadie ha subido al cielo, sino el que descendió del cielo, el Hijo del hombre que está en el cielo. De la misma manera que Moisés levantó en alto la serpiente en el desierto, también es necesario que el Hijo del hombre sea levantado en alto, para que todos los que creen en él tengan Vida eterna. Sí, Dios amó tanto al mundo, que entregó a su Hijo único para que todo el que cree en él no muera, sino que tenga Vida eterna.
+
+    Porque Dios no envió a su Hijo para juzgar al mundo, sino para que el mundo se salve por él».
+  cierre: Palabra del Señor.

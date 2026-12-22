@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-07'
+celebracion: Viernes de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Colosenses 1, 15-20
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Él es la Imagen del Dios invisible, el Primogénito de toda la creación, porque en él fueron creadas todas las cosas, tanto en el cielo como en la tierra, los seres visibles y los invisibles, Tronos, Dominaciones, Principados y Potestades: todo fue creado por medio de él y para él. Él existe antes que todas las cosas y todo subsiste en él. Él es también la Cabeza del Cuerpo, es decir, de la Iglesia. Él es el Principio, el Primero que resucitó de entre los muertos, a fin de que él tuviera la primacía en todo, porque Dios quiso que en él residiera toda la Plenitud.
+
+    Por él quiso reconciliar consigo todo lo que existe en la tierra y en el cielo, restableciendo la paz por la sangre de su cruz.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 100
+  estrofas: |-
+    Sirvan al Señor con alegría,
+    lleguen hasta él con cantos jubilosos.
+
+    Reconozcan que el Señor es Dios:
+    él nos hizo y a él pertenecemos;
+    somos su pueblo y ovejas de su rebaño.
+
+    Entren por sus puertas dando gracias,
+    entren en sus atrios con himnos de alabanza,
+    alaben al Señor y bendigan su Nombre.
+
+    ¡Qué bueno es el Señor!
+    Su misericordia permanece para siempre,
+    y su fidelidad por todas las generaciones.
+- tipo: Evangelio
+  cita: Lucas 5, 33-39
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Los fariseos y los escribas dijeron a Jesús: «Los discípulos de Juan ayunan frecuentemente y hacen oración, lo mismo que los discípulos de los fariseos; en cambio, los tuyos comen y beben». Jesús les contestó: «¿Ustedes pretenden hacer ayunar a los amigos del esposo mientras él está con ellos? Llegará el momento en que el esposo les será quitado; entonces tendrán que ayunar». Les hizo además esta comparación: «Nadie corta un pedazo de un vestido nuevo para remendar uno viejo, porque se romperá el nuevo, y el pedazo sacado a este no quedará bien en el vestido viejo.
+
+    Tampoco se pone vino en odres viejos, porque hará reventar los odres; entonces el vino se derramará y los odres ya no servirán más. ¡A vino nuevo, odres nuevos! Nadie, después de haber gustado el vino viejo, quiere vino nuevo, porque dice: “El añejo es mejor”».
+  cierre: Palabra del Señor.

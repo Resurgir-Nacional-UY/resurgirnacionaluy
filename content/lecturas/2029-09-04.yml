@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-04'
+celebracion: Martes de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Tesalonicenses 5, 1-6. 9-11
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Hermanos, en cuanto al tiempo y al momento, no es necesario que les escriba. Ustedes saben perfectamente que el Día del Señor vendrá como un ladrón en plena noche. Cuando la gente afirme que hay paz y seguridad, la destrucción caerá sobre ellos repentinamente, como los dolores de parto sobre una mujer embarazada, y nadie podrá escapar. Pero ustedes, hermanos, no viven en las tinieblas para que ese Día los sorprenda como un ladrón: todos ustedes son hijos de la luz, hijos del día. Nosotros no pertenecemos a la noche ni a las tinieblas.
+
+    No nos durmamos, entonces, como hacen los otros: permanezcamos despiertos y seamos sobrios. Porque Dios no nos destinó para la ira, sino para adquirir la salvación por nuestro Señor Jesucristo, que murió por nosotros, a fin de que, velando o durmiendo, vivamos unidos a él. Anímense, entonces, y estimúlense mutuamente, como ya lo están haciendo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 27
+  estrofas: |-
+    El Señor es mi luz y mi salvación,
+    ¿a quién temeré?
+    El Señor es el baluarte de mi vida,
+    ¿ante quién temblaré?
+
+    Una sola cosa he pedido al Señor,
+    y esto es lo que quiero:
+    vivir en la Casa del Señor
+    todos los días de mi vida,
+    para gozar de la dulzura del Señor
+    y contemplar su Templo.
+
+    Yo creo que contemplaré la bondad del Señor
+    en la tierra de los vivientes.
+    Espera en el Señor y sé fuerte;
+    ten valor y espera en el Señor.
+- tipo: Evangelio
+  cita: Lucas 4, 31-37
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús bajó a Cafarnaúm, ciudad de Galilea, y enseñaba los sábados. Y todos estaban asombrados de su enseñanza, porque hablaba con autoridad. En la sinagoga había un hombre que estaba poseído por el espíritu de un demonio impuro; y comenzó a gritar con fuerza: «¿Qué quieres de nosotros, Jesús Nazareno? ¿Has venido para acabar con nosotros? Ya sé quién eres: el Santo de Dios». Pero Jesús lo increpó, diciendo: «Cállate y sal de este hombre». El demonio salió de él, arrojándolo al suelo en medio de todos, sin hacerle ningún daño.
+
+    El temor se apoderó de todos, y se decían unos a otros: «¿Qué tiene su palabra? ¡Manda con autoridad y poder a los espíritus impuros, y ellos salen!». Y su fama se extendía por todas partes en aquella región.
+  cierre: Palabra del Señor.
