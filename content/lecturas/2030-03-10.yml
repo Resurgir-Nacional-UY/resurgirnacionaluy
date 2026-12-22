@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-03-10'
+celebracion: I Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 9, 8-15
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Y Dios siguió diciendo a Noé y a sus hijos: «Además, yo establezco mi alianza con ustedes, con sus descendientes, y con todos los seres vivientes que están con ustedes: con los pájaros, el ganado y las fieras salvajes; con todos los animales que salieron del arca, en una palabra, con todos los seres vivientes que hay en la tierra. Yo estableceré mi alianza con ustedes: los mortales ya no volverán a ser exterminados por las aguas del Diluvio, ni habrá otro Diluvio para devastar la tierra».
+
+    Dios añadió: «Este será el signo de la alianza que establezco con ustedes, y con todos los seres vivientes que los acompañan, para todos los tiempos futuros: yo pongo mi arco en las nubes, como un signo de mi alianza con la tierra. Cuando cubra de nubes la tierra y aparezca mi arco entre ellas, me acordaré de mi alianza con ustedes y con todos los seres vivientes, y no volverán a precipitarse las aguas del Diluvio para destruir a los mortales.»
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 25
+  estrofas: |-
+    Muéstrame, Señor, tus caminos,
+    enséñame tus senderos.
+    Guíame por el camino de tu fidelidad;
+    enséñame, porque tú eres mi Dios y mi salvador,
+    y yo espero en ti todo el día.
+
+    Acuérdate, Señor, de tu compasión y de tu amor,
+    porque son eternos.
+    No recuerdes los pecados ni las rebeldías de mi juventud:
+    por tu bondad, Señor, acuérdate de mí según tu fidelidad.
+
+    El Señor es bondadoso y recto:
+    por eso muestra el camino a los extraviados;
+    él guía a los humildes para que obren rectamente
+    y enseña su camino a los pobres.
+- tipo: Segunda lectura
+  cita: 1 Pedro 3, 18-22
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Cristo murió una vez por nuestros pecados –siendo justo, padeció por la injusticia– para llevarnos a Dios. Entregado a la muerte en su carne, fue vivificado en el Espíritu. Y entonces fue a hacer su anuncio a los espíritus que estaban prisioneros, a los que se resistieron a creer cuando Dios esperaba pacientemente, en los días en que Noé construía el arca. En ella, unos pocos –ocho en total– se salvaron a través del agua.
+
+    Todo esto es figura del bautismo, por el que ahora ustedes son salvados, el cual no consiste en la supresión de una mancha corporal, sino que es el compromiso con Dios de una conciencia pura, por la resurrección de Jesucristo, que está a la derecha de Dios, después de subir al cielo y de habérsele sometido los Ángeles, las Dominaciones y las Potestades.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 1, 12-15
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    En seguida el Espíritu lo llevó al desierto, donde estuvo cuarenta días y fue tentado por Satanás. Vivía entre las fieras, y los ángeles lo servían. Después que Juan fue arrestado, Jesús se dirigió a Galilea. Allí proclamaba la Buena Noticia de Dios, diciendo: «El tiempo se ha cumplido: el Reino de Dios está cerca. Conviértanse y crean en la Buena Noticia».
+  cierre: Palabra del Señor.

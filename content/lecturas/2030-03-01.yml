@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-03-01'
+celebracion: Viernes de la VII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 5, 9-12
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Hermanos, no se quejen los unos de los otros, para no ser condenados. Miren que el Juez ya está a la puerta. Tomen como ejemplo de fortaleza y de paciencia a los profetas que hablaron en nombre del Señor. Porque nosotros llamamos felices a los que sufrieron con paciencia. Ustedes oyeron hablar de la paciencia de Job, y saben lo que hizo el Señor con él, porque el Señor es compasivo y misericordioso.
+
+    Pero ante todo, hermanos, no juren ni por el cielo, ni por la tierra, ni de ninguna manera: que cuando digan «sí», sea sí; y cuando digan «no», sea no, para no ser condenados.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Bendice al Señor, alma mía,
+    que todo mi ser bendiga a su santo Nombre;
+    bendice al Señor, alma mía,
+    y nunca olvides sus beneficios.
+
+    Él perdona todas tus culpas
+    y cura todas tus dolencias;
+    rescata tu vida del sepulcro,
+    te corona de amor y de ternura.
+
+    No acusa de manera inapelable
+    ni guarda rencor eternamente;
+    no nos trata según nuestros pecados
+    ni nos paga conforme a nuestras culpas.
+
+    Cuanto se alza el cielo sobre la tierra,
+    así de inmenso es su amor por los que lo temen;
+    cuanto dista el oriente del occidente,
+    así aparta de nosotros nuestros pecados.
+- tipo: Evangelio
+  cita: Marcos 10, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después que partió de allí, Jesús fue a la región de Judea y al otro lado del Jordán. Se reunió nuevamente la multitud alrededor de él y, como de costumbre, les estuvo enseñando una vez más. Se acercaron algunos fariseos y, para ponerlo a prueba, le plantearon esta cuestión: «¿Es lícito al hombre divorciarse de su mujer?». Él les respondió: «¿Qué es lo que Moisés les ha ordenado?».
+
+    Ellos dijeron: «Moisés permitió redactar una declaración de divorcio y separarse de ella». Entonces Jesús les respondió: «Si Moisés les dio esta prescripción fue debido a la dureza del corazón de ustedes. Pero desde el principio de la creación, Dios los hizo varón y mujer. Por eso, el hombre dejará a su padre y a su madre, y los dos no serán sino una sola carne. De manera que ya no son dos, sino una sola carne.
+
+    Que el hombre no separe lo que Dios ha unido». Cuando regresaron a la casa, los discípulos le volvieron a preguntar sobre esto. Él les dijo: «El que se divorcia de su mujer y se casa con otra, comete adulterio contra aquella; y si una mujer se divorcia de su marido y se casa con otro, también comete adulterio».
+  cierre: Palabra del Señor.
