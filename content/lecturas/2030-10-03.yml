@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-10-03'
+celebracion: Jueves de la XXVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Job 19, 21-27
+  presentacion: Lectura del libro de Job.
+  texto: |-
+    ¡Apiádense, apiádense de mí, amigos míos, porque me ha herido la mano de Dios! ¿Por qué ustedes me persiguen como Dios y no terminan de saciarse con mi carne? ¡Ah, si se escribieran mis palabras y se las grabara en el bronce; si con un punzón de hierro y plomo fueran esculpidas en la roca para siempre! Porque yo sé que mi Redentor vive y que él, el último, se alzará sobre el polvo Y después que me arranquen esta piel, yo, con mi propia carne, veré a Dios.
+
+    Sí, yo mismo lo veré, lo contemplarán mis ojos, no los de un extraño. ¡Mi corazón se deshace en mi pecho!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 27
+  estrofas: |-
+    ¡Escucha, Señor, yo te invoco en alta voz,
+    apiádate de mí y respóndeme!
+    Mi corazón sabe que dijiste:
+
+    «Busquen mi rostro».
+    Yo busco tu rostro, Señor,
+    no lo apartes de mí.
+    No alejes con ira a tu servidor,
+    tú, que eres mi ayuda;
+
+    Yo creo que contemplaré la bondad del Señor
+    en la tierra de los vivientes.
+    Espera en el Señor y sé fuerte;
+    ten valor y espera en el Señor.
+- tipo: Evangelio
+  cita: Lucas 10, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después de esto, el Señor designó a otros setenta y dos, y los envió de dos en dos para que lo precedieran en todas las ciudades y sitios adonde él debía ir. Y les dijo: «La cosecha es abundante, pero los trabajadores son pocos. Rueguen al dueño de los sembrados que envíe trabajadores para la cosecha. ¡Vayan! Yo los envío como a ovejas en medio de lobos. No lleven dinero, ni alforja, ni calzado, y no se detengan a saludar a nadie por el camino.
+
+    Al entrar en una casa, digan primero: “¡Que descienda la paz sobre esta casa!”. Y si hay allí alguien digno de recibirla, esa paz reposará sobre él; de lo contrario, volverá a ustedes. Permanezcan en esa misma casa, comiendo y bebiendo de lo que haya, porque el que trabaja merece su salario. No vayan de casa en casa. En las ciudades donde entren y sean recibidos, coman lo que les sirvan; curen a sus enfermos y digan a la gente: “El Reino de Dios está cerca de ustedes”.
+
+    Pero en todas las ciudades donde entren y no los reciban, salgan a las plazas y digan: “¡Hasta el polvo de esta ciudad que se ha adherido a nuestros pies, lo sacudimos sobre ustedes! Sepan, sin embargo, que el Reino de Dios está cerca”. Les aseguro que en aquel Día, Sodoma será tratada menos rigurosamente que esa ciudad».
+  cierre: Palabra del Señor.

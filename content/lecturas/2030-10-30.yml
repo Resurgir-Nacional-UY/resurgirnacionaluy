@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-10-30'
+celebracion: Miércoles de la XXX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Efesios 6, 1-9
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Hijos, obedezcan a sus padres en el Señor porque esto es lo justo, ya que el primer mandamiento que contiene una promesa es este: Honra a tu padre y a tu madre, para que seas feliz y tengas una larga vida en la tierra. Padres, no irriten a sus hijos; al contrario, edúquenlos, corrigiéndolos y aconsejándolos, según el espíritu del Señor. Esclavos, obedezcan a sus patrones con temor y respeto, sin ninguna clase de doblez, como si sirvieran a Cristo; no con una obediencia fingida que trata de agradar a los hombres, sino como servidores de Cristo, cumpliendo de todo corazón la voluntad de Dios.
+
+    Sirvan a sus dueños de buena gana, como si se tratara del Señor y no de los hombres, teniendo en cuenta que el Señor retribuirá a cada uno el bien que haya hecho, sea un esclavo o un hombre libre. Y ustedes, patrones, compórtense de la misma manera con sus servidores y dejen a un lado las amenazas, sabiendo que el Señor de ellos, que lo es también de ustedes, está en el cielo, y no hace acepción de personas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Así manifestarán a los hombres tu fuerza
+    y el glorioso esplendor de tu reino.
+    Tu reino es un reino eterno,
+    y tu dominio permanece para siempre.
+
+    El Señor es fiel en todas sus palabras
+    y bondadoso en todas sus acciones.
+    El Señor sostiene a los que caen
+    y endereza a los que están encorvados.
+- tipo: Evangelio
+  cita: Lucas 13, 22-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús iba enseñando por las ciudades y pueblos, mientras se dirigía a Jerusalén. Una persona le preguntó: «Señor, ¿es verdad que son pocos los que se salvan?». Él respondió: «Traten de entrar por la puerta estrecha, porque les aseguro que muchos querrán entrar y no lo conseguirán. En cuanto el dueño de casa se levante y cierre la puerta, ustedes, desde afuera, se pondrán a golpear la puerta, diciendo: “Señor, ábrenos”. Y él les responderá: “No sé de dónde son ustedes”.
+
+    Entonces comenzarán a decir: “Hemos comido y bebido contigo, y tú enseñaste en nuestras plazas”. Pero él les dirá: “No sé de dónde son ustedes; ¡apártense de mí todos los que hacen el mal!”. Allí habrá llantos y rechinar de dientes, cuando vean a Abraham, a Isaac, a Jacob y a todos los profetas en el Reino de Dios, y ustedes sean arrojados afuera. Y vendrán muchos de Oriente y de Occidente, del Norte y del Sur, a ocupar su lugar en el banquete del Reino de Dios.
+
+    Hay algunos que son los últimos y serán los primeros, y hay otros que son los primeros y serán los últimos».
+  cierre: Palabra del Señor.
