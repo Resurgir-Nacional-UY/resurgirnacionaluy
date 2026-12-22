@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-10-14'
+celebracion: Lunes de la XXVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Calixto I, papa y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Gálatas 4, 22-24. 26-27. 31 – 5, 1
+  presentacion: Lectura de la carta del apóstol san Pablo a los Gálatas.
+  texto: |-
+    Porque está escrito que Abraham tuvo dos hijos: uno de su esclava y otro de su mujer, que era libre. El hijo de la esclava nación según la carne; en cambio, el hijo de la mujer libre, nació en virtud de la promesa. Hay en todo esto un simbolismo: estas dos mujeres representan las dos Alianzas. La primera Alianza, la del monte Sinaí, que engendró un pueblo para la esclavitud, está representada por Agar. Pero hay otra Jerusalén, la celestial, que es libre, y ella es nuestra madre.
+
+    Porque dice la Escritura: «¡Alégrate, tú que eres estéril y no das a luz; prorrumpe en gritos de alegría, tú que no conoces los dolores del parto! Porque serán más numerosos los hijos de la mujer abandonada que los hijos de la que tiene marido». Por lo tanto, hermanos, no somos hijos de una esclava, sino de la mujer libre. Esta es la libertad que nos ha dado Cristo. Manténganse firmes para no caer de nuevo bajo el yugo de la esclavitud.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 113
+  estrofas: |-
+    Alaben, servidores del Señor,
+    alaben el nombre del Señor.
+    Bendito sea el nombre del Señor,
+    desde ahora y para siempre.
+
+    Desde la salida del sol hasta su ocaso,
+    sea alabado el nombre del Señor.
+    El Señor está sobre todas las naciones,
+    su gloria se eleva sobre el cielo.
+
+    ¿Quién es como el Señor, nuestro Dios,
+    y se inclina para contemplar
+    el cielo y la tierra?
+    Él levanta del polvo al desvalido,
+    alza al pobre de su miseria.
+- tipo: Evangelio
+  cita: Lucas 11, 29-32
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Al ver Jesús que la multitud se apretujaba, comenzó a decir: «Esta es una generación malvada. Pide un signo y no le será dado otro que el de Jonás. Así como Jonás fue un signo para los ninivitas, también el Hijo del hombre lo será para esta generación. El día del Juicio, la Reina del Sur se levantará contra los hombres de esta generación y los condenará, porque ella vino de los confines de la tierra para escuchar la sabiduría de Salomón y aquí hay alguien que es más que Salomón.
+
+    El día del Juicio, los hombres de Nínive se levantarán contra esta generación y la condenarán, porque ellos se convirtieron por la predicación de Jonás y aquí hay alguien que es más que Jonás.»
+  cierre: Palabra del Señor.

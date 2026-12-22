@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-10-05'
+celebracion: Sábado de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Faustina Kowalska, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Job 42, 1-3. 5-6. 12-16
+  presentacion: Lectura del libro de Job.
+  texto: |-
+    Job respondió al Señor, diciendo: Yo sé que tú lo puedes todo y que ningún proyecto es irrealizable para ti. Sí, yo hablaba sin entender, de maravillas que me sobrepasan y que ignoro. Yo te conocía sólo de oídas, pero ahora te han visto mis ojos. Por eso me retracto, y me arrepiento en el polvo y la ceniza. El Señor bendijo los últimos años de Job mucho más que los primeros. Él llegó a poseer catorce mil ovejas, seis mil camellos, mil yuntas de bueyes y mil asnas.
+
+    Tuvo además siete hijos y tres hijas. A la primera la llamó «Paloma», a la segunda «Canela», y a la tercera «Sombra para los párpados». En todo el país no había mujeres tan hermosas como las hijas de Job. Y su padre les dio una parte de herencia entre sus hermanos. Después de esto, Job vivió todavía ciento cuarenta años, y vio a sus hijos y a los hijos de sus hijos, hasta la cuarta generación.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Enséñame la discreción y la sabiduría,
+    porque confío en tus mandamientos.
+
+    Me hizo bien sufrir la humillación,
+    porque así aprendí tus preceptos.
+
+    Yo sé que tus juicios son justos, Señor,
+    y que me has humillado con razón.
+
+    Que tu misericordia me consuele,
+    de acuerdo con la promesa que me hiciste.
+
+    Todo subsiste hasta hoy conforme a tus decretos,
+    porque todas las cosas te están sometidas.
+
+    Yo soy tu servidor: instrúyeme,
+    y así conoceré tus prescripciones.
+
+    La explicación de tu palabra ilumina
+    y da inteligencia al ignorante.
+- tipo: Evangelio
+  cita: Lucas 10, 17-24
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Los setenta y dos volvieron y le dijeron llenos de gozo: «Señor, hasta los demonios se nos someten en tu Nombre». Él les dijo: «Yo veía a Satanás caer del cielo como un rayo. Les he dado poder de caminar sobre serpientes y escorpiones y para vencer todas las fuerzas del enemigo; y nada podrá dañarlos. No se alegren, sin embargo, de que los espíritus se les sometan; alégrense más bien de que sus nombres estén escritos en el cielo».
+
+    En aquel momento Jesús se estremeció de gozo, movido por el Espíritu Santo, y dijo: «Te alabo, Padre, Señor del cielo y de la tierra, por haber ocultado estas cosas a los sabios y a los prudentes y haberlas revelado a los pequeños. Sí, Padre, porque así lo has querido. Todo me ha sido dado por mi Padre, y nadie sabe quién es el Hijo, sino el Padre, como nadie sabe quién es el Padre, sino el Hijo y aquel a quien el Hijo se lo quiera revelar».
+
+    Después, volviéndose hacia sus discípulos, Jesús les dijo a ellos solos: «¡Felices los ojos que ven lo que ustedes ven! ¡Les aseguro que muchos profetas y reyes quisieron ver lo que ustedes ven y no lo vieron, oír lo que ustedes oyen y no lo oyeron!».
+  cierre: Palabra del Señor.

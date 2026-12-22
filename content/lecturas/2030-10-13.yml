@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-10-13'
+celebracion: XXVIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 7, 7-11
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    Por eso oré, y me fue dada la prudencia, supliqué, y descendió sobre mí el espíritu de la Sabiduría. La preferí a los cetros y a los tronos, y tuve por nada las riquezas en comparación con ella. No la igualé a la piedra más preciosa, porque todo el oro, comparado con ella, es un poco de arena; y la plata, a su lado, será considerada como barro. La amé más que a la salud y a la hermosura, y la quise más que a la luz del día, porque su resplandor no tiene ocaso.
+
+    Junto con ella me vinieron todos los bienes, y ella tenía en sus manos una riqueza incalculable.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 90
+  estrofas: |-
+    Enséñanos a calcular nuestros años,
+    para que nuestro corazón alcance la sabiduría.
+    ¡Vuélvete, Señor! ¿Hasta cuándo...?
+    Ten compasión de tus servidores.
+
+    Sácianos en seguida con tu amor,
+    y cantaremos felices toda nuestra vida.
+    Alégranos por los días en que nos afligiste,
+    por los años en que soportamos la desgracia.
+
+    Que tu obra se manifieste a tus servidores,
+    y que tu esplendor esté sobre tus hijos.
+    Que descienda hasta nosotros la bondad del Señor;
+    que el Señor, nuestro Dios, haga prosperar la obra de nuestras manos.
+- tipo: Segunda lectura
+  cita: Hebreos 4, 12-13
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Porque la Palabra de Dios es viva y eficaz, y más cortante que cualquier espada de doble filo: ella penetra hasta la raíz del alma y del espíritu, de las articulaciones y de la médula, y discierne los pensamientos y las intenciones del corazón. Ninguna cosa creada escapa a su vista, sino que todo está desnudo y descubierto a los ojos de aquel a quien debemos rendir cuentas.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 10, 17-30
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando se puso en camino, un hombre corrió hacia él y, arrodillándose, le preguntó: «Maestro bueno, ¿qué debo hacer para heredar la Vida eterna?». Jesús le dijo: «¿Por qué me llamas bueno? Sólo Dios es bueno. Tú conoces los mandamientos: No matarás, no cometerás adulterio, no robarás, no darás falso testimonio, no perjudicarás a nadie, honra a tu padre y a tu madre». El hombre le respondió: «Maestro, todo eso lo he cumplido desde mi juventud».
+
+    Jesús lo miró con amor y le dijo: «Sólo te falta una cosa: ve, vende lo que tienes y dalo a los pobres; así tendrás un tesoro en el cielo. Después, ven y sígueme». Él, al oír estas palabras, se entristeció y se fue apenado, porque poseía muchos bienes. Entonces Jesús, mirando alrededor, dijo a sus discípulos: «¡Qué difícil será para los ricos entrar en el Reino de Dios!». Los discípulos se sorprendieron por estas palabras, pero Jesús continuó diciendo: «Hijos míos, ¡qué difícil es entrar en el Reino de Dios!
+
+    Es más fácil que un camello pase por el ojo de una aguja, que un rico entre en el Reino de Dios». Los discípulos se asombraron aún más y se preguntaban unos a otros: «Entonces, ¿quién podrá salvarse?». Jesús, fijando en ellos su mirada, les dijo: «Para los hombres es imposible, pero no para Dios, porque para él todo es posible». Pedro le dijo: «Tú sabes que nosotros lo hemos dejado todo y te hemos seguido».
+
+    Jesús respondió: «Les aseguro que el que haya dejado casa, hermanos y hermanas, madre y padre, hijos o campos por mí y por la Buena Noticia, desde ahora, en este mundo, recibirá el ciento por uno en casas, hermanos y hermanas, madres, hijos, campos, en medio de las persecuciones; y en el mundo futuro recibirá la Vida eterna».
+  cierre: Palabra del Señor.

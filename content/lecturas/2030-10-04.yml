@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-10-04'
+celebracion: Viernes de la XXVI semana del Tiempo Ordinario
+santo: 'Memoria: San Francisco de Asís, religioso'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Job 38, 1. 12-21; 40, 3-5
+  presentacion: Lectura del libro de Job.
+  texto: |-
+    El Señor respondió a Job desde la tempestad, diciendo: ¿Has mandado una vez en tu vida a la mañana, le has indicado su puesto a la aurora, para que tome a la tierra por los bordes y sean sacudidos de ella los malvados? Ella adquiere forma como la arcilla bajo el sello y se tiñe lo mismo que un vestido: entonces, a los malvados se los priva de su luz y se quiebra el brazo que se alzaba.
+
+    ¿Has penetrado hasta las fuentes del mar y has caminado por el fondo del océano? ¿Se te han abierto las Puertas de la Muerte y has visto las Puertas de la Sombra? ¿Abarcas con tu inteligencia la extensión de la tierra? Indícalo, si es que sabes todo esto. ¿Por dónde se va adonde habita la luz y dónde está la morada de las tinieblas, para que puedas guiarla hasta su dominio y mostrarle el camino de su casa?
+
+    ¡Seguro que lo sabes, porque ya habías nacido y es muy grande el número de tus días! Y Job respondió al Señor: ¡Soy tan poca cosa! ¿Qué puedo responderte? Me taparé la boca con la mano. Hablé una vez, y no lo voy a repetir; hay una segunda vez, y ya no insistiré.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 139
+  estrofas: |-
+    Señor, tú me sondeas y me conoces,
+    tú sabes si me siento o me levanto;
+    de lejos percibes lo que pienso,
+    te das cuenta si camino o si descanso,
+    y todos mis pasos te son familiares.
+
+    ¿A dónde iré para estar lejos de tu espíritu?
+    ¿A dónde huiré de tu presencia?
+    Si subo al cielo, allí estás tú;
+    si me tiendo en el Abismo, estás presente.
+
+    Si tomara las alas de la aurora
+    y fuera a habitar en los confines del mar,
+    también allí me llevaría tu mano
+    y me sostendría tu derecha.
+
+    Tú creaste mis entrañas,
+    me plasmaste en el seno de mi madre:
+    te doy gracias porque fui formado
+    de manera tan admirable.
+- tipo: Evangelio
+  cita: Lucas 10, 13-16
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «¡Ay de ti, Corozaín! ¡Ay de ti, Betsaida! Porque si en Tiro y en Sidón se hubieran hecho los milagros realizados entre ustedes, hace tiempo que se habrían convertido, poniéndose cilicio y sentándose sobre ceniza. Por eso Tiro y Sidón, en el día del Juicio, serán tratadas menos rigurosamente que ustedes. Y tú, Cafarnaúm, ¿acaso crees que serás elevada hasta el cielo? No, serás precipitada hasta el infierno.
+
+    El que los escucha a ustedes, me escucha a mí; el que los rechaza a ustedes, me rechaza a mí; y el que me rechaza, rechaza a aquel que me envió».
+  cierre: Palabra del Señor.
