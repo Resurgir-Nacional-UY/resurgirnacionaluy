@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-11'
+celebracion: Sábado de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria: Santa Clara, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 6, 4-13
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Escucha, Israel: el Señor, nuestro Dios, es el único Señor. Amarás al Señor, tu Dios, con todo tu corazón, con toda tu alma y con todas tus fuerzas. Graba en tu corazón estas palabras que yo te dicto hoy. Incúlcalas a tus hijos, y háblales de ellas cuando estés en tu casa y cuando vayas de viaje, al acostarte y al levantarte. Atalas a tu mano como un signo, y que estén como una marca sobre tu frente.
+
+    Escríbelas en las puertas de tu casa y en sus postes. Cuando el Señor, tu Dios, te introduzca en la tierra que él te dará, porque así lo juró a tus padres, a Abraham, a Isaac y a Jacob en ciudades grandes y prósperas que tú no levantaste; en casas colmadas de toda clase de bienes, que tú no acumulaste; en pozos que tú no cavaste; en viñedos y olivares que tú no plantaste y cuando comas hasta saciarte, ten cuidado de no olvidar al Señor que te hizo salir de Egipto, de un lugar de esclavitud.
+
+    Teme al Señor tu Dios, sírvelo y jura por su Nombre.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 18
+  estrofas: |-
+    Yo te amo, Señor, mi fuerza,
+    Señor, mi Roca, mi fortaleza y mi libertador,
+    mi Dios, el peñasco en que me refugio,
+    mi escudo, mi fuerza salvadora, mi baluarte.
+
+    ¡Viva el Señor! ¡Bendita sea mi Roca!
+    ¡Glorificado sea el Dios de mi salvación!
+
+    Él concede grandes victorias a su rey
+    y trata con fidelidad a su Ungido,
+    a David y a su descendencia para siempre.
+- tipo: Evangelio
+  cita: Mateo 17, 14-20
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Cuando se reunieron con la multitud se le acercó un hombre y, cayendo de rodillas, le dijo: «Señor, ten piedad de mi hijo, que es epiléptico y está muy mal: frecuentemente cae en el fuego y también en el agua. Yo lo llevé a tus discípulos, pero no lo pudieron curar». Jesús respondió: «¡Generación incrédula y perversa! ¿Hasta cuándo estaré con ustedes? ¿Hasta cuándo tendré que soportarlos? Tráiganmelo aquí».
+
+    Jesús increpó al demonio, y este salió del niño, que desde aquel momento, quedó curado. Los discípulos se acercaron entonces a Jesús y le preguntaron en privado: «¿Por qué nosotros no pudimos expulsarlo?». «Porque ustedes tienen poca fe –les dijo–. Les aseguro que si tuvieran fe del tamaño de un grano de mostaza, dirían a esta montaña: “Trasládate de aquí a allá”, y la montaña se trasladaría; y nada sería imposible para ustedes».
+  cierre: Palabra del Señor.

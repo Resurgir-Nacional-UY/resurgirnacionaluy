@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-04'
+celebracion: Sábado de la XVII semana del Tiempo Ordinario
+santo: 'Memoria: San Juan María Vianney, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Levítico 25, 1. 8-17
+  presentacion: Lectura del libro del Levítico.
+  texto: |-
+    El Señor dijo a Moisés sobre la montaña del Sinaí: «Deberás contar siete semanas de años –siete veces siete años– de manera que el período de las siete semanas de años sume un total de cuarenta y nueve años. Entonces harás resonar un fuerte toque de trompeta: el día diez del séptimo mes –el día de la Expiación– ustedes harán sonar la trompeta en todo el país. Así santificarán el quincuagésimo año, y proclamarán una liberación para todos los habitantes del país. Este será para ustedes un jubileo: cada uno recobrará su propiedad y regresará a su familia.
+
+    Este quincuagésimo año será para ustedes un jubileo: no sembrarán ni segarán lo que vuelva a brotar de la última cosecha, ni vendimiarán la viña que haya quedado sin podar; porque es un jubileo, será sagrado para ustedes. Sólo podrán comer lo que el campo produzca por sí mismo. En este año jubilar cada uno de ustedes regresará a su propiedad. Cuando vendas o compres algo a tu compatriota, no se defrauden unos a otros.
+
+    Al comprar, tendrás en cuenta el número de años transcurridos desde el jubileo; y al vender, tu compatriota tendrá en cuenta el número de los años productivos: cuanto mayor sea el número de años, mayor será el precio que pagarás; y cuanto menor sea el número de años, menor será ese precio, porque lo que él te vende es un determinado número de cosechas. No se defrauden unos a otros, y teman a su Dios, porque yo soy el Señor, su Dios».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 67
+  estrofas: |-
+    Que Dios tenga piedad y nos bendiga,
+    haga brillar su rostro sobre nosotros,
+    para que en la tierra se reconozca su dominio,
+    y su victoria entre las naciones.
+
+    Que canten de alegría las naciones,
+    porque gobiernas a los pueblos con justicia
+    y guías a las naciones de la tierra.
+
+    La tierra ha dado su fruto:
+    el Señor, nuestro Dios, nos bendice.
+    Que Dios nos bendiga,
+    y lo teman todos los confines de la tierra.
+- tipo: Evangelio
+  cita: Mateo 14, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel tiempo, la fama de Jesús llegó a oídos del tetrarca Herodes, y él dijo a sus allegados: «Este es Juan el Bautista; ha resucitado de entre los muertos, y por eso se manifiestan en él poderes milagrosos». Herodes, en efecto, había hecho arrestar, encadenar y encarcelar a Juan, a causa de Herodías, la mujer de su hermano Felipe, porque Juan le decía: «No te es lícito tenerla».
+
+    Herodes quería matarlo, pero tenía miedo del pueblo, que consideraba a Juan un profeta. El día en que Herodes festejaba su cumpleaños, la hija de Herodías bailó en público, y le agradó tanto a Herodes que prometió bajo juramento darle lo que pidiera. Instigada por su madre, ella dijo: «Tráeme aquí sobre una bandeja la cabeza de Juan el Bautista». El rey se entristeció, pero a causa de su juramento y por los convidados, ordenó que se la dieran y mandó decapitar a Juan en la cárcel.
+
+    Su cabeza fue llevada sobre una bandeja y entregada a la joven, y esta la presentó a su madre. Los discípulos de Juan recogieron el cadáver, lo sepultaron y después fueron a informar a Jesús.
+  cierre: Palabra del Señor.

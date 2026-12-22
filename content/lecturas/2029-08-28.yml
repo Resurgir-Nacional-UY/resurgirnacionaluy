@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-28'
+celebracion: Martes de la XXI semana del Tiempo Ordinario
+santo: 'Memoria: San Agustín, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Tesalonicenses 2, 1-8
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Ustedes saben muy bien, hermanos, que la visita que les hicimos no fue inútil. Después de ser maltratados e insultados en Filipos, como ya saben, Dios nos dio la audacia necesaria para anunciarles su Buena Noticia en medio de un penoso combate. Nuestra predicación no se inspira en el error, ni en la impureza, ni en el engaño. Al contrario, Dios nos encontró dignos de confiarnos la Buena Noticia, y nosotros la predicamos, procurando agradar no a los hombres, sino a Dios, que examina nuestros corazones.
+
+    Ustedes saben –y Dios es testigo de ello– que nunca hemos tenido palabras de adulación, ni hemos buscado pretexto para ganar dinero. Tampoco hemos ambicionado el reconocimiento de los hombres, ni de ustedes ni de nadie, si bien, como Apóstoles de Cristo, teníamos el derecho de hacernos valer. Al contrario, fuimos tan condescendientes con ustedes, como una madre que alimenta y cuida a sus hijos.
+
+    Sentíamos por ustedes tanto afecto, que deseábamos entregarles, no solamente la Buena Noticia de Dios, sino también nuestra propia vida: tan queridos llegaron a sernos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 139
+  estrofas: |-
+    Señor, tú me sondeas y me conoces,
+    tú sabes si me siento o me levanto;
+    de lejos percibes lo que pienso,
+    te das cuenta si camino o si descanso,
+    y todos mis pasos te son familiares.
+
+    Antes que la palabra esté en mi lengua,
+    tú, Señor, la conoces plenamente;
+    me rodeas por detrás y por delante
+    y tienes puesta tu mano sobre mí;
+    una ciencia tan admirable me sobrepasa:
+    es tan alta que no puedo alcanzarla.
+- tipo: Evangelio
+  cita: Mateo 23, 23-26
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo: «¡Ay de ustedes, escribas y fariseos hipócritas, que pagan el diezmo de la menta, del hinojo y del comino, y descuidan lo esencial de la Ley: la justicia, la misericordia y la fidelidad! Hay que practicar esto, sin descuidar aquello. ¡Guías ciegos, que filtran el mosquito y se tragan el camello! ¡Ay de ustedes, escribas y fariseos hipócritas, que limpian por fuera la copa y el plato, mientras que por dentro están llenos de codicia y desenfreno!
+
+    ¡Fariseo ciego! Limpia primero la copa por dentro, y así también quedará limpia por fuera».
+  cierre: Palabra del Señor.

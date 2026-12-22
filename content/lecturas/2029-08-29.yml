@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-29'
+celebracion: Miércoles de la XXI semana del Tiempo Ordinario
+santo: 'Memoria: Martirio de San Juan Bautista'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 1, 17-19
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    El Señor dijo a Jeremías: «En cuanto a ti, cíñete la cintura, levántate y diles todo lo que yo te ordene. No te dejes intimidar por ellos, no sea que te intimide yo delante de ellos. Mira que hoy hago de ti una plaza fuerte, una columna de hierro, una muralla de bronce, frente a todo el país: frente a los reyes de Judá y a sus jefes, a sus sacerdotes y al pueblo del país. Ellos combatirán contra ti, pero no te derrotarán, porque yo estoy contigo para librarte –oráculo del Señor–».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 71
+  estrofas: |-
+    Yo me refugio en ti, Señor,
+    ¡que nunca tenga que avergonzarme!
+    Por tu justicia, líbrame y rescátame,
+    inclina tu oído hacia mí, y sálvame.
+
+    Sé para mí una roca protectora,
+    tú que decidiste venir siempre en mi ayuda,
+    porque tú eres mi Roca y mi fortaleza.
+    ¡Líbrame, Dios mío, de las manos del impío,
+
+    Porque tú, Señor, eres mi esperanza
+    y mi seguridad desde mi juventud.
+    En ti me apoyé desde las entrañas de mi madre;
+    desde el seno materno fuiste mi protector,
+
+    Mi boca anunciará incesantemente
+    tus actos de justicia y salvación,
+    Dios mío, tú me enseñaste desde mi juventud,
+    y hasta hoy he narrado tus maravillas.
+- tipo: Evangelio
+  cita: Marcos 6, 17-29
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Herodes, en efecto, había hecho arrestar y encarcelar a Juan a causa de Herodías, la mujer de su hermano Felipe, con la que se había casado. Porque Juan decía a Herodes: «No te es lícito tener a la mujer de tu hermano». Herodías odiaba a Juan e intentaba matarlo, pero no podía, porque Herodes lo respetaba, sabiendo que era un hombre justo y santo, y lo protegía. Un día se presentó la ocasión favorable. Herodes festejaba su cumpleaños, ofreciendo un banquete a sus dignatarios, a sus oficiales y a los notables de Galilea.
+
+    La hija de Herodías salió a bailar, y agradó tanto a Herodes y a sus convidados, que el rey dijo a la joven: «Pídeme lo que quieras y te lo daré». Y le aseguró bajo juramento: «Te daré cualquier cosa que me pidas, aunque sea la mitad de mi reino». Ella fue a preguntar a su madre: «¿Qué debo pedirle?». «La cabeza de Juan el Bautista», respondió esta. La joven volvió rápidamente adonde estaba el rey y le hizo este pedido: «Quiero que me traigas ahora mismo, sobre una bandeja, la cabeza de Juan el Bautista».
+
+    El rey se entristeció mucho, pero a causa de su juramento, y por los convidados, no quiso contrariarla. En seguida mandó a un guardia que trajera la cabeza de Juan. El guardia fue a la cárcel y le cortó la cabeza. Después la trajo sobre una bandeja, la entregó a la joven y esta se la dio a su madre. Cuando los discípulos de Juan lo supieron, fueron a recoger el cadáver y lo sepultaron.
+  cierre: Palabra del Señor.

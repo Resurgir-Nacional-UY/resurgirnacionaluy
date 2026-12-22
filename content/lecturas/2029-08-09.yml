@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-09'
+celebracion: Jueves de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Teresa Benedicta de la Cruz (Edith Stein), virgen y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Números 20, 1-13
+  presentacion: Lectura del libro de los Números.
+  texto: |-
+    En el primer mes, toda la comunidad de los israelitas llegó al desierto de Sin, y el pueblo se estableció en Cades. Allí murió y fue enterrada Miriam. Como la comunidad no tenía agua, se produjo un amotinamiento contra Moisés y Aarón. El pueblo promovió una querella contra Moisés diciendo: «¡Ojalá hubiéramos muerto cuando murieron nuestros hermanos delante del Señor! ¿Por qué trajeron a este desierto a la asamblea del Señor, para que muriéramos aquí, nosotros y nuestro ganado?
+
+    ¿Por qué nos hicieron salir de Egipto, para traernos a este lugar miserable, donde no hay sembrados, ni higueras, ni viñas, ni granados, y donde ni siquiera hay agua para beber?». Moisés y Aarón, apartándose de la asamblea, fueron a la entrada de la Carpa del Encuentro y cayeron con el rostro en tierra. Entonces se les apareció la gloria del Señor, y el Señor dijo a Moisés: «Toma el bastón y convoca a la comunidad, junto con tu hermano Aarón. Después, a la vista de todos, manden a la roca que dé sus aguas. Así harás para ellos agua de la roca y darás de beber a la comunidad y a su ganado».
+
+    Moisés tomó el bastón que estaba delante del Señor, como él se lo había mandado. Luego Moisés y Aarón reunieron a la asamblea frente a la roca, y Moisés les dijo: «¡Escuchen, rebeldes! ¿Podemos hacer que brote agua de esta roca para ustedes?». Y alzando su mano, golpeó la roca dos veces con el bastón. El agua brotó abundantemente, y bebieron la comunidad y el ganado. Pero el Señor dijo a Moisés y a Aarón: «Por no haber confiado lo bastante en mí para que yo manifestara mi santidad ante los israelitas, les aseguro que no llevarán a este pueblo hasta la tierra que les he dado».
+
+    Estas son las aguas de Meribá –que significa «Querella»– donde los israelitas promovieron una querella contra el Señor y con las que él manifestó su santidad.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 95
+  estrofas: |-
+    ¡Vengan, cantemos con júbilo al Señor,
+    aclamemos a la Roca que nos salva!
+    ¡Lleguemos hasta él dándole gracias,
+    aclamemos con música al Señor!
+
+    ¡Entren, inclinémonos para adorarlo!
+    ¡Doblemos la rodilla ante el Señor que nos creó!
+    Porque él es nuestro Dios,
+    y nosotros, el pueblo que él apacienta,
+    las ovejas conducidas por su mano.
+    Ojalá hoy escuchen la voz del Señor:
+
+    «No endurezcan su corazón como en Meribá,
+    como en el día de Masá, en el desierto,
+    cuando sus padres me tentaron y provocaron,
+    aunque habían visto mis obras».
+- tipo: Evangelio
+  cita: Mateo 16, 13-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al llegar a la región de Cesarea de Filipo, Jesús preguntó a sus discípulos: «¿Qué dice la gente sobre el Hijo del hombre? ¿Quién dicen que es?». Ellos le respondieron: «Unos dicen que es Juan el Bautista; otros Elías; y otros, Jeremías o alguno de los profetas». «Y ustedes –les preguntó– ¿quién dicen que soy?». Tomando la palabra, Simón Pedro respondió: «Tú eres el Mesías, el Hijo de Dios vivo».
+
+    Y Jesús le dijo: «Feliz de ti, Simón, hijo de Jonás, porque esto no te lo ha revelado ni la carne ni la sangre, sino mi Padre que está en el cielo. Y yo te digo: Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y el poder de la Muerte no prevalecerá contra ella. Yo te daré las llaves del Reino de los Cielos. Todo lo que ates en la tierra, quedará atado en el cielo, y todo lo que desates en la tierra, quedará desatado en el cielo».
+
+    Entonces ordenó severamente a sus discípulos que no dijeran a nadie que él era el Mesías. Desde aquel día, Jesús comenzó a anunciar a sus discípulos que debía ir a Jerusalén, y sufrir mucho de parte de los ancianos, de los sumos sacerdotes y de los escribas; que debía ser condenado a muerte y resucitar al tercer día. Pedro lo llevó aparte y comenzó a reprenderlo, diciendo: «Dios no lo permita, Señor, eso no sucederá».
+
+    Pero él, dándose vuelta, dijo a Pedro: «¡Retírate, ve detrás de mí, Satanás! Tú eres para mí un obstáculo, porque tus pensamientos no son los de Dios, sino los de los hombres».
+  cierre: Palabra del Señor.

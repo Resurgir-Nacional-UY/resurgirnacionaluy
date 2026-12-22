@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-19'
+celebracion: XX Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 56, 1. 6-7
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Así habla el Señor: Observen el derecho y practiquen la justicia, porque muy pronto llegará mi salvación y ya está por revelarse mi justicia. Y a los hijos de una tierra extranjera que se han unido al Señor para servirlo, para amar el nombre del Señor y para ser sus servidores, a todos los que observen el sábado sin profanarlo y se mantengan firmes en mi alianza, yo los conduciré hasta mi santa Montaña y los colmaré de alegría en mi Casa de oración; sus holocaustos y sus sacrificios serán aceptados sobre mi altar, porque mi Casa será llamada Casa de oración para todos los pueblos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 67
+  estrofas: |-
+    Que Dios tenga piedad y nos bendiga,
+    haga brillar su rostro sobre nosotros,
+    para que en la tierra se reconozca su dominio,
+    y su victoria entre las naciones.
+
+    Que canten de alegría las naciones,
+    porque gobiernas a los pueblos con justicia
+    y guías a las naciones de la tierra.
+
+    ¡Que los pueblos te den gracias, oh Dios,
+    que todos los pueblos te den gracias!
+    Que Dios nos bendiga,
+    y lo teman todos los confines de la tierra.
+- tipo: Segunda lectura
+  cita: Romanos 11, 13-15. 29-32
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    A ustedes, que son de origen pagano, les aseguro que en mi condición de Apóstol de los paganos, hago honor a mi ministerio provocando los celos de mis hermanos de raza, con la esperanza de salvar a algunos de ellos. Porque si la exclusión de Israel trajo consigo la reconciliación del mundo, su reintegración, ¿no será un retorno a la vida? Porque los dones y el llamado de Dios son irrevocables.
+
+    En efecto, ustedes antes desobedecieron a Dios, pero ahora, a causa de la desobediencia de ellos, han alcanzado misericordia. De la misma manera, ahora que ustedes han alcanzado misericordia, ellos se niegan a obedecer a Dios. Pero esto es para que ellos también alcancen misericordia. Porque Dios sometió a todos a la desobediencia, para tener misericordia de todos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 15, 21-28
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús partió de allí y se retiró al país de Tiro y de Sidón. Entonces una mujer cananea, que procedía de esa región, comenzó a gritar: «¡Señor, Hijo de David, ten piedad de mí! Mi hija está terriblemente atormentada por un demonio». Pero él no le respondió nada. Sus discípulos se acercaron y le pidieron: «Señor, atiéndela, porque nos persigue con sus gritos». Jesús respondió: «Yo he sido enviado solamente a las ovejas perdidas del pueblo de Israel».
+
+    Pero la mujer fue a postrarse ante él y le dijo: «¡Señor, socórreme!». Jesús le dijo: «No está bien tomar el pan de los hijos, para tirárselo a los cachorros». Ella respondió: «¡Y sin embargo, Señor, los cachorros comen las migas que caen de la mesa de sus dueños!». Entonces Jesús le dijo: «Mujer, ¡qué grande es tu fe! ¡Que se cumpla tu deseo!». Y en ese momento su hija quedó curada.
+  cierre: Palabra del Señor.

@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-03'
+celebracion: Viernes de la XVII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Levítico 23, 1. 4-11. 15-16. 27. 34b-37
+  presentacion: Lectura del libro del Levítico.
+  texto: |-
+    El Señor dijo a Moisés: «Las fiestas del Señor, las asambleas litúrgicas que ustedes convocarán a su debido tiempo, son las siguientes: En el primer mes, el día catorce, al ponerse el sol, se celebrará la Pascua del Señor, y el quince de ese mismo mes tendrá lugar la fiesta de los Acimos en honor del Señor. Durante siete días comerán panes sin levadura. El primer día tendrán una asamblea litúrgica y no harán ningún trabajo servil.
+
+    Durante siete días ofrecerán una ofrenda que se quema para el Señor. El séptimo día habrá una asamblea litúrgica y ustedes no harán ningún trabajo servil». El Señor dijo a Moisés: «Habla en estos términos a los israelitas: Cuando entren en la tierra que yo les doy y cuando recojan la cosecha, entregarán al sacerdote la primera gavilla. El día siguiente al sábado, él la ofrecerá al Señor con el gesto de presentación, para que les sea aceptada. También contarán siete semanas, a partir del día en que entreguen la gavilla ofrecida con el gesto de presentación, o sea a partir del día siguiente al sábado. Las semanas deberán ser completas.
+
+    Por eso tendrán que contar hasta el día siguiente al séptimo sábado: cincuenta días en total. Entonces ofrecerán al Señor una ofrenda de grano nuevo. Además, el décimo día de ese séptimo mes, será el día de la Expiación. Habrá una asamblea litúrgica, observarán el ayuno y presentarán una ofrenda que se quema para el Señor. El día quince de este séptimo mes se celebrará la fiesta de las Chozas en honor del Señor, durante siete días.
+
+    El primer día habrá una asamblea litúrgica, y ustedes no harán ningún trabajo servil. Durante siete días presentarán una ofrenda que se quema para el Señor. Al octavo día, celebrarán una asamblea litúrgica y presentarán una ofrenda que se quema para el Señor: es una asamblea solemne y ustedes no harán ningún trabajo. Estas son las fiestas del Señor, en las que ustedes convocarán las asambleas litúrgicas y presentarán ofrendas que se queman para el Señor –holocaustos, oblaciones, sacrificios y libaciones, según corresponda a cada día–».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 81
+  estrofas: |-
+    Entonen un canto, toquen el tambor,
+    y la cítara armoniosa, junto con el arpa.
+    Toquen la trompeta al salir la luna nueva,
+    y el día de luna llena, el día de nuestra fiesta.
+
+    Porque esta es una ley para Israel,
+    un precepto del Dios de Jacob:
+    él se la impuso como norma a José,
+    cuando salió de la tierra de Egipto.
+    Oigo una voz desconocida que dice:
+
+    «No tendrás ningún Dios extraño,
+    no adorarás a ningún dios extranjero:
+    yo, el Señor, soy tu Dios,
+    que te hice subir de la tierra de Egipto».
+- tipo: Evangelio
+  cita: Mateo 13, 54-58
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Y, al llegar a su pueblo, se puso a enseñar a la gente en la sinagoga, de tal manera que todos estaban maravillados. «¿De dónde le viene –decían– esta sabiduría y ese poder de hacer milagros? ¿No es este el hijo del carpintero? ¿Su madre no es la que llaman María? ¿Y no son hermanos suyos Santiago, José, Simón y Judas? ¿Y acaso no viven entre nosotros todas sus hermanas? ¿De dónde le vendrá todo esto?».
+
+    Y Jesús era para ellos un motivo de escándalo. Entonces les dijo: «Un profeta es despreciado solamente en su pueblo y en su familia». Y no hizo allí muchos milagros, a causa de la falta de fe de esa gente.
+  cierre: Palabra del Señor.

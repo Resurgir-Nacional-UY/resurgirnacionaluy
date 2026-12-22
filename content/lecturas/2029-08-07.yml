@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-07'
+celebracion: Martes de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Sixto II, papa, y compañeros, mártires, y San Cayetano, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Números 12, 1-13
+  presentacion: Lectura del libro de los Números.
+  texto: |-
+    Miriam y Aarón se pusieron a murmurar contra Moisés a causa de la mujer cusita con la que este se había casado. Moisés, en efecto, se había casado con una mujer de Cus. «¿Acaso el Señor ha hablado únicamente por medio de Moisés? –decían–. ¿No habló también por medio de nosotros?». Y el Señor oyó todo esto. Ahora bien, Moisés era un hombre muy humilde, más humilde que cualquier otro hombre sobre la tierra.
+
+    De pronto, el Señor dijo a Moisés, a Aarón y a Miriam: «Vayan los tres a la Carpa del Encuentro». Cuando salieron los tres, el Señor descendió en la columna de la nube y se detuvo a la entrada de la Carpa. Luego llamó a Aarón y a Miriam. Los dos se adelantaron, y el Señor les dijo: «Escuchen bien mis palabras: Cuando aparece entre ustedes un profeta, yo me revelo a él en una visión, le hablo en un sueño.
+
+    No sucede así con mi servidor Moisés: él es el hombre de confianza en toda mi casa. Yo hablo con él cara a cara, claramente, no con enigmas, y él contempla la figura del Señor. ¿Por qué entonces ustedes se han atrevido a hablar contra mi servidor Moisés?». Y lleno de indignación contra ellos, el Señor se alejó. Apenas la nube se retiró de encima de la Carpa, Miriam se cubrió de lepra, quedando blanca como la nieve. Cuando Aarón se volvió hacia ella y vio que estaba leprosa, dijo a Moisés: «Por favor, señor, no hagas pesar sobre nosotros el pecado que hemos cometido por necedad.
+
+    No permitas que ella sea como el aborto, que al salir del seno materno ya tiene consumida la mitad de su carne». Moisés invocó al Señor, diciendo: «¡Te ruego, Dios, que la cures!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Porque yo reconozco mis faltas
+    y mi pecado está siempre ante mí.
+    Contra ti, contra ti solo pequé.
+
+    E hice lo que es malo a tus ojos.
+    Por eso, será justa tu sentencia
+    y tu juicio será irreprochable;
+    yo soy culpable desde que nací;
+    pecador me concibió mi madre.
+
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+- tipo: Evangelio
+  cita: Mateo 14, 22-36
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En seguida, Jesús obligó a los discípulos que subieran a la barca y pasaran antes que él a la otra orilla, mientras él despedía a la multitud. Después, subió a la montaña para orar a solas. Y al atardecer, todavía estaba allí, solo. La barca ya estaba muy lejos de la costa, sacudida por las olas, porque tenían viento en contra. A la madrugada, Jesús fue hacia ellos, caminando sobre el mar.
+
+    Los discípulos, al verlo caminar sobre el mar, se asustaron. «Es un fantasma», dijeron, y llenos de temor se pusieron a gritar. Pero Jesús les dijo: «Tranquilícense, soy yo; no teman». Entonces Pedro le respondió: «Señor, si eres tú, mándame ir a tu encuentro sobre el agua». «Ven», le dijo Jesús. Y Pedro, bajando de la barca, comenzó a caminar sobre el agua en dirección a él. Pero, al ver la violencia del viento, tuvo miedo, y como empezaba a hundirse, gritó: «Señor, sálvame».
+
+    En seguida, Jesús le tendió la mano y lo sostuvo, mientras le decía: «Hombre de poca fe, ¿por qué dudaste?». En cuanto subieron a la barca, el viento se calmó. Los que estaban en ella se postraron ante él, diciendo: «Verdaderamente, tú eres el Hijo de Dios». Al llegar a la otra orilla, fueron a Genesaret. Cuando la gente del lugar lo reconoció, difundió la noticia por los alrededores, y le llevaban a todos los enfermos, rogándole que los dejara tocar tan sólo los flecos de su manto, y todos los que lo tocaron quedaron curados.
+  cierre: Palabra del Señor.
