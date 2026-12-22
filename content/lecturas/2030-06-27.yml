@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-06-27'
+celebracion: Jueves de la XII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Reyes 24, 8-17
+  presentacion: Lectura del segundo libro de los Reyes.
+  texto: |-
+    Joaquín tenía dieciocho años cuando comenzó a reinar, y reinó tres meses en Jerusalén. Su madre se llamaba Nejustá, hija de Elantán, y era de Jerusalén. Él hizo lo que es malo a los ojos del Señor, tal como lo había hecho su padre. En aquel tiempo, los servidores de Nabucodonosor, rey de Babilonia, subieron contra Jerusalén, y la ciudad quedó sitiada. Nabucodonosor, rey de Babilonia, llegó a la ciudad mientras sus servidores la sitiaban, y Joaquín, rey de Judá, se rindió al rey de Babilonia junto con su madre, sus servidores, sus príncipes y sus eunucos. El rey de Babilonia los tomó prisioneros en el año octavo de su reinado.
+
+    Luego retiró de allí todos los tesoros de la Casa del Señor y los tesoros de la casa del rey, y rompió todos los objetos que Salomón, rey de Judá, había hecho para la Casa del Señor, como lo había anunciado el Señor. Deportó a todo Jerusalén, a todos los jefes y a toda la gente rica –diez mil deportados– además de todos los herreros y cerrajeros: sólo quedó la gente más pobre del país.
+
+    Deportó a Joaquín a Babilonia; y también llevó deportados de Jerusalén a Babilonia a la madre y a las mujeres del rey, a sus eunucos y a los grandes del país. A todos los guerreros –en número de siete mil– a los herreros y cerrajeros –en número de mil– todos aptos para la guerra, el rey de Babilonia los llevó deportados a su país. El rey de Babilonia designó rey, en lugar de Joaquín, a su hijo Matanías, a quien le cambió el nombre por el de Sedecías.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 79
+  estrofas: |-
+    Oh Dios, los paganos invadieron tu herencia,
+    profanaron tu santo Templo,
+    hicieron de Jerusalén un montón de ruinas;
+    dieron los cadáveres de tus servidores
+    como pasto a las aves del cielo,
+    y la carne de tus amigos, a las fieras de la tierra.
+
+    Derramaron su sangre como agua
+    alrededor de Jerusalén
+    y nadie les daba sepultura.
+    Fuimos el escarnio de nuestros vecinos,
+    la irrisión y la burla de los que nos rodean.
+    ¿Hasta cuándo, Señor? ¿Estarás enojado para siempre?
+    ¿Arderán tus celos como un fuego?
+
+    No recuerdes para nuestro mal
+    las culpas de otros tiempos;
+    compadécete pronto de nosotros,
+    porque estamos totalmente abatidos.
+
+    Ayúdanos, Dios salvador nuestro,
+    por el honor de tu Nombre;
+    líbranos y perdona nuestros pecados,
+    a causa de tu Nombre.
+- tipo: Evangelio
+  cita: Mateo 7, 21-29
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    «No son los que me dicen: “Señor, Señor”, los que entrarán en el Reino de los Cielos, sino los que cumplen la voluntad de mi Padre que está en el cielo. Muchos me dirán en aquel día: «Señor, Señor, ¿acaso no profetizamos en tu Nombre? ¿No expulsamos a los demonios e hicimos muchos milagros en tu Nombre?». Entonces yo les manifestaré: «Jamás los conocí; apártense de mí, ustedes, los que hacen el mal».
+
+    Así, todo el que escucha las palabras que acabo de decir y las pone en práctica, puede compararse a un hombre sensato que edificó su casa sobre roca. Cayeron las lluvias, se precipitaron los torrentes, soplaron los vientos y sacudieron la casa; pero esta no se derrumbó porque estaba construida sobre roca. Al contrario, el que escucha mis palabras y no las practica, puede compararse a un hombre insensato, que edificó su casa sobre arena.
+
+    Cayeron las lluvias, se precipitaron los torrentes, soplaron los vientos y sacudieron la casa: esta se derrumbó, y su ruina fue grande». Cuando Jesús terminó de decir estas palabras, la multitud estaba asombrada de su enseñanza, porque él les enseñaba como quien tiene autoridad y no como sus escribas.
+  cierre: Palabra del Señor.

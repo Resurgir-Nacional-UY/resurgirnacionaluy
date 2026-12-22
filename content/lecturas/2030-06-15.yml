@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-06-15'
+celebracion: Sábado de la X semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 19, 19-21
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Elías partió de allí y encontró a Eliseo, hijo de Safat, que estaba arando. Delante de él había doce yuntas de bueyes, y él iba con la última. Elías pasó cerca de él y le echó encima su manto. Eliseo dejó sus bueyes, corrió detrás de Elías y dijo: «Déjame besar a mi padre y a mi madre; luego te seguiré». Elías le respondió: «Sí, puedes ir. ¿Qué hice yo para impedírtelo?» Eliseo dio media vuelta, tomó la yunta de bueyes y los inmoló. Luego, con los arneses de los bueyes, asó la carne y se la dio a su gente para que comieran. Después partió, fue detrás de Elías y se puso a su servicio.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    Protégeme, Dios mío,
+    porque me refugio en ti.
+    Yo digo al Señor:
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+
+    Bendeciré al Señor que me aconseja,
+    ¡hasta de noche me instruye mi conciencia!
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Por eso mi corazón se alegra,
+    se regocijan mis entrañas
+    y todo mi ser descansa seguro:
+    porque no me entregarás la Muerte
+    ni dejarás que tu amigo vea el sepulcro.
+- tipo: Evangelio
+  cita: Mateo 5, 33-37
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Ustedes han oído también que se dijo a los antepasados: «No jurarás falsamente, y cumplirás los juramentos hechos al Señor». Pero yo les digo que no juren de ningún modo: ni por el cielo, porque es el trono de Dios, ni por la tierra, porque es el estrado de sus pies; ni por Jerusalén, porque es la Ciudad del gran Rey. No jures tampoco por tu cabeza, porque no puedes convertir en blanco o negro uno solo de tus cabellos.
+
+    Cuando ustedes digan «sí», que sea sí, y cuando digan «no», que sea no. Todo lo que se dice de más, viene del Maligno.
+  cierre: Palabra del Señor.

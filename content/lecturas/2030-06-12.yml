@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-06-12'
+celebracion: Miércoles de la X semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 18, 20-39
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Ajab mandó buscar a todos los israelitas y reunió a los profetas sobre el monte Carmelo. Elías se acercó a todo el pueblo y dijo: «¿Hasta cuándo van a andar rengueando de las dos piernas? Si el Señor es Dios, síganlo; si es Baal, síganlo a él». Pero el pueblo no le respondió ni una palabra. Luego Elías dijo al pueblo: «Como profeta del Señor, he quedado yo solo, mientras que los profetas de Baal son cuatrocientos cincuenta.
+
+    Traigamos dos novillos; que ellos se elijan uno, que lo despedacen y lo pongan sobre la leña, pero sin prender fuego. Yo haré lo mismo con el otro novillo: lo pondré sobre la leña y tampoco prenderé fuego. Ustedes invocarán el nombre de su dios y yo invocaré el nombre del Señor: el dios que responda enviándome fuego, ese es Dios». Todo el pueblo respondió diciendo: «¡Está bien!».
+
+    Elías dijo a los profetas de Baal: «Elíjanse un novillo y prepárenlo ustedes primero, ya que son los más numerosos; luego invoquen el nombre de su dios, pero no prendan fuego». Ellos tomaron el novillo que se les había dado, lo prepararon e invocaron el nombre de Baal desde la mañana hasta el mediodía, diciendo: «¡Respóndenos, Baal!». Pero no se oyó ninguna voz ni nadie que respondiera. Mientras tanto, danzaban junto al altar que habían hecho.
+
+    Al mediodía, Elías empezó a burlarse de ellos, diciendo: «¡Griten bien fuerte, porque es un dios! Pero estará ocupado, o ausente, o se habrá ido de viaje. A lo mejor está dormido y se despierta». Ellos gritaron a voz en cuello y, según su costumbre, se hacían incisiones con cuchillos y punzones, hasta chorrear sangre. Y una vez pasado el mediodía, se entregaron al delirio profético hasta la hora en que se ofrece la oblación. Pero no se oyó ninguna voz, ni hubo nadie que respondiera o prestara atención.
+
+    Entonces Elías dijo a todo el pueblo: «¡Acérquense a mí!». Todo el pueblo se acercó a él, y él restauró el altar del Señor que había sido demolido: tomó doce piedras, conforme al número de los hijos de Jacob, a quien el Señor había dirigido su palabra, diciéndole: «Te llamarás Israel», y con esas piedras erigió un altar al nombre del Señor. Alrededor del altar hizo una zanja, como un surco para dos medidas de semilla.
+
+    Luego dispuso la leña, despedazó el novillo y lo colocó sobre la leña. Después dijo: «Llenen de agua cuatro cántaros y derrámenla sobre el holocausto y sobre la leña». Así lo hicieron. Él añadió: «Otra vez». Lo hicieron por segunda vez, y él insistió: «Una vez más». Lo hicieron por tercera vez. El agua corrió alrededor del altar, y hasta la zanja se llenó de agua. A la hora en que se ofrece la oblación, el profeta Elías se adelantó y dijo: «¡Señor, Dios de Abraham, de Isaac y de Israel! Que hoy se sepa que tú eres Dios en Israel, que yo soy tu servidor y que por orden tuya hice todas estas cosas.
+
+    Respóndeme, Señor, respóndeme, para que este pueblo reconozca que tú, Señor, eres Dios, y que eres tú el que les ha cambiado el corazón». Entonces cayó el fuego del Señor: Abrazó el holocausto, la leña, las piedras y la tierra, y secó el agua de la zanja. Al ver esto, todo el pueblo cayó con el rostro en tierra y dijo: «¡El Señor es Dios! ¡El Señor es Dios!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    Protégeme, Dios mío,
+    porque me refugio en ti.
+    Yo digo al Señor:
+
+    Multiplican sus ídolos y corren tras ellos,
+    pero yo no les ofreceré libaciones de sangre,
+    ni mis labios pronunciarán sus nombres.
+
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Me harás conocer el camino de la vida,
+    saciándome de gozo en tu presencia,
+    de felicidad eterna a tu derecha.
+- tipo: Evangelio
+  cita: Mateo 5, 17-19
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No piensen que vine para abolir la Ley o los Profetas: yo no he venido a abolir, sino a dar cumplimiento. Les aseguro que no desaparecerá ni una i ni una coma de la Ley, antes que desaparezcan el cielo y la tierra, hasta que todo se realice. El que no cumpla el más pequeño de estos mandamientos, y enseñe a los otros a hacer lo mismo, será considerado el menor en el Reino de los Cielos. En cambio, el que los cumpla y enseñe, será considerado grande en el Reino de los Cielos.
+  cierre: Palabra del Señor.
