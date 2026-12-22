@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-24'
+celebracion: Miércoles de la XVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 1, 1. 4-10
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Palabras de Jeremías, hijo de Jilquías, uno de los sacerdotes de Anatot, en territorio de Benjamín. La palabra del Señor llegó a mí en estos términos: «Antes de formarte en el vientre materno, yo te conocía; antes de que salieras del seno, yo te había consagrado, te había constituido profeta para las naciones». Yo respondí: «¡Ah, Señor! Mira que no sé hablar, porque soy demasiado joven».
+
+    El Señor me dijo: «No digas: “Soy demasiado joven”, porque tú irás adonde yo te envíe y dirás todo lo que yo te ordene. No temas delante de ellos, porque yo estoy contigo para librarte –oráculo del Señor–». El Señor extendió su mano, tocó mi boca y me dijo: «Yo pongo mis palabras en tu boca. Yo te establezco en este día sobre las naciones y sobre los reinos, para arrancar y derribar, para perder y demoler, para edificar y plantar».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 71
+  estrofas: |-
+    Yo me refugio en ti, Señor,
+    ¡que nunca tenga que avergonzarme!
+    Por tu justicia, líbrame y rescátame,
+    inclina tu oído hacia mí, y sálvame.
+
+    Sé para mí una roca protectora,
+    tú que decidiste venir siempre en mi ayuda,
+    porque tú eres mi Roca y mi fortaleza.
+    ¡Líbrame, Dios mío, de las manos del impío,
+
+    Porque tú, Señor, eres mi esperanza
+    y mi seguridad desde mi juventud.
+    En ti me apoyé desde las entrañas de mi madre;
+    desde el seno materno fuiste mi protector,
+
+    Mi boca anunciará incesantemente
+    tus actos de justicia y salvación,
+    Dios mío, tú me enseñaste desde mi juventud,
+    y hasta hoy he narrado tus maravillas.
+- tipo: Evangelio
+  cita: Mateo 13, 1-9
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Aquel día, Jesús salió de la casa y se sentó a orillas del mar. Una gran multitud se reunió junto a él, de manera que debió subir a una barca y sentarse en ella, mientras la multitud permanecía en la costa. Entonces él les habló extensamente por medio de parábolas. Les decía: «El sembrador salió a sembrar. Al esparcir las semillas, algunas cayeron al borde del camino y los pájaros las comieron.
+
+    Otras cayeron en terreno pedregoso, donde no había mucha tierra, y brotaron en seguida, porque la tierra era poco profunda; pero cuando salió el sol, se quemaron y, por falta de raíz, se secaron. Otras cayeron entre espinas, y estas, al crecer, las ahogaron. Otras cayeron en tierra buena y dieron fruto: unas cien, otras sesenta, otras treinta. ¡El que tenga oídos, que oiga!».
+  cierre: Palabra del Señor.

@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-13'
+celebracion: Sábado de la XIV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Enrique'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 6, 1-8
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    El año de la muerte del rey Ozías, yo vi al Señor sentado en un trono elevado y excelso, y las orlas de su manto llenaban el Templo. Unos serafines estaban de pie por encima de él. Cada uno tenía seis alas: con dos se cubrían el rostro, y con dos se cubrían los pies, y con dos volaban. Y uno gritaba hacia el otro: «¡Santo, santo, santo es el Señor de los ejércitos! Toda la tierra está llena de su gloria».
+
+    Los fundamentos de los umbrales temblaron al clamor de su voz, y la Casa se llenó de humo. Yo dije: «¡Ay de mí, estoy perdido! Porque soy un hombre de labios impuros, y habito en medio de un pueblo de labios impuros; ¡y mis ojos han visto al Rey, el Señor de los ejércitos!». Uno de los serafines voló hacia mí, llevando en su mano una brasa que había tomado con unas tenazas de encima del altar.
+
+    Él le hizo tocar mi boca, y dijo: «Mira: esto ha tocado tus labios; tu culpa ha sido borrada y tu pecado ha sido expiado». Yo oí la voz del Señor que decía: «¿A quién enviaré y quién irá por nosotros?». Yo respondí: «¡Aquí estoy: envíame!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 93
+  estrofas: |-
+    ¡Reina el Señor, revestido de majestad!
+    El Señor se ha revestido,
+
+    Se ha ceñido de poder.
+    El mundo está firmemente establecido:
+    ¡no se moverá jamás!
+    Tu trono está firme desde siempre,
+    tú existes desde la eternidad.
+
+    Tus testimonios, Señor, son dignos de fe,
+    la santidad embellece tu Casa
+    a lo largo de los tiempos.
+- tipo: Evangelio
+  cita: Mateo 10, 24-33
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    El discípulo no es más que el maestro ni el servidor más que su dueño. Al discípulo le basta ser como su maestro y al servidor como su dueño. Si al dueño de casa lo llamaron Belzebul, ¡cuánto más a los de su casa! No les teman. No hay nada oculto que no deba ser revelado, y nada secreto que no deba ser conocido. Lo que yo les digo en la oscuridad, repítanlo en pleno día; y lo que escuchen al oído, proclámenlo desde lo alto de las casas.
+
+    No teman a los que matan el cuerpo, pero no pueden matar el alma. Teman más bien a aquel que puede arrojar el alma y el cuerpo a la Gehena. ¿Acaso no se vende un par de pájaros por unas monedas? Sin embargo, ni uno solo de ellos cae en tierra, sin el consentimiento del Padre que está en el cielo. Ustedes tienen contados todos sus cabellos. No teman entonces, porque valen más que muchos pájaros.
+
+    Al que me reconozca abiertamente ante los hombres, yo lo reconoceré ante mi Padre que está en el cielo. Pero yo renegaré ante mi Padre que está en el cielo de aquel que reniegue de mí ante los hombres.
+  cierre: Palabra del Señor.

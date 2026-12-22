@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-16'
+celebracion: Martes de la XV semana del Tiempo Ordinario
+santo: 'Memoria libre: Nuestra Señora del Carmen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 7, 1-9
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    En tiempos de Ajaz, hijo de Jotam, hijo de Ozías, rey de Judá, Resín, rey de Aram, y Pécaj, hijo de Remalías, rey de Israel, subieron contra Jerusalén para atacarla, pero no la pudieron expugnar. Cuando se informó a la casa de David: «Aram está acampado en Efraím», se estremeció su corazón y el corazón de su pueblo, como se estremecen por el viento los árboles del bosque. El Señor dijo a Isaías: «Ve al encuentro de Ajaz, tú y tu hijo Sear Iasub, al extremo del canal del estanque superior, sobre la senda del campo del Tintorero.
+
+    Tú le dirás: Manténte alerta y no pierdas la calma; no temas, y que tu corazón no se intimide ante esos dos cabos de tizones humeantes, ante el furor de Resín de Aram y del hijo de Remalías. Porque Aram, Efraím y el hijo de Remalías se han confabulado contra ti, diciendo: «Subamos contra Judá, hagamos cundir el pánico, sometámosla y pongamos allí como rey al hijo de Tabel». Pero así habla el Señor: Eso no se realizará, eso no sucederá 8a Porque la cabeza de Aram es Damasco, y la cabeza de Damasco Resín; 9a la cabeza de Efraím es Samaría, y la cabeza de Samaría, el hijo de Remalías. _8b –Dentro de sesenta y cinco años, Efraím será destrozado, y no será más un pueblo–. _9b Si ustedes no creen, no subsistirán».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 48
+  estrofas: |-
+    El Señor es grande y digno de alabanza,
+    en la Ciudad de nuestro Dios.
+    Su Santa Montaña, la altura más hermosa,
+
+    Es la alegría de toda la tierra.
+    La Montaña de Sión, la Morada de Dios,
+    es la Ciudad del gran Rey:
+    Dios se manifestó como un baluarte
+    en medio de sus palacios.
+
+    Porque los reyes se aliaron
+    y avanzaron unidos contra ella;
+    pero apenas la vieron quedaron pasmados
+    y huyeron despavoridos.
+
+    Allí se apoderó de ellos el terror
+    y dolores como los del parto,
+    como cuando el viento del desierto
+    destroza las naves de Tarsis.
+- tipo: Evangelio
+  cita: Mateo 11, 20-24
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces Jesús comenzó a recriminar a aquellas ciudades donde había realizado más milagros, porque no se habían convertido. «¡Ay de ti, Corozaín! ¡Ay de ti, Betsaida! Porque si los milagros realizados entre ustedes se hubieran hecho en Tiro y en Sidón, hace tiempo que se habrían convertido, poniéndose cilicio y cubriéndose con ceniza. Yo les aseguro que, en el día del Juicio, Tiro y Sidón serán tratadas menos rigurosamente que ustedes.
+
+    Y tú, Cafarnaúm, ¿acaso crees que serás elevada hasta el cielo? No, serás precipitada hasta el infierno. Porque si los milagros realizados en ti se hubieran hecho en Sodoma, esa ciudad aún existiría. Yo les aseguro que, en el día del Juicio, la tierra de Sodoma será tratada menos rigurosamente que tú».
+  cierre: Palabra del Señor.

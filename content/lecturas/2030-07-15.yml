@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-15'
+celebracion: Lunes de la XV semana del Tiempo Ordinario
+santo: 'Memoria: San Buenaventura, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 1, 10-17
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Escuchen la palabra del Señor, jefes de Sodoma! ¡Presten atención a la instrucción de nuestro Dios, pueblo de Gomorra! ¿Qué me importa la multitud de sus sacrificios? –dice el Señor– Estoy harto de holocaustos de cameros y de la grasa de animales cebados; no quiero más sangre de toros, corderos y chivos. Cuando ustedes vienen a ver mi rostro, ¿quién les ha pedido que pisen mis atrios?
+
+    No me sigan trayendo vanas ofrendas; el incienso es para mí una abominación. Luna nueva, sábado, convocación a la asamblea... ¡no puedo aguantar la falsedad y la fiesta! Sus lunas nuevas y solemnidades las detesto con toda mi alma; se han vuelto para mí una carga que estoy cansado de soportar. Cuando extienden sus manos, yo cierro los ojos; por más que multipliquen las plegarias, yo no escucho: ¡las manos de ustedes están llenas de sangre!
+
+    ¡Lávense, purifíquense, aparten de mi vista la maldad de sus acciones! ¡Cesen de hacer el mal, aprendan a hacer el bien! ¡Busquen el derecho, socorran al oprimido, hagan justicia al huérfano, defiendan a la viuda!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+    Pero yo no necesito los novillos de tu casa
+    ni los cabritos de tus corrales.
+
+    ¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+
+    Haces esto, ¿y yo me voy a callar?
+    ¿Piensas acaso que soy como tú?
+    Te acusaré y te argüiré cara a cara.
+    El que ofrece sacrificios de alabanza
+    me honra de verdad;
+    y al que va por el buen camino
+    le haré gustar la salvación de Dios.
+- tipo: Evangelio
+  cita: Mateo 10, 34 – 11, 1
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    No piensen que he venido a traer la paz sobre la tierra. No vine a traer la paz, sino la espada. Porque he venido a enfrentar al hijo con su padre, a la hija con su madre y a la nuera con su suegra; y así, el hombre tendrá como enemigos a los de su propia casa. El que ama a su padre o a su madre más que a mí, no es digno de mí; y el que ama a su hijo o a su hija más que a mí, no es digno de mí.
+
+    El que no toma su cruz y me sigue, no es digno de mí. El que encuentre su vida, la perderá; y el que pierda su vida por mí, la encontrará. El que los recibe a ustedes, me recibe a mí; y el que me recibe, recibe a aquel que me envió. El que recibe a un profeta por ser profeta, tendrá la recompensa de un profeta; y el que recibe a un justo, tendrá la recompensa de un justo. Les aseguro que cualquiera que dé a beber, aunque sólo sea un vaso de agua fresca, a uno de estos pequeños por ser mi discípulo, no quedará sin recompensa.
+
+    Cuando Jesús terminó de dar estas instrucciones a sus doce discípulos, partió de allí, para enseñar y predicar en las ciudades de la región.
+  cierre: Palabra del Señor.

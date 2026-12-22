@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-28'
+celebracion: XVII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Reyes 4, 42-44
+  presentacion: Lectura del segundo libro de los Reyes.
+  texto: |-
+    Llegó un hombre de Baal Salisá, trayendo al hombre de Dios pan de los primeros frutos: veinte panes de cebada y grano recién cortado, en una alforja. Eliseo dijo: «Dáselo a la gente para que coman». Pero su servidor respondió: «¿Cómo voy a servir esto a cien personas?». «Dáselo a la gente para que coman –replicó él– porque así habla el Señor: “Comerán y sobrará”». El servidor se lo sirvió: todos comieron y sobró, conforme a la palabra del Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Los ojos de todos esperan en ti,
+    y tú les das la comida a su tiempo;
+    abres tu mano
+    y colmas de favores a todos los vivientes.
+
+    El Señor es justo en todos sus caminos
+    y bondadoso en todas sus acciones.
+    El Señor está cerca de aquellos que lo invocan,
+    de aquellos que lo invocan de verdad.
+- tipo: Segunda lectura
+  cita: Efesios 4, 1-6
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Yo, que estoy preso por el Señor, los exhorto a comportarse de una manera digna de la vocación que han recibido. Con mucha humildad, mansedumbre y paciencia, sopórtense mutuamente por amor. Traten de conservar la unidad del Espíritu mediante el vínculo de la paz. Hay un solo Cuerpo y un solo Espíritu, así como hay una misma esperanza, a la que ustedes han sido llamados, de acuerdo con la vocación recibida; hay un solo Señor, una sola fe, un solo bautismo. Hay un solo Dios y Padre de todos, que está sobre todos, lo penetra todo y está en todos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 6, 1-15
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Después de esto, Jesús atravesó el mar de Galilea, llamado Tiberíades. Lo seguía una gran multitud, al ver los signos que hacía curando a los enfermos. Jesús subió a la montaña y se sentó allí con sus discípulos. Se acercaba la Pascua, la fiesta de los judíos. Al levantar los ojos, Jesús vio que una gran multitud acudía a él y dijo a Felipe: «¿Dónde compraremos pan para darles de comer?».
+
+    Él decía esto para ponerlo a prueba, porque sabía bien lo que iba a hacer. Felipe le respondió: «Doscientos denarios no bastarían para que cada uno pudiera comer un pedazo de pan». Uno de sus discípulos, Andrés, el hermano de Simón Pedro, le dijo: «Aquí hay un niño que tiene cinco panes de cebada y dos pescados, pero ¿qué es esto para tanta gente?». Jesús le respondió: «Háganlos sentar». Había mucho pasto en ese lugar. Todos se sentaron y eran unos cinco mil hombres.
+
+    Jesús tomó los panes, dio gracias y los distribuyó a los que estaban sentados. Lo mismo hizo con los pescados, dándoles todo lo que quisieron. Cuando todos quedaron satisfechos, Jesús dijo a sus discípulos: «Recojan los pedazos que sobran, para que no se pierda nada». Los recogieron y llenaron doce canastas con los pedazos que sobraron de los cinco panes de cebada. Al ver el signo que Jesús acababa de hacer, la gente decía: «Este es, verdaderamente, el Profeta que debe venir al mundo».
+
+    Jesús, sabiendo que querían apoderarse de él para hacerlo rey, se retiró otra vez solo a la montaña.
+  cierre: Palabra del Señor.

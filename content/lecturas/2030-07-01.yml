@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-01'
+celebracion: Lunes de la XIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Amós 2, 6-10. 13-16
+  presentacion: Lectura de la profecía de Amós.
+  texto: |-
+    Así habla el Señor: Por tres crímenes de Israel, y por cuatro, no revocaré mi sentencia. Porque ellos venden al justo por dinero y al pobre por un par de sandalias; pisotean sobre el polvo de la tierra la cabeza de los débiles y desvían el camino de los humildes; el hijo y el padre tienen relaciones con la misma joven, profanando así mi santo Nombre; se tienden sobre ropas tomadas en prenda, al lado de cualquier altar, y beben en la Casa de su Dios el vino confiscado injustamente...
+
+    ¡Y pensar que yo destruí ante ellos al amorreo, cuya altura era igual a la de los cedros y que era fuerte como las encinas: arranqué su fruto por arriba y sus raíces por debajo! Y a ustedes, los hice subir del país de Egipto y los conduje cuarenta años por el desierto, para que tomaran en posesión el país del amorreo. Por eso, yo los voy a aplastar, como aplasta un carro cargado de gavillas.
+
+    El hombre veloz no tendrá escapatoria, el fuerte no podrá valerse de su fuerza ni el valiente salvará su vida; el arquero no resistirá, el de piernas ágiles no escapará, el jinete no salvará su vida, y el más valeroso entre los valientes huirá desnudo aquel día –oráculo del Señor–.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    «¿Cómo te atreves a pregonar mis mandamientos
+    y a mencionar mi alianza con tu boca,
+    tú, que aborreces toda enseñanza
+    y te despreocupas de mis palabras?
+
+    Si ves a un ladrón, tratas de emularlo;
+    haces causa común con los adúlteros;
+    hablas mal sin ningún reparo
+    y tramas engaños con tu lengua.
+
+    Te sientas a conversar contra tu hermano,
+    deshonras al hijo de tu propia madre.
+    Haces esto, ¿y yo me voy a callar?
+    ¿Piensas acaso que soy como tú?
+    Te acusaré y te argüiré cara a cara.
+
+    Entiendan bien esto, los que olvidan a Dios,
+    no sea que yo los destruya sin remedio.
+    El que ofrece sacrificios de alabanza
+    me honra de verdad;
+    y al que va por el buen camino
+    le haré gustar la salvación de Dios».
+- tipo: Evangelio
+  cita: Mateo 8, 18-22
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al verse rodeado de tanta gente, Jesús mandó a sus discípulos que cruzaran a la otra orilla. Entonces se aproximó un escriba y le dijo: «Maestro, te seguiré adonde vayas». Jesús le respondió: «Los zorros tienen sus cuevas y las aves del cielo sus nidos; pero el Hijo del hombre no tiene dónde reclinar la cabeza». Otro de sus discípulos le dijo: «Señor, permíteme que vaya antes a enterrar a mi padre».
+
+    Pero Jesús le respondió: «Sígueme, y deja que los muertos entierren a sus muertos».
+  cierre: Palabra del Señor.

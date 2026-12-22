@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-23'
+celebracion: Martes de la XVI semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Brígida, religiosa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Miqueas 7, 14-15. 18-20
+  presentacion: Lectura de la profecía de Miqueas.
+  texto: |-
+    Apacienta con tu cayado a tu pueblo, al rebaño de tu herencia, al que vive solitario en un bosque, en medio de un vergel. ¡Que sean apacentados en Basán y en Galaad, como en los tiempos antiguos! Como en los días en que salías de Egipto, muéstranos tus maravillas. ¿Qué dios es como tú, que perdonas la falta y pasas por alto la rebeldía del resto de tu herencia? Él no mantiene su ira para siempre, porque ama la fidelidad.
+
+    Él volverá a compadecerse de nosotros y pisoteará nuestras faltas. Tú arrojarás en lo más profundo del mar todos nuestros pecados. Manifestarás tu lealtad a Jacob y tu fidelidad a Abraham, como juraste a nuestros padres desde los tiempos remotos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 85
+  estrofas: |-
+    Fuiste propicio, Señor, con tu tierra,
+    cambiaste la suerte de Jacob;
+    perdonaste la culpa de tu pueblo,
+    lo absolviste de todos sus pecados;
+    reprimiste toda tu indignación
+    y aplacaste el ardor de tu enojo.
+
+    ¡Restáuranos, Dios, salvador nuestro;
+    olvida tu aversión hacia nosotros!
+    ¿Vas a estar enojado para siempre?
+    ¿Mantendrás tu ira eternamente?
+
+    ¿No volverás a darnos la vida,
+    para que tu pueblo se alegre en ti?
+    ¡Manifiéstanos, Señor, tu misericordia
+    y danos tu salvación!
+- tipo: Evangelio
+  cita: Mateo 12, 46-50
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Todavía estaba hablando a la multitud, cuando su madre y sus hermanos, que estaban afuera, trataban de hablar con él. Alguien le dijo: «Tu madre y tus hermanos están ahí afuera y quieren hablarte». Jesús le respondió: «¿Quién es mi madre y quiénes son mis hermanos?». Y señalando con la mano a sus discípulos, agregó: «Estos son mi madre y mis hermanos. Porque todo el que hace la voluntad de mi Padre que está en el cielo, ese es mi hermano, mi hermana y mi madre».
+  cierre: Palabra del Señor.

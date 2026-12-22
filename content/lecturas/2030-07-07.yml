@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-07'
+celebracion: XIV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 2, 2-5
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Cuando me habló, un espíritu entró en mí y me hizo permanecer de pie, y yo escuché al que me hablaba. Él me dijo: «Hijo de hombre, yo te envío a los israelitas, a un pueblo de rebeldes que se han rebelado contra mí; ellos y sus padres se han sublevado contra mí hasta el día de hoy. Son hombres obstinados y de corazón endurecido aquellos a los que yo te envío, para que les digas: “Así habla el Señor”».
+
+    Y sea que escuchen o se nieguen a hacerlo –porque son un pueblo rebelde– sabrán que hay un profeta en medio de ellos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 123
+  estrofas: |-
+    Levanto mis ojos hacia ti,
+    que habitas en el cielo.
+    Como los ojos de los servidores
+    están fijos en las manos de su señor,
+
+    y los ojos de la servidora
+    en las manos de su dueña:
+    así miran nuestros ojos al Señor, nuestro Dios,
+    hasta que se apiade de nosotros.
+
+    ¡Ten piedad, Señor,
+    ten piedad de nosotros,
+    porque estamos hartos de desprecios!
+    Nuestra alma está saturada
+    de la burla de los arrogantes,
+    del desprecio de los orgullosos.
+- tipo: Segunda lectura
+  cita: 2 Corintios 12, 7-10
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Y para que la grandeza de las revelaciones no me envanezca, tengo una espina clavada en mi carne, un ángel de Satanás que me hiere. Tres veces pedí al Señor que me librara, pero él me respondió: «Te basta mi gracia, porque mi poder triunfa en la debilidad». Más bien, me gloriaré de todo corazón en mi debilidad, para que resida en mí el poder de Cristo. Por eso, me complazco en mis debilidades, en los oprobios, en las privaciones, en las persecuciones y en las angustias soportadas por amor de Cristo; porque cuando soy débil, entonces soy fuerte.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 6, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús salió de allí y se dirigió a su pueblo, seguido de sus discípulos. Cuando llegó el sábado, comenzó a enseñar en la sinagoga, y la multitud que lo escuchaba estaba asombrada y decía: «¿De dónde saca todo esto? ¿Qué sabiduría es esa que le ha sido dada y esos grandes milagros que se realizan por sus manos? ¿No es acaso el carpintero, el hijo de María, hermano de Santiago, de José, de Judas y de Simón? ¿Y sus hermanos no viven aquí entre nosotros?». Y Jesús era para ellos un motivo de escándalo.
+
+    Por eso les dijo: «Un profeta es despreciado solamente en su pueblo, en su familia y en su casa». Y no pudo hacer allí ningún milagro, fuera de curar a unos pocos enfermos, imponiéndoles las manos. Y él se asombraba de su falta de fe. Jesús recorría las poblaciones de los alrededores, enseñando a la gente.
+  cierre: Palabra del Señor.

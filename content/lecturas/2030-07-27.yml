@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-27'
+celebracion: Sábado de la XVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 7, 1-11
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Palabra que llegó a Jeremías de parte del Señor, en estos términos: Párate a la puerta de la Casa del Señor, y proclama allí esta palabra. Tú dirás: Escuchen la palabra del Señor, todos ustedes, hombres de Judá que entran por estas puertas para postrarse delante del Señor. Así habla el Señor de los ejércitos, el Dios de Israel: Enmienden su conducta y sus acciones, y yo haré que ustedes habiten en este lugar.
+
+    No se fíen de estas palabras ilusorias: «¡Aquí está el Templo del Señor, el Templo del Señor, el Templo del Señor!». Pero si ustedes enmiendan realmente su conducta y sus acciones, si de veras se hacen justicia unos a otros, si no oprimen al extranjero, al huérfano y a la viuda, si no derraman en este lugar sangre inocente, si no van detrás de otros dioses para desgracia de ustedes mismos, entonces yo haré que ustedes habiten en este lugar, en el país que he dado a sus padres desde siempre y para siempre.
+
+    ¡Pero ustedes se fían de palabras ilusorias, que no sirven para nada! ¡Robar, matar, cometer adulterio, jurar en falso, quemar incienso a Baal, ir detrás de otros dioses que ustedes no conocían! Y después vienen a presentarse delante de mí en esta Casa que es llamada con mi Nombre, y dicen: «¡Estamos salvados!», a fin de seguir cometiendo todas estas abominaciones. ¿Piensan acaso que es una cueva de ladrones esta Casa que es llamada con mi Nombre? Pero yo también veo claro –oráculo del Señor–.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 84
+  estrofas: |-
+    Mi alma se consume de deseos
+    por los atrios del Señor;
+    mi corazón y mi carne claman ansiosos
+    por el Dios viviente.
+
+    Hasta el gorrión encontró una casa,
+    y la golondrina tiene un nido
+    donde poner sus pichones,
+    junto a tus altares, Señor del universo,
+    mi Rey y mi Dios.
+
+    ¡Felices los que habitan en tu Casa
+    y te alaban sin cesar!
+    ¡Felices los que encuentran su fuerza en ti!
+    Ellos avanzan con vigor siempre creciente.
+
+    Vale más un día en tus atrios
+    que mil en otra parte;
+    yo prefiero el umbral de la Casa de mi Dios
+    antes que vivir entre malvados.
+- tipo: Evangelio
+  cita: Mateo 13, 24-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Y les propuso otra parábola: «El Reino de los Cielos se parece a un hombre que sembró buena semilla en su campo; pero mientras todos dormían vino su enemigo, sembró cizaña en medio del trigo y se fue. Cuando creció el trigo y aparecieron las espigas, también apareció la cizaña. Los peones fueron a ver entonces al propietario y le dijeron: “Señor, ¿no habías sembrado buena semilla en tu campo? ¿Cómo es que ahora hay cizaña en él?”.
+
+    Él les respondió: “Esto lo ha hecho algún enemigo”. Los peones replicaron: “¿Quieres que vayamos a arrancarla?”. “No –les dijo el dueño– porque al arrancar la cizaña, corren el peligro de arrancar también el trigo. Dejen que crezcan juntos hasta la cosecha, y entonces diré a los cosechadores: ‘Arranquen primero la cizaña y átenla en manojos para quemarla, y luego recojan el trigo en mi granero’”».
+  cierre: Palabra del Señor.
