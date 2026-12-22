@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-04-01'
+celebracion: Solemnidad de la Resurrección del Señor, Domingo de Pascua
+santo: Misa del día
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 10, 34a. 37-43
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Entonces Pedro, tomando la palabra, dijo: «Ustedes ya saben qué ha ocurrido en toda Judea, comenzando por Galilea, después del bautismo que predicaba Juan: cómo Dios ungió a Jesús de Nazaret con el Espíritu Santo, llenándolo de poder. Él pasó haciendo el bien y curando a todos los que habían caído en poder del demonio, porque Dios estaba con él. Nosotros somos testigos de todo lo que hizo en el país de los judíos y en Jerusalén. Y ellos mataron, suspendiéndolo de un patíbulo.
+
+    Pero Dios lo resucitó al tercer día y le concedió que se manifestara, no a todo el pueblo, sino a testigos elegidos de antemano por Dios: a nosotros, que comimos y bebimos con él, después de su resurrección. Y nos envió a predicar al pueblo, y atestiguar que él fue constituido por Dios Juez de vivos y muertos. Todos los profetas dan testimonio de él, declarando que los que creen en él reciben el perdón de los pecados, en virtud de su Nombre».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 118
+  estrofas: |-
+    ¡Den gracias al Señor, porque es bueno,
+    porque es eterno su amor!
+    Que lo diga el pueblo de Israel:
+    ¡es eterno su amor!
+
+    La mano del Señor es sublime,
+    la mano del Señor hace proezas.
+    No, no moriré: viviré
+    para publicar lo que hizo el Señor.
+
+    La piedra que desecharon los constructores
+    es ahora la piedra angular.
+    Esto ha sido hecho por el Señor
+    y es admirable a nuestros ojos.
+- tipo: Segunda lectura
+  cita: Colosenses 3, 1-4
+  presentacion: Lectura de la carta del apóstol san Pablo a los Colosenses.
+  texto: |-
+    Ya que ustedes han resucitado con Cristo, busquen los bienes del cielo donde Cristo está sentado a la derecha de Dios. Tengan el pensamiento puesto en las cosas celestiales y no en las de la tierra. Porque ustedes están muertos, y su vida está desde ahora oculta con Cristo en Dios. Cuando se manifieste Cristo, que es nuestra vida, entonces ustedes también aparecerán con él, llenos de gloria.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 20, 1-9
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    El primer día de la semana, de madrugada, cuando todavía estaba oscuro, María Magdalena fue al sepulcro y vio que la piedra había sido sacada. El primer día de la semana, María Magdalena corrió al encuentro de Simón Pedro y del otro discípulo al que Jesús amaba, y les dijo: «Se han llevado del sepulcro al Señor y no sabemos dónde lo han puesto». Pedro y el otro discípulo salieron y fueron al sepulcro. Corrían los dos juntos, pero el otro discípulo corrió más rápidamente que Pedro y llegó antes.
+
+    Asomándose al sepulcro, vio las vendas en el suelo, aunque no entró. Después llegó Simón Pedro, que lo seguía, y entró en el sepulcro; vio las vendas en el suelo, y también el sudario que había cubierto su cabeza; este no estaba con las vendas, sino enrollado en un lugar aparte. Luego entró el otro discípulo, que había llegado antes al sepulcro: él también vio y creyó. Todavía no habían comprendido que, según la Escritura, él debía resucitar de entre los muertos.
+  cierre: Palabra del Señor.

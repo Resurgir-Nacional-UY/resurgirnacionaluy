@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-04-19'
+celebracion: Jueves de la III semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 8, 26-40
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    El Ángel del Señor dijo a Felipe: «Levántate y ve hacia el sur, por el camino que baja de Jerusalén a Gaza: es un camino desierto». Él se levantó y partió. Un eunuco etíope, ministro del tesoro y alto funcionario de Candace, la reina de Etiopía, había ido en peregrinación a Jerusalén y se volvía, sentado en su carruaje, leyendo al profeta Isaías. El Espíritu Santo dijo a Felipe: «Acércate y camina junto a su carro».
+
+    Felipe se acercó y, al oír que leía al profeta Isaías, le preguntó: «¿Comprendes lo que estás leyendo?». Él respondió: «¿Cómo lo puedo entender, si nadie me lo explica?». Entonces le pidió a Felipe que subiera y se sentara junto a él. El pasaje de la Escritura que estaba leyendo era el siguiente: «Como oveja fue llevado al matadero; y como cordero que no se queja ante el que lo esquila, así él no abrió la boca.
+
+    En su humillación, le fue negada la justicia. ¿Quién podrá hablar de su descendencia, ya que su vida es arrancada de la tierra?». El etíope preguntó a Felipe: «Dime, por favor, ¿de quién dice esto el Profeta? ¿De sí mismo o de algún otro?». Entonces Felipe tomó la palabra y, comenzando por este texto de la Escritura, le anunció la Buena Noticia de Jesús. Siguiendo su camino, llegaron a un lugar donde había agua, y el etíope dijo: «Aquí hay agua, ¿qué me impide ser bautizado?».
+
+    [Felipe dijo: «Si crees de todo corazón, es posible». «Creo –afirmó– que Jesucristo es el Hijo de Dios».] Y ordenó que detuvieran el carro; ambos descendieron hasta el agua, y Felipe lo bautizó. Cuando salieron del agua, el Espíritu del Señor arrebató a Felipe, y el etíope no lo vio más, pero seguía gozoso su camino. Felipe se encontró en Azoto, y en todas las ciudades por donde pasaba iba anunciando la Buena Noticia, hasta que llegó a Cesarea.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 66
+  estrofas: |-
+    Bendigan, pueblos, a nuestro Dios,
+    hagan oír bien alto su alabanza:
+    él nos concedió la vida
+    y no dejó que vacilaran nuestros pies.
+
+    Los que temen a Dios, vengan a escuchar,
+    yo les contaré lo que hizo por mí:
+    apenas mi boca clamó hacia él,
+    mi lengua comenzó a alabarlo.
+
+    Bendito sea Dios,
+    que no rechazó mi oración
+    ni apartó de mí su misericordia.
+- tipo: Evangelio
+  cita: Juan 6, 44-51
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Nadie puede venir a mí, si no lo atrae el Padre que me envió; y yo lo resucitaré en el último día. Está escrito en el libro de los Profetas: “Todos serán instruidos por Dios”. Todo el que oyó al Padre y recibe su enseñanza, viene a mí. Nadie ha visto nunca al Padre, sino el que viene de Dios: sólo él ha visto al Padre. Les aseguro que el que cree, tiene Vida eterna. Yo soy el pan de Vida.
+
+    Sus padres, en el desierto, comieron el maná y murieron. Pero este es el pan que desciende del cielo, para que aquel que lo coma no muera. Yo soy el pan vivo bajado del cielo. El que coma de este pan vivirá eternamente, y el pan que yo daré es mi carne para la Vida del mundo».
+  cierre: Palabra del Señor.
