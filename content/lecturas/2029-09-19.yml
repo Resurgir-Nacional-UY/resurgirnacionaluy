@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-19'
+celebracion: Miércoles de la XXIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Timoteo 3, 14-16
+  presentacion: Lectura de la primera carta del apóstol san Pablo a Timoteo.
+  texto: |-
+    Aunque espero ir a verte pronto, te escribo estas cosas por si me atraso. Así sabrás cómo comportarte en la casa de Dios, es decir, en la Iglesia del Dios viviente, columna y fundamento de la verdad. En efecto, es realmente grande el misterio que veneramos: Él se manifestó en la carne, fue justificado en el Espíritu, contemplado por los ángeles, proclamado a los paganos, creído en el mundo y elevado a la gloria.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 111
+  estrofas: |-
+    Doy gracias al Señor de todo corazón,
+    en la reunión y en la asamblea de los justos.
+    Grandes son las obras del Señor:
+    los que las aman desean comprenderlas.
+
+    Su obra es esplendor y majestad,
+    su justicia permanece para siempre.
+    Él hizo portentos memorables,
+    el Señor es bondadoso y compasivo.
+
+    Proveyó de alimento a sus fieles
+    y se acuerda eternamente de su alianza.
+    Manifestó a su pueblo el poder de sus obras,
+    dándole la herencia de las naciones.
+- tipo: Evangelio
+  cita: Lucas 7, 31-35
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «¿Con quién puedo comparar a los hombres de esta generación? ¿A quién se parecen? Se parecen a esos muchachos que están sentados en la plaza y se dicen entre ellos:“¡Les tocamos la flauta, y ustedes no bailaron! ¡Entonamos cantos fúnebres, y no lloraron!”. Porque llegó Juan el Bautista, que no come pan ni bebe vino, y ustedes dicen: “¡Ha perdido la cabeza!”. Llegó el Hijo del hombre, que come y bebe, y dicen: “¡Es un glotón y un borracho, amigo de publicanos y pecadores!”.
+
+    Pero la Sabiduría ha sido reconocida como justa por todos sus hijos».
+  cierre: Palabra del Señor.

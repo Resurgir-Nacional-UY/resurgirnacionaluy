@@ -1,0 +1,38 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-21'
+celebracion: Fiesta de San Mateo, apóstol y evangelista
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Efesios 4, 1-7. 11-13
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Yo, que estoy preso por el Señor, los exhorto a comportarse de una manera digna de la vocación que han recibido. Con mucha humildad, mansedumbre y paciencia, sopórtense mutuamente por amor. Traten de conservar la unidad del Espíritu mediante el vínculo de la paz. Hay un solo Cuerpo y un solo Espíritu, así como hay una misma esperanza, a la que ustedes han sido llamados, de acuerdo con la vocación recibida; hay un solo Señor, una sola fe, un solo bautismo. Hay un solo Dios y Padre de todos, que está sobre todos, lo penetra todo y está en todos. Sin embargo, cada uno de nosotros ha recibido su propio don, en la medida que Cristo los ha distribuido. Él comunicó a unos el don de ser apóstoles, a otros profetas, a otros predicadores del Evangelio, a otros pastores o maestros. Así organizó a los santos para la obra del ministerio, en orden a la edificación del Cuerpo de Cristo, hasta que todos lleguemos a la unidad de la fe y del conocimiento del Hijo de Dios, al estado de hombre perfecto y a la madurez que corresponde a la plenitud de Cristo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    El cielo proclama la gloria de Dios
+    y el firmamento anuncia la obra de sus manos;
+    un día transmite al otro este mensaje
+    y las noches se van dando la noticia.
+
+    Sin hablar, sin pronunciar palabras,
+    sin que se escuche su voz,
+    resuena su eco por toda la tierra
+    y su lenguaje, hasta los confines del mundo.
+- tipo: Evangelio
+  cita: Mateo 9, 9-13
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al irse de allí, Jesús vio a un hombre llamado Mateo, que estaba sentado a la mesa de recaudación de impuestos, y le dijo: «Sígueme». Él se levantó y lo siguió. Mientras Jesús estaba comiendo en la casa, acudieron muchos publicanos y pecadores, y se sentaron a comer con él y sus discípulos. Al ver esto, los fariseos dijeron a los discípulos: «¿Por qué su Maestro come con publicanos y pecadores?».
+
+    Jesús, que había oído, respondió: «No son los sanos los que tienen necesidad del médico, sino los enfermos. Vayan y aprendan qué significa: “Yo quiero misericordia y no sacrificios”. Porque yo no he venido a llamar a los justos, sino a los pecadores».
+  cierre: Palabra del Señor.

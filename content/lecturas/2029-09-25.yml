@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-25'
+celebracion: Martes de la XXV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Esdras 6, 7-8. 12b. 14-20
+  presentacion: Lectura del libro de Esdras.
+  texto: |-
+    Dejen trabajar en esa Casa de Dios al comisionado de Judea y a los ancianos de los judíos. Que se reconstruya esa Casa de Dios en el mismo sitio. Estas son mis órdenes acerca de la conducta que ustedes deben observar frente a los ancianos de los judíos, para la reconstrucción de esa Casa de Dios: los gastos que ellos hagan serán pagados totalmente y sin interrupción de los fondos reales, utilizando los impuestos percibidos en la región del otro lado del Eufrates.
+
+    Yo, Darío, he promulgado este decreto. Que sea cumplido estrictamente. Los ancianos de los judíos llevaron adelante la obra, bajo el impulso del profeta Ageo y de Zacarías, hijo de Idó. Así terminaron la construcción, conforme a la orden del Dios de Israel y a los decretos de Ciro y Darío. La Casa fue concluida el día veintitrés del mes de Adar, en el sexto año del reinado de Darío.
+
+    Todos los israelitas –los sacerdotes, los levitas, y el resto de los repatriados– celebraron alegremente la Dedicación de esta Casa de Dios. Para su Dedicación, ofrecieron cien novillos, doscientos carneros y cuatrocientos corderos. Además, ofrecieron doce chivos, según el número de tribus de Israel, como sacrificio por el pecado de todo el pueblo. Después establecieron a los sacerdotes según sus categorías y a los levitas según sus clases, para el servicio de Dios en Jerusalén, como está escrito en el libro de Moisés.
+
+    Los repatriados celebraron la Pascua el día catorce del primer mes. Como todos los levitas se habían purificado, estaban puros e inmolaron la víctima pascual para todos los que habían vuelto del destierro, para sus hermanos los sacerdotes y para ellos mismos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 122
+  estrofas: |-
+    ¡Qué alegría cuando me dijeron:
+    «Vamos a la Casa del Señor»!
+    Nuestros pies ya están pisando
+    tus umbrales, Jerusalén.
+
+    Jerusalén, que fuiste construida
+    como ciudad bien compacta y armoniosa.
+    Allí suben las tribus, las tribus del Señor,
+
+    según es norma en Israel,
+    para celebrar el nombre del Señor.
+    Porque allí está el trono de la justicia,
+    el trono de la casa de David.
+- tipo: Evangelio
+  cita: Lucas 8, 19-21
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Su madre y sus hermanos fueron a verlo, pero no pudieron acercarse a causa de la multitud. Entonces le anunciaron a Jesús: «Tu madre y tus hermanos están ahí afuera y quieren verte». Pero él les respondió: «Mi madre y mis hermanos son los que escuchan la Palabra de Dios y la practican».
+  cierre: Palabra del Señor.

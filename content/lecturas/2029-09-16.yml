@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-16'
+celebracion: XXIV Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 27, 33 – 28, 9
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    El hombre vengativo sufrirá la venganza del Señor, que llevará cuenta exacta de todos sus pecados. Perdona el agravio a tu prójimo y entonces, cuando ores, serán absueltos tus pecados. Si un hombre mantiene su enojo contra otro, ¿cómo pretende que el Señor lo sane? No tiene piedad de un hombre semejante a él ¡y se atreve a implorar por sus pecados! Él, un simple mortal, guarda rencor: ¿quién le perdonará sus pecados?
+
+    Acuérdate del fin, y deja de odiar; piensa en la corrupción y en la muerte, y sé fiel a los mandamientos; acuérdate de los mandamientos, y no guardes rencor a tu prójimo; piensa en la Alianza del Altísimo, y pasa por alto la ofensa. Evita los altercados y pecarás mucho menos, porque el hombre iracundo enciende las disputas. El pecador siembra la confusión entre los amigos y crea división entre los que vivían en paz.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Bendice al Señor, alma mía,
+    que todo mi ser bendiga a su santo Nombre;
+    bendice al Señor, alma mía,
+    y nunca olvides sus beneficios.
+
+    Él perdona todas tus culpas
+    y cura todas tus dolencias;
+    rescata tu vida del sepulcro,
+    te corona de amor y de ternura.
+
+    No acusa de manera inapelable
+    ni guarda rencor eternamente;
+    no nos trata según nuestros pecados
+    ni nos paga conforme a nuestras culpas.
+
+    Cuanto se alza el cielo sobre la tierra,
+    así de inmenso es su amor por los que lo temen;
+    cuanto dista el oriente del occidente,
+    así aparta de nosotros nuestros pecados.
+- tipo: Segunda lectura
+  cita: Romanos 14, 7-9
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Ninguno de nosotros vive para sí, ni tampoco muere para sí. Si vivimos, vivimos para el Señor, y si morimos, morimos para el Señor: tanto en la vida como en la muerte, pertenecemos al Señor. Porque Cristo murió y volvió a la vida para ser Señor de los vivos y de los muertos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 18, 21-35
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces se adelantó Pedro y le dijo: «Señor, ¿cuántas veces tendré que perdonar a mi hermano las ofensas que me haga? ¿Hasta siete veces?». Jesús le respondió: «No te digo hasta siete veces, sino hasta setenta veces siete. Por eso, el Reino de los Cielos se parece a un rey que quiso arreglar las cuentas con sus servidores. Comenzada la tarea, le presentaron a uno que debía diez mil talentos.
+
+    Como no podía pagar, el rey mandó que fuera vendido junto con su mujer, sus hijos y todo lo que tenía, para saldar la deuda. El servidor se arrojó a sus pies, diciéndole: “Señor, dame un plazo y te pagaré todo”. El rey se compadeció, lo dejó ir y, además, le perdonó la deuda. Al salir, este servidor encontró a uno de sus compañeros que le debía cien denarios y, tomándolo del cuello hasta ahogarlo, le dijo: “Págame lo que me debes”.
+
+    El otro se arrojó a sus pies y le suplicó: “Dame un plazo y te pagaré la deuda”. Pero él no quiso, sino que lo hizo poner en la cárcel hasta que pagara lo que debía. Los demás servidores, al ver lo que había sucedido, se apenaron mucho y fueron a contarlo a su señor. Este lo mandó llamar y le dijo: “¡Miserable! Me suplicaste, y te perdoné la deuda. ¿No debías también tú tener compasión de tu compañero, como yo me compadecí de ti?”.
+
+    E indignado, el rey lo entregó en manos de los verdugos hasta que pagara todo lo que debía. Lo mismo hará también mi Padre celestial con ustedes, si no perdonan de corazón a sus hermanos».
+  cierre: Palabra del Señor.

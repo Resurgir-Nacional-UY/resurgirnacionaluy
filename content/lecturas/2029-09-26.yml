@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-26'
+celebracion: Miércoles de la XXV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Esdras 9, 5-9
+  presentacion: Lectura del libro de Esdras.
+  texto: |-
+    Entonces me levanté, y con la túnica y el manto desgarrados, caí de rodillas, extendí las manos hacia el Señor, mi Dios, y dije: «Dios mío, estoy tan avergonzado y confundido que no me atrevo a levantar mi rostro hacia ti. Porque nuestras iniquidades se han multiplicado hasta cubrirnos por completo, y nuestra culpa ha subido hasta el cielo. Desde los días de nuestros padres hasta hoy, nos hemos hecho muy culpables, y a causa de nuestras iniquidades, nosotros, nuestros reyes y nuestros sacerdotes, fuimos entregados a los reyes extranjeros, a la espada, al cautiverio, al saqueo y a la vergüenza, como nos sucede en el día de hoy.
+
+    Pero ahora, hace muy poco tiempo, el Señor, nuestro Dios, nos ha concedido la gracia de dejarnos un resto de sobrevivientes y de darnos un refugio en su Lugar santo. Así nuestro Dios ha iluminado nuestros ojos y nos ha dado un respiro en medio de nuestra esclavitud. Porque nosotros estamos sometidos; pero nuestro Dios no nos ha abandonado en medio de la servidumbre. Él nos obtuvo el favor de los reyes de Persia, para animarnos a levantar la Casa de nuestro Dios y restaurar sus ruinas, y para darnos una muralla en Judá y en Jerusalén».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Tobías 13
+  estrofas: |-
+    Él castiga y tiene compasión,
+    hace bajar hasta el Abismo
+    y hace subir de la gran Perdición,
+    sin que nadie escape de su mano.
+
+    ¡Celébrenlo ustedes, israelitas, delante de todas las naciones!
+    Porque él los ha dispersado en medio de ellas,
+    pero allí les ha mostrado su grandeza.
+    Exáltenlo ante todos los vivientes,
+    porque él es nuestro Señor, nuestro Dios y nuestro Padre,
+    él es Dios por todos los siglos.
+
+    Miren lo que ha hecho con ustedes
+    y celébrenlo en alta voz.
+    Bendigan al Señor de la justicia
+    y glorifiquen al Rey de los siglos.
+
+    Yo lo celebro en el país del destierro
+    y manifiesto su fuerza y su grandeza a un pueblo pecador.
+    ¡Conviértanse, pecadores, y practiquen la justicia en su presencia!
+    ¡Quién sabe si él no les será favorable
+    y tendrá misericordia de ustedes!
+- tipo: Evangelio
+  cita: Lucas 9, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús convocó a los Doce y les dio poder y autoridad para expulsar a toda clase de demonios y para curar las enfermedades. Y los envió a proclamar el Reino de Dios y a sanar a los enfermos, diciéndoles: «No lleven nada para el camino, ni bastón, ni alforja, ni pan, ni dinero, ni tampoco dos túnicas cada uno. Permanezcan en la casa donde se alojen, hasta el momento de partir. Si no los reciben, al salir de esa ciudad sacudan hasta el polvo de sus pies, en testimonio contra ellos».
+
+    Fueron entonces de pueblo en pueblo, anunciando la Buena Noticia y curando enfermos en todas partes.
+  cierre: Palabra del Señor.

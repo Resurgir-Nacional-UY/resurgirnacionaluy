@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-09-15'
+celebracion: Sábado de la XXIII semana del Tiempo Ordinario
+santo: 'Memoria: Nuestra Señora de los Dolores'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hebreos 5, 7-9
+  presentacion: Lectura de la carta a los Hebreos.
+  texto: |-
+    Él dirigió durante su vida terrena súplicas y plegarias, con fuertes gritos y lágrimas, a aquel que podía salvarlo de la muerte, y fue escuchado por su humilde sumisión. Y, aunque era Hijo de Dios, aprendió por medio de sus propios sufrimientos qué significa obedecer. De este modo, él alcanzó la perfección y llegó a ser causa de salvación eterna para todos los que le obedecen.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 31
+  estrofas: |-
+    Yo me refugio en ti, Señor,
+    ¡que nunca me vea defraudado!
+    Líbrame, por tu justicia,
+    inclina tu oído hacia mí.
+
+    Y ven pronto a socorrerme.
+    Sé para mí una roca protectora,
+    un baluarte donde me encuentre a salvo,
+    porque tú eres mi Roca y mi baluarte:
+    por tu Nombre, guíame y condúceme.
+
+    Sácame de la red que me han tendido,
+    porque tú eres mi refugio.
+    Yo pongo mi vida en tus manos:
+    tú me rescatarás, Señor, Dios fiel.
+
+    Pero yo confío en ti, Señor,
+    y te digo: «Tú eres mi Dios,
+    mi destino está en tus manos».
+    Líbrame del poder de mis enemigos
+    y de aquellos que me persiguen.
+
+    ¡Qué grande es tu bondad, Señor!
+    Tú la reservas para tus fieles;
+    y la brindas a los que se refugian en ti,
+    en la presencia de todos.
+- tipo: Evangelio
+  cita: Juan 19, 25-27
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Junto a la cruz de Jesús, estaba su madre y la hermana de su madre, María, mujer de Cleofás, y María Magdalena. Al ver a la madre y cerca de ella al discípulo a quien él amaba, Jesús le dijo: «Mujer, aquí tienes a tu hijo». Luego dijo al discípulo: «Aquí tienes a tu madre». Y desde aquel momento, el discípulo la recibió en su casa.
+  cierre: Palabra del Señor.
