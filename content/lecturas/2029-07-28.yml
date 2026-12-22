@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-28'
+celebracion: Sábado de la XVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 24, 3-8
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Moisés fue a comunicar al pueblo todas las palabras y prescripciones del Señor, y el pueblo respondió a una sola voz: «Estamos decididos a poner en práctica todas las palabras que ha dicho el Señor». Moisés consignó por escrito las palabras del Señor, y a la mañana siguiente, bien temprano, levantó un altar al pie de la montaña y erigió doce piedras en representación a las doce tribus de Israel.
+
+    Después designó a un grupo de jóvenes israelitas, y ellos ofrecieron holocaustos e inmolaron terneros al Señor, en sacrificio de comunión. Moisés tomó la mitad de la sangre, la puso en unos recipientes, y derramó la otra mitad sobre el altar. Luego tomó el documento de la alianza y lo leyó delante del pueblo, el cual exclamó: «Estamos resueltos a poner en práctica y a obedecer todo lo que el Señor ha dicho».
+
+    Entonces Moisés tomó la sangre y roció con ella al pueblo, diciendo: «Esta es la sangre de la alianza que ahora el Señor hace con ustedes, según lo establecido en estas cláusulas».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    El Dios de los dioses, el Señor,
+    habla para convocar a la tierra
+    desde la salida del sol hasta el ocaso.
+    Dios resplandece desde Sión,
+    que es el dechado de toda hermosura:
+
+    «Reúnanme a mis amigos,
+    a los que sellaron mi alianza con un sacrificio».
+    ¡Que el cielo proclame su justicia,
+    porque Dios es el único Juez!
+
+    «Ofrece al Señor un sacrificio de alabanza
+    y cumple tus votos al Altísimo;
+    invócame en los momentos de peligro:
+    yo te libraré, y tú me glorificarás».
+- tipo: Evangelio
+  cita: Mateo 13, 24-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Y les propuso otra parábola: «El Reino de los Cielos se parece a un hombre que sembró buena semilla en su campo; pero mientras todos dormían vino su enemigo, sembró cizaña en medio del trigo y se fue. Cuando creció el trigo y aparecieron las espigas, también apareció la cizaña. Los peones fueron a ver entonces al propietario y le dijeron: “Señor, ¿no habías sembrado buena semilla en tu campo? ¿Cómo es que ahora hay cizaña en él?”.
+
+    Él les respondió: “Esto lo ha hecho algún enemigo”. Los peones replicaron: “¿Quieres que vayamos a arrancarla?”. “No –les dijo el dueño– porque al arrancar la cizaña, corren el peligro de arrancar también el trigo. Dejen que crezcan juntos hasta la cosecha, y entonces diré a los cosechadores: ‘Arranquen primero la cizaña y átenla en manojos para quemarla, y luego recojan el trigo en mi granero’”».
+  cierre: Palabra del Señor.

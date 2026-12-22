@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-29'
+celebracion: XVII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 3, 5. 7-12
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    En Gabaón, el Señor se apareció a Salomón en un sueño, durante la noche. Dios le dijo: «Pídeme lo que quieras». Y ahora, Señor, Dios mío, has hecho reinar a tu servidor en lugar de mi padre David, a mí, que soy apenas un muchacho y no sé valerme por mí mismo. Tu servidor está en medio de tu pueblo, el que tú has elegido, un pueblo tan numeroso que no se puede contar ni calcular.
+
+    Concede entonces a tu servidor un corazón comprensivo, para juzgar a tu pueblo, para discernir entre el bien y el mal. De lo contrario, ¿quién sería capaz de juzgar a un pueblo tan grande como el tuyo?». Al Señor le agradó que Salomón le hiciera este pedido, y Dios le dijo: «Porque tú has pedido esto, y no has pedido para ti una larga vida, ni riqueza, ni la vida de tus enemigos, sino que has pedido el discernimiento necesario para juzgar con rectitud, yo voy a obrar conforme a lo que dices: Te doy un corazón sabio y prudente, de manera que no ha habido nadie como tú antes de ti, ni habrá nadie como tú después de ti.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    El Señor es mi herencia:
+    yo he decidido cumplir tus palabras.
+    Para mí vale más la ley de tus labios
+    que todo el oro y la plata.
+
+    Que tu misericordia me consuele,
+    de acuerdo con la promesa que me hiciste.
+    Que llegue hasta mí tu compasión,
+    y viviré porque tu ley es toda mi alegría.
+
+    Por eso amo tus mandamientos
+    y los prefiero al oro más fino.
+    Por eso me guío por tus preceptos
+    y aborrezco todo camino engañoso.
+
+    Tus prescripciones son admirables:
+    por eso las observo.
+    La explicación de tu palabra ilumina
+    y da inteligencia al ignorante.
+- tipo: Segunda lectura
+  cita: Romanos 8, 28-30
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Sabemos, además, que Dios dispone todas las cosas para el bien de los que lo aman, de aquellos que él llamó según su designio. En efecto, a los que Dios conoció de antemano, los predestinó a reproducir la imagen de su Hijo, para que él fuera el Primogénito entre muchos hermanos; y a los que predestinó, también los llamó; y a los que llamó, también los justificó; y a los que justificó, también los glorificó.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 13, 44-52
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo a sus discípulos: «El Reino de los Cielos se parece a un tesoro escondido en un campo; un hombre lo encuentra, lo vuelve a esconder, y lleno de alegría, vende todo lo que posee y compra el campo. El Reino de los Cielos se parece también a un negociante que se dedicaba a buscar perlas finas; y al encontrar una de gran valor, fue a vender todo lo que tenía y la compró. El Reino de los Cielos se parece también a una red que se echa al mar y recoge toda clase de peces.
+
+    Cuando está llena, los pescadores la sacan a la orilla y, sentándose, recogen lo bueno en canastas y tiran lo que no sirve. Así sucederá al fin del mundo: vendrán los ángeles y separarán a los malos de entre los justos, para arrojarlos en el horno ardiente. Allí habrá llanto y rechinar de dientes. ¿Comprendieron todo esto?». «Sí», le respondieron. Entonces agregó: «Todo escriba convertido en discípulo del Reino de los Cielos se parece a un dueño de casa que saca de sus reservas lo nuevo y lo viejo».
+  cierre: Palabra del Señor.

@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-07'
+celebracion: Sábado de la XIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 27, 1-5. 15-29
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Cuando Isaac envejeció, sus ojos se debilitaron tanto que ya no veía nada. Entonces llamó a Esaú, su hijo mayor, y le dijo: «¡Hijo mío!». «Aquí estoy», respondió él. «Como ves, continuó diciendo Isaac, yo estoy viejo y puedo morir en cualquier momento. Por eso, toma tus armas –tu aljaba y tu arco– ve al campo, y cázame algún animal silvestre. Después prepárame una buena comida, de esas que a mí me gustan, y tráemela para que la coma. Así podré darte mi bendición antes de morir».
+
+    Rebeca había estado escuchando cuando Isaac hablaba con su hijo Esaú. Y apenas este se fue al campo a cazar un animal para su padre. Después Rebeca tomó una ropa de su hijo mayor Esaú, la mejor que había en la casa, y se la puso a Jacob, su hijo menor; y con el cuero de los cabritos le cubrió las manos y la parte lampiña del cuello. Luego le entregó la comida y el pan que había preparado.
+
+    Jacob se presentó ante su padre y le dijo: «¡Padre!». Este respondió: «Sí, ¿quién eres, hijo mío?». «Soy Esaú, tu hijo primogénito, respondió Jacob a su padre, y ya hice lo que me mandaste. Por favor, siéntate y come lo que cacé, para que puedas bendecirme». Entonces Isaac le dijo: «¡Qué rápido lo has logrado, hijo mío!». Jacob respondió: «El Señor, tu Dios, hizo que las cosas me salieran bien».
+
+    Pero Isaac añadió: «Acércate, hijo mío, y deja que te toque, para ver si eres realmente mi hijo Esaú o no». Él se acercó a su padre; este lo palpó y dijo: «La voy es de Jacob, pero las manos son de Esaú». Y no lo reconoció, porque sus manos estaban cubiertas de vello, como las de su hermano Esaú. Sin embargo, cuando ya se disponía a bendecirlo, le preguntó otra vez: «¿Tú eres mi hijo Esaú?». «Por supuesto», respondió él.
+
+    «Entonces sírveme, continuó diciendo Isaac, y déjame comer lo que has cazado, para que pueda darte mi bendición». Jacob le acercó la comida, y su padre la comió; también le sirvió vino, y lo bebió. Luego su padre Isaac le dijo: «Acércate, hijo mío, y dame un beso». Cuando él se acercó para besarlo, Isaac percibió la fragancia de su ropa. Entonces lo bendijo diciendo: «Sí, la fragancia de mi hijo es como el aroma de un campo que el Señor ha bendecido.
+
+    Que el Señor te dé el rocío del cielo, y la fertilidad de la tierra, trigo y vino en abundancia. Que los pueblos te sirvan y las naciones te rindan homenaje. Tú serás el señor de tus hermanos, y los hijos de tu madre se inclinarán ante ti. Maldito sea el que te maldiga, y bendito el que te bendiga».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 135
+  estrofas: |-
+    Alaben el nombre del Señor,
+    alábenlo, servidores del Señor,
+    los que están en la Casa del Señor,
+    en los atrios del Templo de nuestro Dios.
+
+    Alaben al Señor, porque es bueno,
+    canten a su Nombre, porque es amable;
+    porque el Señor eligió a Jacob,
+    a Israel, para que fuera su posesión.
+
+    Sí, yo sé que el Señor es grande,
+    nuestro Dios está sobre todos los dioses.
+    el Señor hace todo lo que quiere en el cielo y en la tierra,
+    en el mar y en los océanos.
+- tipo: Evangelio
+  cita: Mateo 9, 14-17
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces se acercaron los discípulos de Juan y le dijeron: «¿Por qué tus discípulos no ayunan, como lo hacemos nosotros y los fariseos?». Jesús les respondió: «¿Acaso los amigos del esposo pueden estar tristes mientras el esposo está con ellos? Llegará el momento en que el esposo les será quitado, y entonces ayunarán. Nadie usa un pedazo de género nuevo para remendar un vestido viejo, porque el pedazo añadido tira del vestido y la rotura se hace más grande.
+
+    Tampoco se pone vino nuevo en odres viejos, porque los odres revientan, el vino se derrama y los odres se pierden. ¡No, el vino nuevo se pone en odres nuevos, y así ambos se conservan!».
+  cierre: Palabra del Señor.

@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-06'
+celebracion: Viernes de la XIII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa María Goretti, virgen y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 23, 1-4. 19; 24, 1-8. 62-67
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Sara vivió ciento veintisiete años, y murió en Quiriat Arbá –actualmente Hebrón– en la tierra de Canaán. Abraham estuvo de duelo por Sara y lloró su muerte. Después se retiró del lugar donde estaba el cadáver, y dijo a los descendientes de Het: «Aunque yo no soy más que un extranjero residente entre ustedes, cédanme en propiedad alguno de sus sepulcros, para que pueda retirar el cadáver de mi esposa y darle sepultura».
+
+    Luego Abraham enterró a Sara en la caverna del campo de Macpelá, frente a Mamré, en el país de Canaán. Abraham ya era un anciano de edad avanzada, y el Señor lo había bendecido en todo. Entonces dijo al servidor más antiguo de su casa, el que le administraba todos los bienes: «Coloca tu mano debajo de mi muslo, y júrame por el Señor, Dios del Cielo y de la tierra, que no buscarás una esposa para mi hijo entre las hijas de los cananeos, con los que estoy viviendo, sino que irás a mi país natal, y de allí traerás una esposa para Isaac».
+
+    El servidor le dijo: «Si la mujer no quiere venir conmigo a esta tierra, ¿debo hacer que tu hijo regrese al país de donde saliste?». «Cuídate muy bien de llevar allí a mi hijo», replicó Abraham. «El Señor, Dios del cielo, que me sacó de mi casa paterna y de mi país natal, y me prometió solemnemente dar esta tierra a mis descendientes, enviará su Ángel delante de ti, a fin de que puedas traer de allí una esposa para mi hijo.
+
+    Si la mujer no quiere seguirte, quedarás libre del juramento que me haces; pero no lleves allí a mi hijo». Entretanto, Isaac había vuelto de las cercanías del pozo de Lajai Roí, porque estaba radicado en la región del Négueb. Al atardecer salió a caminar por el campo, y vio venir unos camellos. Cuando Rebeca vio a Isaac, bajó del camello y preguntó al servidor: «¿Quién es ese hombre que viene hacia nosotros por el campo?». «Es mi señor», respondió el servidor. Entonces ella tomó su velo y se cubrió.
+
+    El servidor contó a Isaac todas las cosas que había hecho, y este hizo entrar a Rebeca en su carpa. Isaac se casó con ella y la amó. Así encontró un consuelo después de la muerte de su madre.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 106
+  estrofas: |-
+    ¡Den gracias al Señor, porque es bueno,
+    porque es eterno su amor!
+    ¿Quién puede hablar de las proezas del Señor
+    y proclamar todas sus alabanzas?
+
+    ¡Felices los que proceden con rectitud,
+    los que practican la justicia en todo tiempo!
+
+    Acuérdate de mí, Señor,
+    por el amor que tienes a tu pueblo;
+    visítame con tu salvación,
+    para que vea la felicidad de tus elegidos,
+    para que me alegre con la alegría de tu nación
+    y me gloríe con el pueblo de tu herencia.
+- tipo: Evangelio
+  cita: Mateo 9, 9-13
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al irse de allí, Jesús vio a un hombre llamado Mateo, que estaba sentado a la mesa de recaudación de impuestos, y le dijo: «Sígueme». Él se levantó y lo siguió. Mientras Jesús estaba comiendo en la casa, acudieron muchos publicanos y pecadores, y se sentaron a comer con él y sus discípulos. Al ver esto, los fariseos dijeron a los discípulos: «¿Por qué su Maestro come con publicanos y pecadores?».
+
+    Jesús, que había oído, respondió: «No son los sanos los que tienen necesidad del médico, sino los enfermos. Vayan y aprendan qué significa: “Yo quiero misericordia y no sacrificios”. Porque yo no he venido a llamar a los justos, sino a los pecadores».
+  cierre: Palabra del Señor.

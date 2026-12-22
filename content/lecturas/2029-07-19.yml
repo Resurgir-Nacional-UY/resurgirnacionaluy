@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-19'
+celebracion: Jueves de la XV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 3, 13-20
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Moisés dijo a Dios: «Si me presento ante los israelitas y les digo que el Dios de sus padres me envió a ellos, me preguntarán cuál es su nombre. Y entonces, ¿qué les responderé?». Dios dijo a Moisés: «Yo soy el que soy». Luego añadió: «Tú hablarás así a los israelitas: “Yo soy” me envió a ustedes». Y continuó diciendo a Moisés: «Tú hablarás así a los israelitas: “El Señor, el Dios de sus padres, el Dios de Abraham, el Dios de Isaac y el Dios de Jacob, es el que me envía”. Este es mi nombre para siempre y así será invocado en todos los tiempos futuros.
+
+    Ve a reunir a los ancianos de Israel y diles: “El Señor, el Dios de sus padres, el Dios de Abraham, de Isaac y de Jacob, se me apareció y me dijo: ‘Yo los he visitado y he visto cómo los maltrataban los egipcios. Por eso decidí librarlos de la opresión que sufren en Egipto, para llevarlos al país de los cananeos, los hititas, los amorreos, los perizitas, los jivitas y los jebuseos, a una tierra que mana leche y miel’”.
+
+    Ellos te escucharán, y tú irás a presentarte ante el rey de Egipto, junto con los ancianos de Israel. Entonces le dirás: “El Señor, el Dios de los hebreos, vino a nuestro encuentro. Y ahora tenemos que realizar una marcha de tres días por el desierto, para ofrecer sacrificios al Señor, nuestro Dios”. Ya sé que el rey de Egipto no los dejará partir, si no es obligado por la fuerza.
+
+    Pero yo extenderé mi mano y castigaré a Egipto, realizando ante ellos toda clase de prodigios. Así él los dejará partir».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    ¡Den gracias al Señor, invoquen su Nombre,
+    hagan conocer entre los pueblos sus proezas;
+    recuerden las maravillas que él obró,
+    sus portentos y los juicios de su boca!
+
+    Él se acuerda eternamente de su alianza,
+    de la palabra que dio por mil generaciones,
+    del pacto que selló con Abraham,
+    del juramento que hizo a Isaac.
+
+    El Señor hizo a su pueblo muy fecundo,
+    más fuerte que sus mismos opresores;
+    cambió el corazón de los egipcios,
+    para que sintieran odio por su pueblo
+    y trataran con perfidia a sus servidores.
+
+    Luego envió a Moisés, su servidor,
+    y a Aarón, que era su elegido;
+    por su intermedio realizó prodigios,
+    hizo portentos en la tierra de Cam.
+- tipo: Evangelio
+  cita: Mateo 11, 28-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré. Carguen sobre ustedes mi yugo y aprendan de mí, porque soy paciente y humilde de corazón, y así encontrarán alivio. Porque mi yugo es suave y mi carga liviana.
+  cierre: Palabra del Señor.

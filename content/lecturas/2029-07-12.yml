@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-07-12'
+celebracion: Jueves de la XIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 44, 18-21. 23b-29; 45, 1-5
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Judá se acercó para decirle: «Permite, señor, que tu servidor diga una palabra en tu presencia, sin impacientarte conmigo, ya que tú y el Faraón son una misma cosa. Tú nos preguntaste si nuestro padre vivía aún y si teníamos otro hermano. Nosotros te respondimos: “Tenemos un padre que ya es anciano, y un hermano menor, hijo de su vejez. El hermano de este último murió, y él es el único hijo de la madre de estos dos que ha quedado vivo; por eso nuestro padre siente por él un afecto muy especial”.
+
+    Tú nos dijiste: “Tráiganlo aquí, porque lo quiero conocer”. Tú nos volviste a insistir: “Si no viene con ustedes su hermano menor, no serán admitidos nuevamente en mi presencia”. Cuando regresamos a la casa de nuestro padre, tu servidor, le repetimos tus mismas palabras. Pero un tiempo después, nuestro padre nos dijo: “Vayan otra vez a comprar algunos víveres”. Nosotros respondimos: “Así no podemos ir. Lo haremos únicamente si nuestro hermano menor viene con nosotros, porque si él no nos acompaña, no podemos comparecer delante de aquel hombre”.
+
+    Nuestro padre, tu servidor, nos respondió: “Ustedes saben muy bien que mi esposa predilecta me dio dos hijos. Uno se fue de mi lado; yo tuve que reconocer que las fieras lo habían despedazado, y no volví a verlo más. Si ahora ustedes me quitan también a este, y le sucede una desgracia, me harán bajar a la tumba lleno de aflicción”». José ya no podía contener su emoción en presencia de la gente que lo asistía, y exclamó: «Hagan salir de aquí a toda la gente». Así, nadie permaneció con él mientras se daba a conocer a sus hermanos.
+
+    Sin embargo, los sollozos eran tan fuertes que los oyeron los egipcios, y la noticia llegó hasta el palacio del Faraón. José dijo a sus hermanos: «Yo soy José. ¿Es verdad que mi padre vive todavía?». Pero ellos no pudieron responderle, porque al verlo se habían quedado pasmados. Entonces José volvió a decir a sus hermanos: «Acérquense un poco más». Y cuando ellos se acercaron, añadió: «Sí, yo soy José, el hermano de ustedes, el mismo que vendieron a los egipcios.
+
+    Ahora no se aflijan ni sientan remordimiento por haberme vendido. En realidad, ha sido Dios el que me envió aquí delante de ustedes para preservarles la vida».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    Él provocó una gran sequía en el país
+    y agotó las provisiones.
+    Pero antes envió a un hombre,
+    a José, que fue vendido como esclavo.
+
+    Le ataron los pies con grillos
+    y el hierro oprimió su garganta,
+    hasta que se cumplió lo que él predijo,
+    y la palabra del Señor lo acreditó.
+
+    El rey ordenó que lo soltaran,
+    el soberano de pueblos lo puso en libertad;
+    lo nombró señor de su palacio
+    y administrador de todos sus bienes.
+- tipo: Evangelio
+  cita: Mateo 10, 7-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo a sus apóstoles: «Por el camino, proclamen que el Reino de los Cielos está cerca. Curen a los enfermos, resuciten a los muertos, purifiquen a los leprosos, expulsen a los demonios. Ustedes han recibido gratuitamente, den también gratuitamente. No lleven encima oro ni plata, ni monedas, ni provisiones para el camino, ni dos túnicas, ni calzado, ni bastón; porque el que trabaja merece su sustento. Cuando entren en una ciudad o en un pueblo, busquen a alguna persona respetable y permanezcan en su casa hasta el momento de partir.
+
+    Al entrar en la casa, salúdenla invocando la paz sobre ella. Si esa casa lo merece, que la paz descienda sobre ella; pero si es indigna, que esa paz vuelva a ustedes. Y si no los reciben ni quieren escuchar sus palabras, al irse de esa casa o de esa ciudad, sacudan hasta el polvo de sus pies. Les aseguro que, en el día del Juicio, Sodoma y Gomorra serán tratadas menos rigurosamente que esa ciudad».
+  cierre: Palabra del Señor.
