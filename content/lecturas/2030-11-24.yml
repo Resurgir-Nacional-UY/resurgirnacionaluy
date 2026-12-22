@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-11-24'
+celebracion: Solemnidad de Nuestro Señor Jesucristo, Rey del Universo
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 7, 13-14
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    Yo estaba mirando, en las visiones nocturnas, y vi que venía sobre las nubes del cielo como un Hijo de hombre; él avanzó hacia el Anciano y lo hicieron acercar hasta él. Y le fue dado el dominio, la gloria y el reino, y lo sirvieron todos los pueblos, naciones y lenguas. Su dominio es un dominio eterno que no pasará, y su reino no será destruido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 93
+  estrofas: |-
+    ¡Reina el Señor, revestido de majestad!
+    El Señor se ha revestido,
+    se ha ceñido de poder.
+    El mundo está firmemente establecido:
+    ¡no se moverá jamás!
+
+    Tu trono está firme desde siempre,
+    tú existes desde la eternidad.
+
+    Tus testimonios, Señor, son dignos de fe,
+    la santidad embellece tu Casa
+    a lo largo de los tiempos.
+- tipo: Segunda lectura
+  cita: Apocalipsis 1, 5-8
+  presentacion: Lectura del libro del Apocalipsis.
+  texto: |-
+    Jesucristo, el Testigo fiel, el Primero que resucitó de entre los muertos, el Rey de los reyes de la tierra. Él nos amó y nos purificó de nuestros pecados, por medio de su sangre, e hizo de nosotros un Reino sacerdotal para Dios, su Padre. ¡A él sea la gloria y el poder por los siglos de los siglos! Amén. Él vendrá entre las nubes y todos lo verán, aun aquellos que lo habían traspasado. Por él se golpearán el pecho todas las razas de la tierra. Sí, así será. Amén.
+
+    Yo soy el Alfa y la Omega, dice el Señor Dios, el que es, el que era y el que vendrá, el Todopoderoso.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 18, 33b-37
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Pilato llamó a Jesús y le preguntó: «¿Eres tú el rey de los judíos?». Jesús le respondió: «¿Dices esto por ti mismo u otros te lo han dicho de mí?». Pilato explicó: «¿Acaso yo soy judío? Tus compatriotas y los sumos sacerdotes te han puesto en mis manos. ¿Qué es lo que has hecho?». Jesús respondió: «Mi realeza no es de este mundo. Si mi realeza fuera de este mundo, los que están a mi servicio habrían combatido para que yo no fuera entregado a los judíos. Pero mi realeza no es de aquí».
+
+    Pilato le dijo: «¿Entonces tú eres rey?». Jesús respondió: «Tú lo dices: yo soy rey. Para esto he nacido y he venido al mundo: para dar testimonio de la verdad. El que es de la verdad, escucha mi voz».
+  cierre: Palabra del Señor.
