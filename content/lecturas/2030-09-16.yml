@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-16'
+celebracion: Lunes de la XXIV semana del Tiempo Ordinario
+santo: 'Memoria: Santos Cornelio, papa, y Cipriano, obispo, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 11, 17-26. 33
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Y ya que les hago esta advertencia, no puedo felicitarlos por sus reuniones, que en lugar de beneficiarlos, los perjudican. Ante todo, porque he oído decir que cuando celebran sus asambleas, hay divisiones entre ustedes, y en parte lo creo. Sin embargo, es preciso que se formen partidos entre ustedes, para se pongan de manifiesto los que tienen verdadera virtud. Cuando se reúnen, lo que menos hacen es comer la Cena del Señor, porque apenas se sientan a la mesa, cada uno se apresura a comer su propia comida, y mientras uno pasa hambre, el otro se pone ebrio.
+
+    ¿Acaso no tienen sus casas para comer y beber? ¿O tan poco aprecio tienen a la Iglesia de Dios, que quieren hacer pasar vergüenza a los que no tienen nada? ¿Qué les diré? ¿Los voy a alabar? En esto, no puedo alabarlos. Lo que yo recibí del Señor, y a mi vez les he transmitido, es lo siguiente: El Señor Jesús, la noche en que fue entregado, tomó el pan, dio gracias, lo partió y dijo: «Esto es mi Cuerpo, que se entrega por ustedes. Hagan esto en memoria mía».
+
+    De la misma manera, después de cenar, tomó la copa, diciendo: «Esta copa es la Nueva Alianza que se sella con mi Sangre. Siempre que la beban, háganlo en memoria mía». Y así, siempre que coman este pan y beban esta copa, proclamarán la muerte del Señor hasta que él vuelva. Así, hermanos, cuando se reúnan para participar de la Cena, espérense unos a otros.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 40
+  estrofas: |-
+    Tú no quisiste víctima ni oblación;
+    pero me diste un oído atento;
+    no pediste holocaustos ni sacrificios,
+    entonces dije: «Aquí estoy.
+
+    En el libro de la Ley está escrito
+    lo que tengo que hacer:
+    yo amo, Dios mío, tu voluntad,
+    y tu ley está en mi corazón».
+
+    Proclamé gozosamente tu justicia
+    en la gran asamblea;
+    no, no mantuve cerrados mis labios,
+    tú lo sabes, Señor.
+
+    Que se alegren y se regocijen en ti
+    todos los que te buscan
+    y digan siempre los que desean tu victoria:
+    «¡Qué grande es el Señor!»
+- tipo: Evangelio
+  cita: Lucas 7, 1-10
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando Jesús terminó de decir todas estas cosas al pueblo, entró en Cafarnaúm. Había allí un centurión que tenía un sirviente enfermo, a punto de morir, al que estimaba mucho. Como había oído hablar de Jesús, envió a unos ancianos judíos para rogarle que viniera a curar a su servidor. Cuando estuvieron cerca de Jesús, le suplicaron con insistencia, diciéndole: «Él merece que le hagas este favor, porque ama a nuestra nación y nos ha construido la sinagoga».
+
+    Jesús fue con ellos, y cuando ya estaba cerca de la casa, el centurión le mandó decir por unos amigos: «Señor, no te molestes, porque no soy digno de que entres en mi casa; por eso no me consideré digno de ir a verte personalmente. Basta que digas una palabra y mi sirviente se sanará. Porque yo –que no soy más que un oficial subalterno, pero tengo soldados a mis órdenes– cuando digo a uno: “Ve”, él va; y a otro: “Ven”, él viene; y cuando digo a mi sirviente: “¡Tienes que hacer esto!”, él lo hace».
+
+    Al oír estas palabras, Jesús se admiró de él y, volviéndose a la multitud que lo seguía, dijo: «Yo les aseguro que ni siquiera en Israel he encontrado tanta fe». Cuando los enviados regresaron a la casa, encontraron al sirviente completamente sano.
+  cierre: Palabra del Señor.

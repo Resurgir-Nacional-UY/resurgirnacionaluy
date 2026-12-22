@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-13'
+celebracion: Viernes de la XXIII semana del Tiempo Ordinario
+santo: 'Memoria: San Juan Crisóstomo, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 9, 16-19. 22b-27
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Si anuncio el Evangelio, no lo hago para gloriarme: al contrario, es para mí una necesidad imperiosa. ¡Ay de mí si no predicara el Evangelio! Si yo realizara esta tarea por iniciativa propia, merecería ser recompensado, pero si lo hago por necesidad, quiere decir que se me ha confiado una misión. ¿Cuál es entonces mi recompensa? Predicar gratuitamente la Buena Noticia, renunciando al derecho que esa Buena Noticia me confiere.
+
+    En efecto, siendo libre, me hice esclavo de todos, para ganar al mayor número posible. Me hice todo para todos, para ganar por lo menos a algunos, a cualquier precio. Y todo esto, por amor a la Buena Noticia, a fin de poder participar de sus bienes. ¿No saben que en el estadio todos corren, pero uno solo gana el premio? Corran, entonces, de manera que lo ganen. Los atletas se privan de todo, y lo hacen para obtener una corona que se marchita; nosotros, en cambio, por una corona incorruptible.
+
+    Así, yo corro, pero no sin saber adónde; peleo, no como el que da golpes en el aire. Al contrario, castigo mi cuerpo y lo tengo sometido, no sea que, después de haber predicado a los demás, yo mismo quede descalificado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 84
+  estrofas: |-
+    Mi alma se consume de deseos
+    por los atrios del Señor;
+    mi corazón y mi carne claman ansiosos
+    por el Dios viviente.
+
+    Hasta el gorrión encontró una casa,
+    y la golondrina tiene un nido
+    donde poner sus pichones,
+    junto a tus altares, Señor del universo,
+    mi Rey y mi Dios.
+
+    ¡Felices los que habitan en tu Casa
+    y te alaban sin cesar!
+    ¡Felices los que encuentran su fuerza en ti,
+    al emprender la peregrinación!
+
+    Porque el Señor es sol y escudo;
+    Dios da la gracia y la gloria,
+    y no niega sus bienes
+    a los que proceden con rectitud.
+- tipo: Evangelio
+  cita: Lucas 6, 39-42
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Les hizo también esta comparación: «¿Puede un ciego guiar a otro ciego? ¿No caerán los dos en un pozo? El discípulo no es superior al maestro; cuando el discípulo llegue a ser perfecto, será como su maestro. ¿Por qué miras la paja que hay en el ojo de tu hermano y no ves la viga que está en el tuyo? ¿Cómo puedes decir a tu hermano: “Hermano, deja que te saque la paja de tu ojo”, tú, que no ves la viga que tienes en el tuyo? ¡Hipócrita, saca primero la viga de tu ojo, y entonces verás claro para sacar la paja del ojo de tu hermano».
+  cierre: Palabra del Señor.

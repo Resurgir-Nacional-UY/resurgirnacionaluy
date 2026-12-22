@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-10'
+celebracion: Martes de la XXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 6, 1-11
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    ¡Cómo es posible que cuando uno de ustedes tiene algún conflicto con otro, se atreve a reclamar justicia a los injustos, en lugar de someterse al juicio de los santos? ¿No saben ustedes que los santos juzgarán al mundo? Y si el mundo va a ser juzgado por ustedes, ¿cómo no van a ser capaces de juzgar asuntos de mínima importancia? ¿Ignoran que vamos a juzgar a los mismos ángeles? Con mayor razón entonces, los asuntos de esta vida.
+
+    ¡Y pensar que cuando ustedes tienen litigios, buscan como jueces a los que no son nadie para la Iglesia! Lo digo para avergonzarlos: ¡por lo visto, no hay entre ustedes ni siquiera un hombre sensato, que sea capaz de servir de árbitro entre sus hermanos! ¡Un hermano pleitea con otro, y esto, delante de los que no creen! Ya está mal que haya litigios entre ustedes: ¿acaso no es preferible sufrir la injusticia o ser despojado?
+
+    Pero no, ustedes mismos son los que cometen injusticias y defraudan a los demás, ¡y esto entre hermanos! ¿Ignoran que los injustos no heredarán el Reino de Dios? No se hagan ilusiones: ni los inmorales, ni los idólatras, ni los adúlteros, ni los afeminados, ni los pervertidos, ni los ladrones, ni los avaros, ni los bebedores, ni los difamadores, ni los usurpadores heredarán el Reino de Dios.
+
+    Algunos de ustedes fueron así, pero ahora han sido purificados, santificados y justiciados en el nombre de nuestro Señor Jesucristo y por Espíritu de nuestro Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 149
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    resuene su alabanza en la asamblea de los fieles;
+    que Israel se alegre por su Creador
+    y los hijos de Sión se regocijen por su Rey.
+
+    Celebren su Nombre con danzas,
+    cántenle con el tambor y la cítara,
+    porque el Señor tiene predilección por su pueblo
+    y corona con el triunfo a los humildes.
+
+    Que los fieles se alegren por su gloria
+    y canten jubilosos en sus fiestas.
+    Glorifiquen a Dios con sus gargantas,
+    esta es la victoria de todos sus fieles.
+- tipo: Evangelio
+  cita: Lucas 6, 12-19
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En esos días, Jesús se retiró a una montaña para orar, y pasó toda la noche en oración con Dios. Cuando se hizo de día, llamó a sus discípulos y eligió a doce de ellos, a los que dio el nombre de Apóstoles: Simón, a quien puso el sobrenombre de Pedro, Andrés, su hermano, Santiago, Juan, Felipe, Bartolomé, Mateo, Tomás, Santiago, hijo de Alfeo, Simón, llamado el Zelote, Judas, hijo de Santiago y Judas Iscariote, que fue el traidor.
+
+    Al bajar con ellos se detuvo en una llanura. Estaban allí muchos de sus discípulos y una gran muchedumbre que había llegado de toda la Judea, de Jerusalén y de la región costera de Tiro y Sidón, para escucharlo y hacerse curar de sus enfermedades. Los que estaban atormentados por espíritus impuros quedaban curados; y toda la gente quería tocarlo, porque salía de él una fuerza que sanaba a todos.
+  cierre: Palabra del Señor.

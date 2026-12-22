@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-04'
+celebracion: Miércoles de la XXII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 3, 1-9
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Por mi parte, no pude hablarles como a hombres espirituales, sino como a hombres carnales, como a quienes todavía son niños en Cristo. Los alimenté con leche y no con alimento sólido, porque aún no podían tolerarlo, como tampoco ahora, ya que siguen siendo carnales. Los celos y discordias que hay entre ustedes, ¿no prueban acaso, que todavía son carnales y se comportan de una manera puramente humana?
+
+    Cuando uno dice: «Yo soy de Pablo», y el otro: «Yo de Apolo», ¿acaso no están procediendo como lo haría cualquier hombre? Después de todo, ¿quién es Apolo, quién es Pablo? Simples servidores, por medio de los cuales ustedes han creído, y cada uno de ellos lo es según lo que ha recibido del Señor. Yo planté y Apolo regó, pero el que ha hecho crecer es Dios. Ni el que planta ni el que riega valen algo, sino Dios, que hace crecer.
+
+    No hay ninguna diferencia entre el que planta y el que riega; sin embargo, cada uno recibirá su salario de acuerdo con el trabajo que haya realizado. Porque nosotros somos cooperadores de Dios, y ustedes son el campo de Dios, el edificio de Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 33
+  estrofas: |-
+    ¡Feliz la nación cuyo Dios es el Señor,
+    el pueblo que él se eligió como herencia!
+    El Señor observa desde el cielo
+    y contempla a todos los hombres.
+
+    Él mira desde su trono
+    a todos los habitantes de la tierra;
+    modela el corazón de cada uno
+    y conoce a fondo todas sus acciones.
+
+    Nuestra alma espera en el Señor;
+    él es nuestra ayuda y nuestro escudo.
+    Nuestro corazón se regocija en él:
+    nosotros confiamos en su santo Nombre.
+- tipo: Evangelio
+  cita: Lucas 4, 38-44
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Al salir de la sinagoga, entró en la casa de Simón. La suegra de Simón tenía mucha fiebre, y le pidieron que hiciera algo por ella. Inclinándose sobre ella, Jesús increpó a la fiebre y esta desapareció. En seguida, ella se levantó y se puso a servirlos. Al atardecer, todos los que tenían enfermos afectados de diversas dolencias se los llevaron, y él, imponiendo las manos sobre cada uno de ellos, los curaba.
+
+    De muchos salían demonios, gritando: «¡Tú eres el Hijo de Dios!». Pero él los increpaba y no los dejaba hablar, porque ellos sabían que era el Mesías. Cuando amaneció, Jesús salió y se fue a un lugar desierto. La multitud comenzó a buscarlo y, cuando lo encontraron, querían retenerlo para que no se alejara de ellos. Pero él les dijo: «También a las otras ciudades debo anunciar la Buena Noticia del Reino de Dios, porque para eso he sido enviado».
+
+    Y predicaba en las sinagogas de toda la Judea.
+  cierre: Palabra del Señor.

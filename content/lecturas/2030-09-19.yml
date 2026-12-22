@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-19'
+celebracion: Jueves de la XXIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 15, 1-11
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Hermanos, les recuerdo la Buena Noticia que yo les he predicado, que ustedes han recibido y a la cual permanecen fieles. Por ella son salvados, si la conservan tal como yo se la anuncié; de lo contrario, habrán creído en vano. Les he trasmitido, en primer lugar, lo que yo mismo recibí: Cristo murió por nuestros pecados, conforme a la Escritura. Fue sepultado y resucitó al tercer día, de acuerdo con la Escritura.
+
+    Se apareció a Pedro y después a los Doce. Luego se apareció a más de quinientos hermanos al mismo tiempo, la mayor parte de los cuales vive aún, y algunos han muerto. Además, se apareció a Santiago y de nuevo a todos los Apóstoles. Por último, se me apareció también a mí, que soy como el fruto de un aborto. Porque yo soy el último de los Apóstoles, y ni siquiera merezco ser llamado Apóstol, ya que he perseguido a la Iglesia de Dios.
+
+    Pero por la gracia de Dios soy lo que soy, y su gracia no fue estéril en mí, sino que yo he trabajado más que todos ellos, aunque no he sido yo, sino la gracia de Dios que está conmigo. En resumen, tanto ellos como yo, predicamos lo mismo, y esto es lo que ustedes han creído.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 118
+  estrofas: |-
+    ¡Den gracias al Señor, porque es bueno,
+    porque es eterno su amor!
+    Que lo diga el pueblo de Israel:
+    ¡es eterno su amor!
+
+    «La mano del Señor es sublime,
+    la mano del Señor hace proezas».
+    No, no moriré: viviré
+    para publicar lo que hizo el Señor.
+
+    Tú eres mi Dios, y yo te doy gracias;
+    Dios mío, yo te glorifico.
+- tipo: Evangelio
+  cita: Lucas 7, 36-50
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Un fariseo invitó a Jesús a comer con él. Jesús entró en la casa y se sentó a la mesa. Entonces una mujer pecadora que vivía en la ciudad, al enterarse de que Jesús estaba comiendo en casa del fariseo, se presentó con un frasco de perfume. Y colocándose detrás de él, se puso a llorar a sus pies y comenzó a bañarlos con sus lágrimas; los secaba con sus cabellos, los cubría de besos y los ungía con perfume.
+
+    Al ver esto, el fariseo que lo había invitado pensó: «Si este hombre fuera profeta, sabría quién es la mujer que lo toca y lo que ella es: ¡una pecadora!». Pero Jesús le dijo: «Simón, tengo algo que decirte». «Di, Maestro», respondió él. «Un prestamista tenía dos deudores: uno le debía quinientos denarios, el otro cincuenta. Como no tenían con qué pagar, perdonó a ambos la deuda. ¿Cuál de los dos amará más?».
+
+    Simón contestó: «Pienso que aquel a quien perdonó más». Jesús le dijo: «Has juzgado bien». Y volviéndose hacia la mujer, dijo a Simón: «¿Ves a esta mujer? Entré en tu casa y tú no derramaste agua sobre mis pies; en cambio, ella los bañó con sus lágrimas y los secó con sus cabellos. Tú no me besaste; ella, en cambio, desde que entré, no cesó de besar mis pies. Tú no ungiste mi cabeza; ella derramó perfume sobre mis pies.
+
+    Por eso te digo que sus pecados, sus numerosos pecados, le han sido perdonados porque ha demostrado mucho amor. Pero aquel a quien se le perdona poco, demuestra poco amor». Después dijo a la mujer: «Tus pecados te son perdonados». Los invitados pensaron: «¿Quién es este hombre, que llega hasta perdonar los pecados?». Pero Jesús dijo a la mujer: «Tu fe te ha salvado, vete en paz».
+  cierre: Palabra del Señor.

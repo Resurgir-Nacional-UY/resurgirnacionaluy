@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-26'
+celebracion: Jueves de la XXV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiastés 1, 2-11
+  presentacion: Lectura del libro del Eclesiastés.
+  texto: |-
+    ¡Vanidad, pura vanidad!, dice Cohélet. ¡Vanidad, pura vanidad! ¡Nada más que vanidad! ¿Qué provecho saca el hombre de todo el esfuerzo que realiza bajo el sol? Una generación se va y la otra viene, y la tierra siempre permanece. El sol sale y se pone, y se dirige afanosamente hacia el lugar de donde saldrá otra vez. El viento va hacia el sur y gira hacia el norte; va dando vueltas y vueltas, y retorna sobre su curso.
+
+    Todos los ríos van al mar y el mar nunca se llena; al mismo lugar donde van los ríos, allí vuelven a ir. Todas las personas están gastadas, más de lo que se puede expresar. ¿No se sacia el ojo de ver y el oído no se cansa de escuchar? Lo que fue, eso mismo será; lo que se hizo, eso mismo se hará: ¡no hay nada nuevo bajo el sol! Si hay algo de lo que dicen: «Mira, esto sí que es algo nuevo»: en realidad, eso mismo ya existió muchísimo antes que nosotros.
+
+    No queda el recuerdo de las cosas pasadas, ni quedará el recuerdo de las futuras en aquellos que vendrán después.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 90
+  estrofas: |-
+    Tú haces que los hombres vuelvan al polvo,
+    con sólo decirles: «Vuelvan, seres humanos».
+    Porque mil años son ante tus ojos
+    como el día de ayer, que ya pasó,
+    como una vigilia de la noche.
+
+    Tú los arrebatas, y son como un sueño,
+    como la hierba que brota de mañana:
+    por la mañana brota y florece,
+    y por la tarde se seca y se marchita.
+
+    Enséñanos a calcular nuestros años,
+    para que nuestro corazón alcance la sabiduría.
+    ¡Vuélvete, Señor! ¿Hasta cuándo...?
+    Ten compasión de tus servidores.
+
+    Sácianos en seguida con tu amor,
+    y cantaremos felices toda nuestra vida.
+    Que descienda hasta nosotros la bondad del Señor;
+    que el Señor, nuestro Dios, haga prosperar la obra de nuestras manos.
+- tipo: Evangelio
+  cita: Lucas 9, 7-9
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    El tetrarca Herodes se enteró de todo lo que pasaba, y estaba muy desconcertado porque algunos decían: «Es Juan, que ha resucitado». Otros decían: «Es Elías, que se ha aparecido», y otros: «Es uno de los antiguos profetas que ha resucitado». Pero Herodes decía: «A Juan lo hice decapitar. Entonces, ¿quién es este del que oigo decir semejantes cosas?». Y trataba de verlo.
+  cierre: Palabra del Señor.

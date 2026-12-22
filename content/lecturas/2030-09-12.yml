@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-09-12'
+celebracion: Jueves de la XXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 8, 1-13
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Con respecto a la carne sacrificada a los ídolos, todos tenemos el conocimiento debido, ya lo sabemos, pero el conocimiento llena de orgullo, mientras que el amor edifica. Si alguien se imagina que conoce algo, no ha llegado todavía a conocer como es debido; en cambio, el que ama a Dios es reconocido por Dios. En cuanto a comer la carne sacrificada a los ídolos, sabemos bien que los ídolos no son nada y que no hay más que un solo Dios.
+
+    Es verdad que algunos son considerados dioses, sea en el cielo o en la tierra: de hecho, hay una cantidad de dioses y una cantidad de señores. Pero para nosotros, no hay más que un solo Dios, el Padre, de quien todo procede y a quien nosotros estamos destinados, y un solo Señor, Jesucristo, por quien todo existe y por quien nosotros existimos. Sin embargo, no todos tienen este conocimiento. Algunos, habituados hasta hace poco a la idolatría, comen la carne sacrificada a los ídolos como si fuera sagrada, y su conciencia, que es débil, queda manchada.
+
+    Ciertamente, no es un alimento lo que nos acerca a Dios: ni por dejar de comer somos menos, ni por comer somos más. Pero tengan cuidado que el uso de esta libertad no sea ocasión de caída para el débil. Si alguien te ve a ti, que sabes cómo se debe obrar, sentado a la mesa en un templo pagano, ¿no se sentirá autorizado, a causa de la debilidad de su conciencia, a comer lo que ha sido sacrificado a los ídolos?
+
+    Y así, tú, que tienes el debido conocimiento, haces perecer al débil, ¡ese hermano por el que murió Cristo! Pecando de esa manera contra sus hermanos e hiriendo su conciencia, que es débil, ustedes pecan contra Cristo. Por lo tanto, si un alimento es ocasión de caída para mi hermano, nunca probaré carne, a fin de evitar su caída.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 139
+  estrofas: |-
+    Señor, tú me sondeas y me conoces,
+    tú sabes si me siento o me levanto;
+    de lejos percibes lo que pienso,
+    te das cuenta si camino o si descanso,
+    y todos mis pasos te son familiares.
+
+    Tú creaste mis entrañas,
+    me plasmaste en el seno de mi madre:
+    te doy gracias porque fui formado
+    de manera tan admirable.
+
+    Sondéame, Dios mío, y penetra mi interior;
+    examíname y conoce lo que pienso;
+    observa si estoy en un camino falso
+    y llévame por el camino eterno.
+- tipo: Evangelio
+  cita: Lucas 6, 27-38
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «Pero yo les digo a ustedes que me escuchan: Amen a sus enemigos, hagan el bien a los que los odian. Bendigan a los que los maldicen, rueguen por los que los difaman. Al que te pegue en una mejilla, preséntale también la otra; al que te quite el manto, no le niegues la túnica. Dale a todo el que te pida, y al que tome lo tuyo no se lo reclames. Hagan por los demás lo que quieren que los hombres hagan por ustedes.
+
+    Si aman a aquellos que los aman, ¿qué mérito tienen? Porque hasta los pecadores aman a aquellos que los aman. Si hacen el bien a aquellos que se lo hacen a ustedes, ¿qué mérito tienen? Eso lo hacen también los pecadores. Y si prestan a aquellos de quienes esperan recibir, ¿qué mérito tienen? También los pecadores prestan a los pecadores, para recibir de ellos lo mismo. Amen a sus enemigos, hagan el bien y presten sin esperar nada en cambio. Entonces la recompensa de ustedes será grande y serán hijos del Altísimo, porque él es bueno con los desagradecidos y los malos.
+
+    Sean misericordiosos, como el Padre de ustedes es misericordioso. No juzguen y no serán juzgados; no condenen y no serán condenados; perdonen y serán perdonados. Den, y se les dará. Les volcarán sobre el regazo una buena medida, apretada, sacudida y desbordante. Porque la medida con que ustedes midan también se usará para ustedes».
+  cierre: Palabra del Señor.
