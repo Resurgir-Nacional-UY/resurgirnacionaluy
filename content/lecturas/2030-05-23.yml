@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-23'
+celebracion: Jueves de la V semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 15, 7-21
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Al cabo de una prolongada discusión, Pedro se levantó y dijo: «Hermanos, ustedes saben que Dios, desde los primeros días, me eligió entre todos ustedes para anunciar a los paganos la Palabra del Evangelio, a fin de que ellos abracen la fe. Y Dios, que conoce los corazones, dio testimonio en favor de ellos, enviándoles el Espíritu Santo, lo mismo que a nosotros. Él no hizo ninguna distinción entre ellos y nosotros, y los purificó por medio de la fe.
+
+    ¿Por qué ahora ustedes tientan a Dios, pretendiendo imponer a los discípulos un yugo que ni nuestros padres ni nosotros pudimos soportar? Por el contrario, creemos que tanto ellos como nosotros somos salvados por la gracia del Señor Jesús». Después, toda la asamblea hizo silencio para oír a Bernabé y a Pablo, que comenzaron a relatar los signos y prodigios que Dios había realizado entre los paganos por intermedio de ellos.
+
+    Cuando dejaron de hablar, Santiago tomó la palabra, diciendo: «Hermanos, les ruego que me escuchen: Simón les ha expuesto cómo Dios dispuso desde el principio elegir entre las naciones paganas, un Pueblo consagrado a su Nombre. Con esto concuerdan las palabras de los profetas que dicen: “Después de esto, yo volveré y levantaré la choza derruida de David; restauraré sus ruinas y la reconstruiré, para que el resto de los hombres busque al Señor, lo mismo que todas las naciones que llevan mi Nombre. Así dice el Señor, que da a conocer estas cosas desde la eternidad”.
+
+    Por eso considero que no se debe inquietar a los paganos que se convierten a Dios, sino que solamente se les debe escribir, pidiéndoles que se abstengan de lo que está contaminado por los ídolos, de las uniones ilegales, de la carne de animales muertos sin desangrar y de la sangre. Desde hace muchísimo tiempo, en efecto, Moisés tiene en cada ciudad sus predicadores que leen la Ley en la sinagoga todos los sábados».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 96
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    cante al Señor toda la tierra;
+    canten al Señor, bendigan su Nombre.
+
+    Día tras día, proclamen su victoria.
+    Anuncien su gloria entre las naciones,
+    y sus maravillas entre los pueblos.
+
+    Digan entre las naciones: «¡El Señor reina!
+    El mundo está firme y no vacilará.
+    El Señor juzgará a los pueblos con rectitud».
+- tipo: Evangelio
+  cita: Juan 15, 9-11
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Como el Padre me amó, también yo los he amado a ustedes. Permanezcan en mi amor. Si cumplen mis mandamientos, permanecerán en mi amor, como yo cumplí los mandamientos de mi Padre y permanezco en su amor. Les he dicho esto para que mi gozo sea el de ustedes, y ese gozo sea perfecto.
+  cierre: Palabra del Señor.

@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-27'
+celebracion: Lunes de la VI semana de Pascua
+santo: 'Memoria libre: San Agustín de Canterbury, obispo'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 16, 11-15
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Nos embarcamos en Tróade y fuimos derecho a Samotracia, y al día siguiente a Neápolis. De allí fuimos a Filipos, ciudad importante de esta región de Macedonia y colonia romana. Pasamos algunos días en esta ciudad, y el sábado nos dirigimos a las afueras de la misma, a un lugar que estaba a orillas del río, donde se acostumbraba a hacer oración. Nos sentamos y dirigimos la palabra a las mujeres que se habían reunido allí.
+
+    Había entre ellas una, llamada Lidia, negociante en púrpura, de la ciudad de Tiatira, que adoraba a Dios. El Señor le tocó el corazón para que aceptara las palabras de Pablo. Después de bautizarse, junto con su familia, nos pidió: «Si ustedes consideran que he creído verdaderamente en el Señor, vengan a alojarse en mi casa»; y nos obligó a hacerlo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 149
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    resuene su alabanza en la asamblea de los fieles;
+    que Israel se alegre por su Creador
+    y los hijos de Sión se regocijen por su Rey.
+
+    Celebren su Nombre con danzas,
+    cántenle con el tambor y la cítara,
+    porque el Señor tiene predilección por su pueblo
+    y corona con el triunfo a los humildes.
+
+    Que los fieles se alegren por su gloria
+    y canten jubilosos en sus fiestas.
+    Glorifiquen a Dios con sus gargantas,
+    esta es la victoria de todos sus fieles.
+- tipo: Evangelio
+  cita: Juan 15, 26 – 16, 4a
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Cuando venga el Paráclito que yo les enviaré desde el Padre, el Espíritu de la Verdad que proviene del Padre, él dará testimonio de mí. Y ustedes también dan testimonio, porque están conmigo desde el principio». «Les he dicho esto para que no se escandalicen. Serán echados de las sinagogas, más aún, llegará la hora en que los mismos que les den muerte pensarán que tributan culto a Dios.
+
+    Y los tratarán así porque no han conocido ni al Padre ni a mí. Les he advertido esto para que cuando llegue esa hora, recuerden que ya lo había dicho.
+  cierre: Palabra del Señor.

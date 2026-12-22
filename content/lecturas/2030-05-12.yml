@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-12'
+celebracion: IV Domingo de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 4, 8-12
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Pedro, lleno del Espíritu Santo, dijo: «Jefes del pueblo y ancianos, ya que hoy se nos pide cuenta del bien que hicimos a un enfermo y de cómo fue curado, sepan ustedes y todo el pueblo de Israel: este hombre está aquí sano delante de ustedes por el nombre de nuestro Señor Jesucristo de Nazaret, al que ustedes crucificaron y Dios resucitó de entre los muertos. Él es la piedra que ustedes, los constructores, han rechazado, y ha llegado a ser la piedra angular.
+
+    Porque no existe bajo el cielo otro Nombre dado a los hombres, por el cual podamos alcanzar la salvación».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 118
+  estrofas: |-
+    ¡Den gracias al Señor, porque es bueno,
+    porque es eterno su amor!
+    Es mejor refugiarse en el Señor
+    que fiarse de los hombres;
+    es mejor refugiarse en el Señor
+    que fiarse de los poderosos.
+
+    Yo te doy gracias porque me escuchaste
+    y fuiste mi salvación.
+    La piedra que desecharon los constructores
+    es ahora la piedra angular.
+    Esto ha sido hecho por el Señor
+    y es admirable a nuestros ojos.
+
+    ¡Bendito el que viene en nombre del Señor!
+    Nosotros los bendecimos desde la Casa del Señor.
+    Tú eres mi Dios, y yo te doy gracias;
+    Dios mío, yo te glorifico.
+    ¡Den gracias al Señor, porque es bueno,
+    porque es eterno su amor!
+- tipo: Segunda lectura
+  cita: 1 Juan 3, 1-2
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    ¡Miren cómo nos amó el Padre! Quiso que nos llamáramos hijos de Dios, y nosotros lo somos realmente. Si el mundo no nos reconoce, es porque no lo ha reconocido a él. Queridos míos, desde ahora somos hijos de Dios, y lo que seremos no se ha manifestado todavía. Sabemos que cuando se manifieste, seremos semejantes a él, porque lo veremos tal cual es.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 10, 11-18
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Yo soy el buen Pastor. El buen Pastor da su vida por las ovejas. El asalariado, en cambio, que no es el pastor y al que no pertenecen las ovejas, cuando ve venir al lobo las abandona y huye, y el lobo las arrebata y las dispersa. Como es asalariado, no se preocupa por las ovejas. Yo soy el buen Pastor: conozco a mis ovejas, y mis ovejas me conocen a mí –como el Padre me conoce a mí y yo conozco al Padre– y doy mi vida por las ovejas.
+
+    Tengo, además, otras ovejas que no son de este corral y a las que debo también conducir: ellas oirán mi voz, y así habrá un solo Rebaño y un solo Pastor. El Padre me ama porque yo doy mi vida para recobrarla. Nadie me la quita, sino que la doy por mí mismo. Tengo el poder de darla y de recobrarla: este es el mandato que recibí de mi Padre».
+  cierre: Palabra del Señor.

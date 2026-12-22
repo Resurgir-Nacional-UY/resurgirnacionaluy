@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-05'
+celebracion: III Domingo de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 3, 13-15. 17-19
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    «El Dios de Abraham, de Isaac y de Jacob, el Dios de nuestros padres, glorificó a su servidor Jesús, a quien ustedes entregaron, renegando de él delante de Pilato, cuando este había resuelto ponerlo en libertad. Ustedes renegaron del Santo y del Justo, y pidiendo como una gracia la liberación de un homicida, mataron al autor de la vida. Pero Dios lo resucitó de entre los muertos, de lo cual nosotros somos testigos.
+
+    Ahora bien, hermanos, yo sé que ustedes obraron por ignorancia, lo mismo que sus jefes. Pero así, Dios cumplió lo que había anunciado por medio de todos los profetas: que su Mesías debía padecer. Por lo tanto, hagan penitencia y conviértanse, para que sus pecados sean perdonados».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 4
+  estrofas: |-
+    Respóndeme cuando te invoco, Dios, mi defensor,
+    tú, que en la angustia me diste un desahogo:
+    ten piedad de mí y escucha mi oración.
+
+    Sepan que el Señor hizo maravillas por su amigo:
+    él me escucha siempre que lo invoco.
+
+    Hay muchos que preguntan:
+    «¿Quién nos mostrará la felicidad,
+    si la luz de tu rostro, Señor,
+    se ha alejado de nosotros?».
+
+    Me acuesto en paz y en seguida me duermo,
+    porque sólo tú, Señor, aseguras mi descanso.
+- tipo: Segunda lectura
+  cita: 1 Juan 2, 1-5a
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Hijos míos, les he escrito estas cosas para que no pequen. Pero si alguno peca, tenemos un defensor ante el Padre: Jesucristo, el Justo. Él es la Víctima propiciatoria por nuestros pecados, y no sólo por los nuestros, sino también por los del mundo entero. La señal de que lo conocemos es que cumplimos sus mandamientos. El que dice: «Yo lo conozco», y no cumple sus mandamientos, es un mentiroso, y la verdad no está en él.
+
+    Pero en aquel que cumple su palabra, el amor de Dios ha llegado verdaderamente a su plenitud.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Lucas 24, 35-48
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Ellos, por su parte, contaron lo que les había pasado en el camino y cómo lo habían reconocido al partir el pan. Todavía estaban hablando de esto, cuando Jesús se apareció en medio de ellos y les dijo: «La paz esté con ustedes». Atónitos y llenos de temor, creían ver un espíritu, pero Jesús les preguntó: «¿Por qué están turbados y se les presentan esas dudas? Miren mis manos y mis pies, soy yo mismo. Tóquenme y vean. Un espíritu no tiene carne ni huesos, como ven que yo tengo».
+
+    Y diciendo esto, les mostró sus manos y sus pies. Era tal la alegría y la admiración de los discípulos, que se resistían a creer. Pero Jesús les preguntó: «¿Tienen aquí algo para comer?». Ellos le presentaron un trozo de pescado asado; él lo tomó y lo comió delante de todos. Después les dijo: «Cuando todavía estaba con ustedes, yo les decía: Es necesario que se cumpla todo lo que está escrito de mí en la Ley de Moisés, en los Profetas y en los Salmos».
+
+    Entonces les abrió la inteligencia para que pudieran comprender las Escrituras, y añadió: «Así está escrito: el Mesías debía sufrir y resucitar de entre los muertos al tercer día, y comenzando por Jerusalén, en su Nombre debía predicarse a todas las naciones la conversión para el perdón de los pecados. Ustedes son testigos de todo esto».
+  cierre: Palabra del Señor.

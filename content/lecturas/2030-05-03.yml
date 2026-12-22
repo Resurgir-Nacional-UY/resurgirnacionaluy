@@ -1,0 +1,42 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-03'
+celebracion: Fiesta de los Santos Felipe y Santiago, apóstoles
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Corintios 15, 1-8
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Hermanos, les recuerdo la Buena Noticia que yo les he predicado, que ustedes han recibido y a la cual permanecen fieles. Por ella son salvados, si la conservan tal como yo se la anuncié; de lo contrario, habrán creído en vano. Les he trasmitido, en primer lugar, lo que yo mismo recibí: Cristo murió por nuestros pecados, conforme a la Escritura. Fue sepultado y resucitó al tercer día, de acuerdo con la Escritura.
+
+    Se apareció a Pedro y después a los Doce. Luego se apareció a más de quinientos hermanos al mismo tiempo, la mayor parte de los cuales vive aún, y algunos han muerto. Además, se apareció a Santiago y de nuevo a todos los Apóstoles. Por último, se me apareció también a mí, que soy como el fruto de un aborto.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    El cielo proclama la gloria de Dios
+    y el firmamento anuncia la obra de sus manos;
+    un día transmite al otro este mensaje
+    y las noches se van dando la noticia.
+
+    Sin hablar, sin pronunciar palabras,
+    sin que se escuche su voz,
+    resuena su eco por toda la tierra
+    y su lenguaje, hasta los confines del mundo.
+- tipo: Evangelio
+  cita: Juan 14, 6-14
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Jesús dijo a Tomás: «Yo soy el Camino, la Verdad y la Vida. Nadie va al Padre, sino por mí. Si ustedes me conocen, conocerán también a mi Padre. Ya desde ahora lo conocen y lo han visto». Felipe le dijo: «Señor, muéstranos al Padre y eso nos basta». Jesús le respondió: «Felipe, hace tanto tiempo que estoy con ustedes, ¿y todavía no me conocen? El que me ha visto, ha visto al Padre. ¿Cómo dices: “Muéstranos al Padre”?
+
+    ¿No crees que yo estoy en el Padre y que el Padre está en mí? Las palabras que digo no son mías: el Padre que habita en mí es el que hace las obras. Créanme: yo estoy en el Padre y el Padre está en mí. Créanlo, al menos, por las obras. Les aseguro que el que cree en mí hará también las obras que yo hago, y aún mayores, porque yo me voy al Padre. Y yo haré todo lo que ustedes pidan en mi Nombre, para que el Padre sea glorificado en el Hijo.
+
+    Si ustedes me piden algo en mi Nombre, yo lo haré».
+  cierre: Palabra del Señor.

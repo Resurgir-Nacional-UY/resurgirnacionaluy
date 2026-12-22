@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-20'
+celebracion: Lunes de la V semana de Pascua
+santo: 'Memoria: San Bernardino de Siena, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 14, 5-18
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Pero como los paganos y los judíos, dirigidos por sus jefes, intentaron maltratar y apedrear a los Apóstoles, estos, al enterarse, huyeron a Listra y a Derbe, ciudades de Licaonia, y a sus alrededores; y allí anunciaron la Buena Noticia. Había en Listra un hombre que tenía las piernas paralizadas. Como era tullido de nacimiento, nunca había podido caminar, y sentado, escuchaba hablar a Pablo. Este, mirándolo fijamente, vio que tenía la fe necesaria para ser curado, y le dijo en voz alta: «Levántate, y permanece erguido sobre tus pies». Él se levantó de un salto y comenzó a caminar.
+
+    Al ver lo que Pablo acababa de hacer, la multitud comenzó a gritar en dialecto licaonio: «Los dioses han descendido hasta nosotros en forma humana», y daban a Bernabé el nombre de Júpiter, y a Pablo el de Mercurio porque era el que llevaba la palabra. El sacerdote del templo de Júpiter que estaba a la entrada de la ciudad, trajo al atrio unos toros adornados de guirnaldas y, junto con la multitud, se disponía a sacrificarlos.
+
+    Cuando Pablo y Bernabé se enteraron de esto, rasgaron sus vestiduras y se precipitaron en medio de la muchedumbre, gritando: «Amigos, ¿qué están haciendo? Nosotros somos seres humanos como ustedes, y hemos venido a anunciarles que deben abandonar esos ídolos para convertirse al Dios viviente que hizo el cielo y la tierra, el mar y todo lo que hay en ellos. En los tiempos pasados, él permitió que las naciones siguieran sus propios caminos.
+
+    Sin embargo, nunca dejó de dar testimonio de sí mismo, prodigando sus beneficios, enviando desde el cielo lluvias y estaciones fecundas, dando el alimento y llenando de alegría los corazones». Pero a pesar de todo lo que dijeron, les costó mucho impedir que la multitud les ofreciera un sacrificio.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 115
+  estrofas: |-
+    No nos glorifiques a nosotros, Señor:
+    glorifica solamente a tu Nombre,
+    por tu amor y tu fidelidad.
+    ¿Por qué han de decir las naciones:
+    «¿Dónde está su Dios?»
+
+    Nuestro Dios está en el cielo y en la tierra,
+    él hace todo lo que quiere.
+    Los ídolos, en cambio, son plata y oro,
+    obra de las manos de los hombres.
+
+    Y sean bendecidos por el Señor,
+    que hizo el cielo y la tierra.
+    El cielo pertenece al Señor,
+    y la tierra la entregó a los hombres.
+- tipo: Evangelio
+  cita: Juan 14, 21-26
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «El que recibe mis mandamientos y los cumple, ese es el que me ama; y el que me ama será amado por mi Padre, y yo lo amaré y me manifestaré a él». Judas –no el Iscariote– le dijo: «Señor, ¿por qué te vas a manifestar a nosotros y no al mundo?». Jesús le respondió: «El que me ama será fiel a mi palabra, y mi Padre lo amará; iremos a él y habitaremos en él. El que no me ama no es fiel a mis palabras. La palabra que ustedes oyeron no es mía, sino del Padre que me envió.
+
+    Yo les digo estas cosas mientras permanezco con ustedes. Pero el Paráclito, el Espíritu Santo, que el Padre enviará en mi Nombre, les enseñará todo y les recordará lo que les he dicho».
+  cierre: Palabra del Señor.
