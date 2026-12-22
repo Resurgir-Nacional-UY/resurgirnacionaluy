@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-03-05'
+celebracion: Lunes de la III semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Reyes 5, 1-15a
+  presentacion: Lectura del segundo libro de los Reyes.
+  texto: |-
+    Naamán, general del ejército del rey de Aram, era un hombre prestigioso y altamente estimado por su señor, porque gracias a él, el Señor había dado la victoria a Aram. Pero este hombre, guerrero valeroso, padecía de una enfermedad en la piel. En una de sus incursiones, los arameos se habían llevado cautiva del país de Israel a una niña, que fue puesta al servicio de la mujer de Naamán.
+
+    Ella dijo entonces a su patrona: «¡Ojalá mi señor se presentara ante el profeta que está en Samaría! Seguramente, él lo libraría de su enfermedad». Naamán fue y le contó a su señor: «La niña del país de Israel ha dicho esto y esto». El rey de Aram respondió: «Está bien, ve, y yo enviaré una carta al rey de Israel». Naamán partió llevando consigo diez talentos de plata, seis mil siclos de oro y diez trajes de gala, y presentó al rey de Israel la carta que decía: «Al mismo tiempo que te llega esta carta, te envío a Naamán, mi servidor, para que lo libres de su enfermedad».
+
+    Apenas el rey de Israel leyó la carta, rasgó sus vestiduras y dijo: «¿Acaso yo soy Dios, capaz de hacer morir y vivir, para que este me mande librar a un hombre de su enfermedad? Fíjense bien y verán que él está buscando un pretexto contra mí». Cuando Eliseo, el hombre de Dios, oyó que el rey de Israel había rasgado sus vestiduras, mandó a decir al rey: «¿Por qué has rasgado tus vestiduras? Que él venga a mí y sabrá que hay un profeta en Israel».
+
+    Naamán llegó entonces con sus caballos y su carruaje, y se detuvo a la puerta de la casa de Eliseo. Eliseo mandó un mensajero para que le dijera: «Ve a bañarte siete veces en el Jordán; tu carne se restablecerá y quedarás limpio». Pero Naamán, muy irritado, se fue diciendo: «Yo me había imaginado que saldría él personalmente, se pondría de pie e invocaría el nombre del Señor, su Dios; luego pasaría su mano sobre la parte afectada y curaría al enfermo de la piel.
+
+    ¿Acaso los ríos de Damasco, el Abaná y el Parpar, no valen más que todas las aguas de Israel? ¿No podía yo bañarme en ellos y quedar limpio?». Y dando media vuelta, se fue muy enojado. Pero sus servidores se acercaron para decirle: «Padre, si el profeta te hubiera mandado una cosa extraordinaria ¿no la habrías dicho? ¡Cuánto más si él te dice simplemente: Báñate y quedarás limpio!».
+
+    Entonces bajó y se sumergió siete veces en el Jordán, conforme a la palabra del hombre de Dios; así su carne se volvió como la de un muchacho joven y quedó limpio. Luego volvió con toda su comitiva adonde estaba el hombre de Dios. Al llegar, se presentó delante de él y le dijo: «Ahora reconozco que no hay Dios en toda la tierra, a no ser en Israel».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmos 42-43
+  estrofas: |-
+    Como la cierva sedienta
+    busca las corrientes de agua,
+    así mi alma suspira
+    por ti, mi Dios.
+    Mi alma tiene sed de Dios,
+    del Dios viviente:
+    ¿Cuándo iré a contemplar
+    el rostro de Dios?
+
+    Envíame tu luz y tu verdad:
+    que ellas me encaminen
+    y me guíen a tu santa Montaña,
+    hasta el lugar donde habitas.
+    Y llegaré al altar de Dios,
+    el Dios que es la alegría de mi vida;
+    y te daré gracias con la cítara,
+    Señor, Dios mío.
+- tipo: Evangelio
+  cita: Lucas 4, 24-30
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después agregó: «Les aseguro que ningún profeta es bien recibido en su tierra. Yo les aseguro que había muchas viudas en Israel en el tiempo de Elías, cuando durante tres años y seis meses no hubo lluvia del cielo y el hambre azotó a todo el país. Sin embargo, a ninguna de ellas fue enviado Elías, sino a una viuda de Sarepta, en el país de Sidón. También había muchos leprosos en Israel, en el tiempo del profeta Eliseo, pero ninguno de ellos fue curado, sino Naamán, el sirio».
+
+    Al oír estas palabras, todos los que estaban en la sinagoga se enfurecieron y, levantándose, lo empujaron fuera de la ciudad, hasta un lugar escarpado de la colina sobre la que se levantaba la ciudad, con intención de despeñarlo. Pero Jesús, pasando en medio de ellos, continuó su camino.
+  cierre: Palabra del Señor.

@@ -1,0 +1,72 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-03-18'
+celebracion: V Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 37, 12-14
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Por eso, profetiza diciéndoles: Así habla el Señor: Yo voy a abrir las tumbas de ustedes, los haré salir de ellas, y los haré volver, pueblo mío, a la tierra de Israel. Y cuando abra sus tumbas y los haga salir de ellas, ustedes, mi pueblo, sabrán que yo soy el Señor. Yo pondré mi espíritu en ustedes, y vivirán; los estableceré de nuevo en su propio suelo, y así sabrán que yo, el Señor, lo he dicho y lo haré –oráculo del Señor–.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 130
+  estrofas: |-
+    Desde lo más profundo te invoco, Señor:
+    ¡Señor, oye mi voz!
+    Estén tus oídos atentos
+    al clamor de mi plegaria.
+
+    Si tienes en cuenta las culpas, Señor,
+    ¿quién podrá subsistir?
+    Pero en ti se encuentra el perdón,
+    para que seas temido.
+
+    Mi alma espera en el Señor,
+    y yo confío en su palabra.
+    Mi alma espera al Señor,
+    más que el centinela la aurora.
+
+    Como el centinela espera la aurora,
+    espere Israel al Señor,
+    porque en él se encuentra la misericordia
+    y la redención en abundancia:
+    él redimirá a Israel
+    de todos sus pecados.
+- tipo: Segunda lectura
+  cita: Romanos 8, 8-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Por eso, los que viven de acuerdo con la carne no pueden agradar a Dios. Pero ustedes no están animados por la carne sino por el espíritu, dado que el Espíritu de Dios habita en ustedes. El que no tiene el Espíritu de Cristo no puede ser de Cristo. Pero si Cristo vive en ustedes, aunque el cuerpo esté sometido a la muerte a causa del pecado, el espíritu vive a causa de la justicia.
+
+    Y si el Espíritu de aquel que resucitó a Jesús habita en ustedes, el que resucitó a Cristo Jesús también dará vida a sus cuerpos mortales, por medio del mismo Espíritu que habita en ustedes.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 11, 1-45
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Había un hombre enfermo, Lázaro de Betania, del pueblo de María y de su hermana Marta. María era la misma que derramó perfume sobre el Señor y le secó los pies con sus cabellos. Su hermano Lázaro era el que estaba enfermo. Las hermanas enviaron a decir a Jesús: «Señor, el que tú amas, está enfermo». Al oír esto, Jesús dijo: «Esta enfermedad no es mortal; es para gloria de Dios, para que el Hijo de Dios sea glorificado por ella».
+
+    Jesús quería mucho a Marta, a su hermana y a Lázaro. Sin embargo, cuando oyó que este se encontraba enfermo, se quedó dos días más en el lugar donde estaba. Después dijo a sus discípulos: «Volvamos a Judea». Los discípulos le dijeron: «Maestro, hace poco los judíos querían apedrearte, ¿quieres volver allá?». Jesús les respondió: «¿Acaso no son doce las horas del día? El que camina de día no tropieza, porque ve la luz de este mundo; en cambio, el que camina de noche tropieza, porque la luz no está en él».
+
+    Después agregó: «Nuestro amigo Lázaro duerme, pero yo voy a despertarlo». Sus discípulos le dijeron: «Señor, si duerme, se curará». Ellos pensaban que hablaba del sueño, pero Jesús se refería a la muerte. Entonces les dijo abiertamente: «Lázaro ha muerto, y me alegro por ustedes de no haber estado allí, a fin de que crean. Vayamos a verlo». Tomás, llamado el Mellizo, dijo a los otros discípulos: «Vayamos también nosotros a morir con él».
+
+    Cuando Jesús llegó, se encontró con que Lázaro estaba sepultado desde hacía cuatro días. Betania distaba de Jerusalén sólo unos tres kilómetros. Muchos judíos habían ido a consolar a Marta y a María, por la muerte de su hermano. Al enterarse de que Jesús llegaba, Marta salió a su encuentro, mientras María permanecía en la casa. Marta dijo a Jesús: «Señor, si hubieras estado aquí, mi hermano no habría muerto.
+
+    Pero yo sé que aun ahora, Dios te concederá todo lo que le pidas». Jesús le dijo: «Tu hermano resucitará». Marta le respondió: «Sé que resucitará en la resurrección del último día». Jesús le dijo: «Yo soy la Resurrección y la Vida. El que cree en mí, aunque muera, vivirá; y todo el que vive y cree en mí, no morirá jamás. ¿Crees esto?». Ella le respondió: «Sí, Señor, creo que tú eres el Mesías, el Hijo de Dios, el que debía venir al mundo».
+
+    Después fue a llamar a María, su hermana, y le dijo en voz baja: «El Maestro está aquí y te llama». Al oír esto, ella se levantó rápidamente y fue a su encuentro. Jesús no había llegado todavía al pueblo, sino que estaba en el mismo sitio donde Marta lo había encontrado. Los Judíos que estaban en la casa consolando a María, al ver que esta se levantaba de repente y salía, la siguieron, pensando que iba al sepulcro para llorar allí.
+
+    María llegó adonde estaba Jesús y, al verlo, se postró a sus pies y le dijo: «Señor, si hubieras estado aquí, mi hermano no habría muerto». Jesús, al verla llorar a ella, y también a los judíos que la acompañaban, conmovido y turbado, preguntó: «¿Dónde lo pusieron?». Le respondieron: «Ven, Señor, y lo verás». Y Jesús lloró. Los judíos dijeron: «¡Cómo lo amaba!». Pero algunos decían: «Este que abrió los ojos del ciego de nacimiento, ¿no podría impedir que Lázaro muriera?».
+
+    Jesús, conmoviéndose nuevamente, llegó al sepulcro, que era una cueva con una piedra encima, y le dijo: «Quiten la piedra». Marta, la hermana del difunto, le respondió: «Señor, huele mal; ya hace cuatro días que está muerto». Jesús le dijo: «¿No te he dicho que si crees, verás la gloria de Dios?». Entonces quitaron la piedra, y Jesús, levantando los ojos al cielo, dijo: «Padre, te doy gracias porque me oíste.
+
+    Yo sé que siempre me oyes, pero le he dicho por esta gente que me rodea, para que crean que tú me has enviado». Después de decir esto, gritó con voz fuerte: «¡Lázaro, ven afuera!». El muerto salió con los pies y las manos atados con vendas, y el rostro envuelto en un sudario. Jesús les dijo: «Desátenlo para que pueda caminar». Al ver lo que hizo Jesús, muchos de los judíos que habían ido a casa de María creyeron en él.
+  cierre: Palabra del Señor.

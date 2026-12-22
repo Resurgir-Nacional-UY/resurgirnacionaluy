@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-03-10'
+celebracion: Sábado de la III semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 6, 1-6
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    «Vengan, volvamos al Señor: él nos ha desgarrado, pero nos sanará; ha golpeado, pero vendará nuestras heridas. Después de dos días nos hará revivir, al tercer día nos levantará, y viviremos en su presencia. Esforcémonos por conocer al Señor: su aparición es cierta como la aurora. Vendrá a nosotros como la lluvia, como la lluvia de primavera que riega la tierra». ¿Qué haré contigo, Efraím? ¿Qué haré contigo, Judá? Porque el amor de ustedes es como nube matinal, como el rocío de pronto se disipa.
+
+    Por eso los hice pedazos por medio de los profetas, los hice morir con las palabras de mi boca, y mi juicio surgirá como la luz. Porque yo quiero amor y no sacrificios, conocimiento de Dios más que holocaustos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Los sacrificios no te satisfacen;
+    si ofrezco un holocausto, no lo aceptas:
+    mi sacrificio es un espíritu contrito,
+    tú no desprecias el corazón contrito y humillado.
+
+    Trata bien a Sión por tu bondad;
+    reconstruye los muros de Jerusalén,
+    Entonces aceptarás los sacrificios rituales
+    –las oblaciones y los holocaustos–
+    y se ofrecerán novillos en tu altar.
+- tipo: Evangelio
+  cita: Lucas 18, 9-14
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Y refiriéndose a algunos que se tenían por justos y despreciaban a los demás, dijo también esta parábola: «Dos hombres subieron al Templo para orar; uno era fariseo y el otro, publicano. El fariseo, de pie, oraba así: “Dios mío, te doy gracias porque no soy como los demás hombres, que son ladrones, injustos y adúlteros; ni tampoco como ese publicano. Ayuno dos veces por semana y pago la décima parte de todas mis entradas”.
+
+    En cambio el publicano, manteniéndose a distancia, no se animaba siquiera a levantar los ojos al cielo, sino que se golpeaba el pecho, diciendo: “¡Dios mío, ten piedad de mí, que soy un pecador!”. Les aseguro que este último volvió a su casa justificado, pero no el primero. Porque todo el que se ensalza será humillado y el que se humilla será ensalzado».
+  cierre: Palabra del Señor.

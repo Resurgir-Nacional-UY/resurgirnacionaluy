@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-03-09'
+celebracion: Viernes de la III semana de Cuaresma
+santo: 'Memoria libre: Santa Francisca Romana, religiosa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 14, 2-10
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    Vuelve, Israel, al Señor, tu Dios, porque tu falta te ha hecho caer. Preparen lo que van a decir y vuelvan al Señor. Díganle: «Borra todas las faltas, acepta lo que hay de bueno, y te ofreceremos el fruto de nuestros labios. Asiria no nos salvará, ya no montaremos a caballo, ni diremos más “¡Dios nuestro!” a la obra de nuestras manos, porque sólo en ti el huérfano encuentra compasión».
+
+    Yo los curaré de su apostasía, los amaré generosamente, porque mi ira se ha apartado de ellos. Seré como rocío para Israel: él florecerá como el lirio, hundirá sus raíces como el bosque del Líbano; sus retoños se extenderán, su esplendor será como el del olivo y su fragancia como la del Líbano. Volverán a sentarse a mi sombra, harán revivir el trigo, florecerán como la viña, y su renombre será como el del vino del Líbano.
+
+    Efraím, ¿qué tengo aún que ver con los ídolos? Yo le respondo y velo por él. Soy como un ciprés siempre verde, y de mí procede tu fruto. ¡Que el sabio comprenda estas cosas! ¡Que el hombre inteligente las entienda! Los caminos del Señor son rectos: por ellos caminarán los justos, pero los rebeldes tropezarán en ellos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 81
+  estrofas: |-
+    Oigo una voz desconocida que dice:
+    «Yo quité el peso de tus espaldas
+    y tus manos quedaron libres de la carga.
+    Clamaste en la aflicción, y te salvé;
+
+    te respondí oculto entre los truenos,
+    aunque me provocaste junto a las aguas de Meribá.
+    Oye, pueblo mío, yo atestiguo contra ti,
+    ¡ojalá me escucharas, Israel!
+
+    No tendrás ningún Dios extraño,
+    no adorarás a ningún dios extranjero:
+    Yo, el Señor, soy tu Dios,
+    que te hice subir de la tierra de Egipto».
+
+    ¡Ojalá mi pueblo me escuchara,
+    e Israel siguiera mis caminos!
+    Yo alimentaría a mi pueblo con lo mejor del trigo
+    y lo saciaría con miel silvestre.
+- tipo: Evangelio
+  cita: Marcos 12, 28-34
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Un escriba que los oyó discutir, al ver que les había respondido bien, se acercó y le preguntó: «¿Cuál es el primero de los mandamientos?». Jesús respondió: «El primero es: “Escucha, Israel: el Señor nuestro Dios es el único Señor; y tú amarás al Señor, tu Dios, con todo tu corazón y con toda tu alma, con todo tu espíritu y con todas tus fuerzas”. El segundo es: “Amarás a tu prójimo como a ti mismo”. No hay otro mandamiento más grande que estos».
+
+    El escriba le dijo: «Muy bien, Maestro, tienes razón al decir que hay un solo Dios y no hay otro más que él, y que amarlo con todo el corazón, con toda la inteligencia y con todas las fuerzas, y amar al prójimo como a sí mismo, vale más que todos los holocaustos y todos los sacrificios». Jesús, al ver que había respondido tan acertadamente, le dijo: «Tú no estás lejos del Reino de Dios». Y nadie se atrevió a hacerle más preguntas.
+  cierre: Palabra del Señor.
