@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-10-03'
+celebracion: Miércoles de la XXVI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Nehemías 2, 1-8
+  presentacion: Lectura del libro de Nehemías.
+  texto: |-
+    En el mes de Nisán, el vigésimo año del reinado de Artajerjes, siendo yo el encargado del vino, lo tomé y se lo ofrecí al rey. Como nunca había estado triste en su presencia, el rey me preguntó: «¿Por qué tienes esa cara tan triste? Tú no estás enfermo. Seguramente hay algo que te aflige». Yo experimenté una gran turbación, y dije al rey: «¡Viva el rey para siempre! ¿Cómo no voy a estar con la cara triste, si la ciudad donde están las tumbas de mis padres se encuentra en ruinas y sus puertas han sido consumidas por el fuego?».
+
+    El rey me dijo: ¿Qué es lo que quieres? Yo me encomendé al Dios del cielo, y le respondí: «Si es del agrado del rey y tú estás contento con tu servidor, envíame a Judá, a la ciudad donde están las tumbas de mis padres, para que yo la reconstruya». El rey, que tenía a la reina sentada a su lado, me dijo: «¿Cuánto tiempo durará tu viaje y cuándo estarás de regreso?». Al rey le pareció bien autorizar mi partida, y yo le fijé un plazo.
+
+    Luego dije al rey: «Si el rey lo considera conveniente, se me podrían dar cartas para los gobernadores del otro lado del Eufrates, a fin de que me faciliten el viaje a Judá. También podrían darme una carta para Asaf, el supervisor de los parques del rey, a fin de que me provea de madera para armar las puertas de la ciudadela del Templo, para las murallas de la ciudad y para la casa donde voy a vivir». El rey me concedió todo eso, porque la mano bondadosa de mi Dios estaba sobre mí.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 137
+  estrofas: |-
+    Junto a los ríos de Babilonia,
+    nos sentábamos a llorar,
+    acordándonos de Sión.
+    En los sauces de las orillas
+    teníamos colgadas nuestras cítaras.
+
+    Allí nuestros carceleros nos pedían cantos,
+    y nuestros opresores, alegría:
+    «¡Canten para nosotros un canto de Sión!».
+
+    ¿Cómo podíamos cantar un canto del Señor
+    en tierra extranjera?
+    Si me olvidara de ti, Jerusalén,
+    que se paralice mi mano derecha;
+
+    Que la lengua se me pegue al paladar
+    si no me acordara de ti,
+    si no pusiera a Jerusalén
+    por encima de todas mis alegrías.
+- tipo: Evangelio
+  cita: Lucas 9, 57-62
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Mientras iban caminando, alguien le dijo a Jesús: «¡Te seguiré adonde vayas!». Jesús le respondió: «Los zorros tienen sus cuevas y las aves del cielo sus nidos, pero el Hijo del hombre no tiene dónde reclinar la cabeza». Y dijo a otro: «Sígueme». Él respondió: «Permíteme que vaya primero a enterrar a mi padre». Pero Jesús le respondió: «Deja que los muertos entierren a sus muertos; tú ve a anunciar el Reino de Dios».
+
+    Otro le dijo: «Te seguiré, Señor, pero permíteme antes despedirme de los míos». Jesús le respondió: «El que ha puesto la mano en el arado y mira hacia atrás, no sirve para el Reino de Dios».
+  cierre: Palabra del Señor.

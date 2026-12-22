@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-10-11'
+celebracion: Jueves de la XXVII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Juan XXIII, papa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Malaquías 3, 13-20b
+  presentacion: Lectura de la profecía de Malaquías.
+  texto: |-
+    Ustedes hablan duramente contra mí, dice el Señor, y todavía preguntan: «¿Qué hemos dicho contra ti?». Ustedes dicen: «Es inútil servir a Dios, ¿y qué ganamos con observar sus mandamientos o con andar enlutados delante del Señor de los ejércitos? Por eso llamamos felices a los arrogantes: ¡prosperan los que hacen el mal; desafían a Dios, y no les pasa nada!». Entonces se hablaron unos a otros los que temen al Señor. El Señor prestó atención y escuchó: ante él se escribió un memorial, en favor de los que temen al Señor y respetan su Nombre.
+
+    Ellos serán mi propiedad exclusiva, dice el Señor de los ejércitos, en el Día que yo preparo. Yo tendré compasión de ellos, como un hombre tiene compasión de su hijo que lo sirve. Ustedes volverán a ver la diferencia entre el justo y el impío, entre el que sirve a Dios y el que no lo sirve. Porque llega el Día, abrasador como un horno. Todos los arrogantes y los que hacen el mal serán como paja; el Día que llega los consumirá, dice el Señor de los ejércitos, hasta no dejarles raíz ni rama.
+
+    Pero para ustedes, los que temen mi Nombre, brillará el sol de justicia que trae la salud en sus rayos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 1
+  estrofas: |-
+    ¡Feliz el hombre
+    que no sigue el consejo de los malvados,
+    ni se detiene en el camino de los pecadores,
+    ni se sienta en la reunión de los impíos,
+    sino que se complace en la ley del Señor
+    y la medita de día y de noche!
+
+    Él es como un árbol
+    plantado al borde de las aguas,
+    que produce fruto a su debido tiempo,
+    y cuyas hojas nunca se marchitan:
+    todo lo que haga le saldrá bien.
+
+    No sucede así con los malvados:
+    ellos son como paja que se lleva el viento.
+    Porque el Señor cuida el camino de los justos,
+    pero el camino de los malvados termina mal.
+- tipo: Evangelio
+  cita: Lucas 11, 5-13
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús agregó: «Supongamos que alguno de ustedes tiene un amigo y recurre a él a medianoche, para decirle: “Amigo, préstame tres panes, porque uno de mis amigos llegó de viaje y no tengo nada que ofrecerle”, y desde adentro él le responde: “No me fastidies; ahora la puerta está cerrada, y mis hijos y yo estamos acostados. No puedo levantarme para dártelos”. Yo les aseguro que aunque él no se levante para dárselos por ser su amigo, se levantará al menos a causa de su insistencia y le dará todo lo necesario.
+
+    También les aseguro: pidan y se les dará, busquen y encontrarán, llamen y se les abrirá. Porque el que pide, recibe; el que busca, encuentra; y al que llama, se le abre. ¿Hay entre ustedes algún padre que da a su hijo una piedra cuando le pide pan? ¿Y si le pide un pescado, le dará en su lugar una serpiente? ¿Y si le pide un huevo, le dará un escorpión? Si ustedes, que son malos, saben dar cosas buenas a sus hijos, cuánto más el Padre del cielo dará el Espíritu Santo a aquellos que se lo pidan».
+  cierre: Palabra del Señor.
