@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-10'
+celebracion: Fiesta de San Lorenzo, diácono y mártir
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Corintios 9, 6-10
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Sepan que el que siembra mezquinamente, tendrá una cosecha muy pobre; en cambio, el que siembra con generosidad, cosechará abundantemente. Que cada uno dé conforme a lo que ha resuelto en su corazón, no de mala gana o por la fuerza, porque Dios ama al que da con alegría. Por otra parte, Dios tiene poder para colmarlos de todos sus dones, a fin de que siempre tengan lo que les hace falta, y aún les sobre para hacer toda clase de buenas obras.
+
+    Como dice la Escritura: «El justo ha prodigado sus bienes: dio a los pobres y su justicia permanece eternamente». El que da al agricultor la semilla y el pan que lo alimenta, también les dará a ustedes la semilla en abundancia, y hará crecer los frutos de su justicia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 112
+  estrofas: |-
+    Feliz el hombre que teme al Señor
+    y se complace en sus mandamientos.
+    Su descendencia será fuerte en la tierra:
+    la posteridad de los justos es bendecida.
+
+    Dichoso el que se compadece y da prestado,
+    y administra sus negocios con rectitud.
+    El justo no vacilará jamás,
+    su recuerdo permanecerá para siempre.
+
+    No tendrá que temer malas noticias:
+    su corazón está firme, confiado en el Señor.
+    Su ánimo está seguro, y no temerá,
+    hasta que vea la derrota de sus enemigos.
+
+    Él da abundantemente a los pobres:
+    su generosidad permanecerá para siempre,
+    y alzará su frente con dignidad.
+- tipo: Evangelio
+  cita: Juan 12, 24-26
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Les aseguro que si el grano de trigo que cae en la tierra no muere, queda solo; pero si muere, da mucho fruto. El que tiene apego a su vida la perderá; y el que no está apegado a su vida en este mundo, la conservará para la Vida eterna. El que quiera servirme que me siga, y donde yo esté, estará también mi servidor. El que quiera servirme, será honrado por mi Padre.
+  cierre: Palabra del Señor.

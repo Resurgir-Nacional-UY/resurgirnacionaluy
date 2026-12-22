@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-07'
+celebracion: Miércoles de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Sixto II, papa, y compañeros, mártires, y San Cayetano, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 31, 1-7
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    En aquel tiempo –oráculo del Señor– yo seré el Dios de todas las familias de Israel y ellos serán mi Pueblo. Así habla el Señor: Halló gracia en el desierto el pueblo que escapó de la espada; Israel camina hacia su descanso. De lejos se le apareció el Señor: Yo te amé con un amor eterno, por eso te atraje con fidelidad. De nuevo te edificaré y serás reedificada, virgen de Israel; de nuevo te adornarás con tus tamboriles y saldrás danzando alegremente; de nuevo plantarás viñas sobre los montes de Samaría: los que las planten tendrán los primeros frutos.
+
+    Porque llega el día en que la los vigías gritarán sobre la montaña de Efraím: «¡De pie, subamos a Sión, hacia el Señor, nuestro Dios!». Porque así habla el Señor: ¡Griten jubilosos por Jacob, aclamen a la primera de las naciones! Háganse oír, alaben y digan: «¡El Señor ha salvado a su pueblo, al resto de Israel!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Jeremías 31
+  estrofas: |-
+    ¡Escuchen, naciones, la palabra del Señor,
+    anúncienla en las costas más lejanas!
+    Digan: «El que dispersó a Israel lo reunirá
+    y lo cuidará como un pastor a su rebaño».
+
+    Porque el Señor ha rescatado a Jacob,
+    lo redimió de una mano más fuerte que él.
+    Llegarán gritando de alegría a la altura de Sión,
+    afluirán hacia los bienes del Señor,
+    hacia el trigo, el vino nuevo y el aceite,
+    hacia las crías de ovejas y de vacas.
+
+    Entonces la joven danzará alegremente,
+    los jóvenes y los viejos se regocijarán;
+    yo cambiaré su duelo en alegría,
+    los alegraré y los consolaré de su aflicción.
+- tipo: Evangelio
+  cita: Mateo 15, 21-28
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús partió de allí y se retiró al país de Tiro y de Sidón. Entonces una mujer cananea, que procedía de esa región, comenzó a gritar: «¡Señor, Hijo de David, ten piedad de mí! Mi hija está terriblemente atormentada por un demonio». Pero él no le respondió nada. Sus discípulos se acercaron y le pidieron: «Señor, atiéndela, porque nos persigue con sus gritos». Jesús respondió: «Yo he sido enviado solamente a las ovejas perdidas del pueblo de Israel».
+
+    Pero la mujer fue a postrarse ante él y le dijo: «¡Señor, socórreme!». Jesús le dijo: «No está bien tomar el pan de los hijos, para tirárselo a los cachorros». Ella respondió: «¡Y sin embargo, Señor, los cachorros comen las migas que caen de la mesa de sus dueños!». Entonces Jesús le dijo: «Mujer, ¡qué grande es tu fe! ¡Que se cumpla tu deseo!». Y en ese momento su hija quedó curada.
+  cierre: Palabra del Señor.

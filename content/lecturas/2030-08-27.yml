@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-27'
+celebracion: Martes de la XXI semana del Tiempo Ordinario
+santo: 'Memoria: Santa Mónica'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Tesalonicenses 2, 1-3a. 14-17
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Acerca de la Venida de nuestro Señor Jesucristo y de nuestra reunión con él, les rogamos, hermanos, que no se dejen perturbar fácilmente ni se alarmen, sea por anuncios proféticos, o por palabras o cartas atribuidas a nosotros, que hacen creer que el Día del Señor ya ha llegado. Que nadie los engañe de ninguna manera. Él los llamó, por medio de nuestro Evangelio, para que posean la gloria de nuestro Señor Jesucristo.
+
+    Por lo tanto, hermanos, manténganse firmes y conserven fielmente las tradiciones que aprendieron de nosotros, sea oralmente o por carta. Que nuestro Señor Jesucristo y Dios, nuestro Padre, que nos amó y nos dio gratuitamente un consuelo eterno y una feliz esperanza, los reconforte y fortalezca en toda obra y en toda palabra buena.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 96
+  estrofas: |-
+    Digan entre las naciones: «¡El Señor reina!
+    El mundo está firme y no vacilará.
+    El Señor juzgará a los pueblos con rectitud».
+
+    Alégrese el cielo y exulte la tierra,
+    resuene el mar y todo lo que hay en él;
+    regocíjese el campo con todos sus frutos,
+
+    Griten de gozo los árboles del bosque.
+    Griten de gozo delante del Señor,
+    porque él viene a gobernar la tierra:
+    él gobernará al mundo con justicia,
+    y a los pueblos con su verdad.
+- tipo: Evangelio
+  cita: Mateo 23, 23-26
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo: «¡Ay de ustedes, escribas y fariseos hipócritas, que pagan el diezmo de la menta, del hinojo y del comino, y descuidan lo esencial de la Ley: la justicia, la misericordia y la fidelidad! Hay que practicar esto, sin descuidar aquello. ¡Guías ciegos, que filtran el mosquito y se tragan el camello! ¡Ay de ustedes, escribas y fariseos hipócritas, que limpian por fuera la copa y el plato, mientras que por dentro están llenos de codicia y desenfreno!
+
+    ¡Fariseo ciego! Limpia primero la copa por dentro, y así también quedará limpia por fuera».
+  cierre: Palabra del Señor.

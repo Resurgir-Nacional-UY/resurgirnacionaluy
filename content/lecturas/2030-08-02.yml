@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-02'
+celebracion: Viernes de la XVII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Eusebio de Vercelli, obispo, y San Pedro Julián Eymard, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 26, 1-9
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Al comienzo del reinado de Joaquím, hijo de Josías, rey de Judá, llegó esta palabra a Jeremías, de parte del Señor: Así habla el Señor: Párate en el atrio de la Casa del Señor y di a toda la gente de las ciudades de Judá que vienen a postrarse en la Casa del Señor todas las palabras que yo te mandé decirles, sin omitir ni una sola. Tal vez escuchen y se conviertan de su mal camino; entonces yo me arrepentiré del mal que pienso hacerles a causa de la maldad de sus acciones.
+
+    Tú les dirás: Así habla el Señor: Si ustedes no me escuchan ni caminan según la Ley que yo les propuse; si no escuchan las palabras de mis servidores los profetas, que yo les envío incansablemente y a quienes ustedes no han escuchado, entonces yo trataré a esta Casa como traté a Silo y haré de esta ciudad una maldición para todas las naciones de la tierra. Los sacerdotes, los profetas y todo el pueblo oyeron a Jeremías mientras él pronunciaba estas palabras en la Casa del Señor.
+
+    Y apenas Jeremías terminó de decir todo lo que el Señor le había ordenado decir al pueblo, los sacerdotes y los profetas se le echaron encima, diciendo: «¡Vas a morir! Porque has profetizado en nombre del Señor, diciendo: Esta Casa será como Silo, y esta ciudad será arrasada y quedará deshabitada». Entonces todo el pueblo se amontonó alrededor de Jeremías den la Casa del Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Que lo alaben el cielo, la tierra y el mar,
+    y todos los seres que se mueven en ellos;
+
+    Por ti he soportado afrentas
+    y la vergüenza cubrió mi rostro;
+    me convertí en un extraño para mis hermanos,
+    fui un extranjero para los hijos de mi madre:
+    porque el celo de tu Casa me devora,
+    y caen sobre mí los ultrajes de los que te agravian.
+
+    Pero mi oración sube hasta ti, Señor,
+    en el momento favorable:
+    respóndeme, Dios mío, por tu gran amor,
+    sálvame, por tu fidelidad.
+- tipo: Evangelio
+  cita: Mateo 13, 54-58
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Y, al llegar a su pueblo, se puso a enseñar a la gente en la sinagoga, de tal manera que todos estaban maravillados. «¿De dónde le viene –decían– esta sabiduría y ese poder de hacer milagros? ¿No es este el hijo del carpintero? ¿Su madre no es la que llaman María? ¿Y no son hermanos suyos Santiago, José, Simón y Judas? ¿Y acaso no viven entre nosotros todas sus hermanas? ¿De dónde le vendrá todo esto?».
+
+    Y Jesús era para ellos un motivo de escándalo. Entonces les dijo: «Un profeta es despreciado solamente en su pueblo y en su familia». Y no hizo allí muchos milagros, a causa de la falta de fe de esa gente.
+  cierre: Palabra del Señor.

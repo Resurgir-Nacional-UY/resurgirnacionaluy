@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-03'
+celebracion: Sábado de la XVII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 26, 11-16. 24
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Los sacerdotes y los profetas dijeron a los jefes y a todo el pueblo: «Este hombre es reo de muerte, porque ha profetizado contra esta ciudad, como ustedes lo han escuchado con sus propios oídos». Pero Jeremías dijo a los jefes y a todo el pueblo: «El Señor es el que me envió a profetizar contra esta Casa y contra esta ciudad todas las palabras que ustedes han oído. Y ahora, enmienden su conducta y sus acciones, y escuchen la voz del Señor, su Dios, y el Señor se arrepentirá del mal con que los ha amenazado.
+
+    En cuanto a mí, hagan conmigo lo que les parezca bueno y justo. Pero sepan que si ustedes me hacen morir, arrojan sangre inocente sobre ustedes mismo, sobre esta ciudad y sobre sus habitantes. Porque verdaderamente el Señor me ha enviado a ustedes para decirles todas estas palabras». Los jefes y todo el pueblo dijeron a los sacerdotes y a los profetas: «Este hombre no es reo de muerte, porque nos ha hablado en nombre del Señor, nuestro Dios».
+
+    Sin embargo, Ajicam, hijo de Safán, protegió a Jeremías e impidió que fuera entregado en manos del pueblo para ser ejecutado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Sácame del lodo para que no me hunda,
+    líbrame de los que me odian
+    y de las aguas profundas;
+    que no me arrastre la corriente,
+    que no me trague el Abismo,
+    que el Pozo no se cierre sobre mí.
+
+    Yo soy un pobre desdichado, Dios mío,
+    que tu ayuda me proteja:
+    así alabaré con cantos el nombre de Dios,
+    y proclamaré su grandeza dando gracias.
+
+    Que lo vean los humildes y se alegren,
+    que vivan los que buscan a Dios:
+    porque el Señor escucha a los pobres
+    y no desprecia a sus cautivos.
+- tipo: Evangelio
+  cita: Mateo 14, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel tiempo, la fama de Jesús llegó a oídos del tetrarca Herodes, y él dijo a sus allegados: «Este es Juan el Bautista; ha resucitado de entre los muertos, y por eso se manifiestan en él poderes milagrosos». Herodes, en efecto, había hecho arrestar, encadenar y encarcelar a Juan, a causa de Herodías, la mujer de su hermano Felipe, porque Juan le decía: «No te es lícito tenerla».
+
+    Herodes quería matarlo, pero tenía miedo del pueblo, que consideraba a Juan un profeta. El día en que Herodes festejaba su cumpleaños, la hija de Herodías bailó en público, y le agradó tanto a Herodes que prometió bajo juramento darle lo que pidiera. Instigada por su madre, ella dijo: «Tráeme aquí sobre una bandeja la cabeza de Juan el Bautista». El rey se entristeció, pero a causa de su juramento y por los convidados, ordenó que se la dieran y mandó decapitar a Juan en la cárcel.
+
+    Su cabeza fue llevada sobre una bandeja y entregada a la joven, y esta la presentó a su madre. Los discípulos de Juan recogieron el cadáver, lo sepultaron y después fueron a informar a Jesús.
+  cierre: Palabra del Señor.

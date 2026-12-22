@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-22'
+celebracion: Jueves de la XX semana del Tiempo Ordinario
+santo: 'Memoria: Nuestra Señora María Reina'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 36, 23-28
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Yo santificaré mi gran Nombre, profanado entre las naciones, profanado por ustedes. Y las naciones sabrán que yo soy el Señor –oráculo del Señor– cuando manifieste mi santidad a la vista de ellas, por medio de ustedes. Yo los tomaré de entre las naciones, los reuniré de entre todos los países y los llevaré a su propio suelo. Los rociaré con agua pura, y ustedes quedarán purificados. Los purificaré de todas sus impurezas y de todos sus ídolos.
+
+    Les daré un corazón nuevo y pondré en ustedes un espíritu nuevo: les arrancaré de su cuerpo el corazón de piedra y les daré un corazón de carne. Infundiré mi espíritu en ustedes y haré que sigan mis preceptos, y que observen y practiquen mis leyes. Ustedes habitarán en la tierra que yo di a sus padres. Ustedes serán mi Pueblo y yo seré su Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    yo enseñaré tu camino a los impíos
+    y los pecadores volverán a ti.
+
+    Los sacrificios no te satisfacen;
+    si ofrezco un holocausto, no lo aceptas:
+    mi sacrificio es un espíritu contrito,
+    tú no desprecias el corazón contrito y humillado.
+- tipo: Evangelio
+  cita: Mateo 22, 1-14
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús les habló otra vez en parábolas, diciendo: «El Reino de los Cielos se parece a un rey que celebraba las bodas de su hijo. Envió entonces a sus servidores para avisar a los invitados, pero estos se negaron a ir. De nuevo envió a otros servidores con el encargo de decir a los invitados: “Mi banquete está preparado; ya han sido matados mis terneros y mis mejores animales, y todo está a punto: Vengan a las bodas”.
+
+    Pero ellos no tuvieron en cuenta la invitación, y se fueron, uno a su campo, otro a su negocio; y los demás se apoderaron de los servidores, los maltrataron y los mataron. Al enterarse, el rey se indignó y envió a sus tropas para que acabaran con aquellos homicidas e incendiaran su ciudad. Luego dijo a sus servidores: “El banquete nupcial está preparado, pero los invitados no eran dignos de él.
+
+    Salgan a los cruces de los caminos e inviten a todos los que encuentren”. Los servidores salieron a los caminos y reunieron a todos los que encontraron, buenos y malos, y la sala nupcial se llenó de convidados. Cuando el rey entró para ver a los comensales, encontró a un hombre que no tenía el traje de fiesta. “Amigo –le dijo–, ¿cómo has entrado aquí sin el traje de fiesta?”. El otro permaneció en silencio.
+
+    Entonces el rey dijo a los guardias: “Atenlo de pies y manos, y arrójenlo afuera, a las tinieblas. Allí habrá llanto y rechinar de dientes”. Porque muchos son llamados, pero pocos son elegidos».
+  cierre: Palabra del Señor.
