@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-19'
+celebracion: Martes de la XI semana del Tiempo Ordinario
+santo: 'Memoria libre: San Romualdo, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Corintios 8, 1-9
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Ahora, hermanos, queremos informarles acerca de la gracia que Dios ha concedido a las Iglesias de Macedonia. Porque, a pesar de las grandes tribulaciones con que fueron probadas, la abundancia de su gozo y su extrema pobreza han desbordado en tesoros de generosidad. Puedo asegurarles que ellos estaban dispuestos a dar según sus posibilidades y más todavía: por propia iniciativa, ellos nos pidieron, con viva insistencia, que les permitiéramos participar de este servicio en favor de los hermanos de Jerusalén.
+
+    Y superando nuestras esperanzas, ellos se entregaron, en primer lugar al Señor, y luego a nosotros, por la voluntad de Dios. Por eso, hemos rogado a Tito que lleve a feliz término entre ustedes esta obra de generosidad, de la misma manera que la había comenzado. Y ya que ustedes se distinguen en todo: en fe, en elocuencia, en ciencia, en toda clase de solicitud por los demás, y en el amor que nosotros les hemos comunicado, espero que también se distingan en generosidad.
+
+    Esta no es una orden: solamente quiero que manifiesten la sinceridad de su amor, mediante la solicitud por los demás. Ya conocen la generosidad de nuestro Señor Jesucristo que, siendo rico, se hizo pobre por nosotros, a fin de enriquecernos con su pobreza.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 146
+  estrofas: |-
+    Alabaré al Señor toda mi vida;
+    mientras yo exista, cantaré a mi Dios.
+
+    Feliz el que se apoya en el Dios de Jacob
+    y pone su esperanza en el Señor, su Dios:
+    él hizo el cielo y la tierra,
+    el mar y todo lo que hay en ellos.
+    Él mantiene su fidelidad para siempre.
+
+    Hace justicia a los oprimidos
+    y da pan a los hambrientos.
+    El Señor libera a los cautivos.
+
+    Abre los ojos de los ciegos
+    y endereza a los que están encorvados.
+    El Señor protege a los extranjeros.
+- tipo: Evangelio
+  cita: Mateo 5, 43-48
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Ustedes han oído que se dijo: «Amarás a tu prójimo y odiarás a tu enemigo». Pero yo les digo: Amen a sus enemigos, rueguen por sus perseguidores; así serán hijos del Padre que está en el cielo, porque él hace salir el sol sobre malos y buenos y hace caer la lluvia sobre justos e injustos. Si ustedes aman solamente a quienes los aman, ¿qué recompensa merecen? ¿No hacen lo mismo los publicanos?
+
+    Y si saludan solamente a sus hermanos, ¿qué hacen de extraordinario? ¿No hacen lo mismo los paganos? Por lo tanto, sean perfectos como es perfecto el Padre que está en el cielo.
+  cierre: Palabra del Señor.
