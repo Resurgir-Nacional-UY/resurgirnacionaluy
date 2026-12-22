@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-03-19'
+celebracion: Solemnidad de San José, esposo de la Santísima Virgen María
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 7, 4-5a. 12-14a. 16
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    Pero aquella misma noche, la palabra del Señor llegó a Natán en estos términos: «Ve a decirle a mi servidor David: Así habla el Señor: Sí, cuando hayas llegado al término de tus días y vayas a descansar con tus padres, yo elevaré después de ti a uno de tus descendientes, a uno que saldrá de tus entrañas, y afianzaré su realeza. Él edificará una casa para mi Nombre, y yo afianzaré para siempre su trono real.
+
+    Seré un padre para él, y él será para mí un hijo. Tu casa y tu reino durarán eternamente delante de mí, y su trono será estable para siempre».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 89
+  estrofas: |-
+    Cantaré eternamente el amor del Señor,
+    proclamaré tu fidelidad por todas las generaciones.
+    Porque tú has dicho: «Mi amor se mantendrá eternamente,
+    mi fidelidad está afianzada en el cielo».
+
+    Yo sellé una alianza con mi elegido,
+    hice este juramento a David, mi servidor:
+    «Estableceré tu descendencia para siempre,
+    mantendré tu trono por todas las generaciones».
+
+    Él me dirá: «Tú eres mi padre,
+    mi Dios, mi Roca salvadora».
+    Le aseguraré mi amor eternamente,
+    y mi alianza será estable para él.
+- tipo: Segunda lectura
+  cita: Romanos 4, 13. 16-18. 22
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    En efecto, la promesa de recibir el mundo en herencia, hecha a Abraham y a su posteridad, no le fue concedida en virtud de la Ley, sino por la justicia que procede de la fe. Por eso, la herencia se obtiene por medio de la fe, a fin de que esa herencia sea gratuita y la promesa quede asegurada para todos los descendientes de Abraham, no sólo los que lo son por la Ley, sino también los que lo son por la fe. Porque él es nuestro padre común como dice la Escritura: «Te he constituido padre de muchas naciones». Abraham es nuestro padre a los ojos de aquel en quien creyó: el Dios que da vida a los muertos y llama a la existencia a las cosas que no existen.
+
+    Esperando contra toda esperanza, Abraham creyó y llegó a ser padre de muchas naciones, como se le había anunciado: «Así será tu descendencia». Por eso, la fe le fue tenida en cuenta para su justificación.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 1, 16. 18-21. 24a
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jacob fue padre de José, el esposo de María, de la cual nació Jesús, que es llamado Cristo. Este fue el origen de Jesucristo: María, su madre, estaba comprometida con José y, cuando todavía no habían vivido juntos, concibió un hijo por obra del Espíritu Santo. José, su esposo, que era un hombre justo y no quería denunciarla públicamente, resolvió abandonarla en secreto. Mientras pensaba en esto, el Ángel del Señor se le apareció en sueños y le dijo: «José, hijo de David, no temas recibir a María, tu esposa, porque lo que ha sido engendrado en ella proviene del Espíritu Santo.
+
+    Ella dará a luz un hijo, a quien pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados». Al despertar, José hizo lo que el Ángel del Señor le había ordenado.
+  cierre: Palabra del Señor.

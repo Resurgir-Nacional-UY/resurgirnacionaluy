@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-03-31'
+celebracion: IV Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Crónicas 36, 14-16. 19-23
+  presentacion: Lectura del segundo libro de las Crónicas.
+  texto: |-
+    De la misma manera, todos los jefes de Judá, los sacerdotes y el pueblo multiplicaron sus infidelidades, imitando todas las abominaciones de los paganos, y contaminaron el Templo que el Señor se había consagrado en Jerusalén. El Señor, el Dios de sus padres, les llamó la atención constantemente por medio de sus mensajeros, porque tenía compasión de su pueblo y de su Morada. Pero ellos escarnecían a los mensajeros de Dios, despreciaban sus palabras y ponían en ridículo a sus profetas, hasta que la ira del Señor contra su pueblo subió a tal punto, que ya no hubo más remedio.
+
+    Ellos quemaron la Casa de Dios, demolieron las murallas de Jerusalén, prendieron fuego a todos sus palacios y destruyeron todos sus objetos preciosos. Nabucodonosor deportó a Babilonia a los que habían escapado de la espada y estos se convirtieron en esclavos del rey y de sus hijos hasta el advenimiento del reino persa. Así se cumplió la palabra del Señor, pronunciada por Jeremías: «La tierra descansó durante todo el tiempo de la desolación, hasta pagar la deuda de todos sus sábados, hasta que se cumplieron setenta años».
+
+    En el primer año del reinado de Ciro, rey de Persia, para que se cumpliera la palabra del Señor pronunciada por Jeremías, el Señor despertó el espíritu de Ciro, el rey de Persia, y este mandó proclamar de viva voz y por escrito en todo su reino: «Así habla Ciro, rey de Persia: El Señor, el Dios del cielo, me ha dado todos los reinos de la tierra y él me ha encargado que le edifique una Casa en Jerusalén de Judá. Si alguno de ustedes pertenece a ese pueblo, ¡que el Señor, su Dios, lo acompañe y que suba...!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 137
+  estrofas: |-
+    Junto a los ríos de Babilonia,
+    nos sentábamos a llorar,
+    acordándonos de Sión.
+    En los sauces de las orillas
+    teníamos colgadas nuestras cítaras.
+
+    Allí nuestros carceleros nos pedían cantos,
+    y nuestros opresores, alegría:
+    «¡Canten para nosotros un canto de Sión!».
+
+    ¿Cómo podíamos cantar un canto del Señor
+    en tierra extranjera?
+    Si me olvidara de ti, Jerusalén,
+    que se paralice mi mano derecha;
+
+    Que la lengua se me pegue al paladar
+    si no me acordara de ti,
+    si no pusiera a Jerusalén
+    por encima de todas mis alegrías.
+- tipo: Segunda lectura
+  cita: Efesios 2, 4-10
+  presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
+  texto: |-
+    Pero Dios, que es rico en misericordia, por el gran amor con que nos amó, precisamente cuando estábamos muertos a causa de nuestros pecados, nos hizo revivir con Cristo –¡ustedes han sido salvados gratuitamente!– y con Cristo Jesús nos resucitó y nos hizo reinar con él en el cielo. Así, Dios ha querido demostrar a los tiempos futuros la inmensa riqueza de su gracia por el amor que nos tiene en Cristo Jesús.
+
+    Porque ustedes han sido salvados por su gracia, mediante la fe. Esto no proviene de ustedes, sino que es un don de Dios; y no es el resultado de las obras, para que nadie se gloríe. Nosotros somos creación suya: fuimos creados en Cristo Jesús, a fin de realizar aquellas buenas obras, que Dios preparó de antemano para que las practicáramos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 3, 14-21
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «De la misma manera que Moisés levantó en alto la serpiente en el desierto, también es necesario que el Hijo del hombre sea levantado en alto, para que todos los que creen en él tengan Vida eterna. Sí, Dios amó tanto al mundo, que entregó a su Hijo único para que todo el que cree en él no muera, sino que tenga Vida eterna. Porque Dios no envió a su Hijo para juzgar al mundo, sino para que el mundo se salve por él.
+
+    El que cree en él, no es condenado; el que no cree, ya está condenado, porque no ha creído en el nombre del Hijo único de Dios. En esto consiste el juicio: la luz vino al mundo, y los hombres prefirieron las tinieblas a la luz, porque sus obras eran malas. Todo el que obra mal odia la luz y no se acerca a ella, por temor de que sus obras sean descubiertas. En cambio, el que obra conforme a la verdad se acerca a la luz, para que se ponga de manifiesto que sus obras han sido hechas en Dios».
+  cierre: Palabra del Señor.

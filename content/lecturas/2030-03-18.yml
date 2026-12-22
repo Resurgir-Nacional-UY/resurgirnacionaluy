@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-03-18'
+celebracion: Lunes de la II semana de Cuaresma
+santo: 'Memoria libre: San Cirilo de Jerusalén, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Daniel 9, 4b-10
+  presentacion: Lectura de la profecía de Daniel.
+  texto: |-
+    ¡Ah, Señor, Dios, el Grande, el Temible, el que mantiene la alianza y la fidelidad con aquellos que lo aman y observan sus mandamientos! Nosotros hemos pecado, hemos faltado, hemos hecho el mal, nos hemos rebelado y nos hemos apartado de tus mandamientos y tus preceptos. No hemos escuchado a tus servidores los profetas, que hablaron en tu Nombre a nuestros reyes, a nuestros jefes, a nuestros padres y a todo el pueblo del país.
+
+    ¡A ti, Señor, la justicia! A nosotros, en cambio, la vergüenza reflejada en el rostro, como les sucede en este día a los hombres de Judá, a los habitantes de Jerusalén y a todo Israel, a los que están cerca y a los que están lejos, en todos los países adonde tú los expulsaste, a causa de la infidelidad que cometieron contra ti. ¡A nosotros, Señor, la vergüenza reflejada en el rostro, y también a nuestros reyes, a nuestros jefes y a nuestros padres, porque hemos pecado contra ti!
+
+    ¡Al Señor, nuestro Dios, la misericordia y el perdón, porque nos hemos rebelado contra él! Nosotros no hemos escuchado la voz del Señor, nuestro Dios, para seguir sus leyes, que él puso delante de nosotros por medio de sus servidores los profetas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 79
+  estrofas: |-
+    No recuerdes para nuestro mal
+    las culpas de otros tiempos;
+    compadécete pronto de nosotros,
+    porque estamos totalmente abatidos.
+
+    Ayúdanos, Dios salvador nuestro,
+    por el honor de tu Nombre;
+    líbranos y perdona nuestros pecados,
+    a causa de tu Nombre.
+
+    Llegue hasta tu presencia el lamento de los cautivos,
+    preserva con tu brazo poderoso
+    a los que están condenados a muerte.
+    Y nosotros, que somos tu pueblo
+    y las ovejas de tu rebaño,
+    te daremos gracias para siempre,
+    y cantaremos tus alabanzas
+    por todas las generaciones.
+- tipo: Evangelio
+  cita: Lucas 6, 36-38
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús dijo a sus discípulos: «Sean misericordiosos, como el Padre de ustedes es misericordioso. No juzguen y no serán juzgados; no condenen y no serán condenados; perdonen y serán perdonados. Den, y se les dará. Les volcarán sobre el regazo una buena medida, apretada, sacudida y desbordante. Porque la medida con que ustedes midan también se usará para ustedes».
+  cierre: Palabra del Señor.
