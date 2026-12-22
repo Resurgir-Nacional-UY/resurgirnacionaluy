@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-15'
+celebracion: Jueves de la XXXII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Alberto Magno, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 7, 22 – 8, 1
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    En ella hay un espíritu inteligente, santo, único, multiforme, sutil, ágil, perspicaz, sin mancha, diáfano, inalterable, amante del bien, agudo, libre, bienhechor, amigo de los hombres, firme, seguro, sereno, que todo lo puede, lo observa todo y penetra en todos los espíritus: en los puros y hasta los más sutiles. La Sabiduría es más ágil que cualquier movimiento; a causa de su pureza, lo atraviesa y penetra todo.
+
+    Ella es exhalación del poder de Dios, una emanación pura de la gloria del Todopoderoso: por eso, nada manchado puede alcanzarla. Ella es el resplandor de la luz eterna, un espejo sin mancha de la actividad de Dios y una imagen de su bondad. Aunque es una sola, lo puede todo; permaneciendo en sí misma, renueva el universo; de generación en generación, entra en las almas santas, para hacer amigos de Dios y profetas.
+
+    Porque Dios ama únicamente a los que conviven con la Sabiduría. Ella, en efecto, es más radiante que el sol y supera a todas las constelaciones; es más luminosa que la misma luz, Ya que la luz cede su lugar a la noche, pero contra la Sabiduría no prevalece el mal. Ella despliega su fuerza de un extremo hasta el otro, y todo lo administra de la mejor manera.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Tu palabra, Señor, permanece para siempre,
+    está firme en el cielo.
+
+    Tu verdad permanece por todas las generaciones;
+    tú afirmaste la tierra y ella subsiste.
+
+    Todo subsiste hasta hoy conforme a tus decretos,
+    porque todas las cosas te están sometidas.
+
+    La explicación de tu palabra ilumina
+    y da inteligencia al ignorante.
+
+    Que brille sobre mí la luz de tu rostro,
+    y enséñame tus preceptos.
+
+    Que yo viva y pueda alabarte,
+    y que tu justicia venga en mi ayuda.
+- tipo: Evangelio
+  cita: Lucas 17, 20-25
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Los fariseos le preguntaron cuándo llegará el Reino de Dios. Él les respondió: «El Reino de Dios no viene ostensiblemente, y no se podrá decir: “Está aquí” o “Está allí”. Porque el Reino de Dios está entre ustedes». Jesús dijo después a sus discípulos: «Vendrá el tiempo en que ustedes desearán ver uno solo de los días del Hijo del hombre y no lo verán. Les dirán: “Está aquí” o “Está allí”, pero no corran a buscarlo.
+
+    Como el relámpago brilla de un extremo al otro del cielo, así será el Hijo del hombre cuando llegue su Día. Pero antes tendrá que sufrir mucho y será rechazado por esta generación».
+  cierre: Palabra del Señor.

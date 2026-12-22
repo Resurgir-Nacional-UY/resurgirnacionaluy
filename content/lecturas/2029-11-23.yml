@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-23'
+celebracion: Viernes de la XXXIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Clemente I, papa y mártir, y San Columbano, abad'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Macabeos 4, 36-37. 52-59
+  presentacion: Lectura del primer libro de los Macabeos.
+  texto: |-
+    Judas y sus hermanos dijeron: «Nuestros enemigos han sido aplastados; subamos a purificar el Santuario y a celebrar su dedicación». Entonces se reunió todo el ejército y subieron al monte Sión. El día veinticinco del noveno mes, llamado Quisleu, del año ciento cuarenta y ocho, se levantaron al despuntar el alba y ofrecieron un sacrificio conforme a la Ley, sobre el nuevo altar de los holocaustos que habían erigido.
+
+    Este fue dedicado con cantos, cítaras, arpas y címbalos, justamente en el mismo mes y en el mismo día en que los paganos lo habían profanado. Todo el pueblo cayó con el rostro en tierra y adoraron y bendijeron al Cielo que les había dado la victoria. Durante ocho días celebraron la dedicación del altar, ofreciendo con alegría holocaustos y sacrificios de comunión y de acción de gracias.
+
+    Adornaron la fachada del Templo con coronas de oro y pequeños escudos, restauraron las entradas y las salas, y les pusieron puertas. En todo el pueblo reinó una inmensa alegría, y así quedó borrado el ultraje infligido por los paganos. Judas, de acuerdo con sus hermanos y con toda la asamblea de Israel, determinó que cada año, a su debido tiempo y durante ocho días a contar del veinticinco del mes de Quisleu, se celebrara con júbilo y regocijo el aniversario de la dedicación del altar.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: 1 Crónicas 29
+  estrofas: |-
+    Bendito seas, Señor, Dios de nuestro padre Israel,
+    desde siempre y para siempre.
+
+    Tuya, Señor, es la grandeza, la fuerza, la gloria, el esplendor y la majestad;
+    porque a ti pertenece todo lo que hay en el cielo y en la tierra.
+
+    Tuyo, Señor, es el reino;
+    tú te elevas por encima de todo.
+
+    De ti proceden la riqueza y la gloria;
+    tú lo gobiernas todo,
+    en tu mano están el poder y la fuerza,
+    es tu mano la que engrandece y afianza todas las cosas.
+- tipo: Evangelio
+  cita: Lucas 19, 45-48
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Y al entrar al Templo, se puso a echar a los vendedores, diciéndoles: «Está escrito: “Mi casa será una casa de oración”, pero ustedes la han convertido en una cueva de ladrones». Y diariamente enseñaba en el Templo. Los sumos sacerdotes, los escribas y los más importantes del pueblo, buscaban la forma de matarlo. Pero no sabían cómo hacerlo, porque todo el pueblo lo escuchaba y estaba pendiente de sus palabras.
+  cierre: Palabra del Señor.

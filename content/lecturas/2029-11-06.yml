@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-06'
+celebracion: Martes de la XXXI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 12, 5-16ab
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    También todos nosotros formamos un solo Cuerpo en Cristo, y en lo que respecta a cada uno, somos miembros los unos de los otros. Conforme a la gracia que Dios nos ha dado, todos tenemos aptitudes diferentes. El que tiene el don de la profecía, que lo ejerza según la medida de la fe. El que tiene el don del ministerio, que sirva. El que tiene el don de enseñar, que enseñe. El que tiene el don de exhortación, que exhorte. El que comparte sus bienes, que dé con sencillez. El que preside la comunidad, que lo haga con solicitud. El que practica misericordia, que lo haga con alegría.
+
+    Amen con sinceridad. Tengan horror al mal y pasión por el bien. Amense cordialmente con amor fraterno, estimando a los otros como más dignos. Con solicitud incansable y fervor de espíritu, sirvan al Señor. Alégrense en la esperanza, sean pacientes en la tribulación y perseverantes en la oración. Consideren como propias las necesidades de los santos y practiquen generosamente la hospitalidad.
+
+    Bendigan a los que los persiguen, bendigan y no maldigan nunca. Alégrense con los que están alegres, y lloren con los que lloran. Vivan en armonía unos con otros, no quieran sobresalir, pónganse a la altura de los más humildes.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 131
+  estrofas: |-
+    Mi corazón no se ha ensoberbecido, Señor,
+    ni mis ojos se han vuelto altaneros.
+    No he pretendido grandes cosas
+    ni he tenido aspiraciones desmedidas.
+
+    No, yo aplaco y modero mis deseos:
+    como un niño tranquilo en brazos de su madre,
+    así está mi alma dentro de mí.
+
+    Espere Israel en el Señor,
+    desde ahora y para siempre.
+- tipo: Evangelio
+  cita: Lucas 14, 15-24
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Al oír estas palabras, uno de los invitados le dijo: «¡Feliz el que se siente a la mesa en el Reino de Dios!». Jesús le respondió: «Un hombre preparó un gran banquete y convidó a mucha gente. A la hora de cenar, mandó a su sirviente que dijera a los invitados: «Vengan, todo está preparado». Pero todos, sin excepción, empezaron a excusarse. El primero le dijo: “Acabo de comprar un campo y tengo que ir a verlo. Te ruego me disculpes”.
+
+    El segundo dijo: “He comprado cinco yuntas de bueyes y voy a probarlos. Te ruego me disculpes” Y un tercero respondió: “Acabo de casarme y por esa razón no puedo ir”. A su regreso, el sirviente contó todo esto al dueño de casa, este, irritado, le dijo: “Recorre en seguida las plazas y las calles de la ciudad, y trae aquí a los pobres, a los lisiados, a los ciegos y a los paralíticos”.
+
+    Volvió el sirviente y dijo: “Señor, tus órdenes se han cumplido y aún sobra lugar”. El señor le respondió: “Ve a los caminos y a lo largo de los cercos, e insiste a la gente para que entre, de manera que se llene mi casa. Porque les aseguro que ninguno de los que antes fueron invitados ha de probar mi cena”».
+  cierre: Palabra del Señor.

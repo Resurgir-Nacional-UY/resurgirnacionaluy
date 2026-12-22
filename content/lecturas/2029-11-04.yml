@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-04'
+celebracion: XXXI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Malaquías 1, 14b – 2, 2b. 8-10
+  presentacion: Lectura de la profecía de Malaquías.
+  texto: |-
+    Yo soy un gran Rey, dice el Señor de los ejércitos, y mi Nombre es temible entre las naciones. ¡Y ahora, para ustedes es esta advertencia, sacerdotes! Si no escuchan y no se deciden a dar gloria a mi Nombre, dice el Señor de los ejércitos, yo enviaré sobre ustedes la maldición y maldeciré sus bendiciones. Pero ustedes se han desviado del camino, han hecho tropezar a muchos con su doctrina, han pervertido la alianza con Leví, dice el Señor de los ejércitos.
+
+    Por eso yo los he hecho despreciables y viles para todo el pueblo, porque ustedes no siguen mis caminos y hacen acepción de personas al aplicar la Ley. ¿No tenemos todos un solo Padre? ¿No nos ha creado un solo Dios? ¿Por qué nos traicionamos unos a otros, profanando así la alianza de nuestros padres?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 131
+  estrofas: |-
+    Mi corazón no se ha ensoberbecido, Señor,
+    ni mis ojos se han vuelto altaneros.
+    No he pretendido grandes cosas
+    ni he tenido aspiraciones desmedidas.
+
+    No, yo aplaco y modero mis deseos:
+    como un niño tranquilo en brazos de su madre,
+    así está mi alma dentro de mí.
+
+    Espere Israel en el Señor,
+    desde ahora y para siempre.
+- tipo: Segunda lectura
+  cita: 1 Tesalonicenses 2, 7b-9. 13
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    Fuimos tan condescendientes con ustedes, como una madre que alimenta y cuida a sus hijos. Sentíamos por ustedes tanto afecto, que deseábamos entregarles, no solamente la Buena Noticia de Dios, sino también nuestra propia vida: tan queridos llegaron a sernos. Recuerden, hermanos, nuestro trabajo y nuestra fatiga cuando les predicamos la Buena Noticia de Dios, trabajando día y noche para no serles una carga.
+
+    Nosotros, por nuestra parte, no cesamos de dar gracias a Dios, porque cuando recibieron la Palabra que les predicamos, ustedes la aceptaron no como palabra humana, sino como lo que es realmente, como Palabra de Dios, que actúa en ustedes, los que creen.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 23, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces Jesús dijo a la multitud y a sus discípulos: «Los escribas y fariseos ocupan la cátedra de Moisés; ustedes hagan y cumplan todo lo que ellos les digan, pero no se guíen por sus obras, porque no hacen lo que dicen. Atan pesadas cargas y las ponen sobre los hombros de los demás, mientras que ellos no quieren moverlas ni siquiera con el dedo. Todo lo hacen para que los vean: agrandan las filacterias y alargan los flecos de sus mantos; les gusta ocupar los primeros puestos en los banquetes y los primeros asientos en las sinagogas, ser saludados en las plazas y oírse llamar “mi maestro” por la gente.
+
+    En cuanto a ustedes, no se hagan llamar “maestro”, porque no tienen más que un Maestro y todos ustedes son hermanos. A nadie en el mundo llamen “padre”, porque no tienen sino uno, el Padre celestial. No se dejen llamar tampoco “doctores”, porque sólo tienen un Doctor, que es el Mesías. Que el más grande de entre ustedes se haga servidor de los otros, porque el que se ensalza será humillado, y el que se humilla será ensalzado».
+  cierre: Palabra del Señor.

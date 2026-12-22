@@ -1,0 +1,43 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-05'
+celebracion: Lunes de la XXXI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 11, 29-36
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Porque los dones y el llamado de Dios son irrevocables. En efecto, ustedes antes desobedecieron a Dios, pero ahora, a causa de la desobediencia de ellos, han alcanzado misericordia. De la misma manera, ahora que ustedes han alcanzado misericordia, ellos se niegan a obedecer a Dios. Pero esto es para que ellos también alcancen misericordia. Porque Dios sometió a todos a la desobediencia, para tener misericordia de todos.
+
+    ¡Qué profunda y llena de riqueza es la sabiduría y la ciencia de Dios! ¡Qué insondables son sus designios y qué incomprensibles sus caminos! ¿Quién penetró en el pensamiento del Señor? ¿Quién fue su consejero? ¿Quién le dio algo, para que tenga derecho a ser retribuido? Porque todo viene de él, ha sido por él, y es para él. ¡A él sea la gloria eternamente! Amén.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Yo soy un pobre desdichado, Dios mío,
+    que tu ayuda me proteja:
+    así alabaré con cantos el nombre de Dios,
+    y proclamaré su grandeza dando gracias.
+
+    Que lo vean los humildes y se alegren,
+    que vivan los que buscan a Dios:
+    porque el Señor escucha a los pobres
+    y no desprecia a sus cautivos.
+
+    Porque Dios salvará a Sión
+    y volverá a edificar las ciudades de Judá:
+    el linaje de sus servidores la tendrá como herencia,
+    y los que aman su nombre morarán en ella.
+- tipo: Evangelio
+  cita: Lucas 14, 12-14
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después dijo al que lo había invitado: «Cuando des un almuerzo o una cena, no invites a tus amigos, ni a tus hermanos, ni a tus parientes, ni a los vecinos ricos, no sea que ellos te inviten a su vez, y así tengas tu recompensa. Al contrario, cuando des un banquete, invita a los pobres, a los lisiados, a los paralíticos, a los ciegos. ¡Feliz de ti, porque ellos no tienen cómo retribuirte, y así tendrás tu recompensa en la resurrección de los justos!».
+  cierre: Palabra del Señor.
