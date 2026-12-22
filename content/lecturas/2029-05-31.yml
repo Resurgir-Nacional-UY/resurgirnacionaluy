@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-31'
+celebracion: Fiesta de la Visitación de la Virgen María
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sofonías 3, 14-18a
+  presentacion: Lectura de la profecía de Sofonías.
+  texto: |-
+    ¡Grita de alegría, hija de Sión! ¡Aclama, Israel! ¡Alégrate y regocíjate de todo corazón, hija de Jerusalén! El Señor ha retirado las sentencias que pesaban sobre ti y ha expulsado a tus enemigos. El Rey de Israel, el Señor, está en medio de ti: ya no temerás ningún mal. Aquel día, se dirá a Jerusalén: ¡No temas, Sión, que no desfallezcan tus manos! ¡El Señor, tu Dios, está en medio de ti, es un guerrero victorioso! Él exulta de alegría a causa de ti, te renueva con su amor y lanza por ti gritos de alegría, como en los días de fiesta.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Isaías 12
+  estrofas: |-
+    Este es el Dios de mi salvación:
+    yo tengo confianza y no temo,
+    porque el Señor es mi fuerza y mi protección;
+    él fue mi salvación.
+    Ustedes sacarán agua con alegría
+    de las fuentes de la salvación.
+
+    Den gracias al Señor, invoquen su Nombre,
+    anuncien entre los pueblos sus proezas,
+    proclamen qué sublime es su Nombre.
+
+    Canten al Señor porque ha hecho algo grandioso:
+    ¡que sea conocido en toda la tierra!
+    ¡Aclama y grita de alegría, habitante de Sión,
+    porque es grande en medio de ti el Santo de Israel!
+- tipo: Evangelio
+  cita: Lucas 1, 39-56
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En aquellos días, María partió y fue sin demora a un pueblo de la montaña de Judá. Entró en la casa de Zacarías y saludó a Isabel. Apenas esta oyó el saludo de María, el niño saltó de alegría en su seno, e Isabel, llena del Espíritu Santo, exclamó: «¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre! ¿Quién soy yo, para que la madre de mi Señor venga a visitarme?
+
+    Apenas oí tu saludo, el niño saltó de alegría en mi seno. Feliz de ti por haber creído que se cumplirá lo que te fue anunciado de parte del Señor». María dijo entonces: «Mi alma canta la grandeza del Señor, y mi espíritu se estremece de gozo en Dios, mi salvador, porque él miró con bondad la pequeñez de su servidora. En adelante todas las generaciones me llamarán feliz, porque el Todopoderoso ha hecho en mí grandes cosas: ¡su Nombre es santo!
+
+    Su misericordia se extiende de generación en generación sobre aquellos que lo temen. Desplegó la fuerza de su brazo, dispersó a los soberbios de corazón. Derribó a los poderosos de su trono y elevó a los humildes. Colmó de bienes a los hambrientos y despidió a los ricos con las manos vacías. Socorrió a Israel, su servidor, acordándose de su misericordia, como lo había prometido a nuestros padres, en favor de Abraham y de su descendencia para siempre».
+
+    María permaneció con Isabel unos tres meses y luego regresó a su casa.
+  cierre: Palabra del Señor.

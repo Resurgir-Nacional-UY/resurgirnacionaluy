@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-19'
+celebracion: Sábado de la VII semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 28, 16-20. 30-31
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Cuando llegamos a Roma, Pablo recibió autorización para alojarse en una casa particular con un soldado que lo custodiara. Tres días después convocó a los judíos principales, y cuando se reunieron les dijo: «Hermanos, sin haber hecho nada contra el pueblo ni contra las costumbres de nuestros padres, fui arrestado en Jerusalén y puesto en manos de los romanos. Después de interrogarme, quisieron dejarme en libertad, porque no encontraban en mí nada que mereciera la muerte; pero ante la oposición de los judíos, me vi obligado a apelar al Emperador, sin querer por esto acusar en nada a mi pueblo.
+
+    Por eso he querido verlos y hablarles, ya que a causa de la esperanza de Israel llevo estas cadenas». Pablo vivió dos años enteros por sus propios medios, recibiendo a todos los que querían verlo, proclamando el Reino de Dios, y enseñando con toda libertad y sin encontrar ningún obstáculo, lo concerniente al Señor Jesucristo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 11
+  estrofas: |-
+    Pero el Señor está en su santo Templo,
+    el Señor tiene su trono en el cielo.
+    Sus ojos observan el mundo,
+    sus pupilas examinan a los hombres:
+
+    El Señor examina al justo y al culpable,
+    y odia al que ama la violencia.
+    Porque el Señor es justo y ama la justicia,
+    y los que son rectos verán su rostro.
+- tipo: Evangelio
+  cita: Juan 21, 20-25
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Pedro, volviéndose, vio que lo seguía el discípulo al que Jesús amaba, el mismo que durante la Cena se había reclinado sobre Jesús y le había preguntado: «Señor, ¿quién es el que te va a entregar?». Cuando Pedro lo vio, preguntó a Jesús: «Señor, ¿y qué será de este?». Jesús le respondió: «Si yo quiero que él quede hasta mi venida, ¿qué importa? Tú sígueme». Entonces se divulgó entre los hermanos el rumor de que aquel discípulo no moriría, pero Jesús no había dicho a Pedro: «Él no morirá», sino: «Si yo quiero que él quede hasta mi venida, ¿qué te importa?».
+
+    Este mismo discípulo es el que da testimonio de estas cosas y el que las ha escrito, y sabemos que su testimonio es verdadero. Jesús hizo también muchas otras cosas. Si se las relata detalladamente, pienso que no bastaría todo el mundo para contener los libros que se escribirían.
+  cierre: Palabra del Señor.

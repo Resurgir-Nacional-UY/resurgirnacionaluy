@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-05-01'
+celebracion: Martes de la V semana de Pascua
+santo: 'Memoria libre: San José Obrero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 14, 19-28
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Vinieron de Antioquía y de Iconio algunos judíos que lograron convencer a la multitud. Entonces apedrearon a Pablo y, creyéndolo muerto, lo arrastraron fuera de la ciudad. Pero él se levantó y, rodeado de sus discípulos, regresó a la ciudad. Al día siguiente, partió con Bernabé rumbo a Derbe. Después de haber evangelizado esta ciudad y haber hecho numerosos discípulos, volvieron a Listra, a Iconio y a Antioquía de Pisidia.
+
+    Confortaron a sus discípulos y los exhortaron a perseverar en la fe, recordándoles que es necesario pasar por muchas tribulaciones para entrar en el Reino de Dios. En cada comunidad establecieron presbíteros, y con oración y ayuno, los encomendaron al Señor en el que habían creído. Atravesaron Pisidia y llegaron a Panfilia. Luego anunciaron la Palabra en Perge y descendieron a Atalía.
+
+    Allí se embarcaron para Antioquía, donde habían sido encomendados a la gracia de Dios para realizar la misión que acababa de cumplir. A su llegada, convocaron a los miembros de la Iglesia y les contaron todo lo que Dios había hecho con ellos y cómo había abierto la puerta de la fe a los paganos. Después permanecieron largo tiempo con los discípulos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Que todas tus obras te den gracias, Señor,
+    y tus fieles te bendigan;
+    que anuncien la gloria de tu reino
+    y proclamen tu poder.
+
+    Así manifestarán a los hombres tu fuerza
+    y el glorioso esplendor de tu reino.
+    Tu reino es un reino eterno,
+    y tu dominio permanece para siempre.
+
+    Mi boca proclamará la alabanza del Señor:
+    que todos los vivientes bendigan su santo Nombre,
+    desde ahora y para siempre.
+- tipo: Evangelio
+  cita: Juan 14, 27-31a
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Les dejo la paz, les doy mi paz, pero no como la da el mundo. ¡No se inquieten ni teman! Me han oído decir: “Me voy y volveré a ustedes”. Si me amaran, se alegrarían de que vuelva junto al Padre, porque el Padre es más grande que yo. Les he dicho esto antes que suceda, para que cuando se cumpla, ustedes crean. Ya no hablaré mucho más con ustedes, porque está por llegar el Príncipe de este mundo: él nada puede hacer contra mí, pero es necesario que el mundo sepa que yo amo al Padre y obro como él me ha ordenado».
+  cierre: Palabra del Señor.
