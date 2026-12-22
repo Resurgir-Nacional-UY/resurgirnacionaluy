@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-10'
+celebracion: X Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 6, 3-6
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    «Esforcémonos por conocer al Señor: su aparición es cierta como la aurora. Vendrá a nosotros como la lluvia, como la lluvia de primavera que riega la tierra». ¿Qué haré contigo, Efraím? ¿Qué haré contigo, Judá? Porque el amor de ustedes es como nube matinal, como el rocío de pronto se disipa. Por eso los hice pedazos por medio de los profetas, los hice morir con las palabras de mi boca, y mi juicio surgirá como la luz.
+
+    Porque yo quiero amor y no sacrificios, conocimiento de Dios más que holocaustos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 50
+  estrofas: |-
+    El Dios de los dioses, el Señor,
+    habla para convocar a la tierra
+    desde la salida del sol hasta el ocaso.
+    No te acuso por tus sacrificios:
+    ¡tus holocaustos están siempre en mi presencia!
+
+    Si tuviera hambre, no te diría,
+    porque es mío el mundo y todo lo que hay en él.
+    ¿Acaso voy a comer la carne de los toros
+    o a beber la sangre de los cabritos?
+
+    «Ofrece al Señor un sacrificio de alabanza
+    y cumple tus votos al Altísimo;
+    invócame en los momentos de peligro:
+    yo te libraré, y tú me glorificarás».
+- tipo: Segunda lectura
+  cita: Romanos 4, 18-25
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Esperando contra toda esperanza, Abraham creyó y llegó a ser padre de muchas naciones, como se le había anunciado: «Así será tu descendencia». Su fe no flaqueó, al considerar que su cuerpo estaba como muerto –era casi centenario– y que también lo estaba el seno de Sara. Él no dudó de la promesa de Dios, por falta de fe, sino al contrario, fortalecido por esa fe, glorificó a Dios, plenamente convencido de que Dios tiene poder para cumplir lo que promete.
+
+    Por eso, la fe le fue tenida en cuenta para su justificación. Pero cuando dice la Escritura: «Dios tuvo en cuenta su fe», no se refiere únicamente a Abraham, sino también a nosotros, que tenemos fe en aquel que resucitó a nuestro Señor Jesús, el cual fue entregado por nuestros pecados y resucitado para nuestra justificación.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 9, 9-13
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al irse de allí, Jesús vio a un hombre llamado Mateo, que estaba sentado a la mesa de recaudación de impuestos, y le dijo: «Sígueme». Él se levantó y lo siguió. Mientras Jesús estaba comiendo en la casa, acudieron muchos publicanos y pecadores, y se sentaron a comer con él y sus discípulos. Al ver esto, los fariseos dijeron a los discípulos: «¿Por qué su Maestro come con publicanos y pecadores?».
+
+    Jesús, que había oído, respondió: «No son los sanos los que tienen necesidad del médico, sino los enfermos. Vayan y aprendan qué significa: “Yo quiero misericordia y no sacrificios”. Porque yo no he venido a llamar a los justos, sino a los pecadores».
+  cierre: Palabra del Señor.

@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-09'
+celebracion: Sábado de la IX semana del Tiempo Ordinario
+santo: 'Memoria: Inmaculado Corazón de la Bienaventurada Virgen María'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 61, 9-11
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    Su descendencia será conocida entre las naciones, y sus vástagos, en medio de los pueblos: todos los que los vean, reconocerán que son la estirpe bendecida por el Señor. Yo desbordo de alegría en el Señor, mi alma se regocija en mi Dios. Porque él me vistió con las vestiduras de la salvación y me envolvió con el manto de la justicia, como un esposo que se ajusta la diadema y como una esposa que se adorna con sus joyas.
+
+    Porque así como la tierra da sus brotes y un jardín hace germinar lo sembrado, así el Señor hará germinar la justicia y la alabanza ante todas las naciones.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: 1 Samuel 2
+  estrofas: |-
+    Mi corazón se regocija en el Señor,
+    tengo la frente erguida gracias a mi Dios.
+    Mi boca se ríe de mis enemigos,
+    porque tu salvación me ha llenado de alegría.
+
+    El arco de los valientes se ha quebrado,
+    y los vacilantes se ciñen de vigor;
+    los satisfechos se contratan por un pedazo de pan,
+    y los hambrientos dejan de fatigarse;
+    la mujer estéril da a luz siete veces,
+    y la madre de muchos hijos se marchita.
+
+    El Señor da la muerte y la vida,
+    hunde en el Abismo y levanta de él.
+    El Señor da la pobreza y la riqueza,
+    humilla y también enaltece.
+
+    Él levanta del polvo al desvalido
+    y alza al pobre de la miseria,
+    para hacerlos sentar con los príncipes
+    y darles en herencia un trono de gloria.
+- tipo: Evangelio
+  cita: Lucas 2, 41-51
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Sus padres iban todos los años a Jerusalén en la fiesta de la Pascua. Cuando el niño cumplió doce años, subieron como de costumbre, y acabada la fiesta, María y José regresaron, pero Jesús permaneció en Jerusalén sin que ellos se dieran cuenta. Creyendo que estaba en la caravana, caminaron todo un día y después comenzaron a buscarlo entre los parientes y conocidos. Como no lo encontraron, volvieron a Jerusalén en busca de él.
+
+    Al tercer día, lo hallaron en el Templo en medio de los doctores de la Ley, escuchándolos y haciéndoles preguntas. Y todos los que los oían estaban asombrados de su inteligencia y sus respuestas. Al verlo, sus padres quedaron maravillados y su madre le dijo: «Hijo mío, ¿por qué nos has hecho esto? Piensa que tu padre y yo te buscábamos angustiados». Jesús les respondió: «¿Por qué me buscaban? ¿No sabían que yo debo ocuparme de los asuntos de mi Padre?».
+
+    Ellos no entendieron lo que les decía. Él regresó con sus padres a Nazaret y vivía sujeto a ellos. Su madre conservaba estas cosas en su corazón.
+  cierre: Palabra del Señor.

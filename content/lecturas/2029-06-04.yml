@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-04'
+celebracion: Lunes de la IX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Tobías 1, 3; 2, 1a-8
+  presentacion: Lectura del libro de Tobías.
+  texto: |-
+    Yo, Tobit, seguí los caminos de la verdad y de la justicia todos los días de mi vida. Hice muchas limosnas a mis hermanos y a mis compatriotas deportados conmigo a Nínive, en el país de los Asirios. Durante el reinado de Asaradón regresé a mi casa y me devolvieron a mi mujer Ana y a mi hijo Tobías. En nuestra fiesta de Pentecostés, que es la santa fiesta de las siete Semanas, me prepararon una buena comida y yo me dispuse a comer.
+
+    Cuando me encontré con la mesa llena de manjares, le dije a mi hijo Tobías: «Hijo mío, ve a buscar entre nuestros hermanos deportados en Nínive a algún pobre que se acuerde de todo corazón del Señor, y tráelo para que comparta mi comida. Yo esperaré hasta que tú vuelvas». Tobías salió a buscar a un pobre entre nuestros hermanos, pero regresó, diciéndome: «¡Padre!». Yo le pregunté: «¿Qué te pasa, hijo?». Y él agregó: «Padre, uno de nuestro pueblo ha sido asesinado: lo acaban de estrangular en la plaza del mercado, y su cadáver está tirado allí».
+
+    Entonces me levanté rápidamente, y, sin probar la comida, fue a retirar el cadáver de la plaza, y lo deposité en una habitación para enterrarlo al atardecer. Al volver, me lavé y me puse a comer muy apenado, recordando las palabras del profeta Amós contra Betel: «Sus fiestas se convertirán en duelo y todos sus cantos en lamentaciones». Y me puse a llorar. A la caída del sol, cavé una fosa y enterré el cadáver.
+
+    Mis vecinos se burlaban de mí, diciendo: «¡Todavía no ha escarmentado! Por este mismo motivo ya lo buscaron para matarlo. ¡Apenas pudo escapar, y ahora vuelve a enterrar a los muertos!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 112
+  estrofas: |-
+    Feliz el hombre que teme al Señor
+    y se complace en sus mandamientos.
+    Su descendencia será fuerte en la tierra:
+    la posteridad de los justos es bendecida.
+
+    En su casa habrá abundancia y riqueza,
+    su generosidad permanecerá para siempre.
+    Para los buenos brilla una luz en las tinieblas:
+    es el Bondadoso, el Compasivo y el Justo.
+
+    Dichoso el que se compadece y da prestado,
+    y administra sus negocios con rectitud.
+    El justo no vacilará jamás,
+    su recuerdo permanecerá para siempre.
+- tipo: Evangelio
+  cita: Marcos 12, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús se puso a hablarles en parábolas: «Un hombre plantó una viña, la cercó, cavó un lugar y construyó una torre de vigilancia. Después la arrendó a unos viñadores y se fue al extranjero. A su debido tiempo, envió a un servidor para percibir de los viñadores la parte de los frutos que le correspondía. Pero ellos lo tomaron, lo golpearon y lo echaron con las manos vacías. De nuevo les envió a otro servidor, y a este también lo maltrataron y lo llenaron de ultrajes.
+
+    Envió a un tercero, y a este lo mataron. Y también golpearon o mataron a muchos otros. Todavía le quedaba alguien, su hijo, a quien quería mucho, y lo mandó en último término, pensando: “Respetarán a mi hijo”. Pero los viñadores se dijeron: “Este es el heredero: vamos a matarlo y la herencia será nuestra”. Y apoderándose de él, lo mataron y lo arrojaron fuera de la viña. ¿Qué hará el dueño de la viña? Vendrá, acabará con los viñadores y entregará la viña a otros.
+
+    ¿No han leído este pasaje de la Escritura: “La piedra que los constructores rechazaron ha llegado a ser la piedra angular: esta es la obra del Señor, admirable a nuestros ojos”?». Entonces buscaban la manera de detener a Jesús, porque comprendían que esta parábola la había dicho por ellos, pero tenían miedo de la multitud. Y dejándolo, se fueron.
+  cierre: Palabra del Señor.

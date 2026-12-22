@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-15'
+celebracion: Viernes de la X semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Corintios 4, 7-15
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Pero nosotros llevamos ese tesoro en recipientes de barro, para que se vea bien que este poder extraordinario no procede de nosotros, sino de Dios. Estamos atribulados por todas partes, pero no abatidos; perplejos, pero no desesperados; perseguidos, pero no abandonados; derribados, pero no aniquilados. Siempre y a todas partes, llevamos en nuestro cuerpo los sufrimientos de la muerte de Jesús, para que también la vida de Jesús se manifieste en nuestro cuerpo.
+
+    Y así aunque vivimos, estamos siempre enfrentando a la muerte por causa de Jesús, para que también la vida de Jesús se manifieste en nuestra carne mortal. De esa manera, la muerte hace su obra en nosotros, y en ustedes, la vida. Pero teniendo ese mismo espíritu de fe, del que dice la Escritura: «Creí, y por eso hablé», también nosotros creemos, y por lo tanto, hablamos. Y nosotros sabemos que aquel que resucitó al Señor Jesús nos resucitará con él y nos reunirá a su lado junto con ustedes.
+
+    Todo esto es por ustedes: para que al abundar la gracia, abunde también el número de los que participan en la acción de gracias para gloria de Dios.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 116
+  estrofas: |-
+    Tenía confianza, incluso cuando dije:
+    «¡Qué grande es mi desgracia!».
+    Yo, que en mi turbación llegué a decir:
+    «¡Los hombres son todos mentirosos!».
+
+    ¡Qué penosa es para el Señor
+    la muerte de sus amigos!
+    Yo, Señor, soy tu servidor,
+    tu servidor, lo mismo que mi madre:
+    por eso rompiste mis cadenas.
+
+    Te ofreceré un sacrificio de alabanza,
+    e invocaré el nombre del Señor.
+    Cumpliré mis votos al Señor,
+    en presencia de todo su pueblo.
+- tipo: Evangelio
+  cita: Mateo 5, 27-32
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Ustedes han oído que se dijo: «No cometerás adulterio». Pero yo les digo: El que mira a una mujer deseándola, ya cometió adulterio con ella en su corazón. Si tu ojo derecho es para ti una ocasión de pecado, arráncalo y arrójalo lejos de ti: es preferible que se pierda uno solo de tus miembros, y no que todo tu cuerpo sea arrojado a la Gehena. Y si tu mano derecha es para ti una ocasión de pecado, córtala y arrójala lejos de ti; es preferible que se pierda uno solo de tus miembros, y no que todo tu cuerpo sea arrojado a la Gehena.
+
+    También se dijo: «El que se divorcia de su mujer, debe darle una declaración de divorcio». Pero yo les digo: El que se divorcia de su mujer, excepto en caso de unión ilegal, la expone a cometer adulterio; y el que se casa con una mujer abandonada por su marido, comete adulterio.
+  cierre: Palabra del Señor.

@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-02'
+celebracion: Sábado de la VIII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santos Marcelino y Pedro, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 51, 12cd-20
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Por eso te daré gracias y te alabaré, y bendeciré el nombre del Señor. En mi juventud, antes de andar por el mundo, busqué abiertamente la sabiduría en la oración; a la entrada del Templo, pedí obtenerla y la seguiré buscando hasta el fin. Cuando floreció como un racimo que madura, mi corazón puso en ella su alegría; mi pie avanzó por el camino recto y desde mi juventud seguí sus huellas.
+
+    Apenas le presté un poco de atención, la recibí y adquirí una gran enseñanza. Yo he progresado gracias a ella: al que me dio la sabiduría, le daré la gloria. Porque resolví ponerla en práctica, tuve celo por el bien y no me avergonzaré de ello. Mi alma luchó para alcanzarla, fui minucioso en la práctica de la Ley, extendí mis manos hacia el cielo y deploré lo que ignoraba de ella.
+
+    Hacia ella dirigí mi alma y, conservándome puro, la encontré. Con ella adquirí inteligencia desde el comienzo, por eso no seré abandonado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    La ley del Señor es perfecta,
+    reconforta el alma;
+    el testimonio del Señor es verdadero,
+    da sabiduría al simple.
+
+    Los preceptos del Señor son rectos,
+    alegran el corazón;
+    los mandamientos del Señor son claros,
+    iluminan los ojos.
+
+    La palabra del Señor es pura,
+    permanece para siempre;
+    los juicios del Señor son la verdad,
+    enteramente justos.
+
+    Son más atrayentes que el oro,
+    que el oro más fino;
+    más dulces que la miel,
+    más que el jugo del panal.
+- tipo: Evangelio
+  cita: Marcos 11, 27-33
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y llegaron de nuevo a Jerusalén. Mientras Jesús caminaba por el Templo, los sumos sacerdotes, los escribas y los ancianos se acercaron a él y le dijeron: «¿Con qué autoridad haces estas cosas? ¿O quién te dio autoridad para hacerlo?». Jesús les respondió: «Yo también quiero hacerles una sola pregunta. Si me responden, les diré con qué autoridad hago estas cosas. Díganme: el bautismo de Juan, ¿venía del cielo o de los hombres?».
+
+    Ellos se hacían este razonamiento: «Si contestamos: “Del cielo”, él nos dirá: “¿Por qué no creyeron en él?”. ¿Diremos entonces: “De los hombres”?». Pero como temían al pueblo, porque todos consideraban que Juan había sido realmente un profeta, respondieron a Jesús: «No sabemos». Y él les respondió: «Yo tampoco les diré con qué autoridad hago estas cosas».
+  cierre: Palabra del Señor.

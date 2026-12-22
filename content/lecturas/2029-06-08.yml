@@ -1,0 +1,60 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-08'
+celebracion: Solemnidad del Sagrado Corazón de Jesús
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 7, 6-11
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Porque tú eres un pueblo consagrado al Señor, tu Dios: él te eligió para que fueras su pueblo y su propiedad exclusiva entre todos los pueblos de la tierra. El Señor se prendó de ustedes y los eligió, no porque sean el más numeroso de todos los pueblos: al contrario, tú eres el más insignificante de todos. Pero por el amor que les tiene, y para cumplir el juramento que hizo a tus padres, el Señor los hizo salir de Egipto con mano poderosa, y los libró de la esclavitud y del poder del Faraón, rey de Egipto.
+
+    Reconoce, entonces, que el Señor, tu Dios, es el verdadero Dios, el Dios fiel, que a lo largo de mil generaciones, mantiene su alianza y su fidelidad con aquellos que lo aman y observan sus mandamientos; pero que no tarda en dar su merecido a aquel que lo aborrece, a él mismo en persona, haciéndolo desaparecer. Por eso, observa los mandamientos, los preceptos y las leyes que hoy te ordeno poner en práctica.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 103
+  estrofas: |-
+    Bendice al Señor, alma mía,
+    que todo mi ser bendiga a su santo Nombre;
+    bendice al Señor, alma mía,
+    y nunca olvides sus beneficios.
+
+    Él perdona todas tus culpas
+    y cura todas tus dolencias;
+    rescata tu vida del sepulcro,
+    te corona de amor y de ternura.
+
+    El Señor hace obras de justicia
+    y otorga el derecho a los oprimidos;
+    él mostró sus caminos a Moisés
+    y sus proezas al pueblo de Israel.
+
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    no nos trata según nuestros pecados
+    ni nos paga conforme a nuestras culpas.
+- tipo: Segunda lectura
+  cita: 1 Juan 4, 7-16
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Queridos míos, amémonos los unos a los otros, porque el amor procede de Dios, y el que ama ha nacido de Dios y conoce a Dios. El que no ama no ha conocido a Dios, porque Dios es amor. Así Dios nos manifestó su amor: envió a su Hijo único al mundo, para que tuviéramos Vida por medio de él. Y este amor no consiste en que nosotros hayamos amado a Dios, sino en que él nos amó primero, y envió a su Hijo como víctima propiciatoria por nuestros pecados.
+
+    Queridos míos, si Dios nos amó tanto, también nosotros debemos amarnos los unos a los otros. Nadie ha visto nunca a Dios: si nos amamos los unos a los otros, Dios permanece en nosotros y el amor de Dios ha llegado a su plenitud en nosotros. La señal de que permanecemos en él y él permanece en nosotros, es que nos ha comunicado su Espíritu. Y nosotros hemos visto y atestiguamos que el Padre envió al Hijo como Salvador del mundo.
+
+    El que confiesa que Jesús es el Hijo de Dios, permanece en Dios, y Dios permanece en él. Nosotros hemos conocido el amor que Dios nos tiene y hemos creído en él. Dios es amor, y el que permanece en el amor permanece en Dios, y Dios permanece en él.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 11, 25-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En esa oportunidad, Jesús dijo: «Te alabo, Padre, Señor del cielo y de la tierra, por haber ocultado estas cosas a los sabios y a los prudentes y haberlas revelado a los pequeños. Sí, Padre, porque así lo has querido. Todo me ha sido dado por mi Padre, y nadie conoce al Hijo sino el Padre, así como nadie conoce al Padre sino el Hijo y aquel a quien el Hijo se lo quiera revelar. Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.
+
+    Carguen sobre ustedes mi yugo y aprendan de mí, porque soy paciente y humilde de corazón, y así encontrarán alivio. Porque mi yugo es suave y mi carga liviana».
+  cierre: Palabra del Señor.

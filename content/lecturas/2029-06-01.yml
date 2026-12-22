@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-01'
+celebracion: Viernes de la VIII semana del Tiempo Ordinario
+santo: 'Memoria: San Justino, mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 44, 1. 9-13
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Elogiemos a los hombres ilustres, a los antepasados de nuestra raza. Pero hay otros que cayeron en el olvido y desaparecieron como si no hubieran existido; pasaron como si no hubieran nacido, igual que sus hijos después de ellos. No sucede así con aquellos, los hombres de bien, cuyas obras de justicia no han sido olvidadas. Con su descendencia se perpetúa la rica herencia que procede de ellos.
+
+    Su descendencia fue fiel a las alianzas y también sus nietos, gracias a ellos. Su descendencia permanecerá para siempre, y su gloria no se extinguirá.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 149
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    resuene su alabanza en la asamblea de los fieles;
+    que Israel se alegre por su Creador
+    y los hijos de Sión se regocijen por su Rey.
+
+    Celebren su Nombre con danzas,
+    cántenle con el tambor y la cítara,
+    porque el Señor tiene predilección por su pueblo
+    y corona con el triunfo a los humildes.
+
+    Que los fieles se alegren por su gloria
+    y canten jubilosos en sus fiestas.
+    Glorifiquen a Dios con sus gargantas
+    y empuñen la espada de dos filos.
+    Así se les aplicará la sentencia dictada:
+    esta es la victoria de todos tus fieles.
+- tipo: Evangelio
+  cita: Marcos 11, 11-26
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús llegó a Jerusalén y fue al Templo; después de observarlo todo, como ya era tarde, salió con los Doce hacia Betania. Al día siguiente, cuando salieron de Betania, Jesús sintió hambre. Al divisar de lejos una higuera cubierta de hojas, se acercó para ver si encontraba algún fruto, pero no había más que hojas; porque no era la época de los higos. Dirigiéndose a la higuera, le dijo: «Que nadie más coma de tus frutos». Y sus discípulos lo oyeron.
+
+    Cuando llegaron a Jerusalén, Jesús entró en el Templo y comenzó a echar a los que vendían y compraban en él. Derribó las mesas de los cambistas y los puestos de los vendedores de palomas, y prohibió que transportaran cargas por el Templo. Y les enseñaba: «¿Acaso no está escrito: “Mi Casa será llamada Casa de oración para todas las naciones”? Pero ustedes la han convertido en una cueva de ladrones».
+
+    Cuando se enteraron los sumos sacerdotes y los escribas, buscaban la forma de matarlo, porque le tenían miedo, ya que todo el pueblo estaba maravillado de su enseñanza. Al caer la tarde, Jesús y sus discípulos salieron de la ciudad. A la mañana siguiente, al pasar otra vez, vieron que la higuera se había secado de raíz. Pedro, acordándose, dijo a Jesús: «Maestro, la higuera que has maldecido se ha secado».
+
+    Jesús respondió: «Tengan fe en Dios. Porque yo les aseguro que si alguien dice a esta montaña: “Retírate de ahí y arrójate al mar”, sin vacilar en su interior, sino creyendo que sucederá lo que dice, lo conseguirá. Por eso les digo: Cuando pidan algo en la oración, crean que ya lo tienen y lo conseguirán. Y cuando ustedes se pongan de pie para orar, si tienen algo en contra de alguien, perdónenlo, y el Padre que está en el cielo les perdonará también sus faltas».
+
+    (Pero si no perdonan, tampoco el Padre que está en el cielo los perdonará a ustedes)
+  cierre: Palabra del Señor.

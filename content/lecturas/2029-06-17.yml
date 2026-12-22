@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-17'
+celebracion: XI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 19, 2-6a
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Habían partido de Refidim, y cuando llegaron al desierto del Sinaí, establecieron allí su campamento. Israel acampó frente a la montaña. Moisés subió a encontrarse con Dios. El Señor lo llamó desde la montaña y le dijo: «Habla en estos términos a la casa de Jacob y anuncia este mensaje a los israelitas: “Ustedes han visto cómo traté a Egipto, y cómo los conduje sobre alas de águila y los traje hasta mí.
+
+    Ahora, si escuchan mi voz y observan mi alianza, serán mi propiedad exclusiva entre todos los pueblos, porque toda la tierra me pertenece. Ustedes serán para mí un reino de sacerdotes y una nación que me está consagrada”».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 100
+  estrofas: |-
+    Sirvan al Señor con alegría,
+    lleguen hasta él con cantos jubilosos.
+
+    Reconozcan que el Señor es Dios:
+    él nos hizo y a él pertenecemos;
+    somos su pueblo y ovejas de su rebaño.
+
+    ¡Qué bueno es el Señor!
+    Su misericordia permanece para siempre,
+    y su fidelidad por todas las generaciones.
+- tipo: Segunda lectura
+  cita: Romanos 5, 6-11
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    En efecto, cuando todavía éramos débiles, Cristo, en el tiempo señalado, murió por los pecadores. Difícilmente se encuentra alguien que dé su vida por un hombre justo; tal vez alguno sea capaz de morir por un bienhechor. Pero la prueba de que Dios nos ama es que Cristo murió por nosotros cuando todavía éramos pecadores. Y ahora que estamos justificados por su sangre, con mayor razón seremos librados por él de la ira de Dios.
+
+    Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más ahora que estamos reconciliados, seremos salvados por su vida. Y esto no es todo: nosotros nos gloriamos en Dios, por medio de nuestro Señor Jesucristo, por quien desde ahora hemos recibido la reconciliación.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 9, 36 – 10, 8
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al ver a la multitud, Jesús tuvo compasión, porque estaban fatigados y abatidos, como ovejas que no tienen pastor. Entonces dijo a sus discípulos: «La cosecha es abundante, pero los trabajadores son pocos. Rueguen al dueño de los sembrados que envíe trabajadores para la cosecha». Jesús convocó a sus doce discípulos y les dio el poder de expulsar a los espíritus impuros y de curar cualquier enfermedad o dolencia.
+
+    Los nombres de los doce Apóstoles son: en primer lugar, Simón, de sobrenombre Pedro, y su hermano Andrés; luego, Santiago, hijo de Zebedeo, y su hermano Juan; Felipe y Bartolomé; Tomás y Mateo, el publicano; Santiago, hijo de Alfeo, y Tadeo; Simón, el Cananeo, y Judas Iscariote, el mismo que lo entregó. A estos Doce, Jesús los envió con las siguientes instrucciones: «No vayan a regiones paganas, ni entren en ninguna ciudad de los samaritanos.
+
+    Vayan, en cambio, a las ovejas perdidas del pueblo de Israel. Por el camino, proclamen que el Reino de los Cielos está cerca. Curen a los enfermos, resuciten a los muertos, purifiquen a los leprosos, expulsen a los demonios. Ustedes han recibido gratuitamente, den también gratuitamente».
+  cierre: Palabra del Señor.

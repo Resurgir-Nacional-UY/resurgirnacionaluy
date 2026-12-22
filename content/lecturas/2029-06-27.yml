@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-06-27'
+celebracion: Miércoles de la XII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 15, 1-12. 17-18
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Después de estos acontecimientos, la palabra del Señor llegó a Abram en una visión, en estos términos: «No temas, Abram. Yo soy para ti un escudo. Tu recompensa será muy grande». «Señor, respondió Abram, ¿para qué me darás algo, si yo sigo sin tener hijos, y el heredero de mi casa será Eliezer de Damasco?». Después añadió: «Tú no me has dado un descendiente, y un servidor de mi casa será mi heredero».
+
+    Entonces el Señor le dirigió esta palabra: «No, ese no será tu heredero; tu heredero será alguien que nacerá de ti». Luego lo llevó afuera y continuó diciéndole: «Mira hacia el cielo y si puedes, cuenta las estrellas». Y añadió: «Así será tu descendencia». Abram creyó en el Señor, y el Señor se lo tuvo en cuenta para su justificación. Entonces el Señor le dijo: «Yo soy el Señor que te hice salir de Ur de los caldeos para darte en posesión esta tierra».
+
+    «Señor, respondió Abram, ¿cómo sabré que la voy a poseer?». El Señor le respondió: «Tráeme una ternera, una cabra y un carnero, todos ellos de tres años, y también una tórtola y un pichón de paloma». Él trajo todos estos animales, los cortó por la mitad y puso cada mitad una frente a otra, pero no dividió los pájaros. Las aves de rapiña se abalanzaron sobre los animales muertos, pero Abram los espantó.
+
+    Al ponerse el sol, Abram cayó en un profundo sueño, y lo invadió un gran temor, una densa oscuridad. Cuando se puso el sol y estuvo completamente oscuro, un horno humeante y una antorcha encendida pasaron en medio de los animales descuartizados. Aquel día, el Señor hizo una alianza con Abram diciendo: «Yo he dado esta tierra a tu descendencia desde el Torrente de Egipto hasta el Gran Río, el río Eufrates».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    ¡Den gracias al Señor, invoquen su Nombre,
+    hagan conocer entre los pueblos sus proezas;
+    canten al Señor con instrumentos musicales,
+    ¡pregonen todas sus maravillas!
+
+    ¡Gloríense en su santo Nombre,
+    alégrense los que buscan al Señor!
+    ¡Recurran al Señor y a su poder,
+    busquen constantemente su rostro!
+
+    Descendientes de Abraham, su servidor,
+    hijos de Jacob, su elegido:
+    el Señor es nuestro Dios,
+    en toda la tierra rigen sus decretos.
+
+    Él se acuerda eternamente de su alianza,
+    de la palabra que dio por mil generaciones,
+    del pacto que selló con Abraham,
+    del juramento que hizo a Isaac.
+- tipo: Evangelio
+  cita: Mateo 7, 15-20
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Tengan cuidado de los falsos profetas, que se presentan cubiertos con pieles de ovejas, pero por dentro son lobos rapaces. Por sus frutos los reconocerán. ¿Acaso se recogen uvas de los espinos o higos de los cardos? Así, todo árbol bueno produce frutos buenos y todo árbol malo produce frutos malos. Un árbol bueno no puede producir frutos malos, ni un árbol malo, producir frutos buenos.
+
+    Al árbol que no produce frutos buenos se lo corta y se lo arroja al fuego. Por sus frutos, entonces, ustedes los reconocerán.
+  cierre: Palabra del Señor.
