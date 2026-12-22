@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-31'
+celebracion: Miércoles de la XVII semana del Tiempo Ordinario
+santo: 'Memoria: San Ignacio de Loyola, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 15, 10. 16-21
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    ¡Qué desgracia, madre mía, que me hayas dado a luz, a mí, un hombre discutido y controvertido por todo el país! Yo no di ni recibí nada prestado, pero todos me maldicen. Cuando se presentaban tus palabras, yo las devoraba, tus palabras eran mi gozo y la alegría de mi corazón, porque yo soy llamado con tu Nombre, Señor, Dios de los ejércitos. Yo no me senté a disfrutar en la reunión de los que se divierten; forzado por tu mano, me mantuve apartado, porque tú me habías llenado de indignación.
+
+    ¿Por qué es incesante mi dolor, por qué mi llaga es incurable, se resiste a sanar? ¿Serás para mí como un arroyo engañoso, de aguas inconstantes? Por eso, así habla el Señor: Si tú vuelves, yo te haré volver, tú estarás de pie delante de mí, si separas lo precioso de la escoria, tú serás mi portavoz. Ellos se volverán hacia ti, pero tú no te volverás hacia ellos. Yo te pondré frente a este pueblo como una muralla de bronce inexpugnable. Te combatirán, pero no podrán contra ti, porque yo estoy contigo para salvarte y librarte –oráculo del Señor–.
+
+    Yo te libraré de la mano de los malvados y te rescataré del poder de los violentos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 59
+  estrofas: |-
+    Líbrame de mis enemigos, Dios mío,
+    defiéndeme de los que se levantan contra mí;
+    líbrame de los que hacen el mal
+    y sálvame de los hombres sanguinarios.
+
+    Mira cómo me están acechando:
+    los poderosos se conjuran contra mí;
+    sin rebeldía ni pecado de mi parte, Señor,
+    sin culpa mía, se disponen para el ataque.
+
+    Yo miro hacia ti, fuerza mía,
+    porque Dios es mi baluarte;
+    él vendrá a mi encuentro con su gracia
+    y me hará ver la derrota de mis enemigos.
+
+    Pero yo cantaré tu poder,
+    y celebraré tu amor de madrugada,
+    porque tú has sido mi fortaleza
+    y mi refugio en el peligro.
+
+    ¡Yo te cantaré, fuerza mía,
+    porque tú eres mi baluarte,
+    Dios de misericordia!
+- tipo: Evangelio
+  cita: Mateo 13, 44-46
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    El Reino de los Cielos se parece a un tesoro escondido en un campo; un hombre lo encuentra, lo vuelve a esconder, y lleno de alegría, vende todo lo que posee y compra el campo. El Reino de los Cielos se parece también a un negociante que se dedicaba a buscar perlas finas; y al encontrar una de gran valor, fue a vender todo lo que tenía y la compró.
+  cierre: Palabra del Señor.

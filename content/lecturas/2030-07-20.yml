@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-20'
+celebracion: Sábado de la XV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Miqueas 2, 1-5
+  presentacion: Lectura de la profecía de Miqueas.
+  texto: |-
+    ¡Ay de los que proyectan iniquidades y traman el mal durante la noche! Al despuntar el día, lo realizan, porque tienen el poder en su mano. Codician campos y los arrebatan, casas, y se apoderan de ellas; oprimen al dueño y a su casa, al propietario y a su herencia. Por eso, así habla el Señor: Yo proyecto contra esta gente una desgracia tal que ustedes no podrán apartar el cuello, ni andar con la cabeza erguida, porque será un tiempo de desgracia.
+
+    Aquel día, se proferirá contra ustedes una sátira y se entonará esta lamentación: «Hemos sido completamente devastados; ¡se transfiere a otros la parte de mi pueblo! ¿Cómo me la quita a mí y reparte nuestros campos al que nos lleva cautivos?». Por eso, no tendrás a nadie que arroje la cuerda para medirte un lote, en la asamblea del Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 10
+  estrofas: |-
+    ¿Por qué te quedas lejos, Señor,
+    y te ocultas en los momentos de peligro?
+    El pobre se consume por la soberbia del malvado
+    y queda envuelto en las intrigas tramadas contra él.
+
+    Porque el malvado se jacta de su ambición,
+    el codicioso blasfema y menosprecia al Señor;
+    el impío exclama en el colmo de su arrogancia:
+    «No hay ningún Dios que me pida cuenta».
+    Esto es lo único que piensa.
+
+    Su boca está llena de maldiciones, de engaños y de violencias;
+    detrás de sus palabras hay malicia y opresión;
+    se pone al acecho en los poblados
+    y mata al inocente en lugares ocultos.
+    Sus ojos espían a los débiles.
+
+    Pero tú lo estás viendo:
+    tú consideras los trabajos y el dolor,
+    para tomarlos en tus propias manos.
+    El débil se encomienda a ti;
+    tú eres el protector del huérfano.
+- tipo: Evangelio
+  cita: Mateo 12, 14-21
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En seguida los fariseos salieron y se confabularon para buscar la forma de acabar con él. Al enterarse de esto, Jesús se alejó de allí. Muchos lo siguieron, y los curó a todos. Pero él les ordenó severamente que no lo dieran a conocer, para que se cumpliera lo anunciado por el profeta Isaías: «Este es mi servidor, a quien elegí, mi muy querido, en quien tengo puesta mi predilección. Derramaré mi Espíritu sobre él y anunciará la justicia a las naciones.
+
+    No discutirá ni gritará, y nadie oirá su voz en las plazas. No quebrará la caña doblada y no apagará la mecha humeante, hasta que haga triunfar la justicia; y las naciones pondrán la esperanza en su Nombre».
+  cierre: Palabra del Señor.

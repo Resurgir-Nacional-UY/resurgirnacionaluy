@@ -1,0 +1,45 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-10'
+celebracion: Miércoles de la XIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 10, 1-3. 7-8. 12
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    Israel era una viña exuberante, que producía su fruto. Cuanto más se multiplicaban sus frutos, más multiplicaba él los altares; cuanto mejor le iba al país, mejores hacía él las piedras conmemorativas. Su corazón está dividido, ahora tendrán que expiar: el mismo Señor destrozará sus altares, devastará sus piedras conmemorativas. Seguramente dirán entonces: «No tenemos rey, porque no hemos temido al Señor. Pero el rey ¿que podría hacer por nosotros?».
+
+    ¡Samaría está completamente perdida! Su rey es como una astilla sobre la superficie de las aguas. Los lugares altos de Aven, el pecado de Israel, también serán destruidos; espinas y cardos invadirán sus altares. Ellos dirán entonces a las montañas: «Cúbrannos», y a las colinas: «¡Caigan sobres nosotros!». Siembren semillas de justicia, cosechen el fruto de la fidelidad, roturen un campo nuevo: es tiempo de buscar al Señor, hasta que él venga y haga llover para ustedes la justicia.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 105
+  estrofas: |-
+    Canten al Señor con instrumentos musicales,
+    ¡pregonen todas sus maravillas!
+    ¡Gloríense en su santo Nombre,
+    alégrense los que buscan al Señor!
+
+    ¡Recurran al Señor y a su poder,
+    busquen constantemente su rostro;
+    recuerden las maravillas que él obró,
+    sus portentos y los juicios de su boca!
+
+    Descendientes de Abraham, su servidor,
+    hijos de Jacob, su elegido:
+    el Señor es nuestro Dios,
+    en toda la tierra rigen sus decretos.
+- tipo: Evangelio
+  cita: Mateo 10, 1-7
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús convocó a sus doce discípulos y les dio el poder de expulsar a los espíritus impuros y de curar cualquier enfermedad o dolencia. Los nombres de los doce Apóstoles son: en primer lugar, Simón, de sobrenombre Pedro, y su hermano Andrés; luego, Santiago, hijo de Zebedeo, y su hermano Juan; Felipe y Bartolomé; Tomás y Mateo, el publicano; Santiago, hijo de Alfeo, y Tadeo; Simón, el Cananeo, y Judas Iscariote, el mismo que lo entregó.
+
+    A estos Doce, Jesús los envió con las siguientes instrucciones: «No vayan a regiones paganas, ni entren en ninguna ciudad de los samaritanos. Vayan, en cambio, a las ovejas perdidas del pueblo de Israel. Por el camino, proclamen que el Reino de los Cielos está cerca».
+  cierre: Palabra del Señor.

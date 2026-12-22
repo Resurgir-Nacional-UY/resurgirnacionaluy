@@ -1,0 +1,40 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-19'
+celebracion: Viernes de la XV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 38, 1-6. 21-22. 7-8
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    En aquellos días, Ezequías cayó gravemente enfermo. El profeta Isaías, hijo de Amós, fue a verlo y le dijo: «Así habla el Señor: Ordena los asuntos de tu casa, porque vas a morir. Ya no vivirás más». Ezequías volvió su rostro hacia la pared y oró al Señor, diciendo: «¡Ah, Señor! Recuerda que yo he caminado delante de ti con fidelidad e integridad de corazón, y que hice lo que es bueno a tus ojos». Y Ezequías se deshizo en llanto.
+
+    Entonces la palabra del Señor llegó a Isaías en estos términos: «Ve a decir a Ezequías: Así habla el Señor, el Dios de tu padre David: He oído tu súplica, he visto tus lágrimas. Yo añadiré otros quince años a tu vida; te libraré, a ti y a esta ciudad, de manos del rey de Asiria, y defenderé a esta ciudad». Luego dijo Isaías: «Traigan un emplasto de higos; aplíquenlo sobre la úlcera, y el rey sanará».
+
+    Ezequías respondió: «¿Cuál es la señal de que podré subir a la Casa del Señor?». «Esta es la señal que te da el Señor para confirmar la palabra que ha pronunciado: En el reloj de sol de Ajaz, yo haré retroceder diez grados la sombra que ha descendido». Y el sol retrocedió en el reloj los diez grados que había descendido.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Isaías 38
+  estrofas: |-
+    Yo decía: En lo mejor de mis días me tengo que ir: he sido destinado a las puertas del Abismo por el resto de mis años.
+
+    Yo decía: Ya no contemplaré al Señor en la tierra de los vivientes; no verá más a los hombres entre los habitantes del mundo.
+
+    Arrancan mi morada y me la arrebatan, como una carpa de pastores. Como un tejedor, yo enrollaba mi vida, pero él me corta de la trama: ¡de la mañana a la noche terminas conmigo!
+
+    Los que el Señor protege, vivirán, y su espíritu animará todo lo que hay en ellos: tú me restablecerás y me harás revivir.
+- tipo: Evangelio
+  cita: Mateo 12, 1-8
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel tiempo, Jesús atravesaba unos sembrados y era un día sábado. Como sus discípulos sintieron hambre, comenzaron a arrancar y a comer las espigas. Al ver esto, los fariseos le dijeron: «Mira que tus discípulos hacen lo que no está permitido en sábado». Pero él les respondió: «¿No han leído lo que hizo David, cuando él y sus compañeros tuvieron hambre, cómo entró en la Casa de Dios y comieron los panes de la ofrenda, que no les estaba permitido comer ni a él ni a sus compañeros, sino solamente a los sacerdotes?
+
+    ¿Y no han leído también en la Ley, que los sacerdotes, en el Templo, violan el descanso del sábado, sin incurrir en falta? Ahora bien, yo les digo que aquí hay alguien más grande que el Templo. Si hubieran comprendido lo que significa: “Yo quiero misericordia y no sacrificios”, no condenarían a los inocentes. Porque el Hijo del hombre es dueño del sábado».
+  cierre: Palabra del Señor.

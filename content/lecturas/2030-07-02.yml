@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-02'
+celebracion: Martes de la XIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Amós 3, 1-8; 4, 11-12
+  presentacion: Lectura de la profecía de Amós.
+  texto: |-
+    Escuchen esta palabra que el Señor pronuncia contra ustedes, israelitas, contra toda la familia que yo hice subir del país de Egipto: Sólo a ustedes los elegí entre todas las familias de la tierra; por eso les haré rendir cuenta de todas sus iniquidades. ¿Van juntos dos hombres sin haberse puesto de acuerdo? ¿Ruge el león en la selva sin tener una presa? ¿Alza la voz el cachorro desde su guarida sin haber cazado nada?
+
+    ¿Cae el pájaro a tierra sobre una trampa si no hay un cebo? ¿Salta la trampa del suelo sin haber atrapado nada? ¿Suena la trompeta en una ciudad sin que el pueblo se alarme? ¿Sucede una desgracia en la ciudad sin que el Señor la provoque? Porque el Señor no hace nada sin revelar su secreto a sus servidores los profetas. El león ha rugido: ¿quién no temerá? El Señor ha hablado: ¿quién no profetizará?
+
+    Yo les envié una catástrofe como la de Sodoma y Gomorra, y ustedes fueron como un tizón salvado del incendio, ¡pero ustedes no han vuelto a mí! –oráculo del Señor–. Por eso, mira cómo voy a tratarte, Israel; y ya que te voy a tratar así, prepárate a enfrentarte con tu Dios, Israel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 5
+  estrofas: |-
+    Tú no eres un Dios que ama la maldad;
+    ningún impío será tu huésped,
+    ni los orgullosos podrán resistir
+    delante de tu mirada.
+    Tú detestas a los que hacen el mal.
+
+    Y destruyes a los mentirosos.
+    ¡Al hombre sanguinario y traicionero
+    lo abomina el Señor!
+    Pero yo, por tu inmensa bondad,
+    llego hasta tu Casa,
+    y me postro ante tu santo Templo
+    con profundo temor.
+- tipo: Evangelio
+  cita: Mateo 8, 23-27
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Después Jesús subió a la barca y sus discípulos lo siguieron. De pronto se desató en el mar una tormenta tan grande, que las olas cubrían la barca. Mientras tanto, Jesús dormía. Acercándose a él, sus discípulos lo despertaron, diciéndole: «¡Sálvanos, Señor, nos hundimos!». Él les respondió: «¿Por qué tienen miedo, hombres de poca fe?». Y levantándose, increpó al viento y al mar, y sobrevino una gran calma.
+
+    Los hombres se decían entonces, llenos de admiración: «¿Quién es este, que hasta el viento y el mar le obedecen?».
+  cierre: Palabra del Señor.

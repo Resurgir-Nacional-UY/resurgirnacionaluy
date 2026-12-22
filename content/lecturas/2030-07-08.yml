@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-07-08'
+celebracion: Lunes de la XIV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Oseas 2, 16. 17c-18. 21-22
+  presentacion: Lectura de la profecía de Oseas.
+  texto: |-
+    Por eso, yo la seduciré, la llevaré al desierto y le hablaré de su corazón. Allí, ella responderá como en los días de su juventud, como el día en que subía del país de Egipto. Aquel día –oráculo del Señor– tú me llamarás: «Mi esposo» y ya no me llamarás: «Mi Baal». Yo te desposaré para siempre, te desposaré en la justicia y el derecho, en el amor y la misericordia; te desposaré en la fidelidad, y tú conocerás al Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    Día tras día te bendeciré,
+    y alabaré tu Nombre sin cesar.
+    ¡Grande es el Señor y muy digno de alabanza:
+    su grandeza es insondable!
+
+    Cada generación celebra tus acciones
+    y le anuncia a las otras tus portentos:
+    Ellas publican sus tremendos prodigios
+    y narran tus grandes proezas;
+
+    : Ellas publican tus tremendos prodigios
+    y narran tus grandes proezas.
+    divulgan el recuerdo de tu inmensa bondad
+    y cantan alegres por tu victoria.
+
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    el Señor es bueno con todos
+    y tiene compasión de todas sus criaturas.
+- tipo: Evangelio
+  cita: Mateo 9, 18-26
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Mientras Jesús les estaba diciendo estas cosas, se presentó un alto jefe y, postrándose ante él, le dijo: «Señor, mi hija acaba de morir, pero ven a imponerle tu mano y vivirá». Jesús se levantó y lo siguió con sus discípulos. Entonces se le acercó por detrás una mujer que padecía de hemorragias desde hacía doce años, y le tocó los flecos de su manto, pensando: «Con sólo tocar su manto, quedaré curada».
+
+    Jesús se dio vuelta, y al verla, le dijo: «Ten confianza, hija, tu fe te ha salvado». Y desde ese instante la mujer quedó curada. Al llegar a la casa del jefe, Jesús vio a los que tocaban música fúnebre y a la gente que gritaba, y dijo: «Retírense, la niña no está muerta, sino que duerme». Y se reían de él. Cuando hicieron salir a la gente, él entró, la tomó de la mano, y ella se levantó.
+
+    Y esta noticia se divulgó por aquella región.
+  cierre: Palabra del Señor.
