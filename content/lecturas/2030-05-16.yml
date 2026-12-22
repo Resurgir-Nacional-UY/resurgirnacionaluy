@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-16'
+celebracion: Jueves de la IV semana de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 13, 13-25
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Desde Pafos, donde se embarcaron, Pablo y sus compañeros llegaron a Perge de Panfilia. Juan se separó y volvió a Jerusalén, pero ellos continuaron su viaje, y de Perge fueron a Antioquía de Pisidia. El sábado entraron en la sinagoga y se sentaron. Después de la lectura de la Ley y de los Profetas, los jefes de la sinagoga les mandaron a decir: «Hermanos, si tienen que dirigir al pueblo alguna exhortación, pueden hablar».
+
+    Entonces Pablo se levantó y, pidiendo silencio con un gesto, dijo: «Escúchenme, israelitas y todos los que temen a Dios. El Dios de este Pueblo, el Dios de Israel, eligió a nuestros padres y los convirtió en un gran Pueblo, cuando todavía vivían como extranjeros en Egipto. Luego, con el poder de su brazo, los hizo salir de allí y los cuidó durante cuarenta años en el desierto. Después, en el país de Canaán, destruyó a siete naciones y les dio en posesión sus tierras, al cabo de unos cuatrocientos cincuenta años. A continuación, les dio Jueces hasta el profeta Samuel.
+
+    Pero ellos pidieron un rey y Dios les dio a Saúl, hijo de Quis, de la tribu de Benjamín, por espacio de cuarenta años. Y cuando Dios desechó a Saúl, les suscitó como rey a David, de quien dio este testimonio: “He encontrado en David, el hijo de Jesé, a un hombre conforme a mi corazón que cumplirá siempre mi voluntad”. De la descendencia de David, como lo había prometido, Dios hizo surgir para Israel un Salvador, que es Jesús.
+
+    Como preparación a su venida, Juan había predicado un bautismo de penitencia a todo el pueblo de Israel. Y al final de su carrera, Juan decía: “Yo no soy el que ustedes creen, pero sepan que después de mí viene aquel a quien yo no soy digno de desatar las sandalias”».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 89
+  estrofas: |-
+    Cantaré eternamente el amor del Señor,
+    proclamaré tu fidelidad por todas las generaciones.
+    Porque tú has dicho: «Mi amor se mantendrá eternamente,
+    mi fidelidad está afianzada en el cielo».
+
+    Encontré a David, mi servidor,
+    y lo ungí con el óleo sagrado,
+    para que mi mano esté siempre con él
+    y mi brazo lo haga poderoso.
+
+    Mi fidelidad y mi amor lo acompañarán,
+    su poder crecerá a causa de mi Nombre:
+    Él me dirá: «Tú eres mi padre,
+    mi Dios, mi Roca salvadora».
+- tipo: Evangelio
+  cita: Juan 13, 16-20
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Les aseguro que el servidor no es más grande que su señor, ni el enviado más grande que el que lo envía. Ustedes serán felices si, sabiendo estas cosas, las practican. No lo digo por todos ustedes; yo conozco a los que he elegido. Pero es necesario que se cumpla la Escritura que dice: “El que comparte mi pan se volvió contra mí”. Les digo esto desde ahora, antes que suceda, para que cuando suceda, crean que Yo Soy.
+
+    Les aseguro que el que reciba al que yo envíe, me recibe a mí, y el que me recibe, recibe al que me envió».
+  cierre: Palabra del Señor.

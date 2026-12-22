@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-05-26'
+celebracion: VI Domingo de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 10, 25-26. 34-35. 44-48
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Cuando Pedro entró, Cornelio fue a su encuentro y se postró a sus pies. Pero Pedro lo hizo levantar, diciéndole: «Levántate, porque yo no soy más que un hombre». Entonces Pedro, tomando la palabra, dijo: «Verdaderamente, comprendo que Dios no hace acepción de personas, y que en cualquier nación, todo el que lo teme y practica la justicia es agradable a él». Mientras Pedro estaba hablando, el Espíritu Santo descendió sobre todos los que escuchaban la Palabra.
+
+    Los fieles de origen judío que habían venido con Pedro quedaron maravillados al ver que el Espíritu Santo era derramado también sobre los paganos. En efecto, los oían hablar diversas lenguas y proclamar la grandeza de Dios. Pedro dijo: «¿Acaso se puede negar el agua del bautismo a los que recibieron el Espíritu Santo como nosotros?». Y ordenó que fueran bautizados en el nombre del Señor Jesucristo. Entonces le rogaron que se quedara con ellos algunos días.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 98
+  estrofas: |-
+    Canten al Señor un canto nuevo,
+    porque él hizo maravillas:
+    su mano derecha y su santo brazo
+    le obtuvieron la victoria.
+
+    El Señor manifestó su victoria,
+    reveló su justicia a los ojos de las naciones:
+    se acordó de su amor y su fidelidad
+    en favor del pueblo de Israel.
+
+    Los confines de la tierra han contemplado
+    el triunfo de nuestro Dios.
+    Aclame al Señor toda la tierra,
+    prorrumpan en cantos jubilosos.
+- tipo: Segunda lectura
+  cita: 1 Juan 4, 7-10
+  presentacion: Lectura de la primera carta del apóstol san Juan.
+  texto: |-
+    Queridos míos, amémonos los unos a los otros, porque el amor procede de Dios, y el que ama ha nacido de Dios y conoce a Dios. El que no ama no ha conocido a Dios, porque Dios es amor. Así Dios nos manifestó su amor: envió a su Hijo único al mundo, para que tuviéramos Vida por medio de él. Y este amor no consiste en que nosotros hayamos amado a Dios, sino en que él nos amó primero, y envió a su Hijo como víctima propiciatoria por nuestros pecados.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Juan 15, 9-17
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Como el Padre me amó, también yo los he amado a ustedes. Permanezcan en mi amor. Si cumplen mis mandamientos, permanecerán en mi amor, como yo cumplí los mandamientos de mi Padre y permanezco en su amor. Les he dicho esto para que mi gozo sea el de ustedes, y ese gozo sea perfecto. Este es mi mandamiento: Ámense los unos a los otros, como yo los he amado. No hay amor más grande que dar la vida por los amigos.
+
+    Ustedes son mis amigos si hacen lo que yo les mando. Ya no los llamo servidores, porque el servidor ignora lo que hace su señor; yo los llamo amigos, porque les he dado a conocer todo lo que oí de mi Padre. No son ustedes los que me eligieron a mí, sino yo el que los elegí a ustedes, y los destiné para que vayan y den fruto, y ese fruto sea duradero. Así todo lo que pidan al Padre en mi Nombre, él se lo concederá.
+
+    Lo que yo les mando es que se amen los unos a los otros.
+  cierre: Palabra del Señor.
