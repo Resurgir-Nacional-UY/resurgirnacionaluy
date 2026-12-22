@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-13'
+celebracion: Sábado de la V semana de Cuaresma
+santo: 'Memoria libre: San Martín I, papa y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 37, 21-28
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Entonces les dirás: Así habla el Señor: Yo voy a tomar a los israelitas de entre las naciones adonde habían ido; los reuniré de todas partes y los llevaré a su propio suelo. Haré de ellos una sola nación en la tierra, en las montañas de Israel, y todos tendrán un solo rey: ya no formarán dos naciones ni estarán más divididos en dos reinos. Ya no volverán a contaminarse con sus ídolos, con sus abominaciones y con todas sus rebeldías. Los salvaré de sus pecados de apostasía y los purificaré: ellos serán mi Pueblo y yo seré su Dios.
+
+    Mi servidor David reinará sobre ellos y todos ellos tendrán un solo pastor. Observarán mis leyes, cumplirán mis preceptos y los pondrán en práctica. Habitarán en la tierra que di a mi servidor Jacob, donde habitaron sus padres. Allí habitarán para siempre, ellos, sus hijos y sus nietos; y mi servidor David será su príncipe eternamente. Estableceré para ellos una alianza de paz, que será para ellos una alianza eterna. Los instalaré, los multiplicaré y pondré mi Santuario en medio de ellos para siempre.
+
+    Mi morada estará junto a ellos: yo seré su Dios y ellos serán mi Pueblo. Y cuando mi Santuario esté en medio de ellos para siempre, las naciones sabrán que yo soy el Señor, el que santifico a Israel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Jeremías 31, 10-13
+  estrofas: |-
+    ¡Escuchen, naciones, la palabra del Señor,
+    anúncienla en las costas más lejanas!
+    Digan: «El que dispersó a Israel lo reunirá,
+    y lo cuidará como un pastor a su rebaño».
+
+    Porque el Señor ha rescatado a Jacob,
+    lo redimió de una mano más fuerte que él.
+    Llegarán gritando de alegría a la altura de Sión,
+    afluirán hacia los bienes del Señor,
+    hacia el trigo, el vino nuevo y el aceite,
+    hacia las crías de ovejas y de vacas.
+
+    Entonces la joven danzará alegremente,
+    los jóvenes y los viejos se regocijarán;
+    yo cambiaré su duelo en alegría,
+    los alegraré y los consolaré de su aflicción.
+- tipo: Evangelio
+  cita: Juan 11, 45-56
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Al ver lo que hizo Jesús, muchos de los judíos que habían ido a casa de María creyeron en él. Pero otros fueron a ver a los fariseos y les contaron lo que Jesús había hecho. Los sumos sacerdotes y los fariseos convocaron un Consejo y dijeron: «¿Qué hacemos? Porque este hombre realiza muchos signos. Si lo dejamos seguir así, todos creerán en él, y los romanos vendrán y destruirán nuestro Lugar santo y nuestra nación».
+
+    Uno de ellos, llamado Caifás, que era Sumo Sacerdote ese año, les dijo: «Ustedes no comprenden nada. ¿No les parece preferible que un solo hombre muera por el pueblo y no que perezca la nación entera?». No dijo eso por sí mismo, sino que profetizó como Sumo Sacerdote que Jesús iba a morir por la nación, y no solamente por la nación, sino también para congregar en la unidad a los hijos de Dios que estaban dispersos.
+
+    A partir de ese día, resolvieron que debían matar a Jesús. Por eso él no se mostraba más en público entre los judíos, sino que fue a una región próxima al desierto, a una ciudad llamada Efraím, y allí permaneció con sus discípulos. Como se acercaba la Pascua de los judíos, mucha gente de la región había subido a Jerusalén para purificarse. Buscaban a Jesús y se decían unos a otros en el Templo: «¿Qué les parece, vendrá a la fiesta o no?».
+  cierre: Palabra del Señor.

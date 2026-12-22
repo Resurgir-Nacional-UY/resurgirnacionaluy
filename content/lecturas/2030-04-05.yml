@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-05'
+celebracion: Viernes de la IV semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 2, 1a. 12-22
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    Ellos se dicen entre sí, razonando equivocadamente: «Tendamos trampas al justo, porque nos molesta y se opone a nuestra manera de obrar; nos echa en cara las transgresiones a la Ley y nos reprocha las faltas contra la enseñanza recibida. Él se gloría de poseer el conocimiento de Dios y se llama a sí mismo hijo del Señor. Es un vivo reproche contra nuestra manera de pensar y su sola presencia nos resulta insoportable, porque lleva una vida distinta de los demás y va por caminos muy diferentes.
+
+    Nos considera como algo viciado y se aparta de nuestros caminos como de las inmundicias. Él proclama dichosa la suerte final de los justos y se jacta de tener por padre a Dios. Veamos si sus palabras son verdaderas y comprobemos lo que le pasará al final. Porque si el justo es hijo de Dios, él lo protegerá y lo librará de las manos de sus enemigos. Pongámoslo a prueba con ultrajes y tormentos, para conocer su temple y probar su paciencia.
+
+    Condenémoslo a una muerte infame, ya que él asegura que Dios lo visitará». Así razonan ellos, pero se equivocan, porque su malicia los ha enceguecido. No conocen los secretos de Dios, no esperan retribución por la santidad, ni valoran la recompensa de las almas puras.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 34
+  estrofas: |-
+    El Señor rechaza a los que hacen el mal
+    para borrar su recuerdo de la tierra.
+    Cuando ellos claman, el Señor los escucha
+    y los libra de todas sus angustias.
+
+    El Señor está cerca del que sufre
+    y salva a los que están abatidos.
+    El justo padece muchos males,
+    pero el Señor lo libra de ellos.
+
+    Él cuida todos sus huesos,
+    no se quebrará ni uno solo.
+    Pero el Señor rescata a sus servidores,
+    y los que se refugian en él no serán castigados.
+- tipo: Evangelio
+  cita: Juan 7, 1-2. 10. 25-30
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Después de esto, Jesús recorría la Galilea; no quería transitar por Judea porque los judíos intentaban matarlo. Se acercaba la fiesta judía de las Chozas. Sin embargo, cuando sus hermanos subieron para la fiesta, también él subió, pero en secreto, sin hacerse ver. Algunos de Jerusalén decían: «¿No es este aquel a quien querían matar? ¡Y miren cómo habla abiertamente y nadie le dice nada! ¿Habrán reconocido las autoridades que es verdaderamente el Mesías?
+
+    Pero nosotros sabemos de dónde es este; en cambio, cuando venga el Mesías, nadie sabrá de dónde es». Entonces Jesús, que enseñaba en el Templo, exclamó: «¿Así que ustedes me conocen y saben de dónde soy? Sin embargo, yo no vine por mi propia cuenta; pero el que me envió dice la verdad, y ustedes no lo conocen. Yo sí lo conozco, porque vengo de él y es él el que me envió». Entonces quisieron detenerlo, pero nadie puso las manos sobre él, porque todavía no había llegado su hora.
+  cierre: Palabra del Señor.

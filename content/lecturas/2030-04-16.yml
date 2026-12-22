@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-16'
+celebracion: Martes de Semana Santa
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 49, 1-6
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Escúchenme, costas lejanas, presten atención, pueblos remotos! El Señor me llamó desde el seno materno, desde el vientre de mi madre pronunció mi nombre. Él hizo de mi boca una espada afilada, me ocultó a la sombra de su mano; hizo de mí una flecha punzante, me escondió en su aljaba. Él me dijo: «Tú eres mi Servidor, Israel, por ti yo me glorificaré». Pero yo dije: «En vano me fatigué, para nada, inútilmente, he gastado mi fuerza». Sin embargo, mi derecho está junto al Señor y mi retribución, junto a mi Dios.
+
+    Y ahora, ha hablado el Señor, el que me formó desde el seno materno para que yo sea su Servidor, para hacer que Jacob vuelva a él y se le reúna Israel. Yo soy valioso a los ojos del Señor y mi Dios ha sido mi fortaleza. Él dice: «Es demasiado poco que seas mi Servidor para restaurar a las tribus de Jacob y hacer volver a los sobrevivientes de Israel; yo te destino a ser la luz de las naciones, para que llegue mi salvación hasta los confines de la tierra».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 71
+  estrofas: |-
+    Yo me refugio en ti, Señor,
+    ¡que nunca tenga que avergonzarme!
+    Por tu justicia, líbrame y rescátame,
+    inclina tu oído hacia mí, y sálvame.
+
+    Sé para mí una roca protectora,
+    tú que decidiste venir siempre en mi ayuda,
+    porque tú eres mi Roca y mi fortaleza.
+    ¡Líbrame, Dios mío, de las manos del impío,
+    de las garras del malvado y del violento!
+
+    Porque tú, Señor, eres mi esperanza
+    y mi seguridad desde mi juventud.
+    En ti me apoyé desde las entrañas de mi madre;
+    desde el seno materno fuiste mi protector,
+    y mi alabanza está siempre ante ti.
+
+    Mi boca anunciará incesantemente
+    tus actos de justicia y salvación,
+    aunque ni siquiera soy capaz de enumerarlos.
+    Dios mío, tú me enseñaste desde mi juventud,
+    y hasta hoy he narrado tus maravillas.
+- tipo: Evangelio
+  cita: Juan 13, 21-33. 36-38
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    Después de decir esto, Jesús se estremeció y manifestó claramente: «Les aseguro que uno de ustedes me entregará». Los discípulos se miraban unos a otros, no sabiendo a quién se refería. Uno de ellos –el discípulo al que Jesús amaba– estaba reclinado muy cerca de Jesús. Simón Pedro le hizo una seña y le dijo: «Pregúntale a quién se refiere». Él se reclinó sobre Jesús y le preguntó: «Señor, ¿quién es?».
+
+    Jesús le respondió: «Es aquel al que daré el bocado que voy a mojar en el plato». Y mojando un bocado, se lo dio a Judas, hijo de Simón Iscariote. En cuanto recibió el bocado, Satanás entró en él. Jesús le dijo entonces: «Realiza pronto lo que tienes que hacer». Pero ninguno de los comensales comprendió por qué le decía esto. Como Judas estaba encargado de la bolsa común, algunos pensaban que Jesús quería decirle: «Compra lo que hace falta para la fiesta», o bien que le mandaba dar algo a los pobres.
+
+    Y en seguida, después de recibir el bocado, Judas salió. Ya era de noche. Después que Judas salió, Jesús dijo: «Ahora el Hijo del hombre ha sido glorificado y Dios ha sido glorificado en él. Si Dios ha sido glorificado en él, también lo glorificará en sí mismo, y lo hará muy pronto. Hijos míos, ya no estaré mucho tiempo con ustedes. Ustedes me buscarán, pero yo les digo ahora lo mismo que dije a los judíos: “A donde yo voy, ustedes no pueden venir”».
+
+    Simón Pedro le dijo: «Señor, ¿a dónde vas?». Jesús le respondió: «Adonde yo voy, tú no puedes seguirme ahora, pero más adelante me seguirás». Pedro le preguntó: «¿Por qué no puedo seguirte ahora? Yo daré mi vida por ti». Jesús le respondió: «¿Darás tu vida por mí? Te aseguro que no cantará el gallo antes que me hayas negado tres veces».
+  cierre: Palabra del Señor.

@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-04-22'
+celebracion: Lunes de la Octava de Pascua
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Hechos de los Apóstoles 2, 14. 22-33
+  presentacion: Lectura del libro de los Hechos de los Apóstoles.
+  texto: |-
+    Entonces, Pedro poniéndose de pie con los Once, levantó la voz y dijo: «Hombres de Judea y todos los que habitan en Jerusalén, presten atención, porque voy a explicarles lo que ha sucedido. Israelitas, escuchen: A Jesús de Nazaret, el hombre que Dios acreditó ante ustedes realizando por su intermedio los milagros, prodigios y signos que todos conocen, a ese hombre que había sido entregado conforme al plan y a la previsión de Dios, ustedes lo hicieron morir, clavándolo en la cruz por medio de los infieles.
+
+    Pero Dios lo resucitó, librándolo de las angustias de la muerte, porque no era posible que ella tuviera dominio sobre él. En efecto, refiriéndose a él, dijo David: “Veía sin cesar al Señor delante de mí, porque él está a mi derecha para que yo no vacile. Por eso se alegra mi corazón y mi lengua canta llena de gozo. También mi cuerpo descansará en la esperanza, porque tú no entregarás mi alma al Abismo, ni dejarás que tu servidor sufra la corrupción.
+
+    Tú me has hecho conocer los caminos de la vida y me llenarás de gozo en tu presencia”. Hermanos, permítanme decirles con toda franqueza que el patriarca David murió y fue sepultado, y su tumba se conserva entre nosotros hasta el día de hoy. Pero como él era profeta, sabía que Dios le había jurado que un descendiente suyo se sentaría en su trono. Por eso previó y anunció la resurrección del Mesías, cuando dijo que no fue entregado al Abismo ni su cuerpo sufrió la corrupción.
+
+    A este Jesús, Dios lo resucitó, y todos nosotros somos testigos. Exaltado por el poder de Dios, él recibió del Padre el Espíritu Santo prometido, y lo ha comunicado como ustedes ven y oyen».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 16
+  estrofas: |-
+    Protégeme, Dios mío,
+    porque me refugio en ti.
+    Yo digo al Señor:
+    «Señor, tú eres mi bien,
+    no hay nada superior a ti».
+    El Señor es la parte de mi herencia y mi cáliz,
+    ¡tú decides mi suerte!
+
+    Bendeciré al Señor que me aconseja,
+    ¡hasta de noche me instruye mi conciencia!
+    Tengo siempre presente al Señor:
+    él está a mi lado, nunca vacilaré.
+
+    Por eso mi corazón se alegra,
+    se regocijan mis entrañas
+    y todo mi ser descansa seguro:
+    porque no me entregarás la Muerte
+    ni dejarás que tu amigo vea el sepulcro.
+
+    Me harás conocer el camino de la vida,
+    saciándome de gozo en tu presencia,
+    de felicidad eterna a tu derecha.
+- tipo: Evangelio
+  cita: Mateo 28, 8-15
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Las mujeres, atemorizadas pero llenas de alegría, se alejaron rápidamente del sepulcro y fueron a dar la noticia a los discípulos. De pronto, Jesús salió a su encuentro y las saludó, diciendo: «Alégrense». Ellas se acercaron y, abrazándole los pies, se postraron delante de él. Y Jesús les dijo: «No teman; avisen a mis hermanos que vayan a Galilea, y allí me verán». Mientras ellas se alejaban, algunos guardias fueron a la ciudad para contar a los sumos sacerdotes todo lo que había sucedido.
+
+    Estos se reunieron con los ancianos y, de común acuerdo, dieron a los soldados una gran cantidad de dinero, con esta consigna: «Digan así: “Sus discípulos vinieron durante la noche y robaron su cuerpo, mientras dormíamos”. Si el asunto llega a oídos del gobernador, nosotros nos encargaremos de apaciguarlo y de evitarles a ustedes cualquier contratiempo». Ellos recibieron el dinero y cumplieron la consigna. Esta versión se ha difundido entre los judíos hasta el día de hoy.
+  cierre: Palabra del Señor.
