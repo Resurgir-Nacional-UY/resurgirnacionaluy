@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-03-15'
+celebracion: Jueves de la IV semana de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 32, 7-14
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    El Señor dijo a Moisés: «Baja en seguida, porque tu pueblo, ese que hiciste salir de Egipto, se ha pervertido. Ellos se han apartado rápidamente del camino que yo les había señalado, y se han fabricado un ternero de metal fundido. Después se postraron delante de él, le ofrecieron sacrificios y exclamaron: “Este es tu Dios, Israel, el que te hizo salir de Egipto”». Luego le siguió diciendo: «Ya veo que este es un pueblo obstinado.
+
+    Por eso, déjame obrar: mi ira arderá contra ellos y los exterminaré. De ti, en cambio, suscitaré una gran nación». Pero Moisés trató de aplacar al Señor con estas palabras: «¿Por qué, Señor, arderá tu ira contra tu pueblo, ese pueblo que tú mismo hiciste salir de Egipto con gran firmeza y mano poderosa? ¿Por qué tendrán que decir los egipcios: “Él los sacó con la perversa intención de hacerlos morir en las montañas y exterminarlos de la superficie de la tierra”? Deja de lado tu indignación y arrepiéntete del mal que quieres infligir a tu pueblo.
+
+    Acuérdate de Abraham, de Isaac y de Jacob, tus servidores, a quienes juraste por ti mismo diciendo: “Yo multiplicaré su descendencia como las estrellas del cielo, y les daré toda esta tierra de la que hablé, para que la tengan siempre como herencia”». Y el Señor se arrepintió del mal con que había amenazado a su pueblo.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 106
+  estrofas: |-
+    En Horeb se fabricaron un ternero,
+    adoraron una estatua de metal fundido:
+    así cambiaron su Gloria
+    por la imagen de un toro que come pasto.
+
+    Olvidaron a Dios, que los había salvado
+    y había hecho prodigios en Egipto,
+    maravillas en la tierra de Cam
+    y portentos junto al Mar Rojo.
+
+    El Señor amenazó con destruirlos,
+    pero Moisés, su elegido,
+    se mantuvo firme en la brecha
+    para aplacar su enojo destructor.
+- tipo: Evangelio
+  cita: Juan 5, 31-47
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
+  texto: |-
+    «Si yo diera testimonio de mí mismo, mi testimonio no valdría. Pero hay otro que da testimonio de mí, y yo sé que ese testimonio es verdadero. Ustedes mismos mandaron preguntar a Juan, y él ha dado testimonio de la verdad. No es que yo dependa del testimonio de un hombre; si digo esto es para la salvación de ustedes. Juan era la lámpara que arde y resplandece, y ustedes han querido gozar un instante de su luz.
+
+    Pero el testimonio que yo tengo es mayor que el de Juan: son las obras que el Padre me encargó llevar a cabo. Estas obras que yo realizo atestiguan que mi Padre me ha enviado. Y el Padre que me envió ha dado testimonio de mí. Ustedes nunca han escuchado su voz ni han visto su rostro, y su palabra no permanece en ustedes, porque no creen al que él envió. Ustedes examinan las Escrituras, porque en ellas piensan encontrar Vida eterna: ellas dan testimonio de mí, y sin embargo, ustedes no quieren venir a mí para tener Vida.
+
+    Mi gloria no viene de los hombres. Además, yo los conozco: el amor de Dios no está en ustedes. He venido en nombre de mi Padre y ustedes no me reciben, pero si otro viene en su propio nombre, a ese sí lo van a recibir. ¿Cómo es posible que crean, ustedes que se glorifican unos a otros y no se preocupan por la gloria que sólo viene de Dios? No piensen que soy yo el que los acusaré ante el Padre; el que los acusará será Moisés, en el que ustedes han puesto su esperanza.
+
+    Si creyeran en Moisés, también creerían en mí, porque él ha escrito acerca de mí. Pero si no creen lo que él ha escrito, ¿cómo creerán lo que yo les digo?».
+  cierre: Palabra del Señor.
