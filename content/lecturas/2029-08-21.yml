@@ -1,0 +1,53 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-21'
+celebracion: Martes de la XX semana del Tiempo Ordinario
+santo: 'Memoria: San Pío X, papa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jueces 6, 11-24a
+  presentacion: Lectura del libro de los Jueces.
+  texto: |-
+    El Ángel del Señor fue a sentarse bajo la encina de Ofrá, que pertenecía a Joás de Abiézer. Su hijo Gedeón estaba moliendo trigo en el lagar, para ocultárselo a los madianitas. El Ángel del Señor se le apareció y le dijo: «El Señor está contigo, valiente guerrero». «Perdón, señor –le respondió Gedeón– pero si el Señor está con nosotros, ¿por qué nos sucede todo esto? ¿Dónde están todas esas maravillas que nos contaron nuestros padres, cuando nos decían: “El Señor nos hizo subir de Egipto”? Pero ahora él nos ha desamparado y nos ha entregado en manos de Madián».
+
+    El Señor se volvió hacia él y le dijo: «Ve, y con tu fuerza salvarás a Israel del poder de los Madianitas. Soy yo el que te envío». Gedeón le respondió: «Perdón, Señor, pero ¿cómo voy a salvar yo a Israel, si mi clan es el más humilde de Manasés y yo soy el más joven en la casa de mi padre?». «Yo estaré contigo –le dijo el Señor– y tú derrotarás a Madián como si fuera un solo hombre».
+
+    Entonces Gedeón respondió: «Señor, si he alcanzado tu favor, dame una señal de que eres realmente tú el que está hablando conmigo. Te ruego que no te muevas de aquí hasta que yo regrese. En seguida traeré mi ofrenda y la pondré delante de ti». El Señor le respondió: «Me quedaré hasta que vuelvas». Gedeón fue a cocinar un cabrito y preparó unos panes sin levadura con una medida de harina. Luego puso la carne en una canasta y el caldo en una olla; los llevó debajo de la encina y se los presentó.
+
+    El Ángel del Señor le dijo: «Toma la carne y los panes ácimos, deposítalos sobre esta roca y derrama sobre ellos el caldo». Así lo hizo Gedeón. Entonces el Ángel del Señor tocó la carne y los panes ácimos con la punta del bastón que llevaba en la mano, y salió de la roca un fuego que los consumió. En seguida el Ángel del Señor desapareció de su vista. Gedeón reconoció entonces que era el Ángel del Señor, y exclamó: «¡Ay de mí, Señor, porque he visto cara a cara al Ángel del Señor!».
+
+    Pero el Señor le respondió: «Quédate en paz. No temas, no morirás». Gedeón erigió allí un altar al Señor y lo llamó: «El Señor es la paz».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 85
+  estrofas: |-
+    Voy a proclamar lo que dice el Señor:
+    el Señor promete la paz,
+    la paz para su pueblo y sus amigos,
+    y para los que se convierten de corazón.
+
+    El Amor y la Verdad se encontrarán,
+    la Justicia y la Paz se abrazarán;
+    la Verdad brotará de la tierra
+    y la Justicia mirará desde el cielo.
+
+    El mismo Señor nos dará sus bienes
+    y nuestra tierra producirá sus frutos.
+    La Justicia irá delante de él,
+    y la Paz, sobre la huella de sus pasos.
+- tipo: Evangelio
+  cita: Mateo 19, 23-30
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo entonces a sus discípulos: «Les aseguro que difícilmente un rico entrará en el Reino de los Cielos. Sí, les repito, es más fácil que un camello pase por el ojo de una aguja, que un rico entre en el Reino de los Cielos». Los discípulos quedaron muy sorprendidos al oír esto y dijeron: «Entonces, ¿quién podrá salvarse?». Jesús, fijando en ellos su mirada, les dijo: «Para los hombres esto es imposible, pero para Dios todo es posible».
+
+    Pedro, tomando la palabra, dijo: «Tú sabes que nosotros lo hemos dejado todo y te hemos seguido. ¿Qué nos tocará a nosotros?». Jesús les respondió: «Les aseguro que en la regeneración del mundo, cuando el Hijo del hombre se siente en su trono de gloria, ustedes, que me han seguido, también se sentarán en doce tronos, para juzgar a las doce tribus de Israel. Y el que a causa de mi Nombre deje casa, hermanos o hermanas, padre, madre, hijos o campos, recibirá cien veces más y obtendrá como herencia la Vida eterna.
+
+    Muchos de los primeros serán los últimos, y muchos de los últimos serán los primeros».
+  cierre: Palabra del Señor.

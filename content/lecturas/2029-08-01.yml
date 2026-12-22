@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-01'
+celebracion: Miércoles de la XVII semana del Tiempo Ordinario
+santo: 'Memoria: San Alfonso María de Ligorio, obispo y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Éxodo 34, 29-35
+  presentacion: Lectura del libro del Éxodo.
+  texto: |-
+    Cuando Moisés bajó de la montaña del Sinaí, trayendo en sus manos las dos tablas del Testimonio, no sabía que su rostro se había vuelto radiante porque había hablado con el Señor. Al verlo, Aarón y todos los israelitas advirtieron que su rostro resplandecía, y tuvieron miedo de acercarse a él. Pero Moisés los llamó; entonces se acercaron Aarón y todos los jefes de la comunidad, y él les habló.
+
+    Después se acercaron también todos los israelitas, y él les transmitió las órdenes que el Señor le había dado en la montaña del Sinaí. Cuando Moisés terminó de hablarles, se cubrió el rostro con un velo. Y siempre que iba a presentarse delante del Señor para conversar con él, se quitaba el velo hasta que salía de la Carpa. Al salir, comunicaba a los israelitas lo que el Señor le había ordenado, y los israelitas veían que su rostro estaba radiante. Después Moisés volvía a poner el velo sobre su rostro, hasta que entraba de nuevo a conversar con el Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 99
+  estrofas: |-
+    Glorifiquen al Señor, nuestro Dios,
+    adórenlo ante el estrado de sus pies.
+    ¡Santo es el Señor!
+
+    Moisés y Aarón, entre sus sacerdotes,
+    y Samuel, entre los que invocaban su Nombre,
+    clamaban al Señor y él les respondía.
+
+    Dios les hablaba desde la columna de nube;
+    ellos observaban sus mandamientos
+    y los preceptos que les había dado.
+
+    Glorifiquen al Señor, nuestro Dios,
+    y adórenlo en su santa Montaña:
+    el Señor, nuestro Dios, es santo.
+- tipo: Evangelio
+  cita: Mateo 13, 44-46
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    El Reino de los Cielos se parece a un tesoro escondido en un campo; un hombre lo encuentra, lo vuelve a esconder, y lleno de alegría, vende todo lo que posee y compra el campo. El Reino de los Cielos se parece también a un negociante que se dedicaba a buscar perlas finas; y al encontrar una de gran valor, fue a vender todo lo que tenía y la compró.
+  cierre: Palabra del Señor.

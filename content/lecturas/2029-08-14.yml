@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-14'
+celebracion: Martes de la XIX semana del Tiempo Ordinario
+santo: 'Memoria: San Maximiliano María Kolbe, presbítero y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Deuteronomio 31, 1-8
+  presentacion: Lectura del libro del Deuteronomio.
+  texto: |-
+    Moisés fue a decir estas palabras a todo Israel: «Ya tengo ciento veinte años. En adelante no podré ejercer ninguna actividad: además, el Señor me dijo: «Tú no pasarás el Jordán». El Señor, tu Dios, es el que cruzará delante de ti; él eliminará de tu presencia a todas esas naciones, y tú las desposeerás de sus dominios. Será Josué el que cruzará al frente de ti, como el Señor lo ha ordenado.
+
+    El Señor tratará a esas naciones como trató a Sijón y a Og –los reyes amorreos– y a sus países, cuando los destruyó por completo. El las pondrá en tus manos, y entonces ustedes deberán comportarse con ellas conforme a la orden que les di. ¡Sean fuertes y valientes! No tengan miedo ni tiemblen ante ellas. Porque el Señor, tu Dios, te acompaña, y él no te abandonará ni te dejará desamparado».
+
+    Después Moisés llamó a Josué y le dijo en presencia de todo Israel: «Sé fuerte y valiente. Tú irás con este pueblo hasta la tierra que el Señor les dará porque así lo juró a sus padres, y tú los pondrás en posesión de ella. El Señor irá delante de ti, él estará contigo y no te abandonará ni te dejará desamparado. No temas ni te acobardes».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Deuteronomio 32
+  estrofas: |-
+    Yo voy a proclamar el nombre del Señor: ¡den gloria a nuestro Dios!
+    Él es la Roca: su obra es perfecta, todos sus caminos son justos; es un Dios fiel y sin falsedad, justiciero y recto.
+
+    Acuérdate de los días lejanos, considera las épocas pasadas; pregúntale a tu padre, y él te informará, a los ancianos, y ellos te lo dirán:
+
+    Cuando el Altísimo dio una herencia a cada nación, cuando distribuyó a los hombres, él fijó las fronteras de los pueblos según el número de los hijos de Dios.
+
+    Pero la parte del Señor es su pueblo, la porción de su herencia es Jacob.
+    El Señor solo lo condujo, no había a su lado ningún dios extranjero.
+- tipo: Evangelio
+  cita: Mateo 18, 1-5. 10. 12-14
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel momento los discípulos se acercaron a Jesús para preguntarle: «¿Quién es el más grande en el Reino de los Cielos?». Jesús llamó a un niño, lo puso en medio de ellos y dijo: «Les aseguro que si ustedes no cambian o no se hacen como niños, no entrarán en el Reino de los Cielos. Por lo tanto, el que se haga pequeño como este niño, será el más grande en el Reino de los Cielos.
+
+    El que recibe a uno de estos pequeños en mi Nombre, me recibe a mí mismo. Cuídense de despreciar a cualquiera de estos pequeños, porque les aseguro que sus ángeles en el cielo están constantemente en presencia de mi Padre celestial. ¿Qué les parece? Si un hombre tiene cien ovejas, y una de ellas se pierde, ¿no deja las noventa y nueve restantes en la montaña, para ir a buscar la que se extravió?
+
+    Y si llega a encontrarla, les aseguro que se alegrará más por ella que por las noventa y nueve que no se extraviaron. De la misma manera, el Padre que está en el cielo no quiere que se pierda ni uno solo de estos pequeños».
+  cierre: Palabra del Señor.

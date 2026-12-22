@@ -1,0 +1,51 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-05'
+celebracion: XVIII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 55, 1-3
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    ¡Vengan a tomar agua, todos los sedientos, y el que no tenga dinero, venga también! Coman gratuitamente su ración de trigo, y sin pagar, tomen vino y leche. ¿Por qué gastan dinero en algo que no alimenta y sus ganancias, en algo que no sacia? Háganme caso, y comerán buena comida, se deleitarán con sabrosos manjares. Presten atención y vengan a mí, escuchen bien y vivirán. Yo haré con ustedes una alianza eterna, obra de mi inquebrantable amor a David.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 145
+  estrofas: |-
+    El Señor es bondadoso y compasivo,
+    lento para enojarse y de gran misericordia;
+    el Señor es bueno con todos
+    y tiene compasión de todas sus criaturas.
+
+    Los ojos de todos esperan en ti,
+    y tú les das la comida a su tiempo;
+    abres tu mano
+    y colmas de favores a todos los vivientes.
+
+    El Señor es justo en todos sus caminos
+    y bondadoso en todas sus acciones.
+    El Señor está cerca de aquellos que lo invocan,
+    de aquellos que lo invocan de verdad.
+- tipo: Segunda lectura
+  cita: Romanos 8, 35. 37-39
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    ¿Quién podrá entonces separarnos del amor de Cristo? ¿Las tribulaciones, las angustias, la persecución, el hambre, la desnudez, los peligros, la espada? Pero en todo esto obtenemos una amplia victoria, gracias a aquel que nos amó. Porque tengo la certeza de que ni la muerte ni la vida, ni los ángeles ni los principados, ni lo presente ni lo futuro, ni los poderes espirituales, ni lo alto ni lo profundo, ni ninguna otra criatura podrá separarnos jamás del amor de Dios, manifestado en Cristo Jesús, nuestro Señor.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 14, 13-21
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al enterarse de eso, Jesús se alejó en una barca a un lugar desierto para estar a solas. Apenas lo supo la gente, dejó las ciudades y lo siguió a pie. Cuando desembarcó, Jesús vio una gran muchedumbre y, compadeciéndose de ella, curó a los enfermos. Al atardecer, los discípulos se acercaron y le dijeron: «Este es un lugar desierto y ya se hace tarde; despide a la multitud para que vaya a las ciudades a comprarse alimentos».
+
+    Pero Jesús les dijo: «No es necesario que se vayan, denles de comer ustedes mismos». Ellos respondieron: «Aquí no tenemos más que cinco panes y dos pescados». «Tráiganmelos aquí», les dijo. Y después de ordenar a la multitud que se sentara sobre el pasto, tomó los cinco panes y los dos pescados, y levantando los ojos al cielo, pronunció la bendición, partió los panes, los dio a sus discípulos, y ellos los distribuyeron entre la multitud.
+
+    Todos comieron hasta saciarse y con los pedazos que sobraron se llenaron doce canastas. Los que comieron fueron unos cinco mil hombres, sin contar las mujeres y los niños.
+  cierre: Palabra del Señor.

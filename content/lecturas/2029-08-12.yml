@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-08-12'
+celebracion: XIX Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 19, 9a. 11-13a
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Allí, entró en la gruta y pasó la noche. El Señor le dijo: «Sal y quédate de pie en la montaña, delante del Señor». Y en ese momento el Señor pasaba. Sopló un viento huracanado que partía las montañas y resquebrajaba las rocas delante del Señor. Pero el Señor no estaba en el viento. Después del viento, hubo un terremoto. Pero el Señor no estaba en el terremoto. Después del terremoto, se encendió un fuego. Pero el Señor no estaba en el fuego. Después del fuego, se oyó el rumor de una brisa suave.
+
+    Al oírla, Elías se cubrió el rostro con su manto, salió y se quedó de pie a la entrada de la gruta.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 85
+  estrofas: |-
+    Voy a proclamar lo que dice el Señor:
+    el Señor promete la paz,
+    la paz para su pueblo y sus amigos,
+    y para los que se convierten de corazón.
+    Su salvación está muy cerca de sus fieles,
+    y la Gloria habitará en nuestra tierra.
+
+    El Amor y la Verdad se encontrarán,
+    la Justicia y la Paz se abrazarán;
+    la Verdad brotará de la tierra
+    y la Justicia mirará desde el cielo.
+
+    El mismo Señor nos dará sus bienes
+    y nuestra tierra producirá sus frutos.
+    La Justicia irá delante de él,
+    y la Paz, sobre la huella de sus pasos.
+- tipo: Segunda lectura
+  cita: Romanos 9, 1-5
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Digo la verdad en Cristo, no miento, y mi conciencia me lo atestigua en el Espíritu Santo. Siento una gran tristeza y un dolor constante en mi corazón. Yo mismo desearía ser maldito, separado de Cristo, en favor de mis hermanos, los de mi propia raza. Ellos son israelitas: a ellos pertenecen la adopción filial, la gloria, las alianzas, la legislación, el culto y las promesas. A ellos pertenecen también los patriarcas, y de ellos desciende Cristo según su condición humana, el cual está por encima de todo, Dios bendito eternamente. Amén.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 14, 22-33
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En seguida, Jesús obligó a los discípulos que subieran a la barca y pasaran antes que él a la otra orilla, mientras él despedía a la multitud. Después, subió a la montaña para orar a solas. Y al atardecer, todavía estaba allí, solo. La barca ya estaba muy lejos de la costa, sacudida por las olas, porque tenían viento en contra. A la madrugada, Jesús fue hacia ellos, caminando sobre el mar.
+
+    Los discípulos, al verlo caminar sobre el mar, se asustaron. «Es un fantasma», dijeron, y llenos de temor se pusieron a gritar. Pero Jesús les dijo: «Tranquilícense, soy yo; no teman». Entonces Pedro le respondió: «Señor, si eres tú, mándame ir a tu encuentro sobre el agua». «Ven», le dijo Jesús. Y Pedro, bajando de la barca, comenzó a caminar sobre el agua en dirección a él. Pero, al ver la violencia del viento, tuvo miedo, y como empezaba a hundirse, gritó: «Señor, sálvame».
+
+    En seguida, Jesús le tendió la mano y lo sostuvo, mientras le decía: «Hombre de poca fe, ¿por qué dudaste?». En cuanto subieron a la barca, el viento se calmó. Los que estaban en ella se postraron ante él, diciendo: «Verdaderamente, tú eres el Hijo de Dios».
+  cierre: Palabra del Señor.
