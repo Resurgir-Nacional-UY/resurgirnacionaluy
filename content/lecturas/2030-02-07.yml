@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-07'
+celebracion: Jueves de la IV semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 2, 1-4. 10-12
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Cuando se acercaba el momento de su muerte, David dio estas instrucciones a su hijo Salomón: «Yo me voy por el camino de todo el mundo. Sé fuerte y compórtate como un hombre. Observa las prescripciones del Señor, tu Dios, siguiendo sus caminos, observando sus preceptos, sus mandamientos, sus leyes y sus instrucciones, según lo que está escrito en la Ley de Moisés. Así prosperarás en todo lo que hagas y en todo lo que emprendas, y el Señor mantendrá esta palabra que me ha dicho: Si tus hijos vigilan su conducta, caminando delante de mí con fidelidad, de todo corazón y con toda su alma, nunca te faltará un descendiente en el trono de Israel».
+
+    David se fue a descansar con sus padres, y lo enterraron en la Ciudad de David. Cuarenta años duró su reinado sobre Israel: reinó siete años en Hebrón y treinta y tres en Jerusalén. Salomón se sentó en el trono de su padre David, y su realeza quedó firmemente afianzada.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: 1 Crónicas 29
+  estrofas: |-
+    ¡Bendito seas, Señor,
+    Dios de nuestro padre Israel,
+    desde siempre y para siempre!
+
+    Tuya, Señor, es la grandeza,
+    la fuerza, la gloria,
+    el esplendor y la majestad;
+    porque a ti pertenece
+    todo lo que hay en el cielo y en la tierra.
+
+    Tuyo, Señor, es el reino;
+    tú te elevas por encima de todo.
+    De ti proceden la riqueza y la gloria;
+    tú lo gobiernas todo.
+
+    En tu mano están el poder y la fuerza,
+    es tu mano la que engrandece
+    y afianza todas las cosas.
+- tipo: Evangelio
+  cita: Marcos 6, 7-13
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces llamó a los Doce y los envió de dos en dos, dándoles poder sobre los espíritus impuros. Y les ordenó que no llevaran para el camino más que un bastón; ni pan, ni alforja, ni dinero; que fueran calzados con sandalias y que no tuvieran dos túnicas. Les dijo: «Permanezcan en la casa donde les den alojamiento hasta el momento de partir. Si no los reciben en un lugar y la gente no los escucha, al salir de allí, sacudan hasta el polvo de sus pies, en testimonio contra ellos».
+
+    Entonces fueron a predicar, exhortando a la conversión; expulsaron a muchos demonios y curaron a numerosos enfermos, ungiéndolos con óleo.
+  cierre: Palabra del Señor.
