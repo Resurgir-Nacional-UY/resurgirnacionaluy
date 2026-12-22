@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-07'
+celebracion: Miércoles de la V semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 2, 4b-9. 15-17
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Cuando el Señor Dios hizo la tierra y el cielo, aún no había ningún arbusto del campo sobre la tierra ni había brotado ninguna hierba, porque el Señor Dios no había hecho llover sobre la tierra. Tampoco había ningún hombre para cultivar el suelo, pero un manantial surgía de la tierra y regaba toda la superficie del suelo. Entonces el Señor Dios modeló al hombre con arcilla del suelo y sopló en su nariz un aliento de vida. Así el hombre se convirtió en un ser viviente.
+
+    El Señor Dios plantó un jardín en Edén, al oriente, y puso allí al hombre que había formado. Y el Señor Dios hizo brotar del suelo toda clase de árboles, que eran atrayentes para la vista y apetitosos para comer; hizo brotar el árbol del conocimiento del bien y del mal. El Señor Dios tomó al hombre y lo puso en el jardín de Edén, para que lo cultivara y lo cuidara. Y le dio esta orden: «Puedes comer de todos los árboles que hay en el jardín, exceptuando únicamente el árbol del conocimiento del bien y del mal. De él no deberás comer, porque el día que lo hagas quedarás sujeto a la muerte».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 104
+  estrofas: |-
+    Bendice al Señor, alma mía:
+    ¡Señor, Dios mío, qué grande eres!
+    Estás vestido de esplendor y majestad
+    y te envuelves con un manto de luz.
+
+    Todos esperan de ti
+    que les des la comida a su tiempo:
+    se la das, y ellos la recogen;
+    abres tu mano, y quedan saciados.
+
+    Si les quitas el aliento, expiran y vuelven al polvo.
+    Si envías tu aliento, son creados,
+    y renuevas la superficie de la tierra.
+- tipo: Evangelio
+  cita: Marcos 7, 14-23
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y Jesús, llamando otra vez a la gente, les dijo: «Escúchenme todos y entiéndanlo bien. Ninguna cosa externa que entra en el hombre puede mancharlo; lo que lo hace impuro es aquello que sale del hombre. ¡Si alguien tiene oídos para oír, que oiga!». Cuando se apartó de la multitud y entró en la casa, sus discípulos le preguntaron por el sentido de esa parábola. Él les dijo: «¿Ni siquiera ustedes son capaces de comprender? ¿No saben que nada de lo que entra de afuera en el hombre puede mancharlo, porque eso no va al corazón sino al vientre, y después se elimina en lugares retirados?». Así Jesús declaraba que eran puros todos los alimentos.
+
+    Luego agregó: «Lo que sale del hombre es lo que lo hace impuro. Porque es del interior, del corazón de los hombres, de donde provienen las malas intenciones, las fornicaciones, los robos, los homicidios, los adulterios, la avaricia, la maldad, los engaños, las deshonestidades, la envidia, la difamación, el orgullo, el desatino. Todas estas cosas malas proceden del interior y son las que manchan al hombre».
+  cierre: Palabra del Señor.

@@ -1,0 +1,48 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-08'
+celebracion: Jueves de la V semana del Tiempo Ordinario
+santo: 'Memoria libre: San Jerónimo Emiliano; o Santa Josefina Bakhita, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 2, 18-25
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Después dijo el Señor Dios: «No conviene que el hombre esté solo. Voy a hacerle una ayuda adecuada». Entonces el Señor Dios modeló con arcilla del suelo a todos los animales de campo y a todos los pájaros del cielo, y los presentó al hombre para ver qué nombre les pondría. Porque cada ser viviente debía tener el nombre que le pusiera el hombre. El hombre puso un nombre a todos los animales domésticos, a todas las aves del cielo y a todos los animales del campo; pero entre ellos no encontró la ayuda adecuada.
+
+    Entonces el Señor Dios hizo caer sobre el hombre un profundo sueño, y cuando este se durmió, tomó una de sus costillas y cerró con carne el lugar vacío. Luego, con la costilla que había sacado del hombre, el Señor Dios formó una mujer y se la presentó al hombre. El hombre exclamó: «¡Esta sí que es hueso de mis huesos y carne de mi carne! Se llamará Mujer, porque ha sido sacada del hombre».
+
+    Por eso el hombre deja a su padre y a su madre y se une a su mujer, y los dos llegan a ser una sola carne. Los dos, el hombre y la mujer, estaban desnudos, pero no sentían vergüenza.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 128
+  estrofas: |-
+    ¡Feliz el que teme al Señor
+    y sigue sus caminos!
+    Comerás del fruto de tu trabajo,
+    serás feliz y todo te irá bien.
+
+    Tu esposa será como una vid fecunda
+    en el seno de tu hogar;
+    tus hijos, como retoños de olivo
+    alrededor de tu mesa.
+
+    ¡Así será bendecido
+    el hombre que teme al Señor!
+    ¡Que el Señor te bendiga desde Sión
+    todos los días de tu vida:
+    que contemples la paz de Jerusalén.
+- tipo: Evangelio
+  cita: Marcos 7, 24-30
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después Jesús partió de allí y fue a la región de Tiro. Entró en una casa y no quiso que nadie lo supiera, pero no pudo permanecer oculto. En seguida una mujer cuya hija estaba poseída por un espíritu impuro, oyó hablar de él y fue a postrarse a sus pies. Esta mujer, que era pagana y de origen sirofenicio, le pidió que expulsara de su hija al demonio. Él le respondió: «Deja que antes se sacien los hijos; no está bien tomar el pan de los hijos para tirárselo a los cachorros».
+
+    Pero ella le respondió: «Es verdad, Señor, pero los cachorros, debajo de la mesa, comen las migajas que dejan caer los hijos». Entonces él le dijo: «A causa de lo que has dicho, puedes irte: el demonio ha salido de tu hija». Ella regresó a su casa y encontró a la niña acostada en la cama y liberada del demonio.
+  cierre: Palabra del Señor.

@@ -1,0 +1,67 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-18'
+celebracion: I Domingo de Cuaresma
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 2, 7-9; 3, 1-7
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Entonces el Señor Dios modeló al hombre con arcilla del suelo y sopló en su nariz un aliento de vida. Así el hombre se convirtió en un ser viviente. El Señor Dios plantó un jardín en Edén, al oriente, y puso allí al hombre que había formado. Y el Señor Dios hizo brotar del suelo toda clase de árboles, que eran atrayentes para la vista y apetitosos para comer; hizo brotar el árbol del conocimiento del bien y del mal.
+
+    La serpiente era el más astuto de todos los animales del campo que el Señor Dios había hecho, y dijo a la mujer: «¿Así que Dios les ordenó que no comieran de ningún árbol del jardín?». La mujer le respondió: «Podemos comer los frutos de todos los árboles del jardín. Pero respecto del árbol que está en medio del jardín, Dios nos ha dicho: “No coman de él ni lo toquen, porque de lo contrario quedarán sujetos a la muerte”».
+
+    La serpiente dijo a la mujer: «No, no morirán. Dios sabe muy bien que cuando ustedes coman de ese árbol, se les abrirán los ojos y serán como dioses, conocedores del bien y del mal». Cuando la mujer vio que el árbol era apetitoso para comer, agradable a la vista y deseable para adquirir discernimiento, tomó de su fruto y comió; luego se lo dio a su marido, que estaba con ella, y él también comió.
+
+    Entonces se abrieron los ojos de los dos y descubrieron que estaban desnudos. Por eso se hicieron unos taparrabos, entretejiendo hojas de higuera.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    ¡Ten piedad de mí, oh Dios, por tu bondad,
+    por tu gran compasión, borra mis faltas!
+    ¡Lávame totalmente de mi culpa
+    y purifícame de mi pecado!
+
+    Porque yo reconozco mis faltas
+    y mi pecado está siempre ante mí.
+    Contra ti, contra ti solo pequé.
+
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    Abre mis labios, Señor,
+    y mi boca proclamará tu alabanza.
+- tipo: Segunda lectura
+  cita: Romanos 5, 12-19
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Por lo tanto, por un solo hombre entró el pecado en el mundo, y por el pecado la muerte, y así la muerte pasó a todos los hombres, porque todos pecaron. En efecto, el pecado ya estaba en el mundo, antes de la Ley, pero cuando no hay Ley, el pecado no se tiene en cuenta. Sin embargo, la muerte reinó desde Adán hasta Moisés, incluso en aquellos que no habían pecado, cometiendo una transgresión semejante a la de Adán, que es figura del que debía venir.
+
+    Pero no hay proporción entre el don y la falta. Porque si la falta de uno solo provocó la muerte de todos, la gracia de Dios y el don conferido por la gracia de un solo hombre, Jesucristo, fueron derramados mucho más abundantemente sobre todos. Tampoco se puede comparar ese don con las consecuencias del pecado cometido por un solo hombre, ya que el juicio de condenación vino por una sola falta, mientras que el don de la gracia lleva a la justificación después de muchas faltas.
+
+    En efecto, si por la falta de uno solo reinó la muerte, con mucha más razón, vivirán y reinarán por medio de un solo hombre, Jesucristo, aquellos que han recibido abundantemente la gracia y el don de la justicia. Por consiguiente, así como la falta de uno solo causó la condenación de todos, también el acto de justicia de uno solo producirá para todos los hombres la justificación que conduce a la Vida.
+
+    Y de la misma manera que por la desobediencia de un solo hombre, todos se convirtieron en pecadores, también por la obediencia de uno solo, todos se convertirán en justos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 4, 1-11
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Entonces Jesús fue llevado por el Espíritu al desierto, para ser tentado por el demonio. Después de ayunar cuarenta días con sus cuarenta noches, sintió hambre. Y el tentador, acercándose, le dijo: «Si tú eres Hijo de Dios, manda que estas piedras se conviertan en panes». Jesús le respondió: «Está escrito: “El hombre no vive solamente de pan, sino de toda palabra que sale de la boca de Dios”».
+
+    Luego el demonio llevó a Jesús a la Ciudad santa y lo puso en la parte más alta del Templo, diciéndole: «Si tú eres Hijo de Dios, tírate abajo, porque está escrito: “Dios dará órdenes a sus ángeles, y ellos te llevarán en sus manos para que tu pie no tropiece con ninguna piedra”». Jesús le respondió: «También está escrito: “No tentarás al Señor, tu Dios”». El demonio lo llevó luego a una montaña muy alta; desde allí le hizo ver todos los reinos del mundo con todo su esplendor, y le dijo: «Te daré todo esto, si te postras para adorarme».
+
+    Jesús le respondió: «Retírate, Satanás, porque está escrito: “Adorarás al Señor, tu Dios, y a él solo rendirás culto”». Entonces el demonio lo dejó, y unos ángeles se acercaron para servirlo.
+  cierre: Palabra del Señor.

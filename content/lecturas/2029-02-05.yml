@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-02-05'
+celebracion: Lunes de la V semana del Tiempo Ordinario
+santo: 'Memoria: Santa Águeda, virgen y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 1, 1-19
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Al principio Dios creó el cielo y la tierra. La tierra era algo informe y vacío, las tinieblas cubrían el abismo, y el soplo de Dios se cernía sobre las aguas. Entonces Dios dijo: «Que exista la luz». Y la luz existió. Dios vio que la luz era buena, y separó la luz de las tinieblas; y llamó Día a la luz y Noche a las tinieblas. Así hubo una tarde y una mañana: este fue el primer día.
+
+    Dios dijo: «Que haya un firmamento en medio de las aguas, para que establezca una separación entre ellas». Y así sucedió. Dios hizo el firmamento, y este separó las aguas que están debajo de él, de las que están encima de él; y Dios llamó Cielo al firmamento. Así hubo una tarde y una mañana: este fue el segundo día. Dios dijo: «Que se reúnan en un solo lugar las aguas que están bajo el cielo, y que aparezca el suelo firme». Y así sucedió.
+
+    Dios llamó Tierra al suelo firme y Mar al conjunto de las aguas. Y Dios vio que esto era bueno. Entonces dijo: «Que la tierra produzca vegetales, hierbas que den semilla y árboles frutales, que den sobre la tierra frutos de su misma especie con su semilla adentro». Y así sucedió. La tierra hizo brotar vegetales, hierba que da semilla según su especie y árboles que dan fruto de su misma especie con su semilla adentro. Y Dios vio que esto era bueno.
+
+    Así hubo una tarde y una mañana: este fue el tercer día. Dios dijo: «Que haya astros en el firmamento del cielo para distinguir el día de la noche; que ellos señalen las fiestas, los días y los años, y que estén como lámparas en el firmamento del cielo para iluminar la tierra». Y así sucedió. Dios hizo los dos grandes astros –el astro mayor para presidir el día y el menor para presidir la noche– y también hizo las estrellas.
+
+    Y los puso en el firmamento del cielo para iluminar la tierra, para presidir el día y la noche, y para separar la luz de las tinieblas. Y Dios vio que esto era bueno. Así hubo una tarde y una mañana: este fue el cuarto día.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 104
+  estrofas: |-
+    Bendice al Señor, alma mía:
+    ¡Señor, Dios mío, qué grande eres!
+    Estás vestido de esplendor y majestad
+    y te envuelves con un manto de luz.
+
+    Afirmaste la tierra sobre sus cimientos:
+    ¡no se moverá jamás!
+    El océano la cubría como un manto,
+    las aguas tapaban las montañas;
+
+    Haces brotar fuentes en los valles,
+    y corren sus aguas por las quebradas.
+    Las aves del cielo habitan junto a ellas
+    y hacen oír su canto entre las ramas.
+
+    ¡Qué variadas son tus obras, Señor!
+    ¡Todo lo hiciste con sabiduría,
+    la tierra está llena de tus criaturas!
+
+    ¡Bendice al Señor, alma mía!
+- tipo: Evangelio
+  cita: Marcos 6, 53-56
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después de atravesar el lago, llegaron a Genesaret y atracaron allí. Apenas desembarcaron, la gente reconoció en seguida a Jesús, y comenzaron a recorrer toda la región para llevar en camilla a los enfermos, hasta el lugar donde sabían que él estaba. En todas partes donde entraba, pueblos, ciudades y poblados, ponían a los enfermos en las plazas y le rogaban que los dejara tocar tan sólo los flecos de su manto, y los que lo tocaban quedaban curados.
+  cierre: Palabra del Señor.
