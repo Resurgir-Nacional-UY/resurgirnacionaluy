@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-11'
+celebracion: Lunes de la V semana del Tiempo Ordinario
+santo: 'Memoria libre: Nuestra Señora de Lourdes'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 8, 1-7. 9-13
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Entonces Salomón reunió junto a él en Jerusalén, a los ancianos de Israel, a todos los jefes de las tribus y a los príncipes de las casas paternas de los israelitas, para subir el Arca de la Alianza del Señor desde la Ciudad de David, o sea, desde Sión. Cuando llegaron todos los ancianos de Israel, los sacerdotes levantaron el Arca, y subieron el Arca del Señor, con la Carpa del Encuentro y todos los objetos sagrados que había en la Carpa. Los que trasladaron todo eso fueron los sacerdotes y los levitas.
+
+    Mientras tanto, el rey Salomón y toda la comunidad de Israel reunida junto a él delante del Arca, sacrificaban carneros y toros, en tal cantidad que no se los podía contar ni calcular. Los sacerdotes introdujeron el Arca de la Alianza en su sitio, en el lugar santísimo de la Casa –el Santo de los santos– bajo las alas de los querubines. Porque los querubines desplegaban sus alas sobre el sitio destinado al Arca, y resguardaban por encima el Arca y sus andas.
+
+    En el Arca se encontraban únicamente las dos tablas de piedra que Moisés, en el Horeb, había depositado allí: las tablas de la Alianza que el Señor había hecho con los israelitas a su salida de Egipto. Mientras los sacerdotes salían del Santo, la nube llenó la Casa del Señor, de manera que los sacerdotes no pudieron continuar sus servicios a causa de la nube, porque la gloria del Señor llenaba la Casa.
+
+    Entonces Salomón dijo: «El Señor ha decidido habitar en la nube oscura. Sí, yo te he construido la Casa de tu señorío, un lugar donde habitarás para siempre».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 132
+  estrofas: |-
+    Sí, oímos hablar del Arca de Efratá,
+    y la encontramos en los campos de Jaar.
+    ¡Entremos en su Morada,
+    postrémonos ante el estrado de sus pies!
+
+    ¡Levántate, Señor, entra en el lugar de tu Reposo,
+    tú y tu Arca poderosa!
+    Que tus sacerdotes se revistan de justicia
+    y tus fieles griten de alegría.
+    Por amor a David, tu servidor,
+    no rechaces a tu Ungido.
+- tipo: Evangelio
+  cita: Marcos 6, 53-56
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después de atravesar el lago, llegaron a Genesaret y atracaron allí. Apenas desembarcaron, la gente reconoció en seguida a Jesús, y comenzaron a recorrer toda la región para llevar en camilla a los enfermos, hasta el lugar donde sabían que él estaba. En todas partes donde entraba, pueblos, ciudades y poblados, ponían a los enfermos en las plazas y le rogaban que los dejara tocar tan sólo los flecos de su manto, y los que lo tocaban quedaban curados.
+  cierre: Palabra del Señor.

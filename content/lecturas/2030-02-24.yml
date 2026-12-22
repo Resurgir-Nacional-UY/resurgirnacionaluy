@@ -1,0 +1,57 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-24'
+celebracion: VII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Isaías 43, 18-19. 21-22. 24b-25
+  presentacion: Lectura del libro de Isaías.
+  texto: |-
+    No se acuerden de las cosas pasadas, no piensen en las cosas antiguas; yo estoy por hacer algo nuevo: ya está germinando, ¿no se dan cuenta? Sí, pondré un camino en el desierto y ríos en la estepa. El Pueblo que yo me formé pregonará mi alabanza. Pero tú no me has invocado, Jacob, porque te cansaste de mí, Israel. ¡Me has abrumado, en cambio, con tus pecados, me has cansado con tus iniquidades!
+
+    Pero soy yo, sólo yo, el que borro tus crímenes por consideración a mí, y ya no me acordaré de tus pecados.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 41
+  estrofas: |-
+    Feliz el que se ocupa del débil y del pobre:
+    el Señor lo librará en el momento del peligro.
+    El Señor lo protegerá y le dará larga vida,
+    lo hará dichoso en la tierra
+    y no lo entregará a la avidez de sus enemigos.
+
+    El Señor lo sostendrá en su lecho de dolor
+    y le devolverá la salud.
+    Yo dije: «Ten piedad de mí, Señor,
+    sáname, porque pequé contra ti».
+
+    Tú me sostuviste a causa de mi integridad,
+    y me mantienes para siempre en tu presencia.
+    ¡Bendito sea el Señor, el Dios de Israel,
+    desde siempre y para siempre!
+    ¡Amén! ¡Amén!
+- tipo: Segunda lectura
+  cita: 2 Corintios 1, 18-22
+  presentacion: Lectura de la segunda carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    Les aseguro, por la fidelidad de Dios, que nuestro lenguaje con ustedes no es hoy «sí», y mañana «no». Porque el Hijo de Dios, Jesucristo, el que nosotros hemos anunciado entre ustedes –tanto Silvano y Timoteo, como yo mismo– no fue «sí» y «no», sino solamente «sí». En efecto, todas las promesas de Dios encuentran su «sí» en Jesús, de manera que por él decimos «Amén» a Dios, para gloria suya.
+
+    Y es Dios el que nos reconforta en Cristo, a nosotros y a ustedes; el que nos ha ungido, el que también nos ha marcado con su sello y ha puesto en nuestros corazones las primicias del Espíritu.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 2, 1-12
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Unos días después, Jesús volvió a Cafarnaúm y se difundió la noticia de que estaba en la casa. Se reunió tanta gente, que no había más lugar ni siquiera delante de la puerta, y él les anunciaba la Palabra. Le trajeron entonces a un paralítico, llevándolo entre cuatro hombres. Y como no podían acercarlo a él, a causa de la multitud, levantaron el techo sobre el lugar donde Jesús estaba, y haciendo un agujero descolgaron la camilla con el paralítico.
+
+    Al ver la fe de esos hombres, Jesús dijo al paralítico: «Hijo, tus pecados te son perdonados». Unos escribas que estaban sentados allí pensaban en su interior: «¿Qué está diciendo este hombre? ¡Está blasfemando! ¿Quién puede perdonar los pecados, sino sólo Dios?». Jesús, advirtiendo en seguida que pensaban así, les dijo: «¿Qué están pensando? ¿Qué es más fácil, decir al paralítico: “Tus pecados te son perdonados”, o “Levántate, toma tu camilla y camina”?
+
+    Para que ustedes sepan que el Hijo de hombre tiene sobre la tierra el poder de perdonar los pecados –dijo al paralítico– yo te lo mando, levántate, toma tu camilla y vete a tu casa». Él se levantó en seguida, tomó su camilla y salió a la vista de todos. La gente quedó asombrada y glorificaba a Dios, diciendo: «Nunca hemos visto nada igual».
+  cierre: Palabra del Señor.

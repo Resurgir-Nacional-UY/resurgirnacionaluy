@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-27'
+celebracion: Miércoles de la VII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Gregorio de Narek, abad y doctor de la Iglesia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 4, 13-17
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Y ustedes, los que ahora dicen: «Hoy o mañana iremos a tal ciudad y nos quedaremos allí todo el año, haremos negocio y ganaremos dinero», ¿saben acaso qué les pasará mañana? Por su vida es como el humo, que aparece un momento y luego se disipa. Digan más bien: «Si Dios quiere, viviremos y haremos esto o aquello». Ustedes, en cambio, se glorían presuntuosamente, y esa jactancia es mala.
+
+    El que sabe hacer el bien y no lo hace, comete pecado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 49
+  estrofas: |-
+    Oigan esto, todos los pueblos;
+    escuchen, todos los habitantes del mundo:
+    tanto los humildes como los poderosos,
+    el rico lo mismo que el pobre.
+
+    ¿Por qué voy a temer en los momentos de peligro,
+    cuando me rodea la maldad de mis opresores,
+    de esos que confían en sus riquezas
+    y se jactan de su gran fortuna?
+
+    No, nadie puede rescatarse a sí mismo
+    ni pagar a Dios el precio de su liberación,
+    el precio de su rescate es demasiado caro,
+    y todos desaparecerán para siempre,
+    para poder seguir viviendo eternamente
+    sin llegar a ver el sepulcro.
+
+    Cualquiera ve que mueren los sabios,
+    necios e ignorantes perecen por igual,
+    y dejan a otros sus riquezas.
+- tipo: Evangelio
+  cita: Marcos 9, 38-40
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Juan le dijo: «Maestro, hemos visto a uno que expulsaba demonios en tu Nombre, y tratamos de impedírselo porque no es de los nuestros». Pero Jesús les dijo: «No se lo impidan, porque nadie puede hacer un milagro en mi Nombre y luego hablar mal de mí. Y el que no está contra nosotros, está con nosotros».
+  cierre: Palabra del Señor.

@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-17'
+celebracion: VI Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Levítico 13, 1-2. 44-46
+  presentacion: Lectura del libro del Levítico.
+  texto: |-
+    El Señor dijo a Moisés y a Aarón: Cuando aparezca en la piel de una persona una hinchazón, una erupción o una mancha lustrosa, que hacen previsible un caso de lepra, la persona será llevada al sacerdote Aarón o a uno de sus hijos, los sacerdotes. Si se trata de un leproso, esa persona es impura, y el sacerdote deberá declararla como tal: tiene lepra en la cabeza. La persona afectada de lepra llevará la ropa desgarrada y los cabellos sueltos; se cubrirá hasta la boca e irá gritando: «¡Impuro, impuro!».
+
+    Será impuro mientras dure su afección. Por ser impuro, vivirá apartado y su morada estará fuera del campamento.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 32
+  estrofas: |-
+    ¡Feliz el que ha sido absuelto de su pecado
+    y liberado de su falta!
+    ¡Feliz el hombre a quien el Señor
+    no le tiene en cuenta las culpas,
+    y en cuyo espíritu no hay doblez!
+
+    Pero yo reconocí mi pecado,
+    no te escondí mi culpa,
+    pensando: «Confesaré mis faltas al Señor».
+    ¡Y tú perdonaste mi culpa y mi pecado!
+
+    ¡Alégrense en el Señor, regocíjense los justos!
+    ¡Canten jubilosos los rectos de corazón!
+- tipo: Segunda lectura
+  cita: 1 Corintios 10, 31 – 11, 1
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Corintios.
+  texto: |-
+    En resumen, sea que ustedes coman, sea que beban, o cualquier cosa que hagan, háganlo todo para la gloria de Dios. No sean motivo de escándalo ni para los judíos ni para los paganos ni tampoco para la Iglesia de Dios. Hagan como yo, que me esfuerzo por complacer a todos en todas las cosas, no buscando mi interés personal, sino el del mayor número, para que puedan salvarse. Sigan mi ejemplo, así como yo sigo el ejemplo de Cristo.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Marcos 1, 40-45
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces se le acercó un leproso para pedirle ayuda y, cayendo de rodillas, le dijo: «Si quieres, puedes purificarme». Jesús, conmovido, extendió la mano y lo tocó, diciendo: «Lo quiero, queda purificado». En seguida la lepra desapareció y quedó purificado. Jesús lo despidió, advirtiéndole severamente: «No le digas nada a nadie, pero ve a presentarte al sacerdote y entrega por tu purificación la ofrenda que ordenó Moisés, para que les sirva de testimonio».
+
+    Sin embargo, apenas se fue, empezó a proclamarlo a todo el mundo, divulgando lo sucedido, de tal manera que Jesús ya no podía entrar públicamente en ninguna ciudad, sino que debía quedarse afuera, en lugares desiertos, Y acudían a él de todas partes.
+  cierre: Palabra del Señor.

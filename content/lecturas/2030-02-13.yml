@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-13'
+celebracion: Miércoles de la V semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 10, 1-10
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    La reina de Sabá oyó hablar de la fama de Salomón, y fue a ponerlo a prueba, proponiéndole unos enigmas. Salomón respondió a todas sus preguntas: no hubo para el rey ninguna cuestión tan oscura que no se la pudiera explicar. Cuando la reina de Sabá vio toda la sabiduría de Salomón, la casa que había construido, los manjares de su mesa, los aposentos de sus servidores, el porte y las libreas de sus camareros, sus coperos y los holocaustos que ofrecía en la Casa del Señor, se quedó sin aliento y dijo al rey: «¡Realmente era verdad lo que había oído decir en mi país acerca de ti y de tu sabiduría!
+
+    Yo no lo quería creer, sin venir antes a verlo con mis propios ojos. Pero ahora compruebo que no me habían contado ni siquiera la mitad: tu sabiduría y tus riquezas superan la fama que llegó a mis oídos. ¡Felices tus mujeres, felices también estos servidores tuyos, que están constantemente delante de ti, escuchando tu sabiduría! ¡Y bendito sea el Señor, tu Dios, que te ha mostrado su favor poniéndote sobre el trono de Israel! Sí, por su amor eterno a Israel, el Señor te estableció como rey para que ejercieras el derecho y la justicia».
+
+    La reina regaló al rey ciento veinte talentos de oro, una enorme cantidad de perfumes y piedras preciosas; nunca más se recibieron tantos perfumes como los que la reina de Sabá dio al rey Salomón.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 37
+  estrofas: |-
+    Encomienda tu suerte al Señor,
+    confía en él, y él hará su obra;
+    hará brillar tu justicia como el sol
+    y tu derecho, como la luz del mediodía.
+
+    La boca del justo expresa sabiduría
+    y su lengua dice lo que es recto:
+    la ley de Dios está en su corazón
+    y sus pasos no vacilan.
+
+    La salvación de los justos viene del Señor,
+    él es su refugio en el momento del peligro;
+    el Señor los ayuda y los libera,
+    los salva porque confiaron en él.
+- tipo: Evangelio
+  cita: Marcos 7, 14-23
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y Jesús, llamando otra vez a la gente, les dijo: «Escúchenme todos y entiéndanlo bien. Ninguna cosa externa que entra en el hombre puede mancharlo; lo que lo hace impuro es aquello que sale del hombre. ¡Si alguien tiene oídos para oír, que oiga!». Cuando se apartó de la multitud y entró en la casa, sus discípulos le preguntaron por el sentido de esa parábola. Él les dijo: «¿Ni siquiera ustedes son capaces de comprender? ¿No saben que nada de lo que entra de afuera en el hombre puede mancharlo, porque eso no va al corazón sino al vientre, y después se elimina en lugares retirados?». Así Jesús declaraba que eran puros todos los alimentos.
+
+    Luego agregó: «Lo que sale del hombre es lo que lo hace impuro. Porque es del interior, del corazón de los hombres, de donde provienen las malas intenciones, las fornicaciones, los robos, los homicidios, los adulterios, la avaricia, la maldad, los engaños, las deshonestidades, la envidia, la difamación, el orgullo, el desatino. Todas estas cosas malas proceden del interior y son las que manchan al hombre».
+  cierre: Palabra del Señor.

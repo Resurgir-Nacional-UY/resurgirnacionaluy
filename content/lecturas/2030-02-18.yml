@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-18'
+celebracion: Lunes de la VI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 1, 1-11
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Santiago, servidor de Dios y del Señor Jesucristo, saluda a las doce tribus de la Dispersión. Hermanos, alégrense profundamente cuando se vean sometidos a cualquier clase de pruebas, sabiendo que la fe, al ser probada, produce la paciencia. Y la paciencia debe ir acompañada de obras perfectas, a fin de que ustedes lleguen a la perfección y a la madurez, sin que les falte nada. Si a alguno de ustedes le falta sabiduría, que la pida a Dios, y la recibirá, porque él la da a todos generosamente, sin exigir nada en cambio.
+
+    Pero que pida con fe, sin vacilar, porque el que vacila se parece a las olas del mar levantadas y agitadas por el viento. El que es así no espere recibir nada del Señor, ya que es un hombre interiormente dividido e inconstante en su manera de proceder. Que el hermano de condición humilde se gloríe cuando es exaltado, y el rico se alegre cuando es humillado, porque pasará como una flor del campo: apenas sale el sol y calienta con fuerza, la hierba se seca, su flor se marchita y desaparece su hermosura. Lo mismo sucederá con el rico en sus empresas.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Antes de ser afligido, estaba descarriado;
+    pero ahora cumplo tu palabra.
+
+    Tú eres bueno y haces el bien:
+    enséñame tus mandamientos.
+
+    Me hizo bien sufrir la humillación,
+    porque así aprendí tus preceptos.
+
+    Para mí vale más la ley de tus labios
+    que todo el oro y la plata.
+
+    Yo sé que tus juicios son justos, Señor,
+    y que me has humillado con razón.
+
+    Que tu misericordia me consuele,
+    de acuerdo con la promesa que me hiciste.
+- tipo: Evangelio
+  cita: Marcos 8, 11-13
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Entonces llegaron los fariseos, que comenzaron a discutir con él; y, para ponerlo a prueba, le pedían un signo del cielo. Jesús, suspirando profundamente, dijo: «¿Por qué esta generación pide un signo? Les aseguro que no se le dará ningún signo». Y dejándolos, volvió a embarcarse hacia la otra orilla.
+  cierre: Palabra del Señor.

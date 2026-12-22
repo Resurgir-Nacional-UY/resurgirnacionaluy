@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-19'
+celebracion: Martes de la VI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Santiago 1, 12-18
+  presentacion: Lectura de la carta del apóstol Santiago.
+  texto: |-
+    Feliz el hombre que soporta la prueba, porque después de haberla superado, recibirá la corona de Vida que el Señor prometió a los que lo aman. Nadie, al ser tentado, diga que Dios lo tienta: Dios no puede ser tentado por el mal, ni tienta a nadie, sino que cada uno es tentado por su propia concupiscencia, que lo atrae y lo seduce. La concupiscencia es madre del pecado, y este, una vez cometido, engendra la muerte.
+
+    No se engañen, queridos hermanos. Todo lo que es bueno y perfecto es un don de lo alto y desciende del Padre de los astros luminosos, en quien no hay cambio ni sombra de declinación. Él ha querido engendrarnos por su Palabra de verdad, para que seamos como las primicias de su creación.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 94
+  estrofas: |-
+    Feliz el que es educado por ti, Señor,
+    aquel a quien instruyes con tu ley,
+    para darle un descanso después de la adversidad,
+
+    Porque el Señor no abandona a su pueblo
+    ni deja desamparada a su herencia:
+    la justicia volverá a los tribunales
+    y los rectos de corazón la seguirán.
+
+    Cuando pienso que voy a resbalar,
+    tu misericordia, Señor, me sostiene;
+    cuando estoy cargado de preocupaciones,
+    tus consuelos me llenan de alegría.
+- tipo: Evangelio
+  cita: Marcos 8, 14-21
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Los discípulos se habían olvidado de llevar pan y no tenían más que un pan en la barca. Jesús les hacía esta recomendación: «Estén atentos, cuídense de la levadura de los fariseos y de la levadura de Herodes». Ellos discutían entre sí, porque no habían traído pan. Jesús se dio cuenta y les dijo: «¿A qué viene esa discusión porque no tienen pan? ¿Todavía no comprenden ni entienden? Ustedes tienen la mente enceguecida.
+
+    Tienen ojos y no ven, oídos y no oyen. ¿No recuerdan cuántas canastas llenas de sobras recogieron, cuando repartí cinco panes entre cinco mil personas?». Ellos le respondieron: «Doce». «Y cuando repartí siete panes entre cuatro mil personas, ¿cuántas canastas llenas de trozos recogieron?». Ellos le respondieron: «Siete». Entonces Jesús les dijo: «¿Todavía no comprenden?».
+  cierre: Palabra del Señor.

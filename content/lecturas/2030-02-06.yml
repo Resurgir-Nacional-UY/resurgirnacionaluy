@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-06'
+celebracion: Miércoles de la IV semana del Tiempo Ordinario
+santo: 'Memoria: San Pablo Miki y compañeros, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Samuel 24, 2. 9-17
+  presentacion: Lectura del segundo libro de Samuel.
+  texto: |-
+    El rey dijo a Joab, el jefe del ejército, que estaba con él: «Recorre todas las tribus de Israel, desde Dan hasta Berseba y hagan el censo del pueblo, para que yo sepa el número de la población». Joab presentó al rey las cifras del censo de la población, y resultó que en Israel había 800.000 hombres aptos para el servicio militar, y en Judá 500.000. Pero, después de esto, David sintió remordimiento de haber hecho el recuento de la población, y dijo al Señor: «He pecado gravemente al obrar así. Dígnate ahora, Señor, borrar la falta de tu servidor, porque me he comportado como un necio».
+
+    A la mañana siguiente, cuando David se levantó, la palabra del Señor había llegado al profeta Gad, el vidente de David, en estos términos: «Ve a decir a David: Así habla el Señor: Te propongo tres cosas. Elige una, y yo la llevaré a cabo». Gad se presentó a David y le llevó la noticia, diciendo: «¿Qué prefieres: soportar tres años de hambre en tu país, o huir tres meses ante la persecución de tu enemigo, o que haya tres días de peste en tu territorio? Piensa y mira bien ahora lo que debo responder al que me envió».
+
+    David dijo a Gad: «¡Estoy en un grave aprieto! Caigamos más bien en manos del Señor, porque es muy grande su misericordia, antes que caer en manos de los hombres». Entonces el Señor envió la peste a Israel, desde esa mañana hasta el tiempo señalado, y murieron setenta mil hombres del pueblo, desde Dan hasta Berseba. El Ángel extendió la mano hacia Jerusalén para exterminarla, pero el Señor se arrepintió del mal que le infligía y dijo al Ángel que exterminaba al pueblo: «¡Basta ya! ¡Retira tu mano!». El Ángel del Señor estaba junto a la era de Arauná, el jebuseo.
+
+    Y al ver al Ángel que castigaba al pueblo, David dijo al Señor: «¡Yo soy el que he pecado! ¡Soy yo el culpable! Pero estos, las ovejas, ¿qué han hecho? ¡Descarga tu mano sobre mí y sobre la casa de mi padre!».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 32
+  estrofas: |-
+    ¡Feliz el que ha sido absuelto de su pecado
+    y liberado de su falta!
+    ¡Feliz el hombre a quien el Señor
+    no le tiene en cuenta las culpas,
+    y en cuyo espíritu no hay doblez!
+
+    Pero yo reconocí mi pecado,
+    no te escondí mi culpa,
+    pensando: «Confesaré mis faltas al Señor».
+    ¡Y tú perdonaste mi culpa y mi pecado!
+
+    Por eso, que todos tus fieles te supliquen
+    en el momento de la angustia;
+    y cuando irrumpan las aguas caudalosas
+    no llegarán hasta ellos.
+
+    Tú eres mi refugio,
+    tú me libras de los peligros
+    y me colmas con la alegría de la salvación.
+- tipo: Evangelio
+  cita: Marcos 6, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús salió de allí y se dirigió a su pueblo, seguido de sus discípulos. Cuando llegó el sábado, comenzó a enseñar en la sinagoga, y la multitud que lo escuchaba estaba asombrada y decía: «¿De dónde saca todo esto? ¿Qué sabiduría es esa que le ha sido dada y esos grandes milagros que se realizan por sus manos? ¿No es acaso el carpintero, el hijo de María, hermano de Santiago, de José, de Judas y de Simón? ¿Y sus hermanos no viven aquí entre nosotros?». Y Jesús era para ellos un motivo de escándalo.
+
+    Por eso les dijo: «Un profeta es despreciado solamente en su pueblo, en su familia y en su casa». Y no pudo hacer allí ningún milagro, fuera de curar a unos pocos enfermos, imponiéndoles las manos. Y él se asombraba de su falta de fe. Jesús recorría las poblaciones de los alrededores, enseñando a la gente.
+  cierre: Palabra del Señor.

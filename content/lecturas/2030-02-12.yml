@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-12'
+celebracion: Martes de la V semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Reyes 8, 22-23. 27-30
+  presentacion: Lectura del primer libro de los Reyes.
+  texto: |-
+    Salomón se puso ante el altar del Señor, frente a toda la asamblea de Israel, extendió sus manos hacia el cielo y dijo: «Señor, Dios de Israel, ni arriba en el cielo ni abajo en la tierra hay un Dios como tú, que mantienes la Alianza y eres fiel con tus servidores, cuando caminan delante de ti de todo corazón. Pero ¿es posible que Dios habite realmente en la tierra? Si el cielo y lo más alto del cielo no pueden contenerte, ¡cuánto menos esta Casa que yo he construido!
+
+    No obstante, Señor, Dios mío, vuelve tu rostro hacia la oración y la súplica de tu servidor, y escucha el clamor y la oración que te dirige hoy tu servidor. Que tus ojos estén abiertos día y noche sobre esta Casa, sobre el lugar del que tú dijiste: «Allí residirá mi Nombre». ¡Escucha la oración que tu servidor dirige hacia este lugar! ¡Escucha la súplica y la oración que tu servidor y tu pueblo Israel dirijan hacia este lugar! ¡Escucha desde tu morada en el cielo, escucha y perdona!»
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 84
+  estrofas: |-
+    Mi alma se consume de deseos
+    por los atrios del Señor;
+    mi corazón y mi carne claman ansiosos
+    por el Dios viviente.
+
+    Hasta el gorrión encontró una casa,
+    y la golondrina tiene un nido
+    donde poner sus pichones,
+    junto a tus altares, Señor del universo,
+    mi Rey y mi Dios.
+
+    ¡Felices los que habitan en tu Casa
+    y te alaban sin cesar!
+    protege, Dios, a nuestro Escudo
+    y mira el rostro de tu Ungido.
+
+    Vale más un día en tus atrios
+    que mil en otra parte;
+    yo prefiero el umbral de la Casa de mi Dios
+    antes que vivir entre malvados.
+- tipo: Evangelio
+  cita: Marcos 7, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Los fariseos con algunos escribas llegados de Jerusalén se acercaron a Jesús, y vieron que algunos de sus discípulos comían con las manos impuras, es decir, sin lavar. Los fariseos, en efecto, y los judíos en general, no comen sin lavarse antes cuidadosamente las manos, siguiendo la tradición de sus antepasados; y al volver del mercado, no comen sin hacer primero las abluciones. Además, hay muchas otras prácticas, a las que están aferrados por tradición, como el lavado de los vasos, de las jarras y de la vajilla de bronce.
+
+    Entonces los fariseos y los escribas preguntaron a Jesús: «¿Por qué tus discípulos no proceden de acuerdo con la tradición de nuestros antepasados, sino que comen con las manos impuras?». Él les respondió: «¡Hipócritas! Bien profetizó de ustedes Isaías, en el pasaje de la Escritura que dice: “Este pueblo me honra con los labios, pero su corazón está lejos de mí. En vano me rinde culto: las doctrinas que enseñan no son sino preceptos humanos”.
+
+    Ustedes dejan de lado el mandamiento de Dios, por seguir la tradición de los hombres». Y les decía: «Por mantenerse fieles a su tradición, ustedes descartan tranquilamente el mandamiento de Dios. Porque Moisés dijo: Honra a tu padre y a tu madre, y además: El que maldice a su padre y a su madre será condenado a muerte. En cambio, ustedes afirman: “Si alguien dice a su padre o a su madre: Declaro ‘corbán’ –es decir, ofrenda sagrada– todo aquello con lo que podría ayudarte...”
+
+    En ese caso, le permiten no hacer más nada por su padre o por su madre. Así anulan la palabra de Dios por la tradición que ustedes mismos se han transmitido. ¡Y como estas, hacen muchas otras cosas!».
+  cierre: Palabra del Señor.

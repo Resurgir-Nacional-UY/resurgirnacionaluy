@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-02-08'
+celebracion: Viernes de la IV semana del Tiempo Ordinario
+santo: 'Memoria libre: San Jerónimo Emiliano; o Santa Josefina Bakhita, virgen'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 47, 2-11
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Como se aparta la grasa del sacrificio de comunión, así fue elegido David entre los israelitas. Él jugó con leones como si fueran cabritos y con osos como si fueran corderos. ¿Acaso, siendo joven, no mató a un gigante y extirpo el oprobio del pueblo, cuando lanzó una piedra con la honda y abatió la arrogancia de Goliat? Porque él invocó al Señor, el Altísimo, que fortaleció su brazo para exterminar a un guerrero poderoso y mantener erguida la frente de su pueblo.
+
+    Por eso, lo glorificaron por los diez mil, y lo alabaron por las bendiciones del Señor, ofreciéndole una diadema de gloria. Porque él destruyó a los enemigos de alrededor y aniquiló a sus adversarios, los filisteos, quebrando su poderío hasta el día de hoy. En todas sus obras rindió homenaje al Santo Altísimo, con palabras de gloria; cantó himnos de todo corazón, mostrando su amor por su Creador.
+
+    Estableció cantores delante del altar, para que entonaran cantos melodiosos; dio esplendor a las fiestas, y ordenó perfectamente las solemnidades, haciendo que se alabara el santo nombre del Señor y que resonara el Santuario desde el alba. El Señor borró sus pecados y exaltó su poderío para siempre, le otorgó una alianza real y un trono de gloria en Israel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 18
+  estrofas: |-
+    El camino de Dios es perfecto,
+    la promesa del Señor es digna de confianza.
+    El Señor es un escudo para los que se refugian en él,
+
+    ¡Viva el Señor! ¡Bendita sea mi Roca!
+    ¡Glorificado sea el Dios de mi salvación,
+    Por eso te alabaré entre las naciones
+    y cantaré, Señor, en honor de tu Nombre.
+
+    El concede grandes victorias a su rey
+    y trata con fidelidad a su Ungido,
+    a David y a su descendencia para siempre.
+- tipo: Evangelio
+  cita: Marcos 6, 14-29
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    El rey Herodes oyó hablar de Jesús, porque su fama se había extendido por todas partes. Algunos decían: «Juan el Bautista ha resucitado, y por eso se manifiestan en él poderes milagrosos». Otros afirmaban: «Es Elías». Y otros: «Es un profeta como los antiguos». Pero Herodes, al oír todo esto, decía: «Este hombre es Juan, a quien yo mandé decapitar y que ha resucitado». Herodes, en efecto, había hecho arrestar y encarcelar a Juan a causa de Herodías, la mujer de su hermano Felipe, con la que se había casado.
+
+    Porque Juan decía a Herodes: «No te es lícito tener a la mujer de tu hermano». Herodías odiaba a Juan e intentaba matarlo, pero no podía, porque Herodes lo respetaba, sabiendo que era un hombre justo y santo, y lo protegía. Un día se presentó la ocasión favorable. Herodes festejaba su cumpleaños, ofreciendo un banquete a sus dignatarios, a sus oficiales y a los notables de Galilea.
+
+    La hija de Herodías salió a bailar, y agradó tanto a Herodes y a sus convidados, que el rey dijo a la joven: «Pídeme lo que quieras y te lo daré». Y le aseguró bajo juramento: «Te daré cualquier cosa que me pidas, aunque sea la mitad de mi reino». Ella fue a preguntar a su madre: «¿Qué debo pedirle?». «La cabeza de Juan el Bautista», respondió esta. La joven volvió rápidamente adonde estaba el rey y le hizo este pedido: «Quiero que me traigas ahora mismo, sobre una bandeja, la cabeza de Juan el Bautista».
+
+    El rey se entristeció mucho, pero a causa de su juramento, y por los convidados, no quiso contrariarla. En seguida mandó a un guardia que trajera la cabeza de Juan. El guardia fue a la cárcel y le cortó la cabeza. Después la trajo sobre una bandeja, la entregó a la joven y esta se la dio a su madre. Cuando los discípulos de Juan lo supieron, fueron a recoger el cadáver y lo sepultaron.
+  cierre: Palabra del Señor.
