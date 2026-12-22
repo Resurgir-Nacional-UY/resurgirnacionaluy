@@ -1,0 +1,62 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-11'
+celebracion: XXXII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 6, 12-16
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    La Sabiduría es luminosa y nunca pierde su brillo: se deja contemplar fácilmente por los que la aman y encontrar por los que la buscan. Ella se anticipa a darse a conocer a los que la desean. El que madruga para buscarla no se fatigará, porque la encontrará sentada a su puerta. Meditar en ella es la perfección de la prudencia, y el que se desvela por su causa pronto quedará libre de inquietudes.
+
+    La Sabiduría busca por todas partes a los que son dignos de ella, se les aparece con benevolencia en los caminos y les sale al encuentro en todos sus pensamientos.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 63
+  estrofas: |-
+    Oh Dios, tú eres mi Dios, yo te busco ardientemente;
+    mi alma tiene sed de ti,
+    por ti suspira mi carne
+    como tierra sedienta, reseca y sin agua.
+
+    Sí, yo te contemplé en el Santuario
+    para ver tu poder y tu gloria.
+    Porque tu amor vale más que la vida,
+    mis labios te alabarán.
+
+    Así te bendeciré mientras viva
+    y alzaré mis manos en tu Nombre.
+    Mi alma quedará saciada
+    como con un manjar delicioso,
+    y mi boca te alabará
+    con júbilo en los labios.
+
+    Mientras me acuerdo de ti en mi lecho
+    y en las horas de la noche medito en ti,
+    veo que has sido mi ayuda
+    y soy feliz a la sombra de tus alas.
+- tipo: Segunda lectura
+  cita: 1 Tesalonicenses 4, 13-18
+  presentacion: Lectura de la primera carta del apóstol san Pablo a los Tesalonicenses.
+  texto: |-
+    No queremos, hermanos, que vivan en la ignorancia acerca de los que ya han muerto, para que no estén tristes como los otros, que no tienen esperanza. Porque nosotros creemos que Jesús murió y resucitó: de la misma manera, Dios llevará con Jesús a los que murieron con él. Queremos decirles algo, fundados en la Palabra del Señor: los que vivamos, los que quedemos cuando venga el Señor, no precederemos a los que hayan muerto.
+
+    Porque a la señal dada por la voz del Arcángel y al toque de la trompeta de Dios, el mismo Señor descenderá del cielo. Entonces, primero resucitarán los que murieron en Cristo. Después nosotros, los que aún vivamos, los que quedemos, seremos llevados con ellos al cielo, sobre las nubes, al encuentro de Cristo, y así permaneceremos con el Señor para siempre. Consuélense mutuamente con estos pensamientos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 25, 1-13
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Por eso, el Reino de los Cielos será semejante a diez jóvenes que fueron con sus lámparas al encuentro del esposo. Cinco de ellas eran necias y cinco, prudentes. Las necias tomaron sus lámparas, pero sin proveerse de aceite, mientras que las prudentes tomaron sus lámparas y también llenaron de aceite sus frascos. Como el esposo se hacía esperar, les entró sueño a todas y se quedaron dormidas.
+
+    Pero a medianoche se oyó un grito: «¡Ya viene el esposo, salgan a su encuentro!». Entonces las jóvenes se despertaron y prepararon sus lámparas. Las necias dijeron a las prudentes: «¿Podrían darnos un poco de aceite, porque nuestras lámparas se apagan?». Pero estas les respondieron: «No va a alcanzar para todas. Es mejor que vayan a comprarlo al mercado». Mientras tanto, llegó el esposo: las que estaban preparadas entraron con él en la sala nupcial y se cerró la puerta.
+
+    Después llegaron las otras jóvenes y dijeron: «Señor, señor, ábrenos», pero él respondió: «Les aseguro que no las conozco». Estén prevenidos, porque no saben el día ni la hora.
+  cierre: Palabra del Señor.

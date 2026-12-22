@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-19'
+celebracion: Lunes de la XXXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Macabeos 1, 10-15. 41-43. 54-57. 62-64
+  presentacion: Lectura del primer libro de los Macabeos.
+  texto: |-
+    De ellos surgió un vástago perverso, Antíoco Epífanes, hijo de Antíoco, que había estado en Roma como rehén y subió al trono el año ciento treinta y siete del Imperio griego. Fue entonces cuando apareció en Israel un grupo de renegados que sedujeron a muchos, diciendo: «Hagamos una alianza con las naciones vecinas, porque desde que nos separamos de ellas, nos han sobrevenido muchos males».
+
+    Esta propuesta fue bien recibida, y algunos del pueblo fueron en seguida a ver al rey y este les dio autorización para seguir las costumbres de los paganos. Ellos construyeron un gimnasio en Jerusalén al estilo de los paganos, disimularon la marca de la circuncisión y, renegando de la santa alianza, se unieron a los paganos y se entregaron a toda clase de maldades. El rey promulgó un decreto en todo su reino, ordenando que todos formaran un solo pueblo y renunciaran a sus propias costumbres. Todas las naciones se sometieron a la orden del rey y muchos israelitas aceptaron el culto oficial, ofrecieron sacrificios a los ídolos y profanaron el sábado.
+
+    El día quince del mes de Quisleu, en el año ciento cuarenta y cinco, el rey hizo erigir sobre el altar de los holocaustos la Abominación de la desolación. También construyeron altares en todas las ciudades de Judá. En las puertas de las casas y en las plazas se quemaba incienso. Se destruían y arrojaban al fuego los libros de la Ley que se encontraban, y al que se descubría con un libro de la Alianza en su poder, o al que observaba los preceptos de la Ley, se lo condenaba a muerte en virtud del decreto real.
+
+    Sin embargo, muchos israelitas se mantuvieron firmes y tuvieron el valor de no comer alimentos impuros; prefirieron la muerte antes que mancharse con esos alimentos y quebrantar la santa alianza, y por eso murieron. Y una gran ira se descargó sobre Israel.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Me lleno de indignación ante los pecadores,
+    ante los que abandonan tu ley.
+
+    Los lazos de los malvados me rodean,
+    pero yo no me olvido de tu ley.
+
+    Líbrame de la opresión de los hombres,
+    y cumpliré tus mandamientos.
+
+    Se acercan a mí los ojos que me persiguen con perfidia,
+    los que están alejados de tu ley.
+
+    La salvación está lejos de los impíos,
+    porque no buscan tus preceptos.
+
+    Veo a los pecadores y siento indignación,
+    porque no cumplen tu palabra.
+- tipo: Evangelio
+  cita: Lucas 18, 35-43
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Cuando se acercaba a Jericó, un ciego estaba sentado al borde del camino, pidiendo limosna. Al oír que pasaba mucha gente, preguntó qué sucedía. Le respondieron que pasaba Jesús de Nazaret. El ciego se puso a gritar: «¡Jesús, Hijo de David, ten compasión de mí!». Los que iban delante lo reprendían para que se callara, pero él gritaba más fuerte: «¡Hijo de David, ten compasión de mí!».
+
+    Jesús se detuvo y mandó que se lo trajeran. Cuando lo tuvo a su lado, le preguntó: «¿Qué quieres que haga por ti?». «Señor, que yo vea otra vez». Y Jesús le dijo: «Recupera la vista, tu fe te ha salvado». En el mismo momento, el ciego recuperó la vista y siguió a Jesús, glorificando a Dios. Al ver esto, todo el pueblo alababa a Dios.
+  cierre: Palabra del Señor.

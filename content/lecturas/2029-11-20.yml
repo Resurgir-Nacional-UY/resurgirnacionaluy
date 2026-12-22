@@ -1,0 +1,54 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-20'
+celebracion: Martes de la XXXIII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 2 Macabeos 6, 18-31
+  presentacion: Lectura del segundo libro de los Macabeos.
+  texto: |-
+    Eleazar, uno de los principales maestros de la Ley, de edad muy avanzada y de noble aspecto, fue forzado a abrir la boca para comer carne de cerdo. Pero él, prefiriendo una muerte honrosa a una vida infame, marchó voluntariamente al suplicio, después de haber escupido la carne, como deben hacerlo los que tienen el valor de rechazar lo que no está permitido comer, ni siquiera por amor a la vida.
+
+    Los que presidían este banquete ritual contrario a la Ley, como lo conocían desde hacía mucho tiempo, lo llevaron aparte y le rogaron que hiciera traer carne preparada expresamente para él y que le estuviera permitido comer. Asimismo le dijeron que fingiera comer la carne del sacrificio, conforme a la orden del rey. Obrando de esa manera, se libraría de la muerte y sería tratado humanitariamente por su antigua amistad con ellos.
+
+    Pero él, tomando una noble resolución, digna de su edad, del prestigio de su vejez, de sus veneradas canas, de la vida ejemplar que había llevado desde su infancia y, sobre todo, de la santa legislación establecida por Dios, se mostró consecuentemente consigo mismo, pidiendo que lo enviaran de inmediato a la morada de los muertos. «A nuestra edad –decía–, no está bien fingir. De lo contrario, muchos jóvenes creerán que Eleazar, a los noventa años, se ha pasado a las costumbres paganas.
+
+    Entonces también ellos, a causa de mi simulación y de mi apego a lo poco que me resta de vida, se desviarán por culpa mía, y yo atraeré sobre mi vejez la infamia y el deshonor. Porque, aunque ahora me librara del castigo de los hombres, no podría escapar, ni vivo ni muerto, de las manos del Todopoderoso. Por eso, me mostraré digno de mi vejez entregando mi vida valientemente. Así dejaré a los jóvenes un noble ejemplo, al morir con entusiasmo y generosidad por las venerables y santas leyes». Dicho esto, se encaminó resueltamente al suplicio.
+
+    Al oír estas palabras, que consideraban una verdadera locura, los que lo conducían cambiaron en crueldad la benevolencia que antes le habían demostrado. Pero él, a punto ya de morir bajo los golpes, dijo entre gemidos: «El Señor, que posee el santo conocimiento, sabe muy bien que, pudiendo librarme de la muerte, soporto crueles dolores en mi cuerpo azotado; pero mi alma los padece gustosamente por temor a él».
+
+    De este modo, Eleazar dejó al morir, no sólo a los jóvenes, sino a la nación entera, su propia muerte como ejemplo de generosidad y como recuerdo de virtud.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 3
+  estrofas: |-
+    Señor, ¡qué numerosos son mis adversarios,
+    cuántos los que se levantan contra mí!
+    ¡Cuántos son los que dicen de mí:
+    «Dios ya no quiere salvarlo»!
+
+    Pero tú eres mi escudo protector y mi gloria,
+    tú mantienes erguida mi cabeza.
+    Invoco al Señor en alta voz,
+    y él me responde desde su santa Montaña.
+
+    Yo me acuesto y me duermo,
+    y me despierto tranquilo
+    porque el Señor me sostiene.
+    No temo a la multitud innumerable,
+    apostada contra mí por todas partes.
+- tipo: Evangelio
+  cita: Lucas 19, 1-10
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Jesús entró en Jericó y atravesaba la ciudad. Allí vivía un hombre muy rico llamado Zaqueo, que era el jefe de los publicanos. Él quería ver quién era Jesús, pero no podía a causa de la multitud, porque era de baja estatura. Entonces se adelantó y subió a un sicomoro para poder verlo, porque iba a pasar por allí. Al llegar a ese lugar, Jesús miró hacia arriba y le dijo: «Zaqueo, baja pronto, porque hoy tengo que alojarme en tu casa».
+
+    Zaqueo bajó rápidamente y lo recibió con alegría. Al ver esto, todos murmuraban, diciendo: «Se ha ido a alojar en casa de un pecador». Pero Zaqueo dijo resueltamente al Señor: «Señor, voy a dar la mitad de mis bienes a los pobres, y si he perjudicado a alguien, le daré cuatro veces más». Y Jesús le dijo: «Hoy ha llegado la salvación a esta casa, ya que también este hombre es un hijo de Abraham, porque el Hijo del hombre vino a buscar y a salvar lo que estaba perdido».
+  cierre: Palabra del Señor.

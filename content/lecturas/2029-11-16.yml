@@ -1,0 +1,44 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-16'
+celebracion: Viernes de la XXXII semana del Tiempo Ordinario
+santo: 'Memoria libre: Santa Gertrudis, virgen, y Santa Margarita de Escocia'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 13, 1-9
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    Sí, vanos por naturaleza son todos los hombres que han ignorado a Dios, los que, a partir de las cosas visibles, no fueron capaces de conocer a «Aquel que es» y, al considerar sus obras, no reconocieron al Artífice. En cambio, tomaron por dioses rectores del universo al fuego, al viento, al aire sutil, a la bóveda estrellada, al agua impetuosa o a los astros luminosos del cielo. Ahora bien, si fascinados por la hermosura de estas cosas, ellos las consideraron como dioses, piensen cuánto más excelente es el Señor de todas ellas, ya que el mismo Autor de la belleza es el que las creó.
+
+    Y si quedaron impresionados por su poder y energía, comprendan, a partir de ellas, cuánto más poderoso es el que las formó. Porque, a partir de la grandeza y hermosura de las cosas, se llega, por analogía, a contemplar a su Autor. Sin embargo, estos hombres no merecen una grave reprensión, porque tal vez se extravían buscando a Dios y queriendo encontrarlo; como viven ocupándose de sus obras, las investigan y se dejan seducir por lo que ven: ¡tan bello es el espectáculo del mundo!
+
+    Pero ni aun así son excusables: si han sido capaces de adquirir tanta ciencia para escrutar el curso del mundo entero, ¿cómo no encontraron más rápidamente al Señor de todo?
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 19
+  estrofas: |-
+    El cielo proclama la gloria de Dios
+    y el firmamento anuncia la obra de sus manos;
+    un día transmite al otro este mensaje
+    y las noches se van dando la noticia.
+
+    Sin hablar, sin pronunciar palabras,
+    sin que se escuche su voz,
+    resuena su eco por toda la tierra
+    y su lenguaje, hasta los confines del mundo.
+- tipo: Evangelio
+  cita: Lucas 17, 26-37
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    «En los días del Hijo del hombre sucederá como en tiempo de Noé. La gente comía, bebía y se casaba, hasta el día en que Noé entró en el arca y llegó el diluvio, que los hizo morir a todos. Sucederá como en tiempos de Lot: se comía y se bebía, se compraba y se vendía, se plantaba y se construía. Pero el día en que Lot salió de Sodoma, cayó del cielo una lluvia de fuego y de azufre que los hizo morir a todos.
+
+    Lo mismo sucederá el Día en que se manifieste el Hijo del hombre. En ese Día, el que esté en la azotea y tenga sus cosas en la casa, no baje a buscarlas. Igualmente, el que esté en el campo, no vuelva atrás. Acuérdense de la mujer de Lot. El que trate de salvar su vida, la perderá; y el que la pierda, la conservará. Les aseguro que en esa noche, de dos hombres que estén comiendo juntos, uno será llevado y el otro dejado; de dos mujeres que estén moliendo juntas, una será llevada y la otra dejada».
+
+    Entonces le preguntaron: «¿Dónde sucederá esto, Señor?». Jesús les respondió: «Donde esté el cadáver, se juntarán los buitres».
+  cierre: Palabra del Señor.

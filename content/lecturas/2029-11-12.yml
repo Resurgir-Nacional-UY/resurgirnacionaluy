@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2029-11-12'
+celebracion: Lunes de la XXXII semana del Tiempo Ordinario
+santo: 'Memoria: San Josafat, obispo y mártir'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Sabiduría 1, 1-7
+  presentacion: Lectura del libro de la Sabiduría.
+  texto: |-
+    Amen la justicia, ustedes, los que gobiernan la tierra, piensen rectamente acerca del Señor y búsquenlo con sencillez de corazón. Porque él se deja encontrar por los que no lo tientan, y se manifiesta a los que no desconfían de él. Los pensamientos tortuosos apartan de Dios, y el Poder puesto a prueba, confunde a los insensatos. La Sabiduría no entra en un alma que hace el mal ni habita en un cuerpo sometido al pecado.
+
+    Porque el santo espíritu, el educador, huye de la falsedad, se aparta de los razonamientos insensatos, y se siente rechazado cuando sobreviene la injusticia. La Sabiduría es un espíritu amigo de los hombres, pero no dejará sin castigo las palabras del blasfemo, porque Dios es el testigo de sus sentimientos, el observador veraz de su corazón, y escucha todo lo que dice su lengua.
+
+    Porque el espíritu del Señor llena la tierra, y él, que mantiene unidas todas las cosas, sabe todo lo que se dice.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 139
+  estrofas: |-
+    Señor, tú me sondeas y me conoces,
+    tú sabes si me siento o me levanto;
+    de lejos percibes lo que pienso,
+    te das cuenta si camino o si descanso,
+    y todos mis pasos te son familiares.
+
+    Antes que la palabra esté en mi lengua,
+    tú, Señor, la conoces plenamente;
+    me rodeas por detrás y por delante
+    y tienes puesta tu mano sobre mí;
+    una ciencia tan admirable me sobrepasa:
+    es tan alta que no puedo alcanzarla.
+
+    ¿A dónde iré para estar lejos de tu espíritu?
+    ¿A dónde huiré de tu presencia?
+    Si subo al cielo, allí estás tú;
+    si me tiendo en el Abismo, estás presente.
+
+    Si tomara las alas de la aurora
+    y fuera a habitar en los confines del mar,
+    también allí me llevaría tu mano
+    y me sostendría tu derecha.
+- tipo: Evangelio
+  cita: Lucas 17, 1-6
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    Después dijo a sus discípulos: «Es inevitable que haya escándalos, pero ¡ay de aquel que los ocasiona! Más le valdría que le ataran al cuello una piedra de moler y lo precipitaran al mar, antes que escandalizar a uno de estos pequeños. Por lo tanto, ¡tengan cuidado! Si tu hermano peca, repréndelo, y si se arrepiente, perdónalo. Y si peca siete veces al día contra ti, y otras tantas vuelve a ti, diciendo: “Me arrepiento”, perdónalo».
+
+    Los Apóstoles dijeron al Señor: «Auméntanos la fe». Él respondió: «Si ustedes tuvieran fe del tamaño de un grano de mostaza, y dijeran a esa morera que está ahí: “Arráncate de raíz y plántate en el mar”, ella les obedecería».
+  cierre: Palabra del Señor.
