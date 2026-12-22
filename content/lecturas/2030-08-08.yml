@@ -1,0 +1,49 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-08'
+celebracion: Jueves de la XVIII semana del Tiempo Ordinario
+santo: 'Memoria: Santo Domingo, presbítero'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 31, 31-34
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Llegarán los días –oráculo del Señor– en que estableceré una nueva Alianza con la casa de Israel y la casa de Judá. No será como la Alianza que establecí con sus padres el día en que los tomé de la mano para hacerlos salir del país de Egipto, mi Alianza que ellos rompieron, aunque yo era su dueño –oráculo del Señor–. Esta es la Alianza que estableceré con la casa de Israel, después de aquellos días –oráculo del Señor–: pondré mi Ley dentro de ellos, y la escribiré en sus corazones; yo seré su Dios y ellos serán mi Pueblo.
+
+    Y ya no tendrán que enseñarse mutuamente, diciéndose el uno al otro: «Conozcan al Señor». Porque todos me conocerán, del más pequeño al más grande –oráculo del Señor–. Porque yo habré perdonado su iniquidad y no me acordaré más de su pecado.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 51
+  estrofas: |-
+    Crea en mí, Dios mío, un corazón puro,
+    y renueva la firmeza de mi espíritu.
+    No me arrojes lejos de tu presencia
+    ni retires de mí tu santo espíritu.
+
+    Devuélveme la alegría de tu salvación,
+    que tu espíritu generoso me sostenga:
+    yo enseñaré tu camino a los impíos
+    y los pecadores volverán a ti.
+
+    Los sacrificios no te satisfacen;
+    si ofrezco un holocausto, no lo aceptas:
+    mi sacrificio es un espíritu contrito,
+    tú no desprecias el corazón contrito y humillado.
+- tipo: Evangelio
+  cita: Mateo 16, 13-23
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Al llegar a la región de Cesarea de Filipo, Jesús preguntó a sus discípulos: «¿Qué dice la gente sobre el Hijo del hombre? ¿Quién dicen que es?». Ellos le respondieron: «Unos dicen que es Juan el Bautista; otros Elías; y otros, Jeremías o alguno de los profetas». «Y ustedes –les preguntó– ¿quién dicen que soy?». Tomando la palabra, Simón Pedro respondió: «Tú eres el Mesías, el Hijo de Dios vivo».
+
+    Y Jesús le dijo: «Feliz de ti, Simón, hijo de Jonás, porque esto no te lo ha revelado ni la carne ni la sangre, sino mi Padre que está en el cielo. Y yo te digo: Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y el poder de la Muerte no prevalecerá contra ella. Yo te daré las llaves del Reino de los Cielos. Todo lo que ates en la tierra, quedará atado en el cielo, y todo lo que desates en la tierra, quedará desatado en el cielo».
+
+    Entonces ordenó severamente a sus discípulos que no dijeran a nadie que él era el Mesías. Desde aquel día, Jesús comenzó a anunciar a sus discípulos que debía ir a Jerusalén, y sufrir mucho de parte de los ancianos, de los sumos sacerdotes y de los escribas; que debía ser condenado a muerte y resucitar al tercer día. Pedro lo llevó aparte y comenzó a reprenderlo, diciendo: «Dios no lo permita, Señor, eso no sucederá».
+
+    Pero él, dándose vuelta, dijo a Pedro: «¡Retírate, ve detrás de mí, Satanás! Tú eres para mí un obstáculo, porque tus pensamientos no son los de Dios, sino los de los hombres».
+  cierre: Palabra del Señor.

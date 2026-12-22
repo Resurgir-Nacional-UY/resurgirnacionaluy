@@ -1,0 +1,56 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-16'
+celebracion: Viernes de la XIX semana del Tiempo Ordinario
+santo: 'Memoria libre: San Esteban de Hungría'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 16, 1-15. 60. 63
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    La palabra del Señor me llegó en estos términos: Hijo de hombre, da a conocer a Jerusalén sus abominaciones. Tú dirás: Así habla el Señor a Jerusalén: Por tus orígenes y tu nacimiento, perteneces al país de Canaán; tu padre era un amorreo y tu madre una hitita. Al nacer, el día en que te dieron a luz, tu cordón umbilical no fue cortado, no fuiste lavada con agua para ser purificada ni frotada con sal, ni envuelta en pañales.
+
+    Nadie se compadeció de ti para hacerte alguna de esas cosas, sino que fuiste arrojada en pleno campo, porque dabas asco el día que naciste. Yo pasé junto a ti, te vi revolcándote en tu propia sangre y entonces te dije: «Vive y crece como un retoño del campo». Tú comenzaste a crecer, te desarrollaste y te hiciste mujer; se formaron tus senos y crecieron tus cabellos, pero estabas completamente desnuda.
+
+    Yo pasé junto a ti y te vi. Era tu tiempo, el tiempo del amor; extendí sobre ti el borde de mi mano y cubrí tu desnudez; te hice un juramento, hice una alianza contigo –oráculo del Señor– y tú fuiste mía. Yo te lavé con agua, limpié la sangre que te cubría y te perfumé con óleo. Te puse un vestido bordado, te calcé con zapatos de cuero fino, te ceñí con una banda de lino y te cubrí con un manto de seda.
+
+    Te adorné con joyas, puse brazaletes en tus muñecas y un collar en tu cuello; coloqué un anillo en tu nariz, pendientes en tus orejas y una espléndida diadema en tu cabeza. Estabas adornada de oro y de plata, tu vestido era de lino fino, de seda y de tela bordada; te alimentabas con la mejor harina, con miel y aceite. Llegaste a ser extraordinariamente hermosa y te convertiste en una reina.
+
+    Tu fama se extendió entre las naciones, porque tu belleza era perfecta gracias al esplendor con que yo te había adornado –oráculo del Señor–. Pero tú te preciaste de tu hermosura y te aprovechaste de tu fama para prostituirte; te entregaste sin pudor a todo el que pasaba y fuiste suya. Pero yo me acordaré de la alianza que hice contigo en los días de tu juventud y establecerá para ti una alianza eterna.
+
+    para que te acuerdes y te avergüences, y para que en tu confusión no te atrevas a abrir la boca, cuando yo te haya perdonado todo lo que has hecho –oráculo del Señor–.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Isaías 12, 2-6
+  estrofas: |-
+    Este es el Dios de mi salvación:
+    yo tengo confianza y no temo,
+    porque el Señor es mi fuerza y mi protección;
+    él fue mi salvación.
+    Ustedes sacarán agua con alegría
+    de las fuentes de la salvación.
+
+    Den gracias al Señor, invoquen su Nombre,
+    anuncien entre los pueblos sus proezas,
+    proclamen qué sublime es su Nombre.
+
+    Canten al Señor porque ha hecho algo grandioso:
+    ¡que sea conocido en toda la tierra!
+    ¡Aclama y grita de alegría, habitante de Sión,
+    porque es grande en medio de ti el Santo de Israel!
+- tipo: Evangelio
+  cita: Mateo 19, 3-12
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Se acercaron a él algunos fariseos y, para ponerlo a prueba, le dijeron: «¿Es lícito al hombre divorciarse de su mujer por cualquier motivo?». Él respondió: «¿No han leído ustedes que el Creador, desde el principio, los hizo varón y mujer; y que dijo: “Por eso, el hombre dejará a su padre y a su madre para unirse a su mujer, y los dos no serán sino una sola carne”? De manera que ya no son dos, sino una sola carne. Que el hombre no separe lo que Dios ha unido».
+
+    Le replicaron: «Entonces, ¿por qué Moisés prescribió entregar una declaración de divorcio cuando uno se separa?». Él les dijo: «Moisés les permitió divorciarse de su mujer, debido a la dureza del corazón de ustedes, pero al principio no era así. Por lo tanto, yo les digo: El que se divorcia de su mujer, a no ser en caso de unión ilegal, y se casa con otra, comete adulterio». Los discípulos le dijeron: «Si esta es la situación del hombre con respecto a su mujer, no conviene casarse».
+
+    Y él les respondió: «No todos entienden este lenguaje, sino sólo aquellos a quienes se les ha concedido. En efecto, algunos no se casan, porque nacieron impotentes del seno de su madre; otros, porque fueron castrados por los hombres; y hay otros que decidieron no casarse a causa del Reino de los Cielos. ¡El que pueda entender, que entienda!».
+  cierre: Palabra del Señor.

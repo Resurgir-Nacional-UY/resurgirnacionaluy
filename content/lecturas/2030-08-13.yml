@@ -1,0 +1,50 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2030-08-13'
+celebracion: Martes de la XIX semana del Tiempo Ordinario
+santo: 'Memoria libre: Santos Ponciano, papa, e Hipólito, presbítero, mártires'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Ezequiel 2, 8 – 3, 4
+  presentacion: Lectura de la profecía de Ezequiel.
+  texto: |-
+    Y tú, hijo de hombre, escucha lo que te voy a decir; no seas rebelde como ese pueblo rebelde: abre tu boca y come lo que te daré. Yo miré y vi una mano extendida hacia mí, y en ella había un libro enrollado. Lo desplegó delante de mí, y estaba escrito de los dos lados; en él había cantos fúnebres, gemidos y lamentos. Él me dijo: «Hijo de hombre, come lo que tienes delante: come este rollo, y ve a hablar a los israelitas».
+
+    Yo abrí mi boca y él me hizo comer ese rollo. Después me dijo: «Hijo de hombre, alimenta tu vientre y llena tus entrañas con este libro que yo te doy». Yo lo comí y era en mi boca dulce como la miel. Él me dijo: «Hijo de hombre, dirígete a los israelitas y comunícales mis palabras».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 119
+  estrofas: |-
+    Me alegro de cumplir tus prescripciones,
+    más que de todas las riquezas.
+
+    Porque tus prescripciones son todo mi deleite,
+    y tus preceptos, mis consejeros.
+
+    Para mí vale más la ley de tus labios
+    que todo el oro y la plata.
+
+    ¡Qué dulce es tu palabra para mi boca,
+    es más dulce que la miel!
+
+    Tus prescripciones son mi herencia para siempre,
+    porque alegran mi corazón.
+
+    Abro mi boca y aspiro hondamente,
+    porque anhelo tus mandamientos.
+- tipo: Evangelio
+  cita: Mateo 18, 1-5. 10. 12-14
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    En aquel momento los discípulos se acercaron a Jesús para preguntarle: «¿Quién es el más grande en el Reino de los Cielos?». Jesús llamó a un niño, lo puso en medio de ellos y dijo: «Les aseguro que si ustedes no cambian o no se hacen como niños, no entrarán en el Reino de los Cielos. Por lo tanto, el que se haga pequeño como este niño, será el más grande en el Reino de los Cielos.
+
+    El que recibe a uno de estos pequeños en mi Nombre, me recibe a mí mismo. Cuídense de despreciar a cualquiera de estos pequeños, porque les aseguro que sus ángeles en el cielo están constantemente en presencia de mi Padre celestial. ¿Qué les parece? Si un hombre tiene cien ovejas, y una de ellas se pierde, ¿no deja las noventa y nueve restantes en la montaña, para ir a buscar la que se extravió?
+
+    Y si llega a encontrarla, les aseguro que se alegrará más por ella que por las noventa y nueve que no se extraviaron. De la misma manera, el Padre que está en el cielo no quiere que se pierda ni uno solo de estos pequeños».
+  cierre: Palabra del Señor.
