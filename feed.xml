@@ -6,7 +6,14 @@
   <atom:link href="https://resurgirnacionaluy.org/feed.xml" rel="self" type="application/rss+xml" />
   <description>Artículos de formación del movimiento Resurgir Nacional.</description>
   <language>es-uy</language>
-  <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>La obra de la Revolución de Marzo</title>
+    <link>https://resurgirnacionaluy.org/la-revolucion-de-marzo-gabriel-terra.html</link>
+    <guid isPermaLink="true">https://resurgirnacionaluy.org/la-revolucion-de-marzo-gabriel-terra.html</guid>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Breve recopilación de logros realizados por la revolución y régimen de marzo, encabezada por Gabriel Terra en la república oriental del Uruguay durante el año 1933.</description>
+  </item>
   <item>
     <title>Ser identitario hoy en día</title>
     <link>https://resurgirnacionaluy.org/ser-identitario-uruguay.html</link>
