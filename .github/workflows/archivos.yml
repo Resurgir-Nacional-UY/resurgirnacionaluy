@@ -1,0 +1,59 @@
+name: Archivos · desplegar el worker de R2
+
+# Publica workers/rn-archivos en https://rn-archivos.avvedit.workers.dev: sirve en
+# público, solo lectura, el bucket R2 "rn-archivos" (PDFs de la Biblioteca y
+# miniaturas de las lecturas), que así no ocupan lugar en el repo ni en Pages.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "workers/rn-archivos/**"
+      - ".github/workflows/archivos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: archivos-worker
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: publicar
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Desplegar
+        working-directory: workers/rn-archivos
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 deploy
+
+      - name: Comprobar
+        run: |
+          sleep 10
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://rn-archivos.avvedit.workers.dev/no-existe)
+          echo "HTTP $code (se espera 404)"
+          test "$code" = "404"
+
+      # Prueba de punta a punta: subir un archivo con scripts/archivos_r2.py y leerlo
+      # por el worker.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probar subida y lectura
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          echo "rn-archivos funciona $(date -u +%FT%TZ)" > /tmp/prueba.txt
+          python -I -c "import sys; sys.path.insert(0, 'scripts'); import archivos_r2 as a; print(a.subir('/tmp/prueba.txt', 'prueba.txt'), 'bytes')"
+          sleep 3
+          curl -sf https://rn-archivos.avvedit.workers.dev/prueba.txt

@@ -1,0 +1,11 @@
+# Sirve en público, solo lectura, los archivos pesados de la web guardados en R2
+# (PDFs de la Biblioteca y miniaturas de las lecturas), para que no ocupen lugar
+# en el repositorio ni en GitHub Pages. Lo despliega .github/workflows/archivos.yml.
+name = "rn-archivos"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "ARCHIVOS"
+bucket_name = "rn-archivos"
