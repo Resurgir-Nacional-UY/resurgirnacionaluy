@@ -1,0 +1,111 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-05
+titulo: Mayo 2027
+imagen: /media/calendario/2027-05.webp
+imagen_alt: 'Calendario de mayo de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Pentecostés, de Juan Bautista Maíno.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: San José Obrero
+  tipo: memoria-libre
+  detalle: Feriado
+- dia: 2
+  nombre: VI Domingo de Pascua
+  tipo: domingo
+- dia: 3
+  nombre: Santos Felipe y Santiago
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 4
+  nombre: San Florián
+  tipo: martirologio
+- dia: 5
+  nombre: San Hilario de Arlés
+  tipo: martirologio
+- dia: 6
+  nombre: Santo Domingo Savio
+  tipo: martirologio
+- dia: 7
+  nombre: Santa Rosa Venerini
+  tipo: martirologio
+- dia: 8
+  nombre: San Víctor de Milán
+  tipo: martirologio
+- dia: 9
+  nombre: Ascensión del Señor
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 10
+  nombre: San Juan de Ávila
+  tipo: memoria-libre
+- dia: 11
+  nombre: San Ignacio de Láconi
+  tipo: martirologio
+- dia: 12
+  nombre: Santos Nereo, Aquiles y Pancracio
+  tipo: memoria-libre
+- dia: 13
+  nombre: Nuestra Señora de Fátima
+  tipo: memoria-libre
+- dia: 14
+  nombre: San Matías
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 15
+  nombre: San Isidro Labrador
+  tipo: martirologio
+- dia: 16
+  nombre: Domingo de Pentecostés
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 17
+  nombre: Santa María, Madre de la Iglesia
+  tipo: memoria-obligatoria
+- dia: 18
+  nombre: San Juan I
+  tipo: memoria-libre
+- dia: 19
+  nombre: San Pedro Celestino
+  tipo: martirologio
+- dia: 20
+  nombre: San Bernardino de Siena
+  tipo: memoria-libre
+- dia: 21
+  nombre: San Cristóbal Magallanes y compañeros
+  tipo: memoria-libre
+- dia: 22
+  nombre: Santa Rita de Casia
+  tipo: memoria-libre
+- dia: 23
+  nombre: Santísima Trinidad
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 24
+  nombre: María Auxiliadora
+  tipo: martirologio
+- dia: 25
+  nombre: San Beda el Venerable
+  tipo: memoria-libre
+- dia: 26
+  nombre: San Felipe Neri
+  tipo: memoria-obligatoria
+- dia: 27
+  nombre: San Agustín de Canterbury
+  tipo: memoria-libre
+- dia: 28
+  nombre: San Germán de París
+  tipo: martirologio
+- dia: 29
+  nombre: Santa María en sábado
+  tipo: memoria-libre
+- dia: 30
+  nombre: Santísimo Cuerpo y Sangre de Cristo
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 31
+  nombre: Visitación de la Virgen María
+  tipo: fiesta
+  detalle: Fiesta
+draft: false

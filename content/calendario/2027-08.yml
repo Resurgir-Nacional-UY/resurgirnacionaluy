@@ -1,0 +1,109 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-08
+titulo: Agosto 2027
+imagen: /media/calendario/2027-08.webp
+imagen_alt: 'Calendario de agosto de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La Transfiguración, de Rafael.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: XVIII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 2
+  nombre: San Eusebio de Vercelli
+  tipo: memoria-libre
+- dia: 3
+  nombre: Santa Lidia
+  tipo: martirologio
+- dia: 4
+  nombre: San Juan María Vianney
+  tipo: memoria-obligatoria
+- dia: 5
+  nombre: Dedicación de la Basílica de Santa María la Mayor
+  tipo: memoria-libre
+- dia: 6
+  nombre: Transfiguración del Señor
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 7
+  nombre: San Cayetano
+  tipo: memoria-libre
+- dia: 8
+  nombre: XIX Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 9
+  nombre: Santa Teresa Benedicta de la Cruz
+  tipo: memoria-libre
+- dia: 10
+  nombre: San Lorenzo
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 11
+  nombre: Santa Clara de Asís
+  tipo: memoria-obligatoria
+- dia: 12
+  nombre: Santa Juana Francisca de Chantal
+  tipo: memoria-libre
+- dia: 13
+  nombre: Santos Ponciano e Hipólito
+  tipo: memoria-libre
+- dia: 14
+  nombre: San Maximiliano Kolbe
+  tipo: memoria-obligatoria
+- dia: 15
+  nombre: Asunción de la Virgen María
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 16
+  nombre: San Esteban de Hungría
+  tipo: memoria-libre
+- dia: 17
+  nombre: San Jacinto de Polonia
+  tipo: martirologio
+- dia: 18
+  nombre: Santa Elena
+  tipo: martirologio
+- dia: 19
+  nombre: San Juan Eudes
+  tipo: memoria-libre
+- dia: 20
+  nombre: San Bernardo
+  tipo: memoria-obligatoria
+- dia: 21
+  nombre: San Pío X
+  tipo: memoria-obligatoria
+- dia: 22
+  nombre: XXI Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 23
+  nombre: San Felipe Benicio
+  tipo: martirologio
+- dia: 24
+  nombre: San Bartolomé
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 25
+  nombre: San Luis de Francia
+  tipo: memoria-libre
+  detalle: Feriado
+- dia: 26
+  nombre: San Ceferino
+  tipo: martirologio
+- dia: 27
+  nombre: Santa Mónica
+  tipo: memoria-obligatoria
+- dia: 28
+  nombre: San Agustín
+  tipo: memoria-obligatoria
+- dia: 29
+  nombre: XXII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 30
+  nombre: Santa Rosa de Lima
+  tipo: memoria-libre
+  detalle: Patrona de América
+- dia: 31
+  nombre: San Ramón Nonato
+  tipo: martirologio
+draft: false

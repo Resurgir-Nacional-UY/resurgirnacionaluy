@@ -1,0 +1,103 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-06
+titulo: Junio 2027
+imagen: /media/calendario/2027-06.webp
+imagen_alt: 'Calendario de junio de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Sagrado Corazón de Jesús, de Pompeo Batoni.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: San Justino
+  tipo: memoria-obligatoria
+- dia: 2
+  nombre: Santos Marcelino y Pedro
+  tipo: memoria-libre
+- dia: 3
+  nombre: Santos Carlos Lwanga y compañeros
+  tipo: memoria-obligatoria
+- dia: 4
+  nombre: Sagrado Corazón de Jesús
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 5
+  nombre: Inmaculado Corazón de María
+  tipo: memoria-obligatoria
+- dia: 6
+  nombre: X Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 7
+  nombre: San Antonio María Gianelli
+  tipo: martirologio
+- dia: 8
+  nombre: San Medardo
+  tipo: martirologio
+- dia: 9
+  nombre: San Efrén
+  tipo: memoria-libre
+- dia: 10
+  nombre: San Landerico de París
+  tipo: martirologio
+- dia: 11
+  nombre: San Bernabé
+  tipo: memoria-obligatoria
+- dia: 12
+  nombre: San León III
+  tipo: martirologio
+- dia: 13
+  nombre: XI Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 14
+  nombre: San Eliseo, profeta
+  tipo: martirologio
+- dia: 15
+  nombre: San Vito
+  tipo: martirologio
+- dia: 16
+  nombre: Santa Lutgarda
+  tipo: martirologio
+- dia: 17
+  nombre: San Raniero de Pisa
+  tipo: martirologio
+- dia: 18
+  nombre: San Gregorio Barbarigo
+  tipo: martirologio
+- dia: 19
+  nombre: San Romualdo
+  tipo: memoria-libre
+- dia: 20
+  nombre: XII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 21
+  nombre: San Luis Gonzaga
+  tipo: memoria-obligatoria
+- dia: 22
+  nombre: San Paulino de Nola
+  tipo: memoria-libre
+- dia: 23
+  nombre: Santa Eteldreda
+  tipo: martirologio
+- dia: 24
+  nombre: Natividad de San Juan Bautista
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 25
+  nombre: San Máximo de Turín
+  tipo: martirologio
+- dia: 26
+  nombre: San Josemaría Escrivá
+  tipo: martirologio
+- dia: 27
+  nombre: XIII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 28
+  nombre: San Ireneo
+  tipo: memoria-obligatoria
+- dia: 29
+  nombre: Santos Pedro y Pablo
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 30
+  nombre: Santos Protomártires de Roma
+  tipo: memoria-libre
+draft: false

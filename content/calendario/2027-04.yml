@@ -1,0 +1,106 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-04
+titulo: Abril 2027
+imagen: /media/calendario/2027-04.webp
+imagen_alt: 'Calendario de abril de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La incredulidad de Santo Tomás, de Caravaggio.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: Jueves de Pascua
+  tipo: fiesta
+  detalle: Octava de Pascua
+- dia: 2
+  nombre: Viernes de Pascua
+  tipo: fiesta
+  detalle: Octava de Pascua
+- dia: 3
+  nombre: Sábado de Pascua
+  tipo: fiesta
+  detalle: Octava de Pascua
+- dia: 4
+  nombre: II Domingo de Pascua
+  tipo: domingo
+  detalle: De la Divina Misericordia
+- dia: 5
+  nombre: Anunciación del Señor
+  tipo: fiesta
+  detalle: Solemnidad · Trasladada
+- dia: 6
+  nombre: San Ireneo de Sirmio
+  tipo: martirologio
+- dia: 7
+  nombre: San Juan Bautista de La Salle
+  tipo: memoria-obligatoria
+- dia: 8
+  nombre: San Dionisio de Corinto
+  tipo: martirologio
+- dia: 9
+  nombre: San Liborio de Le Mans
+  tipo: martirologio
+- dia: 10
+  nombre: San Miguel de los Santos
+  tipo: martirologio
+- dia: 11
+  nombre: III Domingo de Pascua
+  tipo: domingo
+- dia: 12
+  nombre: San José Moscati
+  tipo: martirologio
+- dia: 13
+  nombre: San Martín I
+  tipo: memoria-libre
+- dia: 14
+  nombre: Santa Liduvina de Schiedam
+  tipo: martirologio
+- dia: 15
+  nombre: San Damián de Molokai
+  tipo: martirologio
+- dia: 16
+  nombre: Santa Bernardita Soubirous
+  tipo: martirologio
+- dia: 17
+  nombre: Santa Catalina Tekakwitha
+  tipo: martirologio
+- dia: 18
+  nombre: IV Domingo de Pascua
+  tipo: domingo
+  detalle: Del Buen Pastor
+- dia: 19
+  nombre: San León IX
+  tipo: martirologio
+- dia: 20
+  nombre: Santa Inés de Montepulciano
+  tipo: martirologio
+- dia: 21
+  nombre: San Anselmo
+  tipo: memoria-libre
+- dia: 22
+  nombre: Santos Sotero y Cayo
+  tipo: martirologio
+- dia: 23
+  nombre: San Jorge y San Adalberto
+  tipo: memoria-libre
+- dia: 24
+  nombre: San Fidel de Sigmaringa
+  tipo: memoria-libre
+- dia: 25
+  nombre: V Domingo de Pascua
+  tipo: domingo
+- dia: 26
+  nombre: San Rafael Arnáiz
+  tipo: martirologio
+- dia: 27
+  nombre: San Simeón de Jerusalén
+  tipo: martirologio
+- dia: 28
+  nombre: San Pedro Chanel y San Luis María de Montfort
+  tipo: memoria-libre
+- dia: 29
+  nombre: Santa Catalina de Siena
+  tipo: memoria-obligatoria
+- dia: 30
+  nombre: San Pío V
+  tipo: memoria-libre
+draft: false

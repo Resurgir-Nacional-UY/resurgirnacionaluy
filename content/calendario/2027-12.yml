@@ -1,0 +1,110 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-12
+titulo: Diciembre 2027
+imagen: /media/calendario/2027-12.webp
+imagen_alt: 'Calendario de diciembre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La adoración de los pastores, de Guido Reni.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: San Carlos de Foucauld
+  tipo: martirologio
+- dia: 2
+  nombre: Santa Bibiana
+  tipo: martirologio
+- dia: 3
+  nombre: San Francisco Javier
+  tipo: memoria-obligatoria
+- dia: 4
+  nombre: San Juan Damasceno
+  tipo: memoria-libre
+- dia: 5
+  nombre: II Domingo de Adviento
+  tipo: domingo
+- dia: 6
+  nombre: San Nicolás
+  tipo: memoria-libre
+- dia: 7
+  nombre: San Ambrosio
+  tipo: memoria-obligatoria
+- dia: 8
+  nombre: Inmaculada Concepción de la Virgen María
+  tipo: fiesta
+  detalle: Solemnidad
+- dia: 9
+  nombre: San Juan Diego
+  tipo: memoria-libre
+- dia: 10
+  nombre: Nuestra Señora de Loreto
+  tipo: memoria-libre
+- dia: 11
+  nombre: San Dámaso I
+  tipo: memoria-libre
+- dia: 12
+  nombre: III Domingo de Adviento
+  tipo: domingo
+  detalle: Gaudete
+- dia: 13
+  nombre: Santa Lucía
+  tipo: memoria-obligatoria
+- dia: 14
+  nombre: San Juan de la Cruz
+  tipo: memoria-obligatoria
+- dia: 15
+  nombre: Santa Virginia Centurione Bracelli
+  tipo: martirologio
+- dia: 16
+  nombre: Santa Adelaida
+  tipo: martirologio
+- dia: 17
+  nombre: San Lázaro
+  tipo: martirologio
+- dia: 18
+  nombre: San Gaciano de Tours
+  tipo: martirologio
+- dia: 19
+  nombre: IV Domingo de Adviento
+  tipo: domingo
+- dia: 20
+  nombre: Santo Domingo de Silos
+  tipo: martirologio
+- dia: 21
+  nombre: San Pedro Canisio
+  tipo: memoria-libre
+- dia: 22
+  nombre: Santa Francisca Javier Cabrini
+  tipo: martirologio
+- dia: 23
+  nombre: San Juan de Kety
+  tipo: memoria-libre
+- dia: 24
+  nombre: Nochebuena
+  tipo: feria
+  detalle: Misa de Medianoche
+- dia: 25
+  nombre: Natividad del Señor
+  tipo: fiesta
+  detalle: Feriado · Día de la Familia
+- dia: 26
+  nombre: Sagrada Familia
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 27
+  nombre: San Juan
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 28
+  nombre: Santos Inocentes
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 29
+  nombre: Santo Tomás Becket
+  tipo: memoria-libre
+- dia: 30
+  nombre: Día VI de la Octava de Navidad
+  tipo: feria
+- dia: 31
+  nombre: San Silvestre I
+  tipo: memoria-libre
+draft: false

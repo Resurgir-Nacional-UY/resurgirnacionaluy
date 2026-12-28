@@ -1,0 +1,106 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-07
+titulo: Julio 2027
+imagen: /media/calendario/2027-07.webp
+imagen_alt: 'Calendario de julio de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Cristo en casa de Marta y María, de Diego Velázquez.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: San Aarón
+  tipo: martirologio
+- dia: 2
+  nombre: San Bernardino Realino
+  tipo: martirologio
+- dia: 3
+  nombre: Santo Tomás
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 4
+  nombre: XIV Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 5
+  nombre: San Antonio María Zaccaria
+  tipo: memoria-libre
+- dia: 6
+  nombre: Santa María Goretti
+  tipo: memoria-libre
+- dia: 7
+  nombre: San Willibaldo
+  tipo: martirologio
+- dia: 8
+  nombre: Santos Áquila y Priscila
+  tipo: martirologio
+- dia: 9
+  nombre: Santos Agustín Zhao Rong y compañeros
+  tipo: memoria-libre
+- dia: 10
+  nombre: Santas Rufina y Segunda
+  tipo: martirologio
+- dia: 11
+  nombre: XV Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 12
+  nombre: San Juan Gualberto
+  tipo: martirologio
+- dia: 13
+  nombre: San Enrique
+  tipo: memoria-libre
+- dia: 14
+  nombre: San Camilo de Lelis
+  tipo: memoria-libre
+- dia: 15
+  nombre: San Buenaventura
+  tipo: memoria-obligatoria
+- dia: 16
+  nombre: Nuestra Señora del Carmen
+  tipo: memoria-libre
+- dia: 17
+  nombre: Santa Marcelina
+  tipo: martirologio
+- dia: 18
+  nombre: XVI Domingo del Tiempo Ordinario
+  tipo: domingo
+  detalle: Feriado
+- dia: 19
+  nombre: Santa Macrina
+  tipo: martirologio
+- dia: 20
+  nombre: San Apolinar
+  tipo: memoria-libre
+- dia: 21
+  nombre: San Lorenzo de Brindis
+  tipo: memoria-libre
+- dia: 22
+  nombre: Santa María Magdalena
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 23
+  nombre: Santa Brígida de Suecia
+  tipo: memoria-libre
+- dia: 24
+  nombre: San Charbel Makhlouf
+  tipo: memoria-libre
+- dia: 25
+  nombre: XVII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 26
+  nombre: Santos Joaquín y Ana
+  tipo: memoria-obligatoria
+- dia: 27
+  nombre: San Celestino I
+  tipo: martirologio
+- dia: 28
+  nombre: San Víctor I
+  tipo: martirologio
+- dia: 29
+  nombre: Santos Marta, María y Lázaro
+  tipo: memoria-obligatoria
+- dia: 30
+  nombre: San Pedro Crisólogo
+  tipo: memoria-libre
+- dia: 31
+  nombre: San Ignacio de Loyola
+  tipo: memoria-obligatoria
+draft: false

@@ -1,0 +1,107 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-10
+titulo: Octubre 2027
+imagen: /media/calendario/2027-10.webp
+imagen_alt: 'Calendario de octubre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo San Francisco de Asís en éxtasis, de Caravaggio.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: Santa Teresa del Niño Jesús
+  tipo: memoria-obligatoria
+  detalle: Patrona de las misiones
+- dia: 2
+  nombre: Santos Ángeles Custodios
+  tipo: memoria-obligatoria
+- dia: 3
+  nombre: XXVII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 4
+  nombre: San Francisco de Asís
+  tipo: memoria-obligatoria
+- dia: 5
+  nombre: Santa Faustina Kowalska
+  tipo: memoria-libre
+- dia: 6
+  nombre: San Bruno
+  tipo: memoria-libre
+- dia: 7
+  nombre: Nuestra Señora del Rosario
+  tipo: memoria-obligatoria
+- dia: 8
+  nombre: Santa Pelagia de Antioquía
+  tipo: martirologio
+- dia: 9
+  nombre: San Juan Enrique Newman
+  tipo: memoria-libre
+- dia: 10
+  nombre: XXVIII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 11
+  nombre: San Juan XXIII
+  tipo: memoria-libre
+- dia: 12
+  nombre: San Serafín de Montegranaro
+  tipo: martirologio
+- dia: 13
+  nombre: San Eduardo el Confesor
+  tipo: martirologio
+- dia: 14
+  nombre: San Calixto I
+  tipo: memoria-libre
+- dia: 15
+  nombre: Santa Teresa de Jesús
+  tipo: memoria-obligatoria
+- dia: 16
+  nombre: Santa Eduwiges
+  tipo: memoria-libre
+- dia: 17
+  nombre: XXIX Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 18
+  nombre: San Lucas
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 19
+  nombre: San Pablo de la Cruz
+  tipo: memoria-libre
+- dia: 20
+  nombre: Santa María Bertila Boscardin
+  tipo: martirologio
+- dia: 21
+  nombre: Santa Laura Montoya
+  tipo: martirologio
+- dia: 22
+  nombre: San Juan Pablo II
+  tipo: memoria-libre
+- dia: 23
+  nombre: San Juan de Capistrano
+  tipo: memoria-libre
+- dia: 24
+  nombre: XXX Domingo del Tiempo Ordinario
+  tipo: domingo
+  detalle: 'Domund: Jornada Mundial de las Misiones'
+- dia: 25
+  nombre: Santos Crisanto y Daría
+  tipo: martirologio
+- dia: 26
+  nombre: San Evaristo
+  tipo: martirologio
+- dia: 27
+  nombre: San Frumencio de Etiopía
+  tipo: martirologio
+- dia: 28
+  nombre: Santos Simón y Judas
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 29
+  nombre: San Narciso de Jerusalén
+  tipo: martirologio
+- dia: 30
+  nombre: San Marcelo de León
+  tipo: martirologio
+- dia: 31
+  nombre: XXXI Domingo del Tiempo Ordinario
+  tipo: domingo
+draft: false

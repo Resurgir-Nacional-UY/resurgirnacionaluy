@@ -1,0 +1,104 @@
+# Calendario litúrgico del mes (forma ordinaria). Un archivo por mes (nombre = AAAA-MM.yml).
+# Se edita desde el CMS (Fe · Calendario del mes). `python scripts/render_calendario.py`
+# los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
+mes: 2027-09
+titulo: Septiembre 2027
+imagen: /media/calendario/2027-09.webp
+imagen_alt: 'Calendario de septiembre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La vocación de San Mateo, de Caravaggio.'
+nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
+dias:
+- dia: 1
+  nombre: San Gil
+  tipo: martirologio
+- dia: 2
+  nombre: San Antolín
+  tipo: martirologio
+- dia: 3
+  nombre: San Gregorio Magno
+  tipo: memoria-obligatoria
+- dia: 4
+  nombre: Santa Rosalía
+  tipo: martirologio
+- dia: 5
+  nombre: XXIII Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 6
+  nombre: San Zacarías, profeta
+  tipo: martirologio
+- dia: 7
+  nombre: Santa Regina
+  tipo: martirologio
+- dia: 8
+  nombre: Natividad de la Virgen María
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 9
+  nombre: San Pedro Claver
+  tipo: memoria-libre
+- dia: 10
+  nombre: San Nicolás de Tolentino
+  tipo: martirologio
+- dia: 11
+  nombre: Santos Proto y Jacinto
+  tipo: martirologio
+- dia: 12
+  nombre: XXIV Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 13
+  nombre: San Juan Crisóstomo
+  tipo: memoria-obligatoria
+- dia: 14
+  nombre: Exaltación de la Santa Cruz
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 15
+  nombre: Nuestra Señora de los Dolores
+  tipo: memoria-obligatoria
+- dia: 16
+  nombre: Santos Cornelio y Cipriano
+  tipo: memoria-obligatoria
+- dia: 17
+  nombre: San Roberto Belarmino
+  tipo: memoria-libre
+- dia: 18
+  nombre: San José de Cupertino
+  tipo: martirologio
+- dia: 19
+  nombre: XXV Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 20
+  nombre: Santos Andrés Kim y compañeros
+  tipo: memoria-obligatoria
+- dia: 21
+  nombre: San Mateo
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 22
+  nombre: San Mauricio
+  tipo: martirologio
+- dia: 23
+  nombre: San Pío de Pietrelcina
+  tipo: memoria-obligatoria
+- dia: 24
+  nombre: Nuestra Señora de la Merced
+  tipo: martirologio
+- dia: 25
+  nombre: San Cleofás
+  tipo: martirologio
+- dia: 26
+  nombre: XXVI Domingo del Tiempo Ordinario
+  tipo: domingo
+- dia: 27
+  nombre: San Vicente de Paúl
+  tipo: memoria-obligatoria
+- dia: 28
+  nombre: San Wenceslao
+  tipo: memoria-libre
+- dia: 29
+  nombre: Santos Miguel, Gabriel y Rafael
+  tipo: fiesta
+  detalle: Fiesta
+- dia: 30
+  nombre: San Jerónimo
+  tipo: memoria-obligatoria
+draft: false

@@ -3,8 +3,8 @@
 # los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
 mes: 2027-02
 titulo: Febrero 2027
-imagen: https://rn-archivos.avvedit.workers.dev/media/calendario/2027-02.webp
-imagen_alt: 'Calendario de febrero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo un detalle de La Presentación en el templo, de Andrea Mantegna.'
+imagen: /media/calendario/2027-02.webp
+imagen_alt: 'Calendario de febrero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La Presentación en el templo, de Andrea Mantegna.'
 nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
 dias:
 - dia: 1

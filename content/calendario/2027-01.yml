@@ -3,8 +3,8 @@
 # los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
 mes: 2027-01
 titulo: Enero 2027
-imagen: https://rn-archivos.avvedit.workers.dev/media/calendario/2027-01.webp
-imagen_alt: 'Calendario de enero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo un detalle de la Adoración de los Magos, de Gentile da Fabriano.'
+imagen: /media/calendario/2027-01.webp
+imagen_alt: 'Calendario de enero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La adoración de los Reyes Magos, de Diego Velázquez.'
 nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
 dias:
 - dia: 1
@@ -15,9 +15,8 @@ dias:
   nombre: San Basilio y San Gregorio Nacianceno
   tipo: memoria-obligatoria
 - dia: 3
-  nombre: Epifanía del Señor
-  tipo: fiesta
-  detalle: Solemnidad
+  nombre: II Domingo de Navidad
+  tipo: domingo
 - dia: 4
   nombre: Santa Ángela de Foligno
   tipo: martirologio
@@ -25,8 +24,9 @@ dias:
   nombre: San Juan Nepomuceno Neumann
   tipo: martirologio
 - dia: 6
-  nombre: San Andrés Bessette
-  tipo: martirologio
+  nombre: Epifanía del Señor
+  tipo: fiesta
+  detalle: Solemnidad
 - dia: 7
   nombre: San Raimundo de Peñafort
   tipo: memoria-libre
