@@ -157,6 +157,32 @@ def enviar(token, chat, texto, boton=None):
         return False, e.__class__.__name__
 
 
+def enviar_foto(token, chat, jpg, pie):
+    """Sube una imagen JPEG (bytes) con su pie de foto en HTML. Devuelve (ok, error)."""
+    limite = "----avisos-rn-%d" % int(time.time() * 1000)
+    partes = []
+    for nombre, valor in (("chat_id", chat), ("caption", pie), ("parse_mode", "HTML")):
+        partes.append(('--%s\r\nContent-Disposition: form-data; name="%s"\r\n\r\n%s\r\n'
+                       % (limite, nombre, valor)).encode("utf-8"))
+    partes.append(('--%s\r\nContent-Disposition: form-data; name="photo"; filename="calendario.jpg"\r\n'
+                   'Content-Type: image/jpeg\r\n\r\n' % limite).encode("utf-8"))
+    partes.append(jpg)
+    partes.append(("\r\n--%s--\r\n" % limite).encode("utf-8"))
+    req = urllib.request.Request("https://api.telegram.org/bot%s/sendPhoto" % token, b"".join(partes),
+                                 {"Content-Type": "multipart/form-data; boundary=" + limite})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode()).get("ok", False), ""
+    except urllib.error.HTTPError as e:
+        try:
+            detalle = json.loads(e.read().decode()).get("description", "")
+        except Exception:
+            detalle = ""
+        return False, "HTTP %s %s" % (e.code, detalle)
+    except Exception as e:  # red caída, etc.
+        return False, e.__class__.__name__
+
+
 def texto_para_whatsapp(texto_html):
     """Pasa el aviso de Telegram (HTML) a texto de WhatsApp: <b>x</b> -> *x*."""
     t = re.sub(r"</?b>", "*", texto_html)

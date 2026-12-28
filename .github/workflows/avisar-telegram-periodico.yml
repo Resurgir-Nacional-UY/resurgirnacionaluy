@@ -5,7 +5,8 @@ name: Avisar en Telegram · lectura del día, videos y directos
 # (scripts/avisar_periodico.py):
 #   · 🔴 cuando arranca un directo (incluido el interruptor manual del CMS),
 #   · 🎬 cuando el canal sube un video horizontal (no Shorts ni grabaciones de directos),
-#   · 🙏 la lectura de la Santa Misa del día, desde las 07:00 de Uruguay.
+#   · 🙏 la lectura de la Santa Misa del día, desde las 07:00 de Uruguay,
+#   · 🗓 el calendario del mes que empieza, el último día del mes anterior desde las 09:00.
 # Lo ya avisado queda en telegram-estado.json. Usa los mismos secretos que
 # «Avisar en Telegram de lo publicado» más YOUTUBE_API_KEY (environment «publicar»).
 on:
@@ -48,7 +49,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install --quiet pyyaml
+      - run: pip install --quiet pyyaml pillow
 
       - name: Avisar
         env:

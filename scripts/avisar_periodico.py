@@ -19,6 +19,10 @@ cada ~20 minutos) y decide qué hay que anunciar:
   4. PROGRAMADO      «📅 Directo programado en YouTube»: una vez por cada directo que el canal
      deja programado, con día y hora de Uruguay.
 
+  5. CALENDARIO        la imagen del calendario del mes que empieza, el ÚLTIMO DÍA del mes anterior
+     desde las HORA_CALENDARIO (la web lo muestra ese mismo día). Si se subió tarde, se publica
+     igual en los primeros DIAS_DE_RESCATE días del mes.
+
 Lo ya anunciado se recuerda en telegram-estado.json (lo guarda el workflow en el repo).
 
     python scripts/avisar_periodico.py            # envía de verdad
@@ -53,6 +57,9 @@ LECTURAS = os.path.join(ROOT, "content", "lecturas")
 CHANNEL_ID = "UCHZVDhnLmw73slFZadO7oFw"  # @ResurgirNacional (el mismo de check_youtube_live.py)
 UY = datetime.timezone(datetime.timedelta(hours=-3))   # Uruguay: UTC-3 fijo, sin horario de verano
 HORA_LECTURA = 7          # hora de Uruguay a partir de la cual sale la lectura del día
+HORA_CALENDARIO = 9       # hora de Uruguay a partir de la cual sale el calendario del mes
+DIAS_DE_RESCATE = 3       # si el calendario se sube tarde, aún se publica hasta este día del mes
+CALENDARIOS = os.path.join(ROOT, "content", "calendario")
 VENTANA_VIDEO_H = 48      # un video más viejo que esto no se anuncia (evita avalanchas)
 MAX_VIDEOS = 3            # tope de videos anunciados por corrida
 MANUAL_MAX_H = 12         # tope con el que check_youtube_live.py mantiene el aviso manual
@@ -356,6 +363,76 @@ def programado(estado, token, canal, dry):
         guardar_estado(estado, dry)
 
 
+# ---------------------------------------------------------------- calendario del mes
+def mes_del_calendario(hoy):
+    """(año, mes) del calendario que toca publicar en la fecha `hoy`, o None: el del mes siguiente
+    el último día del mes; el del mes en curso en sus primeros días (por si se subió tarde)."""
+    manana = hoy + datetime.timedelta(days=1)
+    if manana.day == 1:
+        return manana.year, manana.month
+    if hoy.day <= DIAS_DE_RESCATE:
+        return hoy.year, hoy.month
+    return None
+
+
+def foto_jpg(ruta):
+    """La imagen del calendario (suele ser WebP) como JPEG, que es lo que Telegram muestra como foto."""
+    from PIL import Image
+    salida = io.BytesIO()
+    with Image.open(ruta) as im:
+        im.convert("RGB").save(salida, "JPEG", quality=92)
+    return salida.getvalue()
+
+
+def calendario_del_mes(estado, ahora, token, canal, dry):
+    toca = mes_del_calendario(ahora.date())
+    if not toca or ahora.hour < HORA_CALENDARIO:
+        return
+    clave = "%04d-%02d" % toca
+    if estado.get("calendario", "") >= clave:
+        return
+    ruta = next((r for r in (os.path.join(CALENDARIOS, clave + x) for x in (".yml", ".yaml"))
+                 if os.path.exists(r)), None)
+    if not ruta:
+        print("Calendario: no hay content/calendario/%s.yml todavía." % clave)
+        return
+    with io.open(ruta, encoding="utf-8") as f:
+        datos = yaml.safe_load(f) or {}
+    if datos.get("draft"):
+        print("Calendario: %s está en borrador; no se publica." % clave)
+        return
+    imagen = str(datos.get("imagen") or "").strip().lstrip("/")
+    archivo = os.path.join(ROOT, imagen)
+    if not imagen or not os.path.isfile(archivo):
+        print("Calendario: %s no tiene una imagen válida." % clave)
+        return
+    if not dry and not tg.esta_online(tg.SITE + urllib.parse.quote(imagen)):
+        print("Calendario: la imagen todavía no está online; se reintenta en la próxima corrida.")
+        return
+    url = tg.SITE + "catolicismo-en-uruguay.html#calendario"
+    texto = "\n".join(["🗓 <b>Calendario de %s de %d</b>" % (MESES[toca[1] - 1], toca[0]), "",
+                       "El santo o la fiesta de cada día.", "", url])
+    print("Calendario: %s -> %s" % (clave, imagen))
+    if PAUSADO and not dry:
+        print("    (bot en pausa: no se envía; se da por visto)")
+        ok = True
+    elif dry:
+        print("    [simulación] se enviaría la foto %s (%d KB) con el texto:\n%s"
+              % (imagen, len(foto_jpg(archivo)) // 1024, "\n".join("      | " + l for l in texto.splitlines())))
+        ok = True
+    else:
+        ok, err = tg.enviar_foto(token, canal, foto_jpg(archivo), texto)
+        print("    enviado" if ok else "    ERROR al enviar: %s" % err)
+        if ok:
+            try:
+                tg.compartir_whatsapp(token, texto)
+            except Exception as e:   # la copia privada nunca debe romper el aviso del canal
+                print("    (copia para WhatsApp no enviada: %s)" % e.__class__.__name__)
+    if ok:
+        estado["calendario"] = clave
+        guardar_estado(estado, dry)
+
+
 # ---------------------------------------------------------------- 5. lo que los administradores mandan al bot
 def reenvios(estado, token, canal, dry):
     """Publica en el canal lo que un administrador le manda al bot por privado (ver reenviar_al_canal.py)."""
@@ -394,6 +471,7 @@ def main(argv=None):
                  lambda: programado(estado, token, canal, a.dry_run),
                  lambda: videos_nuevos(estado, api_key, token, canal, a.dry_run),
                  lambda: lectura_del_dia(estado, ahora, token, canal, a.dry_run),
+                 lambda: calendario_del_mes(estado, ahora, token, canal, a.dry_run),
                  lambda: reenvios(estado, token, canal, a.dry_run)):
         try:
             paso()

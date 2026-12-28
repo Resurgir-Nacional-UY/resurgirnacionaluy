@@ -842,7 +842,9 @@
           return r.ok ? r.json() : null;
         }).then(function (data) {
           meses = (data && data.meses) || {};
-          claves = Object.keys(meses).sort();
+          // Cada mes se publica el último día del anterior: hasta entonces no aparece
+          var manana = new Date(Date.parse(hoy + 'T12:00:00Z') + 864e5).toISOString().slice(0, 7);
+          claves = Object.keys(meses).filter(function (k) { return k <= manana; }).sort();
           if (meses[claveHoy]) pintarCalendario(claveHoy); else document.getElementById('calendario-vacio').hidden = false;
         }).catch(function () { document.getElementById('calendario-vacio').hidden = false; });
 

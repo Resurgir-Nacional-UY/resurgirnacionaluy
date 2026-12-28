@@ -186,6 +186,11 @@ lectura del día, videos y directos*; corre tras cada comprobación de YouTube, 
   8 y 25 de diciembre, según la Conferencia Episcopal Uruguaya), desde las 07:00 de Uruguay, si
   existe `content/lecturas/AAAA-MM-DD.yml` sin `draft`. Las fechas están en `DIAS_DE_PRECEPTO`
   de `scripts/avisar_periodico.py`.
+- 🗓 **Calendario del mes**: el último día de cada mes, desde las 09:00 de Uruguay, se publica
+  en el canal la imagen del calendario del mes siguiente, y la pestaña Calendario de la web lo
+  muestra desde ese mismo día (antes no aparece). Basta con dejar cargado cada mes en *Fe ·
+  Calendario del mes* (`content/calendario/AAAA-MM.yml`, sin `draft`), aunque sea con meses de
+  adelanto. Si se sube tarde, aún sale hasta el día 3.
 Lo ya avisado se guarda en `telegram-estado.json`. Prueba sin enviar: *Run workflow* con
 «simulacion» marcada.
 
