@@ -4,7 +4,7 @@
 // las miniaturas, que pueden regenerarse con el mismo nombre.
 const TIPOS = {
   pdf: "application/pdf", jpg: "image/jpeg", jpeg: "image/jpeg", png: "image/png",
-  webp: "image/webp", avif: "image/avif", mp4: "video/mp4", json: "application/json",
+  webp: "image/webp", avif: "image/avif", gif: "image/gif", mp4: "video/mp4", json: "application/json",
 };
 
 // /_uso: cuánto ocupa el bucket (lo muestra el editor, admin/espacio.js). Solo totales,
@@ -15,7 +15,7 @@ const USO = "_uso.json", USO_MS = 5 * 60 * 1000;
 async function uso(env) {
   const previo = await env.ARCHIVOS.get(USO);
   if (previo && Date.now() - previo.uploaded.getTime() < USO_MS) return previo.text();
-  const d = { total: 0, archivos: 0, pdf: 0, pdfs: 0, miniaturas: 0, calculado: new Date().toISOString() };
+  const d = { total: 0, archivos: 0, pdf: 0, pdfs: 0, miniaturas: 0, imagenes: 0, calculado: new Date().toISOString() };
   let cursor;
   do {
     const r = await env.ARCHIVOS.list({ cursor });
@@ -24,6 +24,7 @@ async function uso(env) {
       d.total += o.size; d.archivos++;
       if (o.key.startsWith("biblioteca/")) { d.pdf += o.size; d.pdfs++; }
       else if (o.key.startsWith("og/")) d.miniaturas += o.size;
+      else if (o.key.startsWith("media/")) d.imagenes += o.size;
     }
     cursor = r.truncated ? r.cursor : undefined;
   } while (cursor);

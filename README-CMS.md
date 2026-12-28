@@ -130,11 +130,11 @@ publicar mientras siga el `[REVISAR]`. A mano: `python scripts/libro_desde_pdf.p
 
 ### Espacio disponible y PDF por enlace
 
-- Abajo a la izquierda del editor hay un indicador **«Quedan · PDF: X GB · Web: X MB»** (verde,
+- Abajo a la izquierda del editor hay un indicador **«Quedan · Archivos: X GB · Web: X MB»** (verde,
   ámbar desde el 80 % y rojo desde el 92 %). Al pulsarlo muestra por separado Cloudflare R2 (PDF de
-  la Biblioteca y miniaturas de las lecturas; 10 GB gratis, compartidos con los demás espacios de esa
-  cuenta de Cloudflare) y GitHub Pages (páginas e imágenes; 1 GB). Los PDF subidos desde el editor
-  pasan solos a Cloudflare. Un archivo no puede pasar de 60 MB. Se guarda 15 minutos (botón
+  la Biblioteca, imágenes subidas y miniaturas de las lecturas; 10 GB gratis, compartidos con los demás espacios de esa
+  cuenta de Cloudflare) y GitHub Pages (las páginas; 1 GB). Los PDF y las imágenes de artículos,
+  calendarios, lecturas, tienda e iniciativas pasan solos a Cloudflare. Un archivo no puede pasar de 60 MB. Se guarda 15 minutos (botón
   «Actualizar»). Código: `admin/espacio.js`; el total de Cloudflare lo da `/_uso` en
   `workers/rn-archivos`.
 - En un libro, debajo de «Archivo PDF» hay un campo **«…o pega aquí el enlace al PDF»**: se

@@ -39,6 +39,15 @@ jobs:
 
       - run: pip install --quiet pyyaml
 
+      # Si Cloudflare falla no cambia nada: se publica con los archivos del repo y se
+      # reintenta en la próxima corrida.
+      - name: Pasar las imágenes a R2
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/archivos_r2.py imagenes financiamiento
+
       # Una sola pagina: si el render falla no hay nada que publicar, asi
       # que el job corta aca (en rojo, y GitHub avisa por correo).
       - name: Render

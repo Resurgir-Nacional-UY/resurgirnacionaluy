@@ -35,6 +35,7 @@ import sys
 
 import yaml
 
+import archivos_r2
 import og_image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -313,6 +314,16 @@ def _sha_archivo(path):
     return _SHA[path]
 
 
+_SHA_R2 = None
+
+
+def _sha_r2():
+    global _SHA_R2
+    if _SHA_R2 is None:
+        _SHA_R2 = archivos_r2.sha_anotado("lecturas")
+    return _SHA_R2
+
+
 def _og_publicadas():
     try:
         with open(OG_PUBLICADAS, encoding="utf-8") as f:
@@ -328,13 +339,19 @@ def write_og(fecha, dia, publicadas):
     tmp = out + ".tmp"
     ev = [l.get("cita") for l in dia["lecturas"] if l.get("tipo") == "Evangelio" and l.get("cita")]
     byline = fecha_larga(fecha).capitalize() + ("\nEvangelio: " + ev[0] if ev else "")
-    pintura = os.path.join(ROOT, dia["imagen"].lstrip("/")) if dia.get("imagen") else None
-    if pintura and not os.path.exists(pintura):
+    # La pintura puede estar en el repo o ya en R2; de estas se usa la huella anotada y solo
+    # se descargan si de verdad hay que rehacer la miniatura.
+    pintura = dia.get("imagen") or None
+    sha = _sha_r2().get(pintura) if pintura else None
+    if pintura and not sha:
+        pintura = archivos_r2.local(pintura)
+        sha = _sha_archivo(pintura) if pintura else None
+    if dia.get("imagen") and not pintura:
         print("  AVISO: %s: no existe la imagen %s; se usa el fondo de Fe" % (fecha, dia["imagen"]))
         pintura = None
     huella = hashlib.sha256(json.dumps([
         OG_VERSION, titulo_miniatura(dia), byline, float(dia.get("imagen_foco") or 0.3),
-        _sha_archivo(pintura) if pintura else None, _sha_archivo(OG_FONDO),
+        sha, _sha_archivo(OG_FONDO),
         _sha_archivo(os.path.join(ROOT, "scripts", "og_image.py")),
     ], ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
     if publicadas.get(fecha) == huella:
@@ -342,6 +359,8 @@ def write_og(fecha, dia, publicadas):
     hpath = out[:-4] + ".huella"
     if os.path.exists(out) and os.path.exists(hpath) and open(hpath).read().strip() == huella:
         return False  # ya generada, pendiente de subir
+    if archivos_r2.es_de_r2(pintura):
+        pintura = archivos_r2.local(pintura)
     og_image.make_og_image("Fe · Lecturas de la Santa Misa", titulo_miniatura(dia), byline, tmp,
                            background=OG_FONDO, fmt="JPEG", painting=pintura,
                            focus_y=float(dia.get("imagen_foco") or 0.3))

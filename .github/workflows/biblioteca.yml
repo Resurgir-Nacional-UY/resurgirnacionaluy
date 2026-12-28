@@ -43,6 +43,7 @@ jobs:
       # Los PDFs subidos desde el editor se pasan a Cloudflare R2 (los sirve el worker
       # rn-archivos), la ficha queda apuntando allí y el PDF sale del repo.
       - name: Pasar los PDFs a R2
+        continue-on-error: true  # si Cloudflare falla se publica con el PDF local y se reintenta después
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}

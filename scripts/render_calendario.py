@@ -44,7 +44,9 @@ def main():
         imagen = (d.get("imagen") or "").strip()
         if not imagen:
             fail("%s: falta la imagen del calendario" % path)
-        if not os.path.exists(os.path.join(ROOT, imagen.lstrip("/"))):
+        # Las ya pasadas a Cloudflare R2 (scripts/archivos_r2.py) son un enlace https.
+        if not imagen.startswith("https://rn-archivos.avvedit.workers.dev/") \
+                and not os.path.exists(os.path.join(ROOT, imagen.lstrip("/"))):
             fail("%s: no existe la imagen %s" % (path, imagen))
         dias, vistos = [], set()
         for x in d.get("dias") or []:

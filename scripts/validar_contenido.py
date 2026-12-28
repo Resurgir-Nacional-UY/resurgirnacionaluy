@@ -26,6 +26,7 @@ script desde `main` sobre la copia del Pull Request sin fiarse de su código.
 import argparse
 import datetime
 import glob
+import json
 import os
 import re
 import subprocess
@@ -185,6 +186,22 @@ def ruta_local(raiz, ref):
     return os.path.join(raiz, ref.lstrip("/").replace("/", os.sep))
 
 
+ARCHIVOS_R2 = "https://rn-archivos.avvedit.workers.dev/"
+
+
+def ya_en_r2(raiz, destino):
+    """¿La imagen de media/formacion/ ya se pasó a Cloudflare R2? (scripts/archivos_r2.py, que
+    corrige el enlace al publicar.)"""
+    base = os.path.join(raiz, "media", "formacion") + os.sep
+    if not destino.startswith(base):
+        return False
+    try:
+        with open(os.path.join(raiz, "datos", "imagenes-formacion-r2.json"), encoding="utf-8") as f:
+            return destino[len(base):].replace(os.sep, "/") in json.load(f)
+    except (OSError, ValueError):
+        return False
+
+
 def validar_articulo(inf, raiz, path, temas, ocupados):
     rel = os.path.relpath(path, raiz).replace(os.sep, "/")
     nombre = os.path.basename(path)
@@ -249,13 +266,15 @@ def validar_articulo(inf, raiz, path, temas, ocupados):
             vistos.add(ref)
             destino = ruta_local(raiz, ref)
             if destino is None:
-                if es_img and re.match(r"^https?:", ref, re.I):
+                if es_img and re.match(r"^https?:", ref, re.I) and not ref.startswith(ARCHIVOS_R2):
                     inf.aviso(rel, "Imagen externa %s: la política de seguridad del sitio no la muestra; "
                                    "súbela desde el editor." % ref)
                 continue
             if not es_img and not re.search(r"(^|/)media/", ref):
                 continue  # enlaces internos a otras páginas: no se comprueban
             if not os.path.isfile(destino):
+                if ya_en_r2(raiz, destino):
+                    continue
                 inf.error(rel, "%s no existe en el repositorio (la subida pudo cortarse): %s" %
                           ("La imagen" if es_img else "El archivo", ref))
             elif os.path.getsize(destino) == 0:

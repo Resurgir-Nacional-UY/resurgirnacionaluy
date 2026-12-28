@@ -34,6 +34,15 @@ jobs:
 
       - run: pip install --quiet pyyaml Pillow
 
+      # Si Cloudflare falla no cambia nada: se publica con los archivos del repo y se
+      # reintenta en la próxima corrida.
+      - name: Pasar las imágenes a R2
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/archivos_r2.py imagenes tienda
+
       # continue-on-error: un problema puntual de un solo producto no debe
       # frenar la publicacion del resto (mismo criterio que Formacion y
       # Biblioteca). El job igual termina en rojo mas abajo si el render

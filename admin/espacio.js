@@ -1,7 +1,7 @@
 /* Indicador de espacio del editor, con los dos lugares donde se guardan los archivos:
-   · Cloudflare R2 (10 GB gratis): los PDF de la Biblioteca y las miniaturas de las
-     lecturas. El total lo da el worker rn-archivos en /_uso.
-   · GitHub Pages (sitio de hasta 1 GB): las páginas y las imágenes subidas. Sale de la
+   · Cloudflare R2 (10 GB gratis): los PDF de la Biblioteca, las imágenes subidas y
+     las miniaturas de las lecturas. El total lo da el worker rn-archivos en /_uso.
+   · GitHub Pages (sitio de hasta 1 GB): las páginas. Sale de la
      API pública de GitHub.
    Se guardan 15 minutos para no gastar el límite de consultas. */
 (function () {
@@ -12,7 +12,7 @@
   var AVISO = 0.80, CRITICO = 0.92;          // desde qué proporción se pone ámbar / rojo
   var CACHE_MIN = 15;
   var REPO = "Resurgir-Nacional-UY/resurgirnacionaluy", RAMA = "main";
-  var CLAVE = "rn-espacio-v2";
+  var CLAVE = "rn-espacio-v3";
 
   function mb(b) { return b >= 1073741824 ? (b / 1073741824).toFixed(2).replace(".", ",") + " GB" : Math.round(b / 1048576) + " MB"; }
 
@@ -54,13 +54,11 @@
       var r = dos[0], r2 = dos[1];
       if (!r && !r2) throw new Error("sin datos");
       if (!r) return { t: Date.now(), web: false, r2: r2 };
-      var sitio = 0, img = 0;
+      var sitio = 0;
       (r[1].tree || []).forEach(function (f) {
-        if (f.type !== "blob") return;
-        sitio += f.size || 0;
-        if (/^media\//.test(f.path)) img += f.size || 0;
+        if (f.type === "blob") sitio += f.size || 0;
       });
-      var d = { t: Date.now(), web: true, sitio: sitio, img: img, repo: (r[0].size || 0) * 1024, r2: r2 };
+      var d = { t: Date.now(), web: true, sitio: sitio, repo: (r[0].size || 0) * 1024, r2: r2 };
       if (r2) try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) { /* ignorar */ }
       return d;
     });
@@ -130,22 +128,22 @@
   function pintar(d) {
     var pWeb = d.web ? d.sitio / LIMITE : 0, pR2 = d.r2 ? d.r2.total / LIMITE_R2 : 0;
     punto.style.background = d.web && d.r2 ? color(Math.max(pWeb, pR2)) : "#d29922";
-    resumen.textContent = "Quedan · PDF: " + (d.r2 ? gb(Math.max(LIMITE_R2 - d.r2.total, 0)) : "sin datos") +
+    resumen.textContent = "Quedan · Archivos: " + (d.r2 ? gb(Math.max(LIMITE_R2 - d.r2.total, 0)) : "sin datos") +
       " · Web: " + (d.web ? gb(Math.max(LIMITE - d.sitio, 0)) : "sin datos");
     detalle.textContent = "";
     detalle.appendChild(d.r2
-      ? bloque("PDF y miniaturas (Cloudflare)", d.r2.total, LIMITE_R2, "10 GB", [
+      ? bloque("PDF e imágenes (Cloudflare)", d.r2.total, LIMITE_R2, "10 GB", [
         ["· PDF de la Biblioteca (" + d.r2.pdfs + ")", mb(d.r2.pdf)],
+        ["· Imágenes subidas", mb(d.r2.imagenes || 0)],
         ["· Miniaturas de lecturas", mb(d.r2.miniaturas)]])
-      : aviso("Cloudflare no respondió: no se sabe cuánto queda para los PDF."));
+      : aviso("Cloudflare no respondió: no se sabe cuánto queda para los archivos."));
     detalle.appendChild(d.web
-      ? bloque("Páginas e imágenes (GitHub)", d.sitio, LIMITE, "1 GB", [
-        ["· Imágenes subidas", mb(d.img)],
+      ? bloque("Páginas de la web (GitHub)", d.sitio, LIMITE, "1 GB", [
         ["Repositorio con historial", mb(d.repo)]])
       : aviso("GitHub no respondió: no se sabe cuánto queda para la web."));
     detalle.appendChild(aviso(Math.max(pWeb, pR2) >= AVISO
       ? "Queda poco espacio. Para libros grandes pega el enlace al PDF en vez de subirlo."
-      : "Los PDF que subas pasan solos a Cloudflare en unos minutos. Un archivo no puede pasar de 60 MB."));
+      : "Los PDF y las imágenes que subas pasan solos a Cloudflare en unos minutos. Un archivo no puede pasar de 60 MB."));
     var otra = document.createElement("button");
     otra.type = "button";
     otra.textContent = "Actualizar";

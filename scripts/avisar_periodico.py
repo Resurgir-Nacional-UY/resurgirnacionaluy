@@ -48,6 +48,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import avisar_telegram as tg  # noqa: E402  (enviar, mensaje, esta_online, SITE)
+import archivos_r2  # noqa: E402  (imágenes que ya están en Cloudflare)
 import calendario_liturgico  # noqa: E402  (tiempo litúrgico y ciclo del día)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -401,12 +402,13 @@ def calendario_del_mes(estado, ahora, token, canal, dry):
     if datos.get("draft"):
         print("Calendario: %s está en borrador; no se publica." % clave)
         return
-    imagen = str(datos.get("imagen") or "").strip().lstrip("/")
-    archivo = os.path.join(ROOT, imagen)
-    if not imagen or not os.path.isfile(archivo):
+    imagen = str(datos.get("imagen") or "").strip()
+    en_r2 = archivos_r2.es_de_r2(imagen)
+    archivo = archivos_r2.local(imagen)
+    if not archivo:
         print("Calendario: %s no tiene una imagen válida." % clave)
         return
-    if not dry and not tg.esta_online(tg.SITE + urllib.parse.quote(imagen)):
+    if not dry and not en_r2 and not tg.esta_online(tg.SITE + urllib.parse.quote(imagen.lstrip("/"))):
         print("Calendario: la imagen todavía no está online; se reintenta en la próxima corrida.")
         return
     url = tg.SITE + "catolicismo-en-uruguay.html#calendario"

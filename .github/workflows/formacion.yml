@@ -35,6 +35,15 @@ jobs:
 
       - run: pip install --quiet markdown pyyaml Pillow
 
+      # Si Cloudflare falla no cambia nada: se publica con los archivos del repo y se
+      # reintenta en la próxima corrida.
+      - name: Pasar las imágenes a R2
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/archivos_r2.py imagenes formacion
+
       # continue-on-error: un problema puntual (p. ej. un archivo con
       # extension no reconocida en content/formacion/) corta este script con
       # ERROR, pero el resto de Formacion ya se termino de renderizar bien --

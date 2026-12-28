@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://rn-archivos.avvedit.workers.dev; connect-src 'self'; frame-src 'none'" />
 <script>
-  /* PDFs de la Biblioteca y miniaturas de lecturas que pasaron a Cloudflare R2:
+  /* PDFs, imágenes y miniaturas que pasaron a Cloudflare R2:
      los enlaces viejos (/media/biblioteca/..., /og/lecturas/...) se reenvían allí. */
   (function () {
-    var p = location.pathname, m = p.match(/^\/(?:media\/(biblioteca\/.+)|(og\/lecturas\/.+))$/);
+    var p = location.pathname, m = p.match(/^\/(?:media\/(biblioteca\/.+)|(og\/lecturas\/.+|media\/(?:formacion|calendario|lecturas|tienda|pages)\/.+))$/);
     if (m) location.replace('https://rn-archivos.avvedit.workers.dev/' + (m[1] || m[2]));
   })();
 </script>
