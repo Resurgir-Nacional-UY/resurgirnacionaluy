@@ -2,7 +2,7 @@
 # Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
 # los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
 fecha: '2027-01-03'
-celebracion: Solemnidad de la Epifanía del Señor
+celebracion: II Domingo de Navidad
 santo: ''
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
 imagen: ''
@@ -11,50 +11,47 @@ titulo_miniatura: ''
 draft: false
 lecturas:
 - tipo: Primera lectura
-  cita: Isaías 60, 1-6
-  presentacion: Lectura del libro de Isaías.
+  cita: Eclesiástico 24, 1-2. 8-12
+  presentacion: Lectura del libro del Eclesiástico.
   texto: |-
-    ¡Levántate, resplandece, porque llega tu luz y la gloria del Señor brilla sobre ti! Porque las tinieblas cubren la tierra y una densa oscuridad, a las naciones, pero sobre ti brillará el Señor y su gloria aparecerá sobre ti. Las naciones caminarán a tu luz y los reyes, al esplendor de tu aurora. Mira a tu alrededor y observa: todos se han reunido y vienen hacia ti; tus hijos llegan desde lejos y tus hijas son llevadas en brazos.
+    La sabiduría hace el elogio de sí misma y se gloría en medio de su pueblo, abre la boca en la asamblea del Altísimo y se gloría delante de su Poder: «Entonces, el Creador de todas las cosas me dio una orden, el que me creó me hizo instalar mi carpa, él me dijo: “Levanta tu carpa en Jacob y fija tu herencia en Israel”.
 
-    Al ver esto, estarás radiante, palpitará y se ensanchará tu corazón, porque se volcarán sobre ti los tesoros del mar y las riquezas de las naciones llegarán hasta ti. Te cubrirá una multitud de camellos, de dromedarios de Madián y de Efá. Todos ellos vendrán desde Sabá, trayendo oro e incienso, y pregonarán las alabanzas del Señor.
+    Él me creó antes de los siglos, desde el principio, y por todos los siglos no dejaré de existir. Ante él, ejercí el ministerio en la Morada santa, y así me he establecido en Sión; él me hizo reposar asimismo en la Ciudad predilecta, y en Jerusalén se ejerce mi autoridad. Yo eché raíces en un Pueblo glorioso, en la porción del Señor, en su herencia».
   cierre: Palabra de Dios.
 - tipo: Salmo responsorial
-  cita: Salmo 72
+  cita: Salmo 147
   estrofas: |-
-    Oh Dios, concede tu justicia al rey
-    y tu rectitud al descendiente de reyes,
-    para que gobierne a tu pueblo con justicia
-    y a tus pobres con rectitud.
+    ¡Glorifica al Señor, Jerusalén,
+    alaba a tu Dios, Sión!
+    Él reforzó los cerrojos de tus puertas
+    y bendijo a tus hijos dentro de ti.
 
-    Que en sus días florezca la justicia
-    y abunde la paz, mientras dure la luna;
-    que domine de un mar hasta el otro,
-    y desde el Río hasta los confines de la tierra.
+    Él asegura la paz en tus fronteras
+    y te sacia con lo mejor del trigo.
+    Envía su mensaje a la tierra,
+    su palabra corre velozmente.
 
-    Que los reyes de Tarsis y de las costas lejanas
-    le paguen tributo.
-    Que los reyes de Arabia y de Sebá
-    le traigan regalos;
-    que todos los reyes le rindan homenaje
-    y lo sirvan todas las naciones.
-
-    Porque él librará al pobre que suplica
-    y al humilde que está desamparado.
-    Tendrá compasión del débil y del pobre,
-    y salvará la vida de los indigentes.
+    Revela su palabra a Jacob,
+    sus preceptos y mandatos a Israel:
+    a ningún otro pueblo trató así
+    ni le dio a conocer sus mandamientos.
 - tipo: Segunda lectura
-  cita: Efesios 3, 2-3a. 5-6
+  cita: Efesios 1, 3-6. 15-18
   presentacion: Lectura de la carta del apóstol san Pablo a los Efesios.
   texto: |-
-    Porque seguramente habrán oído hablar de la gracia de Dios, que me ha sido dispensada en beneficio de ustedes. Fue por medio de una revelación como se me dio a conocer este misterio, que no fue manifestado a las generaciones pasadas, pero que ahora ha sido revelado por medio del Espíritu a sus santos apóstoles y profetas. Este misterio consiste en que también los paganos participan de una misma herencia, son miembros de un mismo Cuerpo y beneficiarios de la misma promesa en Cristo Jesús, por medio del Evangelio.
+    Bendito sea Dios, el Padre de nuestro Señor Jesucristo, que nos ha bendecido en Cristo con toda clase de bienes espirituales en el cielo, y nos ha elegido en él, antes de la creación del mundo, para que fuéramos santos e irreprochables en su presencia, por el amor. Él nos predestinó a ser sus hijos adoptivos por medio de Jesucristo, conforme al beneplácito de su voluntad, para alabanza de la gloria de su gracia, que nos dio en su Hijo muy querido.
+
+    Por eso, habiéndome enterado de la fe que ustedes tienen en el Señor Jesús y del amor que demuestran por todos los hermanos, doy gracias sin cesar por ustedes recordándoles siempre en mis oraciones. Que el Dios de nuestro Señor Jesucristo, el Padre de la gloria, les conceda un espíritu de sabiduría y de revelación que les permita conocerlo verdaderamente. Que él ilumine sus corazones, para que ustedes puedan valorar la esperanza a la que han sido llamados, los tesoros de gloria que encierra su herencia entre los santos.
   cierre: Palabra de Dios.
 - tipo: Evangelio
-  cita: Mateo 2, 1-12
-  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  cita: Juan 1, 1-18
+  presentacion: ✠ Lectura del santo Evangelio según san Juan.
   texto: |-
-    Cuando nació Jesús, en Belén de Judea, bajo el reinado de Herodes, unos magos de Oriente se presentaron en Jerusalén y preguntaron: «¿Dónde está el rey de los judíos que acaba de nacer? Porque vimos su estrella en Oriente y hemos venido a adorarlo». Al enterarse, el rey Herodes quedó desconcertado y con él toda Jerusalén. Entonces reunió a todos los sumos sacerdotes y a los escribas del pueblo, para preguntarles en qué lugar debía nacer el Mesías.
+    Al principio existía la Palabra, y la Palabra estaba junto a Dios, y la Palabra era Dios. Al principio estaba junto a Dios. Todas las cosas fueron hechas por medio de la Palabra y sin ella no se hizo nada de todo lo que existe. En ella estaba la vida, y la vida era la luz de los hombres. La luz brilla en las tinieblas, y las tinieblas no la percibieron. Apareció un hombre enviado por Dios, que se llamaba Juan.
 
-    «En Belén de Judea, –le respondieron–, porque así está escrito por el Profeta: “Y tú, Belén, tierra de Judá, ciertamente no eres la menor entre las principales ciudades de Judá, porque de ti surgirá un jefe que será el Pastor de mi pueblo, Israel”». Herodes mandó llamar secretamente a los magos y después de averiguar con precisión la fecha en que había aparecido la estrella, los envió a Belén, diciéndoles: «Vayan e infórmense cuidadosamente acerca del niño, y cuando lo hayan encontrado, avísenme para que yo también vaya a rendirle homenaje».
+    Vino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. Él no era luz, sino el testigo de la luz. La Palabra era la luz verdadera que, al venir a este mundo, ilumina a todo hombre. Ella estaba en el mundo, y el mundo fue hecho por medio de ella, y el mundo no la conoció. Vino a los suyos, y los suyos no la recibieron. Pero a todos los que la recibieron, a los que creen en su Nombre, les dio el poder de llegar a ser hijos de Dios.
 
-    Después de oír al rey, ellos partieron. La estrella que habían visto en Oriente los precedía, hasta que se detuvo en el lugar donde estaba el niño. Cuando vieron la estrella se llenaron de alegría, y al entrar en la casa, encontraron al niño con María, su madre, y postrándose, le rindieron homenaje. Luego, abriendo sus cofres, le ofrecieron dones, oro, incienso y mirra. Y como recibieron en sueños la advertencia de no regresar al palacio de Herodes, volvieron a su tierra por otro camino.
+    Ellos no nacieron de la sangre, ni por obra de la carne, ni de la voluntad del hombre, sino que fueron engendrados por Dios. Y la Palabra se hizo carne y habitó entre nosotros. Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad. Juan da testimonio de él, al declarar: «Este es aquel del que yo dije: El que viene después de mí me ha precedido, porque existía antes que yo».
+
+    De su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia: porque la Ley fue dada por medio de Moisés, pero la gracia y la verdad nos han llegado por Jesucristo. Nadie ha visto jamás a Dios; el que lo ha revelado es el Hijo único, que está en el seno del Padre.
   cierre: Palabra del Señor.

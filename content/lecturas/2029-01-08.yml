@@ -2,7 +2,7 @@
 # Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
 # los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
 fecha: '2029-01-08'
-celebracion: Fiesta del Bautismo del Señor
+celebracion: Lunes de la I semana del Tiempo Ordinario
 santo: ''
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
 imagen: ''
@@ -11,41 +11,35 @@ titulo_miniatura: ''
 draft: false
 lecturas:
 - tipo: Primera lectura
-  cita: Isaías 42, 1-4. 6-7
-  presentacion: Lectura del libro de Isaías.
+  cita: Hebreos 1, 1-6
+  presentacion: Lectura de la carta a los Hebreos.
   texto: |-
-    Este es mi Servidor, a quien yo sostengo, mi elegido, en quien se complace mi alma. Yo he puesto mi espíritu sobre él para que lleve el derecho a las naciones. Él no gritará, no levantará la voz ni la hará resonar por las calles. No romperá la caña quebrada ni apagará la mecha que arde débilmente. Expondrá el derecho con fidelidad; no desfallecerá ni se desalentará hasta implantar el derecho en la tierra, y las costas lejanas esperarán su Ley.
+    Después de haber hablado antiguamente a nuestros padres por medio de los Profetas, en muchas ocasiones y de diversas maneras, ahora, en este tiempo final, Dios nos habló por medio de su Hijo, a quien constituyó heredero de todas las cosas y por quien hizo el mundo. Él es el resplandor de su gloria y la impronta de su ser. Él sostiene el universo con su Palabra poderosa, y después de realizar la purificación de los pecados, se sentó a la derecha del trono de Dios en lo más alto del cielo.
 
-    Yo, el Señor, te llamé en la justicia, te sostuve de la mano, te formé y te destiné a ser la alianza del pueblo, la luz de las naciones, para abrir los ojos de los ciegos, para hacer salir de la prisión a los cautivos y de la cárcel a los que habitan en las tinieblas.
+    Así llegó a ser tan superior a los ángeles, cuanto incomparablemente mayor que el de ellos es el Nombre que recibió en herencia. ¿Acaso dijo Dios alguna vez a un ángel: «Tú eres mi Hijo, yo te he engendrado hoy»? ¿Y de qué ángel dijo: «Yo seré un padre para él y él será para mí un hijo»? Y al introducir a su Primogénito en el mundo, Dios nos dice: «Que todos los ángeles de Dios lo adoren».
   cierre: Palabra de Dios.
 - tipo: Salmo responsorial
-  cita: Salmo 29
+  cita: Salmo 97
   estrofas: |-
-    ¡Aclamen la gloria del hombre del Señor,
-    adórenlo al manifestarse su santidad!
+    ¡El Señor reina! Alégrese la tierra,
+    regocíjense las islas incontables.
+    Nubes y Tinieblas lo rodean,
+    la Justicia y el Derecho son la base de su trono.
 
-    ¡La voz del Señor sobre las aguas!
-    El Dios de la gloria hace oír su trueno:
-    el Señor está sobre las aguas torrenciales.
-    ¡La voz del Señor es potente,
-    la voz del Señor es majestuosa!
+    Los cielos proclaman su justicia
+    y todos los pueblos contemplan su gloria.
+    Se avergüenzan los que sirven a los ídolos,
+    los que se glorían en dioses falsos;
+    todos los dioses se postran ante él.
 
-    El Dios de la gloria hace oír su trueno:
-    el Señor arrasa las selvas.
-    En su Templo, todos dicen: «¡Gloria!».
-    El Señor tiene su trono sobre las aguas celestiales,
-    el Señor se sienta en su trono de Rey eterno.
-- tipo: Segunda lectura
-  cita: Hechos de los Apóstoles 10, 34-38
-  presentacion: Lectura del libro de los Hechos de los Apóstoles.
-  texto: |-
-    Entonces Pedro, tomando la palabra, dijo: «Verdaderamente, comprendo que Dios no hace acepción de personas, y que en cualquier nación, todo el que lo teme y practica la justicia es agradable a él. Él envió su Palabra al pueblo de Israel, anunciándoles la Buena Noticia de la paz por medio de Jesucristo, que es el Señor de todos. Ustedes ya saben qué ha ocurrido en toda Judea, comenzando por Galilea, después del bautismo que predicaba Juan: cómo Dios ungió a Jesús de Nazaret con el Espíritu Santo, llenándolo de poder. Él pasó haciendo el bien y curando a todos los que habían caído en poder del demonio, porque Dios estaba con él».
-  cierre: Palabra de Dios.
+    Porque tú, Señor, eres el Altísimo:
+    estás por encima de toda la tierra,
+    mucho más alto que todos los dioses.
 - tipo: Evangelio
-  cita: Mateo 3, 13-17
-  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  cita: Marcos 1, 14-20
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
   texto: |-
-    Entonces Jesús fue desde Galilea hasta el Jordán y se presentó a Juan para ser bautizado por él. Juan se resistía, diciéndole: «Soy yo el que tiene necesidad de ser bautizado por ti, ¡y eres tú el que viene a mi encuentro!». Pero Jesús le respondió: «Ahora déjame hacer esto, porque conviene que así cumplamos todo lo que es justo». Y Juan se lo permitió. Apenas fue bautizado, Jesús salió del agua. En ese momento se abrieron los cielos, y vio al Espíritu de Dios descender como una paloma y dirigirse hacia él.
+    Después que Juan fue arrestado, Jesús se dirigió a Galilea. Allí proclamaba la Buena Noticia de Dios, diciendo: «El tiempo se ha cumplido: el Reino de Dios está cerca. Conviértanse y crean en la Buena Noticia». Mientras iba por la orilla del mar de Galilea, vio a Simón y a su hermano Andrés, que echaban las redes en el agua, porque eran pescadores. Jesús les dijo: «Síganme, y yo los haré pescadores de hombres».
 
-    Y se oyó una voz del cielo que decía: «Este es mi Hijo muy querido, en quien tengo puesta toda mi predilección».
+    Inmediatamente, ellos dejaron sus redes y lo siguieron. Y avanzando un poco, vio a Santiago, hijo de Zebedeo, y a su hermano Juan, que estaban también en su barca arreglando las redes. En seguida los llamó, y con ellos, dejando en la barca a su padre Zebedeo con los jornaleros, lo siguieron.
   cierre: Palabra del Señor.
