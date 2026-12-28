@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2032-05-27'
+celebracion: Jueves de la VIII semana del Tiempo Ordinario
+santo: 'Memoria libre: San Agustín de Canterbury, obispo'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: 1 Pedro 2, 2-5. 9-12
+  presentacion: Lectura de la primera carta del apóstol san Pedro.
+  texto: |-
+    Como niños recién nacidos, deseen la leche pura de la Palabra, que los hará crecer para la salvación, ya que han gustado qué bueno es el Señor. Al acercarse a él, la piedra viva, rechazada por los hombres pero elegida y preciosa a los ojos de Dios, también ustedes, a manera de piedras vivas, son edificados como una casa espiritual, para ejercer un sacerdocio santo y ofrecer sacrificios espirituales, agradables a Dios por Jesucristo.
+
+    Ustedes, en cambio, son una raza elegida, un sacerdocio real, una nación santa, un pueblo adquirido para anunciar las maravillas de aquel que los llamó de las tinieblas a su admirable luz: ustedes, que antes no eran un pueblo, ahora son el Pueblo de Dios; ustedes que antes no habían obtenido misericordia, ahora la han alcanzado. Queridos míos, yo los exhorto, como a gente de paso y extranjeros: no cedan a esos deseos carnales que combaten contra el alma.
+
+    Observen una buena conducta en medio de los paganos y así, los mismos que ahora calumnian como a malhechores, al ver sus buenas obras, tendrán que glorificar a Dios el día de su Visita.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 100
+  estrofas: |-
+    Sirvan al Señor con alegría,
+    lleguen hasta él con cantos jubilosos.
+
+    Reconozcan que el Señor es Dios:
+    él nos hizo y a él pertenecemos;
+    somos su pueblo y ovejas de su rebaño.
+
+    Entren por sus puertas dando gracias,
+    entren en sus atrios con himnos de alabanza,
+    alaben al Señor y bendigan su Nombre.
+
+    ¡Qué bueno es el Señor!
+    Su misericordia permanece para siempre,
+    y su fidelidad por todas las generaciones.
+- tipo: Evangelio
+  cita: Marcos 10, 46-52
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Después llegaron a Jericó. Cuando Jesús salía de allí, acompañado de sus discípulos y de una gran multitud, el hijo de Timeo –Bartimeo, un mendigo ciego– estaba sentado junto al camino. Al enterarse de que pasaba Jesús, el Nazareno, se puso a gritar: «¡Jesús, Hijo de David, ten piedad de mí!». Muchos lo reprendían para que se callara, pero él gritaba más fuerte: «¡Hijo de David, ten piedad de mí!».
+
+    Jesús se detuvo y dijo: «Llámenlo». Entonces llamaron al ciego y le dijeron: «¡Ánimo, levántate! Él te llama». Y el ciego, arrojando su manto, se puso de pie de un salto y fue hacia él. Jesús le preguntó: «¿Qué quieres que haga por ti?». Él le respondió: «Maestro, que yo pueda ver». Jesús le dijo: «Vete, tu fe te ha salvado». En seguida comenzó a ver y lo siguió por el camino.
+  cierre: Palabra del Señor.

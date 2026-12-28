@@ -1,0 +1,52 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2032-05-29'
+celebracion: Sábado de la VIII semana del Tiempo Ordinario
+santo: 'Memoria: San Pablo VI, papa'
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Judas 1, 17. 20-25
+  presentacion: Lectura de la carta del apóstol san Judas.
+  texto: |-
+    En cuanto a ustedes, queridos míos, acuérdense de lo que predijeron los Apóstoles de nuestro Señor Jesucristo. Pero ustedes, queridos míos, edifíquense a sí mismos sobre el fundamento de su fe santísima, orando en el Espíritu Santo. Manténganse en el amor de Dios, esperando la misericordia de nuestro Señor Jesucristo para la Vida eterna. Traten de convencer a los que tienen dudas, y sálvenlos librándolos del fuego. En cuanto a los demás, tengan piedad de ellos, pero con cuidado, aborreciendo hasta la túnica contaminada por su cuerpo.
+
+    A aquel que puede preservarlos de toda caída y hacerlos comparecer sin mancha y con alegría en la presencia de su gloria, al único Dios que es nuestro Salvador, por medio de Jesucristo nuestro Señor, sea la gloria, el honor, la fuerza y el poder, desde antes de todos los tiempos, ahora y para siempre. Amén.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 63
+  estrofas: |-
+    Oh Dios, tú eres mi Dios, yo te busco ardientemente;
+    mi alma tiene sed de ti,
+    por ti suspira mi carne
+    como tierra sedienta, reseca y sin agua.
+
+    Sí, yo te contemplé en el Santuario
+    para ver tu poder y tu gloria.
+    Porque tu amor vale más que la vida,
+    mis labios te alabarán.
+
+    Así te bendeciré mientras viva
+    y alzaré mis manos en tu Nombre.
+    Mi alma quedará saciada
+    como con un manjar delicioso,
+    y mi boca te alabará
+    con júbilo en los labios.
+
+    Veo que has sido mi ayuda
+    y soy feliz a la sombra de tus alas.
+    Mi alma está unida a ti,
+    tu mano me sostiene.
+- tipo: Evangelio
+  cita: Marcos 11, 27-33
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Y llegaron de nuevo a Jerusalén. Mientras Jesús caminaba por el Templo, los sumos sacerdotes, los escribas y los ancianos se acercaron a él y le dijeron: «¿Con qué autoridad haces estas cosas? ¿O quién te dio autoridad para hacerlo?». Jesús les respondió: «Yo también quiero hacerles una sola pregunta. Si me responden, les diré con qué autoridad hago estas cosas. Díganme: el bautismo de Juan, ¿venía del cielo o de los hombres?».
+
+    Ellos se hacían este razonamiento: «Si contestamos: “Del cielo”, él nos dirá: “¿Por qué no creyeron en él?”. ¿Diremos entonces: “De los hombres”?». Pero como temían al pueblo, porque todos consideraban que Juan había sido realmente un profeta, respondieron a Jesús: «No sabemos». Y él les respondió: «Yo tampoco les diré con qué autoridad hago estas cosas».
+  cierre: Palabra del Señor.
