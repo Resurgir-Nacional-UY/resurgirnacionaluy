@@ -15,13 +15,63 @@
   "sha256": "6defa7981c674138b2540da519c328459d8b19279005c77ce3a7fbce211154ff"
  },
  "2027-01.webp": {
-  "bytes": 184948,
-  "clave": "media/calendario/2027-01.webp",
-  "sha256": "ba55f5b78633e407da6bdf3165db6e75fcb1e073b8cf5b657f02ee5bf4e0bb3f"
+  "bytes": 199774,
+  "clave": "media/calendario/2027-01-7a727e98.webp",
+  "sha256": "f9b92dc78a6bffa7ea84e368c98d1f8b92827100e89e7a29d060b65383ae0bb3"
  },
  "2027-02.webp": {
-  "bytes": 129982,
-  "clave": "media/calendario/2027-02.webp",
-  "sha256": "b745d47226ca0f46391b232dd493c225f55d17ae2bfa9a4d86feac4d40db3867"
+  "bytes": 212492,
+  "clave": "media/calendario/2027-02-3a18bc63.webp",
+  "sha256": "b2ca441636fc1ca34cbda36d7a9bdced8780c8f1cf46b2b0fd8fc77ee589f621"
+ },
+ "2027-03.webp": {
+  "bytes": 231016,
+  "clave": "media/calendario/2027-03.webp",
+  "sha256": "ecc29bd27d6a891675ce8ba16124c56721c5bb819d234d25cd70bc84c9cc9f94"
+ },
+ "2027-04.webp": {
+  "bytes": 191200,
+  "clave": "media/calendario/2027-04.webp",
+  "sha256": "57ae472b64fc5978537d8ac00544680943a3d9d57815c24d67d17343bcae32c8"
+ },
+ "2027-05.webp": {
+  "bytes": 177030,
+  "clave": "media/calendario/2027-05.webp",
+  "sha256": "ffa3ee419408adfd11f314ff4e9243935d04e32ba97ada105583c90e3b9c9d3a"
+ },
+ "2027-06.webp": {
+  "bytes": 137258,
+  "clave": "media/calendario/2027-06.webp",
+  "sha256": "b968c92935113876978823bebc1c651c7e91297789870393ca37053bfe018811"
+ },
+ "2027-07.webp": {
+  "bytes": 197338,
+  "clave": "media/calendario/2027-07.webp",
+  "sha256": "1b8f92010566270a8727fd6780ed9c2bda609ee0489af3919384a78b204eda1e"
+ },
+ "2027-08.webp": {
+  "bytes": 184620,
+  "clave": "media/calendario/2027-08.webp",
+  "sha256": "0d3d3be2bd350069463085830676d87f2019ba1b320a5cd878e8c57bd49b4fb0"
+ },
+ "2027-09.webp": {
+  "bytes": 210496,
+  "clave": "media/calendario/2027-09.webp",
+  "sha256": "6718941595c22429a7e72b7dafe1fb3fab8d2902595bd90c1a444090e8836b26"
+ },
+ "2027-10.webp": {
+  "bytes": 142074,
+  "clave": "media/calendario/2027-10.webp",
+  "sha256": "d1baade0cab8ceaa2c26cc641398bd43afa4269a475cd84ae2885c8a1e07ed16"
+ },
+ "2027-11.webp": {
+  "bytes": 209524,
+  "clave": "media/calendario/2027-11.webp",
+  "sha256": "2b78a0ffd6dfc5af6d19440e51a17a9d1e047f8d47aa6b1422fa63f9c355a7d0"
+ },
+ "2027-12.webp": {
+  "bytes": 153148,
+  "clave": "media/calendario/2027-12.webp",
+  "sha256": "f42128ecf5bcd7c4b7be44dd175a618329baf280a47f439df66b5a0e25a42177"
  }
 }

@@ -662,7 +662,7 @@
      "tipo": "domingo"
     }
    ],
-   "imagen": "/media/calendario/2027-01.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-01-7a727e98.webp",
    "imagen_alt": "Calendario de enero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La adoración de los Reyes Magos, de Diego Velázquez.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Enero 2027"
@@ -811,7 +811,7 @@
      "tipo": "domingo"
     }
    ],
-   "imagen": "/media/calendario/2027-02.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-02-3a18bc63.webp",
    "imagen_alt": "Calendario de febrero de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La Presentación en el templo, de Andrea Mantegna.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Febrero 2027"
@@ -984,7 +984,7 @@
      "tipo": "fiesta"
     }
    ],
-   "imagen": "/media/calendario/2027-03.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-03.webp",
    "imagen_alt": "Calendario de marzo de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Resurrección, de Piero della Francesca.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Marzo 2027"
@@ -1148,7 +1148,7 @@
      "tipo": "memoria-libre"
     }
    ],
-   "imagen": "/media/calendario/2027-04.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-04.webp",
    "imagen_alt": "Calendario de abril de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La incredulidad de Santo Tomás, de Caravaggio.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Abril 2027"
@@ -1319,7 +1319,7 @@
      "tipo": "fiesta"
     }
    ],
-   "imagen": "/media/calendario/2027-05.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-05.webp",
    "imagen_alt": "Calendario de mayo de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Pentecostés, de Juan Bautista Maíno.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Mayo 2027"
@@ -1480,7 +1480,7 @@
      "tipo": "memoria-libre"
     }
    ],
-   "imagen": "/media/calendario/2027-06.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-06.webp",
    "imagen_alt": "Calendario de junio de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Sagrado Corazón de Jesús, de Pompeo Batoni.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Junio 2027"
@@ -1646,7 +1646,7 @@
      "tipo": "memoria-obligatoria"
     }
    ],
-   "imagen": "/media/calendario/2027-07.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-07.webp",
    "imagen_alt": "Calendario de julio de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Cristo en casa de Marta y María, de Diego Velázquez.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Julio 2027"
@@ -1815,7 +1815,7 @@
      "tipo": "martirologio"
     }
    ],
-   "imagen": "/media/calendario/2027-08.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-08.webp",
    "imagen_alt": "Calendario de agosto de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La Transfiguración, de Rafael.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Agosto 2027"
@@ -1977,7 +1977,7 @@
      "tipo": "memoria-obligatoria"
     }
    ],
-   "imagen": "/media/calendario/2027-09.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-09.webp",
    "imagen_alt": "Calendario de septiembre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La vocación de San Mateo, de Caravaggio.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Septiembre 2027"
@@ -2144,7 +2144,7 @@
      "tipo": "domingo"
     }
    ],
-   "imagen": "/media/calendario/2027-10.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-10.webp",
    "imagen_alt": "Calendario de octubre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo San Francisco de Asís en éxtasis, de Caravaggio.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Octubre 2027"
@@ -2309,7 +2309,7 @@
      "tipo": "fiesta"
     }
    ],
-   "imagen": "/media/calendario/2027-11.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-11.webp",
    "imagen_alt": "Calendario de noviembre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo Un ángel libera las almas del purgatorio, de Ludovico Carracci.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Noviembre 2027"
@@ -2479,7 +2479,7 @@
      "tipo": "memoria-libre"
     }
    ],
-   "imagen": "/media/calendario/2027-12.webp",
+   "imagen": "https://rn-archivos.avvedit.workers.dev/media/calendario/2027-12.webp",
    "imagen_alt": "Calendario de diciembre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La adoración de los pastores, de Guido Reni.",
    "nota": "En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.",
    "titulo": "Diciembre 2027"

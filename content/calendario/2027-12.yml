@@ -3,7 +3,7 @@
 # los junta en /calendario.json, que lee la pestaña Calendario de la página Fe.
 mes: 2027-12
 titulo: Diciembre 2027
-imagen: /media/calendario/2027-12.webp
+imagen: https://rn-archivos.avvedit.workers.dev/media/calendario/2027-12.webp
 imagen_alt: 'Calendario de diciembre de 2027 (forma ordinaria): una grilla con el santo o la fiesta de cada día, bajo La adoración de los pastores, de Guido Reni.'
 nota: En cursiva, memoria libre. Los santos señalados como del martirologio son santos del día del Martirologio Romano que no figuran en el calendario general; su celebración es memoria libre.
 dias:
