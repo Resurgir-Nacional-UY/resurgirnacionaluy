@@ -1,0 +1,55 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2031-02-20'
+celebracion: Jueves de la VI semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Génesis 9, 1-13
+  presentacion: Lectura del libro del Génesis.
+  texto: |-
+    Entonces Dios bendijo a Noé y a sus hijos, diciéndoles: «Sean fecundos, multiplíquense y llenen la tierra. Ante ustedes sentirán temor a todos los animales de la tierra y todos los pájaros del cielo, todo lo que se mueve por el suelo, y todos los peces del mar: ellos han sido puestos en manos de ustedes. Todo lo que se mueve y tiene vida les servirá de alimento; yo les doy todo eso como antes les di los vegetales.
+
+    Sólo se abstendrán de comer la carne con su vida, es decir, con su sangre. Y yo pediré cuenta de la sangre de cada uno de ustedes: pediré cuenta de ella a todos los animales, y también pediré cuenta al hombre de la vida de su prójimo. Otro hombre derramará la sangre de aquel que derrame sangre humana, porque el hombre ha sido creado a imagen de Dios. Ustedes, por su parte, sean fecundos y multiplíquense, llenen la tierra y domínenla».
+
+    Y Dios siguió diciendo a Noé y a sus hijos: «Además, yo establezco mi alianza con ustedes, con sus descendientes, y con todos los seres vivientes que están con ustedes: con los pájaros, el ganado y las fieras salvajes; con todos los animales que salieron del arca, en una palabra, con todos los seres vivientes que hay en la tierra. Yo estableceré mi alianza con ustedes: los mortales ya no volverán a ser exterminados por las aguas del Diluvio, ni habrá otro Diluvio para devastar la tierra».
+
+    Dios añadió: «Este será el signo de la alianza que establezco con ustedes, y con todos los seres vivientes que los acompañan, para todos los tiempos futuros: yo pongo mi arco en las nubes, como un signo de mi alianza con la tierra».
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 102
+  estrofas: |-
+    Las naciones temerán tu Nombre, Señor,
+    y los reyes de la tierra se rendirán ante tu gloria:
+    cuando el Señor reedifique a Sión
+    y aparezca glorioso en medio de ella;
+    cuando acepte la oración del desvalido
+    y no desprecie su plegaria.
+
+    Quede esto escrito para el tiempo futuro
+    y un pueblo renovado alabe al Señor:
+    porque él se inclinó desde su alto Santuario
+    y miró a la tierra desde el cielo,
+    para escuchar el lamento de los cautivos
+    y librar a los condenados a muerte.
+
+    Los hijos de tus servidores tendrán una morada
+    y su descendencia estará segura ante ti,
+    para proclamar en Sión el nombre del Señor
+    y su alabanza en Jerusalén,
+    cuando se reúnan los pueblos y los reinos,
+    y sirvan todos juntos al Señor.
+- tipo: Evangelio
+  cita: Marcos 8, 27-33
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Jesús salió con sus discípulos hacia los poblados de Cesarea de Filipo, y en el camino les preguntó: «¿Quién dice la gente que soy yo?». Ellos le respondieron: «Algunos dicen que eres Juan el Bautista; otros, Elías; y otros, alguno de los profetas». «Y ustedes –les preguntó–, ¿quién dicen que soy yo?». Pedro respondió: «Tú eres el Mesías». Jesús les ordenó terminantemente que no dijeran nada acerca de él. Y comenzó a enseñarles que el Hijo del hombre debía sufrir mucho y ser rechazado por los ancianos, los sumos sacerdotes y los escribas; que debía ser condenado a muerte y resucitar después de tres días; y les hablaba de esto con toda claridad. Pedro, llevándolo aparte, comenzó a reprenderlo.
+
+    Pero Jesús, dándose vuelta y mirando a sus discípulos, lo reprendió, diciendo: «¡Retírate, ve detrás de mí, Satanás! Porque tus pensamientos no son los de Dios, sino los de los hombres».
+  cierre: Palabra del Señor.

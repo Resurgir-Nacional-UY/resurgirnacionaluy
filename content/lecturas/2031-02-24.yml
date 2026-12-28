@@ -1,0 +1,47 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2031-02-24'
+celebracion: Lunes de la VII semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Eclesiástico 1, 1-10
+  presentacion: Lectura del libro del Eclesiástico.
+  texto: |-
+    Toda sabiduría viene del Señor, y está con él para siempre. ¿Quién puede contar la arena de los mares, las gotas de la lluvia y los días de la eternidad? ¿Quién puede medir la altura del cielo, la extensión de la tierra, el abismo y la sabiduría? Antes que todas las cosas fue creada la sabiduría y la inteligencia previsora, desde la eternidad. El manantial de la sabiduría es la palabra de Dios en las alturas, y sus canales son los mandamientos eternos.
+
+    ¿A quién fue revelada la raíz de la sabiduría y quién conoció sus secretos designios? ¿A quién se le manifestó la ciencia de la sabiduría y quién comprendió la diversidad de sus caminos? Sólo uno es sabio, temible en extremo: el Señor, que está sentado en su trono. Él mismo la creó, la vio y la midió, y la derramó sobre todas sus obras: la dio a todos los hombres, según su generosidad, y la infundió abundantemente en aquellos que lo aman.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 93
+  estrofas: |-
+    ¡Reina el Señor, revestido de majestad!
+    El Señor se ha revestido,
+
+    Se ha ceñido de poder.
+    El mundo está firmemente establecido:
+    ¡no se moverá jamás!
+    Tu trono está firme desde siempre,
+    tú existes desde la eternidad.
+
+    Tus testimonios, Señor, son dignos de fe,
+    la santidad embellece tu Casa
+    a lo largo de los tiempos.
+- tipo: Evangelio
+  cita: Marcos 9, 14-29
+  presentacion: ✠ Lectura del santo Evangelio según san Marcos.
+  texto: |-
+    Cuando volvieron a donde estaban los otros discípulos, los encontraron en medio de una gran multitud, discutiendo con algunos escribas. En cuanto la multitud distinguió a Jesús, quedó asombrada y corrieron a saludarlo. Él les preguntó: «¿Sobre qué estaban discutiendo?». Uno de ellos le dijo: «Maestro, te he traído a mi hijo, que está poseído de un espíritu mudo. Cuando se apodera de él, lo tira al suelo y le hace echar espuma por la boca; entonces le crujen sus dientes y se queda rígido. Le pedí a tus discípulos que lo expulsaran pero no pudieron».
+
+    «Generación incrédula, respondió Jesús, ¿hasta cuando estaré con ustedes? ¿Hasta cuando tendré que soportarlos? Tráiganmelo». Y ellos se lo trajeron. En cuanto vio a Jesús, el espíritu sacudió violentamente al niño, que cayó al suelo y se revolcaba, echando espuma por la boca. Jesús le preguntó al padre: «¿Cuánto tiempo hace que está así?». «Desde la infancia, le respondió, y a menudo lo hace caer en el fuego o en el agua para matarlo. Si puedes hacer algo, ten piedad de nosotros y ayúdanos».
+
+    «¡Si puedes...!», respondió Jesús. «Todo es posible para el que cree». Inmediatamente el padre del niño exclamó: «Creo, ayúdame porque tengo poca fe». Al ver que llegaba más gente, Jesús increpó al espíritu impuro, diciéndole: «Espíritu mudo y sordo, yo te lo ordeno, sal de él y no vuelvas más». El demonio gritó, sacudió violentamente al niño y salió de él, dejándolo como muerto, tanto que muchos decían: «Está muerto».
+
+    Pero Jesús, tomándolo de la mano, lo levantó, y el niño se puso de pie. Cuando entró a la casa y quedaron solos, los discípulos le preguntaron: «¿Por qué nosotros no pudimos expulsarlo?». Él les respondió: «Esta clase de demonios se expulsa sólo con la oración».
+  cierre: Palabra del Señor.
