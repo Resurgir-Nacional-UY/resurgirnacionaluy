@@ -36,8 +36,11 @@ export default {
       ? "public, max-age=86400"
       : "public, max-age=604800, stale-while-revalidate=86400");
     if (ext === "pdf") {
-      const nombre = key.split("/").pop().replace(/"/g, "");
-      h.set("Content-Disposition", `inline; filename="${nombre}"`);
+      // filename solo admite ASCII; el nombre con tildes va en filename* (RFC 5987).
+      const nombre = key.split("/").pop();
+      const ascii = nombre.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\x20-\x7e]|["\\]/g, "_");
+      const utf8 = encodeURIComponent(nombre).replace(/['()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase());
+      h.set("Content-Disposition", `inline; filename="${ascii}"; filename*=UTF-8''${utf8}`);
     }
 
     if (request.method === "HEAD") {
