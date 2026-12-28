@@ -83,6 +83,133 @@ CSS = """<style>
 </style>
 """
 
+# Calendario del indice: toma los dias de la lista que ya esta en la pagina (asi no se
+# duplica ningun dato) y enlaza cada numero a las lecturas de ese dia. Abre en el mes de
+# hoy (hora de Uruguay) o, si se viene de las lecturas de un dia, en el mes de ese dia.
+CAL_CSS = """<style>
+  .lcal { margin-top: 1.6rem; max-width: 34rem; min-height: 27rem; padding: 1.1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); scroll-margin-top: calc(var(--header-h) + 1rem); }
+  .lcal__barra { display: flex; align-items: center; gap: 0.5rem; }
+  .lcal__campos { flex: 1; display: flex; justify-content: center; gap: 0.5rem; min-width: 0; }
+  .lcal select, .lcal button { font-family: "Archivo", sans-serif; font-weight: 600; font-size: 1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; min-height: 44px; cursor: pointer; }
+  .lcal select { padding: 0 0.6rem; min-width: 0; }
+  .lcal__paso { flex: none; width: 44px; padding: 0; }
+  .lcal button:disabled { opacity: 0.35; cursor: default; }
+  .lcal table { width: 100%; margin-top: 0.9rem; border-collapse: collapse; table-layout: fixed; }
+  .lcal th { padding: 0.3rem 0; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 0.78rem; text-align: center; color: var(--ink-soft); }
+  .lcal td { padding: 2px; text-align: center; }
+  .lcal td a, .lcal td span { display: flex; align-items: center; justify-content: center; height: 44px; border: 1px solid transparent; border-radius: 8px; font-family: "Archivo", sans-serif; font-weight: 500; font-size: 1rem; font-variant-numeric: tabular-nums; }
+  .lcal td a { color: var(--ink); text-decoration: none; }
+  .lcal td span { color: var(--ink-soft); opacity: 0.45; }
+  .lcal td:first-child a { color: var(--gold-text); font-weight: 700; }
+  .lcal td a.is-hoy { border-color: var(--gold-line); }
+  .lcal td a.is-visto { background: var(--line); }
+  .lcal a:focus-visible, .lcal button:focus-visible, .lcal select:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  @media (hover: hover) {
+    .lcal td a:hover { background: #1E4E8F; color: #fff; }
+    .lcal button:not(:disabled):hover, .lcal select:hover { border-color: var(--gold-line); }
+  }
+  @media (max-width: 480px) {
+    .lcal { padding: 0.7rem; }
+    .lcal__barra, .lcal__campos { gap: 0.3rem; }
+    .lcal select { padding: 0 0.15rem 0 0.4rem; }
+  }
+  @media (max-width: 359px) {
+    .lcal__barra { flex-wrap: wrap; }
+    .lcal__campos { order: -1; flex: 1 0 100%; }
+    .lcal__paso { flex: 1; }
+  }
+  .lcal__pie { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.7rem; }
+  .lcal__pie button { padding: 0 1rem; }
+  .lcal__pie a { color: var(--ink); }
+  .lcal__todas { margin-top: 2.4rem; }
+  .lcal__todas > summary { width: fit-content; padding: 0.5rem 0; font-family: "Archivo", sans-serif; font-weight: 600; font-size: 1rem; color: var(--ink); cursor: pointer; }
+</style>
+"""
+CAL_HTML = """      <div class="lcal" id="calendario" role="group" aria-label="Calendario de lecturas" hidden>
+        <div class="lcal__barra">
+          <button type="button" class="lcal__paso" id="lcal-ant" aria-label="Mes anterior">←</button>
+          <div class="lcal__campos">
+            <select id="lcal-mes" aria-label="Mes"></select>
+            <select id="lcal-anio" aria-label="Año"></select>
+          </div>
+          <button type="button" class="lcal__paso" id="lcal-sig" aria-label="Mes siguiente">→</button>
+        </div>
+        <table>
+          <thead><tr><th scope="col" abbr="domingo">Do</th><th scope="col" abbr="lunes">Lu</th><th scope="col" abbr="martes">Ma</th><th scope="col" abbr="miércoles">Mi</th><th scope="col" abbr="jueves">Ju</th><th scope="col" abbr="viernes">Vi</th><th scope="col" abbr="sábado">Sá</th></tr></thead>
+          <tbody id="lcal-dias"></tbody>
+        </table>
+        <div class="lcal__pie"><a id="lcal-hoy" href="#">Lecturas de hoy</a><button type="button" id="lcal-ir">Ir al mes actual</button></div>
+      </div>
+      <script>document.getElementById('calendario').hidden = false;</script>
+"""
+CAL_JS = """      <script>
+      (function () {
+        var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+        var RE = /lecturas-de-la-misa-(\\d+)-de-([a-z]+)-de-(\\d{4})(?:\\.html)?(?:[?#].*)?$/;
+        var $ = function (id) { return document.getElementById(id); };
+        // Clave de dia: AAAAMMDD; clave de mes: meses desde el año 0
+        var dias = {}, min = Infinity, max = -Infinity;
+        function leer(url) {
+          var m = RE.exec(url || '');
+          var mes = m ? MESES.indexOf(m[2]) : -1;
+          return mes < 0 ? null : { d: +m[1], mes: +m[3] * 12 + mes };
+        }
+        [].forEach.call(document.querySelectorAll('.lecturas__lista a'), function (a) {
+          var f = leer(a.getAttribute('href'));
+          if (!f) return;
+          dias[f.mes + '-' + f.d] = a;
+          min = Math.min(min, f.mes); max = Math.max(max, f.mes);
+        });
+        if (max < min) { $('calendario').hidden = true; return; }
+        var p = {};
+        new Intl.DateTimeFormat('en-US', { timeZone: 'America/Montevideo', year: 'numeric', month: 'numeric', day: 'numeric' })
+          .formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value; });
+        var hoy = { d: p.day, mes: p.year * 12 + p.month - 1 };
+        var visto = document.referrer.indexOf(location.origin + '/') === 0 ? leer(document.referrer) : null;
+        var actual;
+        function opcion(sel, valor, texto) {
+          var o = document.createElement('option');
+          o.value = valor; o.textContent = texto; sel.appendChild(o);
+        }
+        for (var a = Math.floor(min / 12); a <= Math.floor(max / 12); a++) opcion($('lcal-anio'), a, a);
+        MESES.forEach(function (m, i) { opcion($('lcal-mes'), i, m.charAt(0).toUpperCase() + m.slice(1)); });
+        function pintar(mes) {
+          actual = Math.max(min, Math.min(max, mes));
+          var anio = Math.floor(actual / 12), m = actual % 12;
+          $('lcal-anio').value = anio; $('lcal-mes').value = m;
+          [].forEach.call($('lcal-mes').options, function (o, i) { o.disabled = anio * 12 + i < min || anio * 12 + i > max; });
+          $('lcal-ant').disabled = actual <= min; $('lcal-sig').disabled = actual >= max;
+          $('lcal-ir').hidden = actual === hoy.mes || hoy.mes < min || hoy.mes > max;
+          var cuerpo = $('lcal-dias'), total = new Date(anio, m + 1, 0).getDate(), hueco = new Date(anio, m, 1).getDay();
+          cuerpo.textContent = '';
+          for (var i = 0; i < 42; i++) {
+            if (i % 7 === 0) var fila = cuerpo.insertRow();
+            var celda = fila.insertCell(), d = i - hueco + 1;
+            if (d < 1 || d > total) { if (i % 7 === 0 && d > total) { cuerpo.deleteRow(-1); break; } continue; }
+            var origen = dias[actual + '-' + d], n = document.createElement(origen ? 'a' : 'span');
+            n.textContent = d;
+            if (origen) {
+              var fiesta = origen.nextElementSibling ? origen.nextElementSibling.textContent.split(' · ')[0] : '';
+              n.href = origen.getAttribute('href');
+              n.title = fiesta;
+              n.setAttribute('aria-label', origen.textContent + (fiesta ? ', ' + fiesta : ''));
+              if (actual === hoy.mes && d === hoy.d) { n.className = 'is-hoy'; n.setAttribute('aria-current', 'date'); }
+              if (visto && actual === visto.mes && d === visto.d) n.classList.add('is-visto');
+            }
+            celda.appendChild(n);
+          }
+        }
+        $('lcal-ant').onclick = function () { pintar(actual - 1); };
+        $('lcal-sig').onclick = function () { pintar(actual + 1); };
+        $('lcal-ir').onclick = function () { pintar(hoy.mes); };
+        $('lcal-mes').onchange = $('lcal-anio').onchange = function () { pintar(+$('lcal-anio').value * 12 + +$('lcal-mes').value); };
+        var deHoy = dias[hoy.mes + '-' + hoy.d];
+        if (deHoy) $('lcal-hoy').href = deHoy.getAttribute('href'); else $('lcal-hoy').hidden = true;
+        pintar(visto ? visto.mes : hoy.mes);
+      })();
+      </script>
+"""
+
 
 def esc(s):
     return html.escape(str(s), quote=True)
@@ -332,6 +459,7 @@ def index_page(tpl, dias):
         _crumbs([("Inicio", ""), ("Fe", FE_PAGE), ("Lecturas de la Santa Misa", INDEX_NAME)]),
     ]}
     pre = _head(tpl, INDEX_NAME, title, recortar(desc), "Lecturas de la Santa Misa de cada día", ld)
+    pre = pre.replace("</head>", CAL_CSS + "</head>", 1)
     post = tpl[tpl.index("</main>") + len("</main>"):]
     post = post.replace("footer-rn", "footer")   # Fe conserva su fondo de siempre
     bloques, mes_actual = [], None
@@ -354,14 +482,18 @@ def index_page(tpl, dias):
         '    <section>\n'
         '      <span class="label">Fe</span>\n'
         '      <h1>Lecturas de la Santa Misa</h1>\n'
-        '      <p class="doc-lead">Primera lectura, salmo y Evangelio de cada día.</p>\n'
+        '      <p class="doc-lead">Elegí un día en el calendario para leer la primera lectura, el salmo y el Evangelio.</p>\n'
+        '%s'
         '      <div data-share></div>\n'
+        '      <details class="lcal__todas"><summary>Ver todos los días en una lista</summary>\n'
         '%s\n'
+        '      </details>\n'
+        '%s'
         '      <nav class="lecturas__nav" aria-label="Más de Fe">'
         '<a href="%s#lecturas">Lectura de hoy</a> <a href="%s#oraciones">Oraciones por Uruguay</a></nav>\n'
         '    </section>\n'
         '  </article>\n'
-        '</main>' % ("\n".join(bloques), FE_PAGE, FE_PAGE))
+        '</main>' % (CAL_HTML, "\n".join(bloques), CAL_JS, FE_PAGE, FE_PAGE))
     return pre + main + post
 
 
