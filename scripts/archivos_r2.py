@@ -71,7 +71,9 @@ def subir(path, clave):
 
 
 def existe(clave):
-    req = urllib.request.Request(url_publica(clave), method="HEAD")
+    # Cloudflare responde 403 al User-Agent por defecto de Python.
+    req = urllib.request.Request(url_publica(clave), method="HEAD",
+                                 headers={"User-Agent": "rn-archivos/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status == 200
