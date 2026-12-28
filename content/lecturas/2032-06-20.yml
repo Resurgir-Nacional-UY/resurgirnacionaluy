@@ -1,0 +1,59 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2032-06-20'
+celebracion: XII Domingo del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Jeremías 20, 10-13
+  presentacion: Lectura de la profecía de Jeremías.
+  texto: |-
+    Oía los rumores de la gente: «¡Terror por todas partes! ¡Denúncienlo! ¡Sí, lo denunciaremos!». Hasta mis amigos más íntimos acechaban mi caída: «Tal vez se lo pueda seducir; prevaleceremos sobre él y nos tomaremos nuestra venganza». Pero el Señor está conmigo como un guerrero temible: por eso mis perseguidores tropezarán y no podrán prevalecer; se avergonzarán de su fracaso, será una confusión eterna, inolvidable.
+
+    Señor de los ejércitos, que examinas al justo, que ves las entrañas y el corazón, ¡que yo vea tu venganza sobre ellos!, porque a ti he encomendado mi causa. ¡Canten al Señor, alaben al Señor, porque él libró la vida del indigente del poder de los malhechores!
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 69
+  estrofas: |-
+    Por ti he soportado afrentas
+    y la vergüenza cubrió mi rostro;
+    me convertí en un extraño para mis hermanos,
+    fui un extranjero para los hijos de mi madre:
+    porque el celo de tu Casa me devora,
+    y caen sobre mí los ultrajes de los que te agravian.
+
+    Pero mi oración sube hasta ti, Señor,
+    en el momento favorable:
+    respóndeme, Dios mío, por tu gran amor,
+    sálvame, por tu fidelidad.
+    Respóndeme, Señor, por tu bondad y tu amor,
+    por tu gran compasión vuélvete a mí;
+
+    Que lo vean los humildes y se alegren,
+    que vivan los que buscan a Dios:
+    porque el Señor escucha a los pobres
+    y no desprecia a sus cautivos.
+    Que lo alaben el cielo, la tierra y el mar,
+    y todos los seres que se mueven en ellos.
+- tipo: Segunda lectura
+  cita: Romanos 5, 12-15
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    Por lo tanto, por un solo hombre entró el pecado en el mundo, y por el pecado la muerte, y así la muerte pasó a todos los hombres, porque todos pecaron. En efecto, el pecado ya estaba en el mundo, antes de la Ley, pero cuando no hay Ley, el pecado no se tiene en cuenta. Sin embargo, la muerte reinó desde Adán hasta Moisés, incluso en aquellos que no habían pecado, cometiendo una transgresión semejante a la de Adán, que es figura del que debía venir.
+
+    Pero no hay proporción entre el don y la falta. Porque si la falta de uno solo provocó la muerte de todos, la gracia de Dios y el don conferido por la gracia de un solo hombre, Jesucristo, fueron derramados mucho más abundantemente sobre todos.
+  cierre: Palabra de Dios.
+- tipo: Evangelio
+  cita: Mateo 10, 26-33
+  presentacion: ✠ Lectura del santo Evangelio según san Mateo.
+  texto: |-
+    Jesús dijo a sus apóstoles: «No les teman. No hay nada oculto que no deba ser revelado, y nada secreto que no deba ser conocido. Lo que yo les digo en la oscuridad, repítanlo en pleno día; y lo que escuchen al oído, proclámenlo desde lo alto de las casas. No teman a los que matan el cuerpo, pero no pueden matar el alma. Teman más bien a aquel que puede arrojar el alma y el cuerpo a la Gehena. ¿Acaso no se vende un par de pájaros por unas monedas? Sin embargo, ni uno solo de ellos cae en tierra, sin el consentimiento del Padre que está en el cielo.
+
+    Ustedes tienen contados todos sus cabellos. No teman entonces, porque valen más que muchos pájaros. Al que me reconozca abiertamente ante los hombres, yo lo reconoceré ante mi Padre que está en el cielo. Pero yo renegaré ante mi Padre que está en el cielo de aquel que reniegue de mí ante los hombres».
+  cierre: Palabra del Señor.
