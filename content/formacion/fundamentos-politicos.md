@@ -210,7 +210,7 @@ La conducción política tiene en esto una misión y una responsabilidad de enor
 
 Una Nación es, así, un Pueblo con objetivos políticos propios y exclusivos. Para organizar su convivencia y, simultáneamente, avanzar sobre sus objetivos, la Nación posee un Estado. Y cuando todo ello se integra en una totalidad armónica y equilibrada, el organismo — al cual hubo que subdividir para hacerlo gobernable — vuelve a reunificarse en un nivel superior y se convierte en Comunidad Organizada.
 
-![](/media/formacion/image001.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/image001.png)
 
 # El Estado
 

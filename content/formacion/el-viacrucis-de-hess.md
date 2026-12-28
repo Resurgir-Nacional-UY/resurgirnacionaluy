@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/Rudolf_Hess_at_Nuremberg_prison.jpg)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/Rudolf_Hess_at_Nuremberg_prison.jpg)
 
 # El viacrucis de Hess
 

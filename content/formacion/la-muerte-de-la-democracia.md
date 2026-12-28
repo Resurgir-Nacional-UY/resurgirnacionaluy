@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/politico-manipulacion.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/politico-manipulacion.png)
 
 ## **_La muerte de las democracias liberales y el auge de las democracias iliberales en el mundo._**
 
@@ -43,15 +43,15 @@ Pero hay que demostrarse optimista con respecto a esto, porque basándose en var
 
 Autores como Yascha Mounk es su libro “El pueblo contra la democracia” (2018), analizan el problema de otro enfoque. Desde la disolución de la URSS, muchos politólogos asumieron que la democracia liberal entraría en una continua consolidación. “La democracia liberal como el fin de la historia, como estadio último de la evolución política” Francis Fukuyama, no se concibe en un país con una economía y con una experiencia democrática, pueda virar hacia otros sistemas tan fácilmente. Pero el trabajo de Mounk ofrecen una gran cantidad de datos que rebaten esta postura.
 
-![](/media/formacion/unnamed%20%283%29.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/unnamed%20%283%29.png)
 
 Tanto en Estados Unidos como en Europa Occidental, vemos una proporción creciente de ciudadanos que tienen una opinión negativa de la democracia o no la consideran necesariamente importante.
 
-![](/media/formacion/unnamed%20%284%29.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/unnamed%20%284%29.png)
 
 En los últimos 25 años se expandió rápidamente el porcentaje de personas que están abiertas a la posibilidad de un gobierno autocrático. Donde un líder fuerte no tenga que lidiar con las elecciones de un parlamento.
 
-![](/media/formacion/unnamed%20%285%29.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/unnamed%20%285%29.png)
 
 Cada año en estos países aumenta el porcentaje de personas que apoyarían a una forma de gobierno militar. Y simultáneamente los jóvenes de estos países, especialmente en Suecia, se alejan cada vez más del centro político y se asocian más con movimientos de extrema izquierda o derecha.
 

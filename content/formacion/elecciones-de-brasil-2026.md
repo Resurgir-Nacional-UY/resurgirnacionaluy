@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/LULA-BOLSONARO-AFP-scaled.jpg)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/LULA-BOLSONARO-AFP-scaled.jpg)
 
 ### SOBRE LAS ELECCIONES DE BRASIL 2026
 
@@ -37,6 +37,6 @@ Brasil resurgirá cuando exista un profundo y auténtico nacionalismo que vele p
 
 > **_"Mi Nacionalismo está lleno de Dios y sediento de justicia: mi Nacionalismo no es reaccionario, sino revolucionario; Mi Nacionalismo no es una actitud literaria: es un drama, es una tragedia, es la interpretación de las inquietudes de un Pueblo y de las aspiraciones supremas de una Nacionalidad."_** (Plínio Salgado)
 
-![](/media/formacion/Screenshot_719.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/Screenshot_719.png)
 
 -Juan Hernandorena. 05/10/2026

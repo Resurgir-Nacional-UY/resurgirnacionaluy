@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/Jan_Harmensz_Muller_-_Hercules_Slaying_the_Hydra_-_%28MeisterDrucke-1611890%29.jpg "Hércules matando a la hidra de Jan Harmensz Muller. 1602")
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/Jan_Harmensz_Muller_-_Hercules_Slaying_the_Hydra_-_%28MeisterDrucke-1611890%29.jpg "Hércules matando a la hidra de Jan Harmensz Muller. 1602")
 
 ## **_La tradición como herramienta contra el pacto moderno._** 
 

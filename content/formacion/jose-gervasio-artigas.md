@@ -12,7 +12,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/images%20%2881%29.jpg)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/images%20%2881%29.jpg)
 
 #### **_"...que los más infelices sean los más privilegiados..."_ -José Gervasio Artigas.**
 

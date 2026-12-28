@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/wheat-2391348_960_720jpg.avif)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/wheat-2391348_960_720jpg.avif)
 
 # **_DE LO QUE APRENDÍ DEL CAMPO._**
 

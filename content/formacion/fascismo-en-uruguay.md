@@ -25,7 +25,7 @@ Cualquier práctica ya sea explotación laboral, agitación obrera, clientelismo
 
 No lo olviden camaradas, Uruguay siempre debe ir por delante y para adelante en nombre de la Supervivencia Nacional y para que eso suceda se necesita una población cooperativa, organizada, eficiente, unida y sin favores, ordenada por el mérito individual o colectivo. Uruguay para los uruguayos.
 
-![](/media/formacion/MAPAS-FACUNDO.jpg)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/MAPAS-FACUNDO.jpg)
 
 # **FASCISMO, MI ADAPTACIÓN PERSONAL Y PARA EL URUGUAY.**
 

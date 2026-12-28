@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/GUILLOTINA%20REV%20FRANCESA.png)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/GUILLOTINA%20REV%20FRANCESA.png)
 
 _(Publicado originalmente el 16 de agosto de 2020.)_
 

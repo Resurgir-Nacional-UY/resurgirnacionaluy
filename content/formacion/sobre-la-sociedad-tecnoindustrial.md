@@ -11,7 +11,7 @@ draft: false
 
 # _SOBRE LA SOCIEDAD TECNO-INDUSTRIAL_
 
-![](/media/formacion/sociedad-5-0-problemas-futuro.1.5.avif)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/sociedad-5-0-problemas-futuro.1.5.avif)
 
 ### **"Un Individuo"**
 

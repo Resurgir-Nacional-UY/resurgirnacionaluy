@@ -9,7 +9,7 @@ source_url: ''
 draft: false
 ---
 
-![](/media/formacion/Exploring-the-Uruguayan-interior-scaled.jpeg)
+![](https://rn-archivos.avvedit.workers.dev/media/formacion/Exploring-the-Uruguayan-interior-scaled.jpeg)
 
 # **Sobre el interior de Uruguay en detalle**
 
