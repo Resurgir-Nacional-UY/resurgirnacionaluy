@@ -46,7 +46,7 @@ def url_publica(clave):
 
 
 def subir(path, clave):
-    token = os.environ["CLOUDFLARE_API_TOKEN"]
+    token = "".join(os.environ["CLOUDFLARE_API_TOKEN"].split())  # sin espacios ni saltos
     cuenta = os.environ["CLOUDFLARE_ACCOUNT_ID"]
     api = "https://api.cloudflare.com/client/v4/accounts/%s/r2/buckets/%s/objects/%s" % (
         cuenta, BUCKET, urllib.parse.quote(clave, safe=""))
