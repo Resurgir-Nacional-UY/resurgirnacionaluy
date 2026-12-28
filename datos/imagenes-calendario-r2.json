@@ -1,0 +1,27 @@
+{
+ "2026-10.webp": {
+  "bytes": 139844,
+  "clave": "media/calendario/2026-10.webp",
+  "sha256": "d9450adb64a92db4a44daf3fcb34b03944076ab512055990f1ea8ff573fb18c4"
+ },
+ "2026-11.webp": {
+  "bytes": 248516,
+  "clave": "media/calendario/2026-11.webp",
+  "sha256": "4d504402d26814247a6ce539db4e1fef3dc6664205ee6e0d1f5a919df9a8ddce"
+ },
+ "2026-12.webp": {
+  "bytes": 187714,
+  "clave": "media/calendario/2026-12.webp",
+  "sha256": "6defa7981c674138b2540da519c328459d8b19279005c77ce3a7fbce211154ff"
+ },
+ "2027-01.webp": {
+  "bytes": 184948,
+  "clave": "media/calendario/2027-01.webp",
+  "sha256": "ba55f5b78633e407da6bdf3165db6e75fcb1e073b8cf5b657f02ee5bf4e0bb3f"
+ },
+ "2027-02.webp": {
+  "bytes": 129982,
+  "clave": "media/calendario/2027-02.webp",
+  "sha256": "b745d47226ca0f46391b232dd493c225f55d17ae2bfa9a4d86feac4d40db3867"
+ }
+}

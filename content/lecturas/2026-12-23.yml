@@ -5,7 +5,7 @@ fecha: '2026-12-23'
 celebracion: Miércoles de la IV semana de Adviento
 santo: 'Memoria libre: San Juan de Kety, presbítero'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-23.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-23.jpg
 imagen_credito: Fra Angelico, «La imposición del nombre a san Juan Bautista» (c. 1435)
 titulo_miniatura: Su nombre es Juan
 draft: false

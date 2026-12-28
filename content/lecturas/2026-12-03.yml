@@ -5,7 +5,7 @@ fecha: '2026-12-03'
 celebracion: Jueves de la I semana de Adviento
 santo: 'Memoria obligatoria: San Francisco Javier, presbítero'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-03.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-03.jpg
 imagen_credito: Bartolomé Esteban Murillo, «San Francisco Javier» (1670)
 draft: false
 lecturas:

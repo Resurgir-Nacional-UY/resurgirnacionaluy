@@ -5,7 +5,7 @@ fecha: '2026-12-10'
 celebracion: Jueves de la II semana de Adviento
 santo: 'Memoria libre: Bienaventurada Virgen María de Loreto'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-10.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-10.jpg
 imagen_credito: Geertgen tot Sint Jans, «San Juan Bautista en el desierto» (c. 1490)
 titulo_miniatura: No ha nacido nadie más grande que Juan
 draft: false

@@ -5,7 +5,7 @@ fecha: '2026-11-29'
 celebracion: I Domingo de Adviento
 santo: ''
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-11-29.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-11-29.jpg
 imagen_credito: 'Miguel Ángel, «El profeta Isaías», Capilla Sixtina (1509)'
 titulo_miniatura: 'I Domingo de Adviento'
 draft: false

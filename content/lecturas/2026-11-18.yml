@@ -5,7 +5,7 @@ fecha: '2026-11-18'
 celebracion: Miércoles de la XXXIII semana del tiempo ordinario
 santo: 'Memoria libre: Dedicación de las basílicas de San Pedro y San Pablo, apóstoles'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-11-18.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-11-18.jpg
 imagen_credito: 'Giovanni Paolo Panini, «Interior de la basílica de San Pedro» (s. XVIII)'
 draft: false
 lecturas:

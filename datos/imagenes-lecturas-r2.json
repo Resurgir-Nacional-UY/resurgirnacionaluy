@@ -1,0 +1,437 @@
+{
+ "2026-10-06.jpg": {
+  "bytes": 204063,
+  "clave": "media/lecturas/2026-10-06.jpg",
+  "sha256": "2c208c1deccf16491543e463904779beb55a1a6ac250fc53310a837e49067f81"
+ },
+ "2026-10-07.jpg": {
+  "bytes": 117479,
+  "clave": "media/lecturas/2026-10-07.jpg",
+  "sha256": "0d4cb6f1486d1866d61517a3bb26f9ef22d3801e056867cf79c244e7fde49560"
+ },
+ "2026-10-08.jpg": {
+  "bytes": 74411,
+  "clave": "media/lecturas/2026-10-08.jpg",
+  "sha256": "ddd87b006811aa5b46ae80bc722d2cebd2cedac3ca5c2607bd41948df3bcc5f5"
+ },
+ "2026-10-09.jpg": {
+  "bytes": 163705,
+  "clave": "media/lecturas/2026-10-09.jpg",
+  "sha256": "d25bc1531a125c0b5c15e37835ac6e01ad1c95c7c420fb2115dc1d1ce5b2b991"
+ },
+ "2026-10-10.jpg": {
+  "bytes": 130942,
+  "clave": "media/lecturas/2026-10-10.jpg",
+  "sha256": "8a3f589dbc43c0af03f22d1f3a0a16e6fe1bfc96d532d1c8ee46c6adfa32fe4e"
+ },
+ "2026-10-11.jpg": {
+  "bytes": 277680,
+  "clave": "media/lecturas/2026-10-11.jpg",
+  "sha256": "ae65053bd58da3fe702a8b4d930942e18ddff61fcdea02b5e4ec06a841e486ba"
+ },
+ "2026-10-12.jpg": {
+  "bytes": 225542,
+  "clave": "media/lecturas/2026-10-12.jpg",
+  "sha256": "0794b319a82254ae6759ce0cd8a79146470b59be2a33c5d6f0c29d88778908f6"
+ },
+ "2026-10-13.jpg": {
+  "bytes": 256176,
+  "clave": "media/lecturas/2026-10-13.jpg",
+  "sha256": "d75bef1aa12a3cfeba06ebf4b5d68d8054763124efb33675704f34fffe29a545"
+ },
+ "2026-10-14.jpg": {
+  "bytes": 217370,
+  "clave": "media/lecturas/2026-10-14.jpg",
+  "sha256": "90fb6235d014307e2190c658b1be017fee778a10ab6a1e864ce49d048f0ac5c8"
+ },
+ "2026-10-15.jpg": {
+  "bytes": 47879,
+  "clave": "media/lecturas/2026-10-15.jpg",
+  "sha256": "38c0231ceda79de47d4c282c13c294fd180a18574d45656fd581b67af499a018"
+ },
+ "2026-10-16.jpg": {
+  "bytes": 114446,
+  "clave": "media/lecturas/2026-10-16.jpg",
+  "sha256": "fc675bf08bc942677370ceb699ce3e51b7a4383e6094fdea2b0c9b2d04d7f0a7"
+ },
+ "2026-10-17.jpg": {
+  "bytes": 298442,
+  "clave": "media/lecturas/2026-10-17.jpg",
+  "sha256": "d50a3ec99a79389e0385902f35225cabd1d1b2a09863742d5f7d4c180c942bbb"
+ },
+ "2026-10-18.jpg": {
+  "bytes": 195565,
+  "clave": "media/lecturas/2026-10-18.jpg",
+  "sha256": "63fe8ea5cbb52c69356d0f77446dc71f09e6b3d7e860fb3918093e19488c1e7b"
+ },
+ "2026-10-19.jpg": {
+  "bytes": 182269,
+  "clave": "media/lecturas/2026-10-19.jpg",
+  "sha256": "68c7b38a62af1e83f8683fa934554516cdb6da521a062e4d5e085c8ddc4c7f60"
+ },
+ "2026-10-20.jpg": {
+  "bytes": 151413,
+  "clave": "media/lecturas/2026-10-20.jpg",
+  "sha256": "7f274c83fd9b00e22874c54695d708b8f2f94f96b821ede59f6608130071f412"
+ },
+ "2026-10-21.jpg": {
+  "bytes": 187582,
+  "clave": "media/lecturas/2026-10-21.jpg",
+  "sha256": "c6b562e9eff0258ce62b43738b29a2143475717213382b9e46bec0ceb178ae1c"
+ },
+ "2026-10-22.jpg": {
+  "bytes": 75544,
+  "clave": "media/lecturas/2026-10-22.jpg",
+  "sha256": "651771f4c18c6054d50a4d11221756b86c8c5c466472899f65549fc73e55d46a"
+ },
+ "2026-10-23.jpg": {
+  "bytes": 89494,
+  "clave": "media/lecturas/2026-10-23.jpg",
+  "sha256": "f29093f75c29633d0dd18ebe50e4f8a34affcc949232de92a836e2ce1298b082"
+ },
+ "2026-10-24.jpg": {
+  "bytes": 157669,
+  "clave": "media/lecturas/2026-10-24.jpg",
+  "sha256": "6742c4f612826a49aab5f8700c05900ff0dc1206a7126526bb17b6f5f2615fc6"
+ },
+ "2026-10-25.jpg": {
+  "bytes": 76492,
+  "clave": "media/lecturas/2026-10-25.jpg",
+  "sha256": "2d783ab0349aa3950ba08e27652e5a4d05863c88694f1f79a7526d5543f1642c"
+ },
+ "2026-10-26.jpg": {
+  "bytes": 81406,
+  "clave": "media/lecturas/2026-10-26.jpg",
+  "sha256": "2b34da67b49122863c2723a11e6b2188979f2786c814b37da5b588ff6de2a034"
+ },
+ "2026-10-27.jpg": {
+  "bytes": 307578,
+  "clave": "media/lecturas/2026-10-27.jpg",
+  "sha256": "959e21263445aa07193610501139d742ffc7b966a37b728efcc4b18c34e59ba3"
+ },
+ "2026-10-28.jpg": {
+  "bytes": 154310,
+  "clave": "media/lecturas/2026-10-28.jpg",
+  "sha256": "f4ccf810b8ba1ebfaf8db9876ec0cf9c39d672eda5e9c5466f9582a9a7b505e1"
+ },
+ "2026-10-29.jpg": {
+  "bytes": 159952,
+  "clave": "media/lecturas/2026-10-29.jpg",
+  "sha256": "31f6d3d9c9cda95fbd2e071d4b3bc1510790b6fdb22e35d37aed2a204545c376"
+ },
+ "2026-10-30.jpg": {
+  "bytes": 105810,
+  "clave": "media/lecturas/2026-10-30.jpg",
+  "sha256": "678a82bf37979a434f5095899be4374b911807cb1d469957caeef112406bce01"
+ },
+ "2026-10-31.jpg": {
+  "bytes": 166335,
+  "clave": "media/lecturas/2026-10-31.jpg",
+  "sha256": "6405cbcecdec62dbef62237f7fd885dd83a8ced4ffc5738726f12d58ea83425d"
+ },
+ "2026-11-01.jpg": {
+  "bytes": 268775,
+  "clave": "media/lecturas/2026-11-01.jpg",
+  "sha256": "6ab217fdaa0e3260eb233c4f794e8148b2c0b711841f43f4246c5f4f0c5b2e44"
+ },
+ "2026-11-02.jpg": {
+  "bytes": 177944,
+  "clave": "media/lecturas/2026-11-02.jpg",
+  "sha256": "52d90a006ac8e77d0ae75ba79f8a4531fe95befb7ab90d01864ac9956a85c236"
+ },
+ "2026-11-03.jpg": {
+  "bytes": 230164,
+  "clave": "media/lecturas/2026-11-03.jpg",
+  "sha256": "45016e0686e87f5205e2939ccd4b875c98f91e438e5ddb97c82b1a25a9211829"
+ },
+ "2026-11-04.jpg": {
+  "bytes": 54260,
+  "clave": "media/lecturas/2026-11-04.jpg",
+  "sha256": "bcb8b08e336cdc1b2d69f508f66e8032d45530d41b6e3c3477f10a8e7eb19bd4"
+ },
+ "2026-11-05.jpg": {
+  "bytes": 53363,
+  "clave": "media/lecturas/2026-11-05.jpg",
+  "sha256": "0fa901d44c426b66f09a6f16da6b45bc665c9fd61d1d75bf0c4c374aaba0b75e"
+ },
+ "2026-11-06.jpg": {
+  "bytes": 295382,
+  "clave": "media/lecturas/2026-11-06.jpg",
+  "sha256": "0621026b10e8e22813452966283cb44262e7450402629833dc8780e394d39820"
+ },
+ "2026-11-07.jpg": {
+  "bytes": 86734,
+  "clave": "media/lecturas/2026-11-07.jpg",
+  "sha256": "d0e5445fc417cd82b02aa7c5cd35313639e1b753eb1a10af9b663e8eaa6baf11"
+ },
+ "2026-11-08.jpg": {
+  "bytes": 117440,
+  "clave": "media/lecturas/2026-11-08.jpg",
+  "sha256": "e2f9ae290511240a5406f2da337bb89b3a66a6d63e9444ac6be1c6ec95eb0e5a"
+ },
+ "2026-11-09.jpg": {
+  "bytes": 183969,
+  "clave": "media/lecturas/2026-11-09.jpg",
+  "sha256": "d72f8b05299f34a4fb353aca7a03fe3127b13a0c2e7ee5cf307541b4d8e0e5a4"
+ },
+ "2026-11-10.jpg": {
+  "bytes": 307553,
+  "clave": "media/lecturas/2026-11-10.jpg",
+  "sha256": "9532d3cc9d27e2bad096fbffb3fe67b8e143ef95850ae757c6c1249194d7bb07"
+ },
+ "2026-11-11.jpg": {
+  "bytes": 194563,
+  "clave": "media/lecturas/2026-11-11.jpg",
+  "sha256": "9059733d1ef5275254aee53073d4dc519f673725ed0757478d060622820f9572"
+ },
+ "2026-11-12.jpg": {
+  "bytes": 178331,
+  "clave": "media/lecturas/2026-11-12.jpg",
+  "sha256": "249c977399d48e8995e18b17b57c0e8f9d16476453fb9f27cc43c41341359771"
+ },
+ "2026-11-13.jpg": {
+  "bytes": 227819,
+  "clave": "media/lecturas/2026-11-13.jpg",
+  "sha256": "39f516b1ad2df9a44e3941f09145e50c4cd7610f9d2b47c14a2b3b45d8de7341"
+ },
+ "2026-11-14.jpg": {
+  "bytes": 134015,
+  "clave": "media/lecturas/2026-11-14.jpg",
+  "sha256": "c1f21a1752a3b6dd85f7af5565ba7f624f77ca361cea9f75b9cef270afcafc98"
+ },
+ "2026-11-15.jpg": {
+  "bytes": 175555,
+  "clave": "media/lecturas/2026-11-15.jpg",
+  "sha256": "f4666057e579915eefe1eea4c1f3b6638cd53e637c1a14ed8a2c79cbb4504079"
+ },
+ "2026-11-16.jpg": {
+  "bytes": 64776,
+  "clave": "media/lecturas/2026-11-16.jpg",
+  "sha256": "50db2c54651741659360921c4a2337fd6d843614d73e7e7aef6c4dbfe5e57277"
+ },
+ "2026-11-17.jpg": {
+  "bytes": 119820,
+  "clave": "media/lecturas/2026-11-17.jpg",
+  "sha256": "7d85a5319edaa589925f415785d01a62d25c3b9b996cc45fe26812ac73854725"
+ },
+ "2026-11-18.jpg": {
+  "bytes": 356116,
+  "clave": "media/lecturas/2026-11-18.jpg",
+  "sha256": "44ce3e21260606a9e8d72886f769f87fe3562e0ff696ab2d0c48c46fcb049dd5"
+ },
+ "2026-11-19.jpg": {
+  "bytes": 108120,
+  "clave": "media/lecturas/2026-11-19.jpg",
+  "sha256": "976a88e647089bb656e6195625813b63029fc5a5031dc28455b9215c770f98de"
+ },
+ "2026-11-20.jpg": {
+  "bytes": 260746,
+  "clave": "media/lecturas/2026-11-20.jpg",
+  "sha256": "b017202bab0b4a702405b504db20d3dc44c2f9dc2476c27975dc057c2cad0c2d"
+ },
+ "2026-11-21.jpg": {
+  "bytes": 223709,
+  "clave": "media/lecturas/2026-11-21.jpg",
+  "sha256": "ccd0d50d9fe4c9dc83aecd2d5735485a03fb35fb3f6befa03a6cd29e62edf7e7"
+ },
+ "2026-11-22.jpg": {
+  "bytes": 374774,
+  "clave": "media/lecturas/2026-11-22.jpg",
+  "sha256": "caddfbdb5bcc75b4dfe80c598942cee3e01260b4efbd2bb66958068feb30fdcb"
+ },
+ "2026-11-23.jpg": {
+  "bytes": 111232,
+  "clave": "media/lecturas/2026-11-23.jpg",
+  "sha256": "b253b0dab5a82a3f36f0aba9dcaf14a08d09d277659d1b94ef81468671a8797a"
+ },
+ "2026-11-24.jpg": {
+  "bytes": 225337,
+  "clave": "media/lecturas/2026-11-24.jpg",
+  "sha256": "4f78ab2e465f8026ce498d68c9a3da36737a535ab5e7e2aa29dab8094ac371ae"
+ },
+ "2026-11-25.jpg": {
+  "bytes": 146044,
+  "clave": "media/lecturas/2026-11-25.jpg",
+  "sha256": "2525a9b72c5045fbfcb963c0a9c9018d96e34cbbbaf27c25e1f1de804bd34172"
+ },
+ "2026-11-26.jpg": {
+  "bytes": 284634,
+  "clave": "media/lecturas/2026-11-26.jpg",
+  "sha256": "e0e5eeb436d32e1d55c7ca36219ed3b6370ffb4f69265b6d5ebd75c309be1992"
+ },
+ "2026-11-27.jpg": {
+  "bytes": 233083,
+  "clave": "media/lecturas/2026-11-27.jpg",
+  "sha256": "742bfec7624cf2089ecceb1155d630f1580d54597484b82370223dec0278801d"
+ },
+ "2026-11-28.jpg": {
+  "bytes": 113573,
+  "clave": "media/lecturas/2026-11-28.jpg",
+  "sha256": "ce575d0f941766089a0648719e50a899cb3a600078705e2b3c98ccb10414d9c1"
+ },
+ "2026-11-29.jpg": {
+  "bytes": 235097,
+  "clave": "media/lecturas/2026-11-29.jpg",
+  "sha256": "e84c4c0adc339f4281f48aaa03f27e40aec4ca9038e91f1d86bc1646831da664"
+ },
+ "2026-11-30.jpg": {
+  "bytes": 184388,
+  "clave": "media/lecturas/2026-11-30.jpg",
+  "sha256": "b3bf5d7a1e09b62ec3587ee4711acfdf0f7f59b61536515c11dc2443a6c29695"
+ },
+ "2026-12-01.jpg": {
+  "bytes": 344426,
+  "clave": "media/lecturas/2026-12-01.jpg",
+  "sha256": "96c7856d3854d6cb7f303d83a5bdb144c0da222eeb4bd94370632458adbaf1dc"
+ },
+ "2026-12-02.jpg": {
+  "bytes": 172620,
+  "clave": "media/lecturas/2026-12-02.jpg",
+  "sha256": "eea6be5a71b59aea5d8ecdc7d2e112e344f2e2ee23f18702e6220aab79ddfa66"
+ },
+ "2026-12-03.jpg": {
+  "bytes": 88440,
+  "clave": "media/lecturas/2026-12-03.jpg",
+  "sha256": "73a84fcbc3821fe65a42b37c15b1ebd9204655164bf801d6ca78b85d713f2953"
+ },
+ "2026-12-04.jpg": {
+  "bytes": 406475,
+  "clave": "media/lecturas/2026-12-04.jpg",
+  "sha256": "3418078efec70aab010ddb60ab62d2bd219786f680cd594276b34fc9b44a1296"
+ },
+ "2026-12-05.jpg": {
+  "bytes": 230983,
+  "clave": "media/lecturas/2026-12-05.jpg",
+  "sha256": "4d391236aeb8fa35bce00efbaf6c5020f35405f6711d75a3f4b388872984081a"
+ },
+ "2026-12-06.jpg": {
+  "bytes": 247552,
+  "clave": "media/lecturas/2026-12-06.jpg",
+  "sha256": "0844328df0dc3393c709cafe5cb18f0068f57de191c7832b64cbe058f2cd3b40"
+ },
+ "2026-12-07.jpg": {
+  "bytes": 278322,
+  "clave": "media/lecturas/2026-12-07.jpg",
+  "sha256": "2b709864b9bdcb73b687e96f5e8db04279e22ed4523f4f87779fd03462b2dfc6"
+ },
+ "2026-12-08.jpg": {
+  "bytes": 149110,
+  "clave": "media/lecturas/2026-12-08.jpg",
+  "sha256": "adaea141c83ee6de3d7bee25d875f4c45cd2c40304ed23eb2cd70c29dce5df5c"
+ },
+ "2026-12-09.jpg": {
+  "bytes": 170830,
+  "clave": "media/lecturas/2026-12-09.jpg",
+  "sha256": "cce994ed2b2164f727399cf8804394cdc5e827933cfd4b3c6a8aa38cedbe35ad"
+ },
+ "2026-12-10.jpg": {
+  "bytes": 283772,
+  "clave": "media/lecturas/2026-12-10.jpg",
+  "sha256": "eeb73adcd985cf62b7f69e2f822a7fd5f3c961733c88dbb931dc819f6de7b5ee"
+ },
+ "2026-12-11.jpg": {
+  "bytes": 372747,
+  "clave": "media/lecturas/2026-12-11.jpg",
+  "sha256": "36dfc256b84814111725f31ddc522a2c2e06b0b95fe5f6850a40d04377c28936"
+ },
+ "2026-12-12.jpg": {
+  "bytes": 282025,
+  "clave": "media/lecturas/2026-12-12.jpg",
+  "sha256": "3dc259e5a11488da0ae703ecaf58d656d04f96bd877b707698f7fe22dac8c36d"
+ },
+ "2026-12-13.jpg": {
+  "bytes": 284645,
+  "clave": "media/lecturas/2026-12-13.jpg",
+  "sha256": "9e92c9f34e2dbe81e8429865dcb3768ffdf9eff3faed46d1ad158ceeae75817a"
+ },
+ "2026-12-14.jpg": {
+  "bytes": 362370,
+  "clave": "media/lecturas/2026-12-14.jpg",
+  "sha256": "747bbaa0bf56e43d959c1aceb7cff34d2cd6b647357ebf7cc8cc1f867071d966"
+ },
+ "2026-12-15.jpg": {
+  "bytes": 234288,
+  "clave": "media/lecturas/2026-12-15.jpg",
+  "sha256": "5faf1f34cb44fcbf4f6b53213ee8e3799aa811f319ac480a24cfff87aaf3d4ec"
+ },
+ "2026-12-16.jpg": {
+  "bytes": 237969,
+  "clave": "media/lecturas/2026-12-16.jpg",
+  "sha256": "f187a900914fc3fddcf0f1139c971d6d9a089e2032827f6f450da9ab771b266b"
+ },
+ "2026-12-17.jpg": {
+  "bytes": 392447,
+  "clave": "media/lecturas/2026-12-17.jpg",
+  "sha256": "9214c8b7d74e49f8a68671f3752d9d797236b673403655fdc45044f525072877"
+ },
+ "2026-12-18.jpg": {
+  "bytes": 173288,
+  "clave": "media/lecturas/2026-12-18.jpg",
+  "sha256": "dc78634158d735ee88c6d9e7b603df6157c99fd88539868828d087df9de9688a"
+ },
+ "2026-12-19.jpg": {
+  "bytes": 267126,
+  "clave": "media/lecturas/2026-12-19.jpg",
+  "sha256": "c37a193e15240660daf87a8e98120716a4972199458d0547be91b22e96c1251d"
+ },
+ "2026-12-20.jpg": {
+  "bytes": 434789,
+  "clave": "media/lecturas/2026-12-20.jpg",
+  "sha256": "48ed4a96ad609e48ceddfc3c819bac4f5f330c629be6e82c81963f41a2fe4378"
+ },
+ "2026-12-21.jpg": {
+  "bytes": 338196,
+  "clave": "media/lecturas/2026-12-21.jpg",
+  "sha256": "44a1473c55075449126a4188a72ec28f7ea46bfa88d2fd51d96e5ffe09e0f17c"
+ },
+ "2026-12-22.jpg": {
+  "bytes": 387109,
+  "clave": "media/lecturas/2026-12-22.jpg",
+  "sha256": "12873313226d04b36222ac69e0952d5468867a71f8e87336ac26d4a4c21b44a9"
+ },
+ "2026-12-23.jpg": {
+  "bytes": 315732,
+  "clave": "media/lecturas/2026-12-23.jpg",
+  "sha256": "6ec442f0166adda27136dadbb12b1d2aa8ff2876b02ec02a63ea024386d9b4d9"
+ },
+ "2026-12-24.jpg": {
+  "bytes": 287516,
+  "clave": "media/lecturas/2026-12-24.jpg",
+  "sha256": "5e3d7e2cb1adf35b0abc59d793e65b9cfd2569c3c1a9bc3771c0f904fdae9c43"
+ },
+ "2026-12-25.jpg": {
+  "bytes": 166505,
+  "clave": "media/lecturas/2026-12-25.jpg",
+  "sha256": "0901d0e817904d9cf22b72e3ac8d7951fb5af6c26521d2cd1512ba8dc466ce49"
+ },
+ "2026-12-26.jpg": {
+  "bytes": 252679,
+  "clave": "media/lecturas/2026-12-26.jpg",
+  "sha256": "0fb07d757c9cc5d7ecb1bf9bcba6577aba474d964e630fcf5d9de353f93493ab"
+ },
+ "2026-12-27.jpg": {
+  "bytes": 240369,
+  "clave": "media/lecturas/2026-12-27.jpg",
+  "sha256": "b8979fd09092ede5af583064b93f0b18eecd796233d1448920b49a9e093c91a6"
+ },
+ "2026-12-28.jpg": {
+  "bytes": 228839,
+  "clave": "media/lecturas/2026-12-28.jpg",
+  "sha256": "38624a4a61c7ff6a29de707b4f721257be8127992d3325d08ebdac7900bf55da"
+ },
+ "2026-12-29.jpg": {
+  "bytes": 275553,
+  "clave": "media/lecturas/2026-12-29.jpg",
+  "sha256": "a5f39a7cf9a4f499e8688583400fabc0d5b43f11cd1087b4c763d1d20a151d17"
+ },
+ "2026-12-30.jpg": {
+  "bytes": 277828,
+  "clave": "media/lecturas/2026-12-30.jpg",
+  "sha256": "0833c7dde79f795179cd74d154727ecb4eff9429645b5c4d1f927188bbbe1c4c"
+ },
+ "2026-12-31.jpg": {
+  "bytes": 251133,
+  "clave": "media/lecturas/2026-12-31.jpg",
+  "sha256": "e2b05f25832f5446779b06a6e0e65609bff28edfa2488b084f92885cce56cb95"
+ }
+}

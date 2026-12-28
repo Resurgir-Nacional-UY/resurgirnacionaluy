@@ -5,7 +5,7 @@ fecha: '2026-12-31'
 celebracion: Día VII de la Octava de Navidad
 santo: 'Memoria libre: San Silvestre I, papa'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-31.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-31.jpg
 imagen_credito: Diego Velázquez, «San Juan Evangelista en la isla de Patmos» (c. 1618)
 titulo_miniatura: La Palabra se hizo carne
 draft: false

@@ -5,7 +5,7 @@ fecha: '2026-12-21'
 celebracion: Lunes de la IV semana de Adviento
 santo: 'Memoria libre: San Pedro Canisio, presbítero y doctor de la Iglesia'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-21.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-21.jpg
 imagen_credito: Domenico Ghirlandaio, «La Visitación» (1491)
 titulo_miniatura: La Visitación
 draft: false

@@ -5,7 +5,7 @@ fecha: '2026-11-22'
 celebracion: Solemnidad de Nuestro Señor Jesucristo, Rey del Universo
 santo: ''
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-11-22.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-11-22.jpg
 imagen_credito: 'Fra Angelico, «El Juicio Final» (c. 1435)'
 titulo_miniatura: 'Jesucristo, Rey del Universo'
 draft: false

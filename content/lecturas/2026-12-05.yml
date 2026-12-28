@@ -5,7 +5,7 @@ fecha: '2026-12-05'
 celebracion: Sábado de la I semana de Adviento
 santo: ''
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-05.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-05.jpg
 imagen_credito: Domenico Ghirlandaio, «La vocación de los primeros apóstoles», Capilla Sixtina (1481)
 titulo_miniatura: Jesús envía a los Doce
 draft: false

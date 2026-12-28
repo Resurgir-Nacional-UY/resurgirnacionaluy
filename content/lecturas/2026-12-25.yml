@@ -5,7 +5,7 @@ fecha: '2026-12-25'
 celebracion: Solemnidad de la Natividad del Señor
 santo: Misa del día
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-25.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-25.jpg
 imagen_credito: Gerard van Honthorst, «Adoración de los pastores» (1622)
 titulo_miniatura: Natividad del Señor
 draft: false

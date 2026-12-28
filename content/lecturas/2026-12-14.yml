@@ -5,7 +5,7 @@ fecha: '2026-12-14'
 celebracion: Lunes de la III semana de Adviento
 santo: 'Memoria obligatoria: San Juan de la Cruz, presbítero y doctor de la Iglesia'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-14.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-14.jpg
 imagen_credito: Diego de Sanabria, «San Juan de la Cruz»
 draft: false
 lecturas:

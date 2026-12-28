@@ -5,7 +5,7 @@ fecha: '2026-11-30'
 celebracion: Lunes de la I semana de Adviento
 santo: 'Fiesta: San Andrés, apóstol'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-11-30.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-11-30.jpg
 imagen_credito: 'Duccio, «La vocación de Pedro y Andrés» (1308-1311)'
 draft: false
 lecturas:

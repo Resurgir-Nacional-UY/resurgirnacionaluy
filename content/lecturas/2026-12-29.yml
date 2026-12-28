@@ -5,7 +5,7 @@ fecha: '2026-12-29'
 celebracion: Día V de la Octava de Navidad
 santo: 'Memoria libre: Santo Tomás Becket, obispo y mártir'
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-12-29.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-12-29.jpg
 imagen_credito: Rembrandt, «Simeón y Ana en el Templo» (1627)
 titulo_miniatura: Simeón en el Templo
 draft: false

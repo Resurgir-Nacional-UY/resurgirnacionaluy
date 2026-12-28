@@ -5,7 +5,7 @@ fecha: '2026-11-02'
 celebracion: Conmemoración de todos los fieles difuntos
 santo: ''
 fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
-imagen: /media/lecturas/2026-11-02.jpg
+imagen: https://rn-archivos.avvedit.workers.dev/media/lecturas/2026-11-02.jpg
 imagen_credito: 'William-Adolphe Bouguereau, «El día de los difuntos» (1859)'
 draft: false
 lecturas:
