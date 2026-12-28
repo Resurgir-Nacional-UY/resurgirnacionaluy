@@ -1,0 +1,46 @@
+# Lecturas de la Santa Misa del día. Un archivo por fecha (nombre = AAAA-MM-DD.yml).
+# Se edita desde el CMS (Fe · Lecturas del día). `python scripts/render_lecturas.py`
+# los junta en /lecturas.json, que lee la página Fe para mostrar la lectura de hoy.
+fecha: '2031-10-30'
+celebracion: Jueves de la XXX semana del Tiempo Ordinario
+santo: ''
+fuente: 'Texto bíblico: El Libro del Pueblo de Dios (traducción argentina, 1990), tal como lo publica la Santa Sede en vatican.va.'
+imagen: ''
+imagen_credito: ''
+titulo_miniatura: ''
+draft: false
+lecturas:
+- tipo: Primera lectura
+  cita: Romanos 8, 31-35. 37-39
+  presentacion: Lectura de la carta del apóstol san Pablo a los Romanos.
+  texto: |-
+    ¿Qué diremos después de todo esto? Si Dios está con nosotros, ¿quién estará contra nosotros? El que no escatimó a su propio Hijo, sino que lo entregó por todos nosotros, ¿no nos concederá con él toda clase de favores? ¿Quién podrá acusar a los elegidos de Dios? Dios es el que justifica. ¿Quién se atreverá a condenarlos? ¿Será acaso Jesucristo, el que murió, más aún, el que resucitó, y está a la derecha de Dios e intercede por nosotros?
+
+    ¿Quién podrá entonces separarnos del amor de Cristo? ¿Las tribulaciones, las angustias, la persecución, el hambre, la desnudez, los peligros, la espada? Pero en todo esto obtenemos una amplia victoria, gracias a aquel que nos amó. Porque tengo la certeza de que ni la muerte ni la vida, ni los ángeles ni los principados, ni lo presente ni lo futuro, ni los poderes espirituales, ni lo alto ni lo profundo, ni ninguna otra criatura podrá separarnos jamás del amor de Dios, manifestado en Cristo Jesús, nuestro Señor.
+  cierre: Palabra de Dios.
+- tipo: Salmo responsorial
+  cita: Salmo 109
+  estrofas: |-
+    Pero tú, Señor, trátame bien,
+    por el honor de tu Nombre;
+    líbrame, por la bondad de tu misericordia.
+    Porque yo soy pobre y miserable,
+    y mi corazón está traspasado.
+
+    Ayúdame, Señor, Dios mío,
+    sálvame por tu misericordia,
+    para que sepan que aquí está tu mano,
+    y que tú, Señor, has hecho esto.
+
+    Yo daré gracias al Señor en alta voz,
+    lo alabaré en medio de la multitud,
+    porque él se puso de parte del pobre,
+    para salvarlo de sus acusadores.
+- tipo: Evangelio
+  cita: Lucas 13, 31-35
+  presentacion: ✠ Lectura del santo Evangelio según san Lucas.
+  texto: |-
+    En ese momento se acercaron algunos fariseos que le dijeron: «Aléjate de aquí, porque Herodes quiere matarte». Él les respondió: «Vayan a decir a ese zorro: hoy y mañana expulso a los demonios y realizo curaciones, y al tercer día habré terminado. Pero debo seguir mi camino hoy, mañana y pasado, porque no puede ser que un profeta muera fuera de Jerusalén. ¡Jerusalén, Jerusalén, que matas a los profetas y apedreas a los que te son enviados! ¡Cuántas veces quise reunir a tus hijos, como la gallina reúne bajo sus alas a los pollitos, y tú no quisiste!
+
+    Por eso, a ustedes la casa les quedará vacía. Les aseguro que ya no me verán más, hasta que llegue el día en que digan: ¡Bendito el que viene en nombre del Señor!».
+  cierre: Palabra del Señor.
