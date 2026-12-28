@@ -156,10 +156,10 @@ def cmd_biblioteca():
             txt = f.read()
 
         def cambiar(m):
-            v = _valor(m.group(2))
-            if not v.startswith("/media/biblioteca/"):
+            v = _valor(m.group(2)).lstrip("/")  # algunas fichas no llevan la barra inicial
+            if not v.startswith("media/biblioteca/"):
                 return m.group(0)
-            rel = urllib.parse.unquote(v[len("/media/biblioteca/"):])
+            rel = urllib.parse.unquote(v[len("media/biblioteca/"):])
             clave = subidos.get(rel) or "biblioteca/" + rel
             if rel not in subidos and not (clave in tamanos and existe(clave)):
                 return m.group(0)  # no está ni local ni en R2: lo avisa render_biblioteca
