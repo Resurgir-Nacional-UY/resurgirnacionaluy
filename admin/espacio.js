@@ -1,14 +1,18 @@
-/* Indicador de espacio del editor: cuánto lleva ocupado el sitio y cuánto queda.
-   GitHub Pages publica sitios de hasta 1 GB y recomienda repositorios de menos de
-   1 GB; cada PDF o imagen que se sube cuenta. Los datos salen de la API pública de
-   GitHub (se guardan 15 minutos para no gastar el límite de consultas). */
+/* Indicador de espacio del editor, con los dos lugares donde se guardan los archivos:
+   · Cloudflare R2 (10 GB gratis): los PDF de la Biblioteca y las miniaturas de las
+     lecturas. El total lo da el worker rn-archivos en /_uso.
+   · GitHub Pages (sitio de hasta 1 GB): las páginas y las imágenes subidas. Sale de la
+     API pública de GitHub.
+   Se guardan 15 minutos para no gastar el límite de consultas. */
 (function () {
   "use strict";
-  var LIMITE = 1024 * 1024 * 1024;          // 1 GB
+  var LIMITE = 1024 * 1024 * 1024;          // 1 GB (GitHub Pages)
+  var LIMITE_R2 = 10 * 1000 * 1000 * 1000;   // 10 GB del plan gratuito de Cloudflare R2
+  var URL_R2 = "https://rn-archivos.avvedit.workers.dev/_uso";
   var AVISO = 0.80, CRITICO = 0.92;          // desde qué proporción se pone ámbar / rojo
   var CACHE_MIN = 15;
   var REPO = "Resurgir-Nacional-UY/resurgirnacionaluy", RAMA = "main";
-  var CLAVE = "rn-espacio-v1";
+  var CLAVE = "rn-espacio-v2";
 
   function mb(b) { return b >= 1073741824 ? (b / 1073741824).toFixed(2).replace(".", ",") + " GB" : Math.round(b / 1048576) + " MB"; }
 
@@ -40,16 +44,24 @@
         if (c && Date.now() - c.t < CACHE_MIN * 60000) return Promise.resolve(c);
       } catch (e) { /* sin caché */ }
     }
-    return Promise.all([api(""), api("/git/trees/" + RAMA + "?recursive=1")]).then(function (r) {
-      var sitio = 0, pdf = 0, img = 0;
+    // Si uno de los dos no responde, se muestra igual el otro.
+    var nube = fetch(URL_R2, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).catch(function () { return null; });
+    var web = Promise.all([api(""), api("/git/trees/" + RAMA + "?recursive=1")]).catch(function () { return null; });
+    return Promise.all([web, nube]).then(function (dos) {
+      var r = dos[0], r2 = dos[1];
+      if (!r && !r2) throw new Error("sin datos");
+      if (!r) return { t: Date.now(), web: false, r2: r2 };
+      var sitio = 0, img = 0;
       (r[1].tree || []).forEach(function (f) {
         if (f.type !== "blob") return;
         sitio += f.size || 0;
-        if (/^media\/biblioteca\/.*\.pdf$/i.test(f.path)) pdf += f.size || 0;
-        else if (/^media\//.test(f.path)) img += f.size || 0;
+        if (/^media\//.test(f.path)) img += f.size || 0;
       });
-      var d = { t: Date.now(), sitio: sitio, pdf: pdf, img: img, repo: (r[0].size || 0) * 1024, parcial: !!r[1].truncated };
-      try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) { /* ignorar */ }
+      var d = { t: Date.now(), web: true, sitio: sitio, img: img, repo: (r[0].size || 0) * 1024, r2: r2 };
+      if (r2) try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch (e) { /* ignorar */ }
       return d;
     });
   }
@@ -58,7 +70,7 @@
   caja.setAttribute("role", "status");
   caja.style.cssText = "position:fixed;left:12px;bottom:12px;z-index:9999;font:12px/1.35 system-ui,sans-serif;" +
     "color:#e9e6de;background:#161b22;border:1px solid #3a4250;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.35);" +
-    "max-width:290px;";
+    "max-width:310px;";
   var boton = document.createElement("button");
   boton.type = "button";
   boton.style.cssText = "all:unset;cursor:pointer;display:flex;gap:8px;align-items:center;padding:7px 11px;";
@@ -87,27 +99,53 @@
     return f;
   }
 
+  function color(prop) { return prop >= CRITICO ? "#f85149" : prop >= AVISO ? "#d29922" : "#3fb950"; }
+
+  // Un bloque por lugar: título, lo que queda, barra y desglose.
+  function bloque(titulo, usado, limite, textoLimite, filas) {
+    var b = document.createElement("div"), prop = usado / limite;
+    b.style.cssText = "margin-top:11px;";
+    var h = fila(titulo, "quedan " + gb(Math.max(limite - usado, 0)));
+    h.firstChild.style.cssText = "color:#e9e6de;font-weight:600;";
+    h.lastChild.style.cssText = "font-weight:600;color:" + color(prop) + ";";
+    b.appendChild(h);
+    var barra = document.createElement("div"), rel = document.createElement("div");
+    barra.style.cssText = "height:7px;background:#2a313c;border-radius:4px;margin-top:6px;overflow:hidden;";
+    rel.style.cssText = "height:100%;min-width:3px;width:" + Math.min(prop * 100, 100).toFixed(1) + "%;background:" + color(prop) + ";";
+    barra.appendChild(rel); b.appendChild(barra);
+    b.appendChild(fila("Usado", mb(usado) + " de " + textoLimite));
+    filas.forEach(function (f) { b.appendChild(fila(f[0], f[1])); });
+    return b;
+  }
+
+  function gb(b) { return b >= 1e9 ? (b / 1e9).toFixed(1).replace(".", ",") + " GB" : mb(b); }
+
+  function aviso(texto) {
+    var n = document.createElement("p");
+    n.style.cssText = "margin:11px 0 0;color:#9ba4b1;";
+    n.textContent = texto;
+    return n;
+  }
+
   function pintar(d) {
-    var usado = Math.max(d.sitio, d.repo), prop = usado / LIMITE, queda = Math.max(LIMITE - usado, 0);
-    var color = prop >= CRITICO ? "#f85149" : prop >= AVISO ? "#d29922" : "#3fb950";
-    punto.style.background = color;
-    resumen.textContent = "Espacio: quedan " + mb(queda) + " (" + Math.round(prop * 100) + " % usado)";
+    var pWeb = d.web ? d.sitio / LIMITE : 0, pR2 = d.r2 ? d.r2.total / LIMITE_R2 : 0;
+    punto.style.background = d.web && d.r2 ? color(Math.max(pWeb, pR2)) : "#d29922";
+    resumen.textContent = "Quedan · PDF: " + (d.r2 ? gb(Math.max(LIMITE_R2 - d.r2.total, 0)) : "sin datos") +
+      " · Web: " + (d.web ? gb(Math.max(LIMITE - d.sitio, 0)) : "sin datos");
     detalle.textContent = "";
-    var barra = document.createElement("div");
-    barra.style.cssText = "height:7px;background:#2a313c;border-radius:4px;margin-top:9px;overflow:hidden;";
-    var rel = document.createElement("div");
-    rel.style.cssText = "height:100%;width:" + Math.min(prop * 100, 100).toFixed(1) + "%;background:" + color + ";";
-    barra.appendChild(rel); detalle.appendChild(barra);
-    detalle.appendChild(fila("Sitio publicado", mb(d.sitio) + " de 1 GB"));
-    detalle.appendChild(fila("· PDF de la Biblioteca", mb(d.pdf)));
-    detalle.appendChild(fila("· Imágenes subidas", mb(d.img)));
-    detalle.appendChild(fila("Repositorio (con historial)", mb(d.repo)));
-    var nota = document.createElement("p");
-    nota.style.cssText = "margin:9px 0 0;color:#9ba4b1;";
-    nota.textContent = prop >= AVISO
+    detalle.appendChild(d.r2
+      ? bloque("PDF y miniaturas (Cloudflare)", d.r2.total, LIMITE_R2, "10 GB", [
+        ["· PDF de la Biblioteca (" + d.r2.pdfs + ")", mb(d.r2.pdf)],
+        ["· Miniaturas de lecturas", mb(d.r2.miniaturas)]])
+      : aviso("Cloudflare no respondió: no se sabe cuánto queda para los PDF."));
+    detalle.appendChild(d.web
+      ? bloque("Páginas e imágenes (GitHub)", d.sitio, LIMITE, "1 GB", [
+        ["· Imágenes subidas", mb(d.img)],
+        ["Repositorio con historial", mb(d.repo)]])
+      : aviso("GitHub no respondió: no se sabe cuánto queda para la web."));
+    detalle.appendChild(aviso(Math.max(pWeb, pR2) >= AVISO
       ? "Queda poco espacio. Para libros grandes pega el enlace al PDF en vez de subirlo."
-      : "Cada PDF o imagen subida cuenta. Un archivo no puede pasar de 60 MB.";
-    detalle.appendChild(nota);
+      : "Los PDF que subas pasan solos a Cloudflare en unos minutos. Un archivo no puede pasar de 60 MB."));
     var otra = document.createElement("button");
     otra.type = "button";
     otra.textContent = "Actualizar";
