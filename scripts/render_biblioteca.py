@@ -10,7 +10,7 @@ lecturas-para-el-uruguay.html.
 Correr desde la raiz del repo:  python scripts/render_biblioteca.py
 Pure stdlib + `yaml` + og_image.py (Pillow) para la portada social.
 """
-import io, os, re, sys, glob, json
+import io, os, re, sys, glob, json, urllib.parse
 
 import yaml
 
@@ -154,8 +154,20 @@ def meta_line(b):
     return "%s · %s" % (b.get("author") or "Resurgir Nacional", b.get("year") or "s/f")
 
 
+ARCHIVOS_R2 = "https://rn-archivos.avvedit.workers.dev/"
+
+
 def pdf_size_mb(b):
-    path = os.path.join(ROOT, b["pdf"])
+    # PDFs pasados a Cloudflare R2 (scripts/archivos_r2.py): el tamaño queda anotado
+    # en datos/archivos-r2.json porque el archivo ya no está en el repo.
+    if str(b["pdf"]).startswith(ARCHIVOS_R2):
+        try:
+            with open(os.path.join(ROOT, "datos", "archivos-r2.json"), encoding="utf-8") as f:
+                n = json.load(f).get(urllib.parse.unquote(b["pdf"][len(ARCHIVOS_R2):]))
+        except (OSError, ValueError):
+            n = None
+        return "%.1f" % (n / (1024 * 1024)) if n else None
+    path = os.path.join(ROOT, b["pdf"].lstrip("/"))
     try:
         return "%.1f" % (os.path.getsize(_lp(path)) / (1024 * 1024))
     except OSError:

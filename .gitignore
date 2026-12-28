@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# Miniaturas de lecturas: se generan en el bot y se sirven desde Cloudflare R2
+og/lecturas/

@@ -11,6 +11,7 @@ on:
       - "media/lecturas/**"
       - "scripts/og_image.py"
       - "scripts/render_lecturas.py"
+      - "scripts/archivos_r2.py"
       - "content/calendario/**"
       - "scripts/render_calendario.py"
   workflow_dispatch:
@@ -44,6 +45,14 @@ jobs:
         run: |
           python scripts/render_lecturas.py
           python scripts/render_calendario.py
+
+      # Las miniaturas al compartir no van al repo: se suben a Cloudflare R2 y las sirve
+      # el worker rn-archivos. Si falla la subida, no se publica nada (paso siguiente).
+      - name: Subir miniaturas nuevas a R2
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/archivos_r2.py og
 
       - name: Publicar cambios
         run: |

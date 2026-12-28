@@ -7,6 +7,7 @@ on:
       - "content/biblioteca/**"
       - "media/biblioteca/**"
       - "scripts/render_biblioteca.py"
+      - "scripts/archivos_r2.py"
   workflow_dispatch:
 
 permissions:
@@ -39,6 +40,14 @@ jobs:
       # ERROR, pero el resto de la Biblioteca ya se termino de renderizar
       # bien -- eso SI hay que publicarlo (paso siguiente). El job igual
       # termina en rojo mas abajo para que GitHub avise por correo.
+      # Los PDFs subidos desde el editor se pasan a Cloudflare R2 (los sirve el worker
+      # rn-archivos), la ficha queda apuntando allí y el PDF sale del repo.
+      - name: Pasar los PDFs a R2
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/archivos_r2.py biblioteca
+
       - name: Render
         id: render
         run: python scripts/render_biblioteca.py

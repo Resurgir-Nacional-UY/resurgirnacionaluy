@@ -15,11 +15,17 @@
   * og/lecturas/AAAA-MM-DD.jpg -> miniatura al compartir cada dia: la pintura del santo,
                                    la fiesta o el Evangelio (campo `imagen`, en media/lecturas/)
                                    con el titulo y la fecha. Sin imagen, usa el fondo de Fe.
+                                   NO se guardan en el repo: se sirven desde Cloudflare R2
+                                   (ARCHIVOS). Aca solo se generan las que cambiaron (segun la
+                                   huella de datos/og-lecturas-publicadas.json) y quedan en
+                                   og/lecturas/ (ignorado por git) con su .huella al lado;
+                                   scripts/archivos_r2.py og las sube y anota la huella.
 
 Uso (desde la raiz del repo):
     python scripts/render_lecturas.py
 """
 import glob
+import hashlib
 import html
 import io
 import json
@@ -41,6 +47,10 @@ INDEX_NAME = "lecturas-de-la-misa.html"
 FE_PAGE = "catolicismo-en-uruguay.html"
 OG_IMAGE = SITE + "og-image-fe.jpg"
 OG_DIR = os.path.join(ROOT, "og", "lecturas")
+# Archivos pesados servidos desde R2 por el worker workers/rn-archivos.
+ARCHIVOS = "https://rn-archivos.avvedit.workers.dev/"
+OG_PUBLICADAS = os.path.join(ROOT, "datos", "og-lecturas-publicadas.json")
+OG_VERSION = "1"  # subir para regenerar todas las miniaturas
 OG_FONDO = os.path.join(ROOT, "scripts", "assets", "fondo-fe.jpg")
 GEN_MARK = "<!-- generated:lecturas-dia -->"
 FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -281,7 +291,7 @@ def fecha_larga(fecha):
 
 
 def og_url(fecha):
-    return "%sog/lecturas/%s.jpg" % (SITE, fecha)
+    return "%sog/lecturas/%s.jpg" % (ARCHIVOS, fecha)
 
 
 def titulo_miniatura(dia):
@@ -293,8 +303,27 @@ def titulo_miniatura(dia):
     return santo or dia["celebracion"]
 
 
-def write_og(fecha, dia):
-    """Genera og/lecturas/<fecha>.jpg (solo reescribe si cambio)."""
+_SHA = {}
+
+
+def _sha_archivo(path):
+    if path not in _SHA:
+        with open(path, "rb") as f:
+            _SHA[path] = hashlib.sha256(f.read()).hexdigest()
+    return _SHA[path]
+
+
+def _og_publicadas():
+    try:
+        with open(OG_PUBLICADAS, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def write_og(fecha, dia, publicadas):
+    """Genera og/lecturas/<fecha>.jpg solo si su huella (todo lo que entra en la imagen)
+    no coincide con la de la miniatura ya publicada en R2."""
     out = os.path.join(OG_DIR, fecha + ".jpg")
     tmp = out + ".tmp"
     ev = [l.get("cita") for l in dia["lecturas"] if l.get("tipo") == "Evangelio" and l.get("cita")]
@@ -303,16 +332,22 @@ def write_og(fecha, dia):
     if pintura and not os.path.exists(pintura):
         print("  AVISO: %s: no existe la imagen %s; se usa el fondo de Fe" % (fecha, dia["imagen"]))
         pintura = None
+    huella = hashlib.sha256(json.dumps([
+        OG_VERSION, titulo_miniatura(dia), byline, float(dia.get("imagen_foco") or 0.3),
+        _sha_archivo(pintura) if pintura else None, _sha_archivo(OG_FONDO),
+        _sha_archivo(os.path.join(ROOT, "scripts", "og_image.py")),
+    ], ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
+    if publicadas.get(fecha) == huella:
+        return False
+    hpath = out[:-4] + ".huella"
+    if os.path.exists(out) and os.path.exists(hpath) and open(hpath).read().strip() == huella:
+        return False  # ya generada, pendiente de subir
     og_image.make_og_image("Fe · Lecturas de la Santa Misa", titulo_miniatura(dia), byline, tmp,
                            background=OG_FONDO, fmt="JPEG", painting=pintura,
                            focus_y=float(dia.get("imagen_foco") or 0.3))
-    with open(tmp, "rb") as f:
-        new = f.read()
-    old = open(out, "rb").read() if os.path.exists(out) else None
-    if old == new:
-        os.remove(tmp)
-        return False
     os.replace(tmp, out)
+    with open(hpath, "w") as f:
+        f.write(huella + "\n")
     return True
 
 
@@ -550,13 +585,13 @@ def main():
     tpl = rd(TEMPLATE)
     fechas = sorted(dias)
     os.makedirs(OG_DIR, exist_ok=True)
-    for f in fechas:
-        if write_og(f, dias[f]):
-            print("  og/lecturas/%s.jpg: miniatura actualizada" % f)
-    for path in glob.glob(os.path.join(OG_DIR, "*.jpg")):
+    publicadas = _og_publicadas()
+    nuevas = sum(1 for f in fechas if write_og(f, dias[f], publicadas))
+    if nuevas:
+        print("  og/lecturas: %d miniatura(s) nuevas para subir a R2" % nuevas)
+    for path in glob.glob(os.path.join(OG_DIR, "*.jpg")) + glob.glob(os.path.join(OG_DIR, "*.huella")):
         if os.path.splitext(os.path.basename(path))[0] not in dias:
             os.remove(path)
-            print("  eliminado (obsoleto): og/lecturas/%s" % os.path.basename(path))
     escritos = set()
     for i, f in enumerate(fechas):
         prev_f = fechas[i - 1] if i > 0 else None
