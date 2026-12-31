@@ -228,7 +228,6 @@ No se trata de reproducir mecánicamente las instituciones económicas de 1815, 
 
 **_La tierra debe producir, el trabajo debe dignificar, la riqueza debe contribuir al bienestar colectivo y los pueblos deben ser dueños de su destino._**
 
-
 BIBLIOGRAFÍA Y FUENTES DOCUMENTALES
 
 _Artigas, J. G. (1813). Instrucciones del Año XIII._
