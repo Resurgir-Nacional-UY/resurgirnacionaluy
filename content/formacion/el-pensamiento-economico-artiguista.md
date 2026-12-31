@@ -243,3 +243,5 @@ _Reyes Abadie, W., Bruschera, O., & Melogno, T. (1966). El ciclo artiguista. Uni
 _Administración Nacional de Educación Pública. (s. f.). Reglamento de tierras de Artigas._
 
 _Archivo General de la Nación. (2015). Reglamento provisorio de la Provincia Oriental para el fomento de su campaña y seguridad de sus hacendados._
+
+PÁGINA DEL MOVIMIENTO NACIONAL ARTIGUISTA: [https://mnacionalartiguista.org/](https://mnacionalartiguista.org/)
