@@ -1,5 +1,5 @@
 ---
-title: EL PENSAMIENTO ECONÓMICO ARTIGUISTA
+title: El Pensamiento Económico Artiguista
 slug: el-pensamiento-economico-artiguista
 date: 2026-12-31
 author: Movimiento Nacional Artiguista
